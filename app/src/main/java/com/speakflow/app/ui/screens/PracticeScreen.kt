@@ -85,6 +85,7 @@ fun PracticeScreen(
     val context = LocalContext.current
     val uiState by viewModel.uiState.collectAsState()
     val isListening by viewModel.speechEngine.isListening.collectAsState()
+    val isProcessing by viewModel.speechEngine.isProcessing.collectAsState()
     val amplitude by viewModel.speechEngine.amplitude.collectAsState()
     val partialText by viewModel.speechEngine.partialText.collectAsState()
     val speechError by viewModel.speechEngine.errorMessage.collectAsState()
@@ -192,6 +193,7 @@ fun PracticeScreen(
                 PracticeMode.SHADOWING -> ShadowingModeContent(
                     viewModel = viewModel,
                     isListening = isListening,
+                    isProcessing = isProcessing,
                     amplitude = amplitude,
                     partialText = partialText,
                     onMicClick = { requireMicThen { viewModel.toggleShadowingRecording() } },
@@ -201,6 +203,7 @@ fun PracticeScreen(
                 PracticeMode.ROLEPLAY -> RoleplayModeContent(
                     viewModel = viewModel,
                     isListening = isListening,
+                    isProcessing = isProcessing,
                     amplitude = amplitude,
                     partialText = partialText,
                     onMicClick = { requireMicThen { viewModel.toggleRoleplayRecording() } }
@@ -209,6 +212,7 @@ fun PracticeScreen(
                 PracticeMode.FREE_TALK -> FreeTalkModeContent(
                     viewModel = viewModel,
                     isListening = isListening,
+                    isProcessing = isProcessing,
                     amplitude = amplitude,
                     partialText = partialText,
                     onMicClick = { requireMicThen { viewModel.toggleFreeTalkSprint() } }
@@ -222,6 +226,7 @@ fun PracticeScreen(
 private fun ShadowingModeContent(
     viewModel: SpeakFlowViewModel,
     isListening: Boolean,
+    isProcessing: Boolean,
     amplitude: Float,
     partialText: String,
     onMicClick: () -> Unit,
@@ -444,6 +449,7 @@ private fun ShadowingModeContent(
         Surface(shadowElevation = 8.dp, color = Color.White) {
             MicControlPanel(
                 isListening = isListening,
+                isProcessing = isProcessing,
                 amplitude = amplitude,
                 partialText = partialText,
                 hintLabel = "Nhấn micro và đọc lại câu mẫu bằng tiếng Anh",
@@ -458,6 +464,7 @@ private fun ShadowingModeContent(
 private fun RoleplayModeContent(
     viewModel: SpeakFlowViewModel,
     isListening: Boolean,
+    isProcessing: Boolean,
     amplitude: Float,
     partialText: String,
     onMicClick: () -> Unit
@@ -532,6 +539,7 @@ private fun RoleplayModeContent(
         Surface(shadowElevation = 8.dp, color = Color.White) {
             MicControlPanel(
                 isListening = isListening,
+                isProcessing = isProcessing,
                 amplitude = amplitude,
                 partialText = partialText,
                 hintLabel = "Nhấn micro và trả lời tự nhiên bằng tiếng Anh",
@@ -641,6 +649,7 @@ private fun RoleplayBubble(
 private fun FreeTalkModeContent(
     viewModel: SpeakFlowViewModel,
     isListening: Boolean,
+    isProcessing: Boolean,
     amplitude: Float,
     partialText: String,
     onMicClick: () -> Unit
@@ -718,6 +727,7 @@ private fun FreeTalkModeContent(
         Surface(shadowElevation = 8.dp, color = Color.White) {
             MicControlPanel(
                 isListening = isListening,
+                isProcessing = isProcessing,
                 amplitude = amplitude,
                 partialText = partialText,
                 hintLabel = "Nhấn micro để bắt đầu đếm ngược 60 giây nói tự do",

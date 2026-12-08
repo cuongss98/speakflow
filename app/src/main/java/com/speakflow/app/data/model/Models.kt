@@ -61,6 +61,7 @@ data class SpeakingScenario(
     val freeTalkPromptEn: String,
     val freeTalkPromptVi: String,
     val keyExpressions: List<Pair<String, String>>,
+    val contextTagVi: String = "",
     val isCustom: Boolean = false
 )
 

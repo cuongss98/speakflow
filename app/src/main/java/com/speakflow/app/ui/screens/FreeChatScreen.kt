@@ -49,6 +49,8 @@ import androidx.core.content.ContextCompat
 import com.speakflow.app.data.model.RoleplayMessage
 import com.speakflow.app.ui.components.MicControlPanel
 import com.speakflow.app.ui.theme.BorderSubtle
+import com.speakflow.app.ui.theme.ScoreRed
+import com.speakflow.app.ui.theme.ScoreRedBg
 import com.speakflow.app.ui.theme.TealPrimary
 import com.speakflow.app.ui.viewmodel.SpeakFlowViewModel
 
@@ -57,8 +59,10 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
     val context = LocalContext.current
     val uiState by viewModel.uiState.collectAsState()
     val isListening by viewModel.speechEngine.isListening.collectAsState()
+    val isProcessing by viewModel.speechEngine.isProcessing.collectAsState()
     val amplitude by viewModel.speechEngine.amplitude.collectAsState()
     val partialText by viewModel.speechEngine.partialText.collectAsState()
+    val speechError by viewModel.speechEngine.errorMessage.collectAsState()
     val activeEngine by viewModel.roleplayEngine.activeModeLabel.collectAsState()
 
     var hasMicPermission by remember {
@@ -110,6 +114,23 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
             }
         }
 
+        if (speechError != null) {
+            Surface(
+                color = ScoreRedBg,
+                shape = RoundedCornerShape(10.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 6.dp)
+            ) {
+                Text(
+                    text = speechError.orEmpty(),
+                    color = ScoreRed,
+                    fontSize = 12.sp,
+                    modifier = Modifier.padding(10.dp)
+                )
+            }
+        }
+
         LazyColumn(
             modifier = Modifier.weight(1f),
             contentPadding = PaddingValues(16.dp),
@@ -132,6 +153,7 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
         Surface(shadowElevation = 8.dp, color = Color.White) {
             MicControlPanel(
                 isListening = isListening,
+                isProcessing = isProcessing,
                 amplitude = amplitude,
                 partialText = partialText,
                 hintLabel = "Nhấn micro để nói tự do với ${uiState.selectedPersona.name}",

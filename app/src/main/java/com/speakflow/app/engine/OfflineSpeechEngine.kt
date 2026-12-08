@@ -8,6 +8,8 @@ import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -23,11 +25,11 @@ data class SpeechCaptureResult(
 )
 
 /**
- * Dual-mode Offline Speech Recognition Engine:
- * - Mode A (High-Accuracy On-Device ONNX): Automatically activates when Sherpa-ONNX AAR
- *   and downloaded Whisper/Zipformer model files exist in filesDir/models/stt/.
- * - Mode B (Zero-Setup Offline Fallback): Uses Android's built-in SpeechRecognizer with
- *   EXTRA_PREFER_OFFLINE = true so speaking practice works immediately out of the box.
+ * Dual-mode Offline Speech Recognition Engine with rock-solid result delivery:
+ * - Mode A (Sherpa-ONNX Whisper/Zipformer): activates automatically when AAR + model files exist.
+ * - Mode B (Android SpeechRecognizer): includes EXTRA_CALLING_PACKAGE, automatic online/offline
+ *   fallback if device lacks offline pack, and safety auto-submit of partial results if the OEM
+ *   speech service fails to emit onResults() after speech ends or when user taps Stop.
  */
 class OfflineSpeechEngine(
     private val context: Context,
@@ -37,6 +39,9 @@ class OfflineSpeechEngine(
 
     private val _isListening = MutableStateFlow(false)
     val isListening: StateFlow<Boolean> = _isListening.asStateFlow()
+
+    private val _isProcessing = MutableStateFlow(false)
+    val isProcessing: StateFlow<Boolean> = _isProcessing.asStateFlow()
 
     private val _partialText = MutableStateFlow("")
     val partialText: StateFlow<String> = _partialText.asStateFlow()
@@ -54,9 +59,19 @@ class OfflineSpeechEngine(
     private var listenStartMs: Long = 0L
     private var onFinalCallback: ((SpeechCaptureResult) -> Unit)? = null
     private var usingSherpaMode: Boolean = false
+    private var currentLocale: Locale = Locale.US
 
     private var silentRmsTicks = 0
     private var totalRmsTicks = 0
+
+    @Volatile
+    private var hasDeliveredResult = false
+
+    @Volatile
+    private var latestPartial = ""
+
+    private var fallbackDeliverJob: Job? = null
+    private var preferOfflineNextAttempt = true
 
     init {
         refreshEngineAvailability()
@@ -75,7 +90,7 @@ class OfflineSpeechEngine(
         _activeEngineLabel.value = if (usingSherpaMode) {
             "Sherpa-ONNX Whisper (Offline)"
         } else {
-            "Android Offline STT"
+            "Android Speech STT"
         }
     }
 
@@ -83,8 +98,13 @@ class OfflineSpeechEngine(
         locale: Locale = Locale.US,
         onResult: (SpeechCaptureResult) -> Unit
     ) {
+        fallbackDeliverJob?.cancel()
         _errorMessage.value = null
         _partialText.value = ""
+        _isProcessing.value = false
+        latestPartial = ""
+        hasDeliveredResult = false
+        currentLocale = locale
         onFinalCallback = onResult
         listenStartMs = System.currentTimeMillis()
         silentRmsTicks = 0
@@ -101,18 +121,31 @@ class OfflineSpeechEngine(
             return
         }
 
-        // Start Android Offline SpeechRecognizer on Main thread
+        startAndroidSpeechRecognizer(locale = locale, preferOffline = preferOfflineNextAttempt)
+    }
+
+    private fun startAndroidSpeechRecognizer(locale: Locale, preferOffline: Boolean) {
         scope.launch(Dispatchers.Main) {
             if (!SpeechRecognizer.isRecognitionAvailable(context)) {
-                _errorMessage.value = "Thiết bị chưa bật dịch vụ nhận diện giọng nói. Bạn có thể tải gói Whisper Offline trong mục Mô hình AI."
+                _isListening.value = false
+                _isProcessing.value = false
+                _errorMessage.value = "Thiết bị chưa bật Google Speech Services. Hãy bật trong Cài đặt Android hoặc nhập tay câu trả lời."
                 return@launch
             }
-            androidRecognizer?.destroy()
+
+            try {
+                androidRecognizer?.destroy()
+            } catch (_: Exception) {
+            }
+
             val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
             androidRecognizer = recognizer
+            _isListening.value = true
+
             recognizer.setRecognitionListener(object : RecognitionListener {
                 override fun onReadyForSpeech(params: Bundle?) {
                     _isListening.value = true
+                    _errorMessage.value = null
                 }
 
                 override fun onBeginningOfSpeech() {
@@ -130,42 +163,61 @@ class OfflineSpeechEngine(
 
                 override fun onEndOfSpeech() {
                     _isListening.value = false
+                    _isProcessing.value = true
                     _amplitude.value = 0f
+                    // Safety net: some OEMs (Samsung/Xiaomi/Oppo) fire onEndOfSpeech but stall onResults()
+                    scheduleFallbackDelivery(delayMs = 2200L)
                 }
 
                 override fun onError(error: Int) {
                     _isListening.value = false
                     _amplitude.value = 0f
+
+                    // If we already captured partial speech, submit it instead of dropping the user's voice!
+                    if (!hasDeliveredResult && latestPartial.isNotBlank()) {
+                        deliverFinalTranscript(latestPartial)
+                        return
+                    }
+
+                    // If offline pack is missing on device (errors 12/13/7/5 when preferOffline=true),
+                    // automatically retry once without forcing EXTRA_PREFER_OFFLINE so user isn't blocked.
+                    if (preferOffline && (error == 12 || error == 13 || error == SpeechRecognizer.ERROR_NETWORK || error == SpeechRecognizer.ERROR_CLIENT)) {
+                        preferOfflineNextAttempt = false
+                        startAndroidSpeechRecognizer(locale = locale, preferOffline = false)
+                        return
+                    }
+
+                    _isProcessing.value = false
+                    fallbackDeliverJob?.cancel()
                     val msg = when (error) {
-                        SpeechRecognizer.ERROR_NO_MATCH -> "Chưa nghe rõ câu bạn nói. Hãy giữ mic gần hơn và thử lại nhé."
-                        SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "Hết thời gian chờ giọng nói. Nhấn mic và nói ngay nhé."
-                        SpeechRecognizer.ERROR_AUDIO -> "Không thể truy cập micro. Vui lòng kiểm tra quyền Micro."
-                        SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> "Chưa cấp quyền Micro cho SpeakFlow."
-                        else -> "Lỗi nhận diện giọng nói (mã $error). Nếu đang tắt mạng, hãy tải gói ngôn ngữ English (US) offline trong cài đặt Android hoặc tải Whisper trong app."
+                        SpeechRecognizer.ERROR_NO_MATCH ->
+                            "Chưa nghe rõ câu tiếng Anh bạn nói. Hãy nói rõ hơn gần micro hoặc nhấn 'Dừng & Gửi' ngay khi nói xong."
+                        SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
+                            "Không phát hiện giọng nói. Hãy nhấn micro và bắt đầu nói ngay."
+                        SpeechRecognizer.ERROR_AUDIO ->
+                            "Không thể thu âm từ micro. Kiểm tra xem ứng dụng khác có đang dùng micro không."
+                        SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
+                            "Chưa cấp quyền Micro cho SpeakFlow."
+                        SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
+                            "Máy chưa tải gói giọng nói English (US) offline. Hãy tải trong Cài đặt Google Voice hoặc bật mạng lần đầu."
+                        else ->
+                            "Lỗi nhận diện giọng nói (mã $error). Hãy thử nhấn micro lại."
                     }
                     _errorMessage.value = msg
                 }
 
                 override fun onResults(results: Bundle?) {
-                    _isListening.value = false
-                    _amplitude.value = 0f
                     val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                     val best = matches?.firstOrNull().orEmpty().trim()
-                    val duration = (System.currentTimeMillis() - listenStartMs).coerceAtLeast(800L)
-                    val hesitation = if (totalRmsTicks > 0) {
-                        ((silentRmsTicks.toFloat() / totalRmsTicks) * 100f).toInt().coerceIn(0, 100)
+                    val finalTranscript = best.ifBlank { latestPartial }
+                    if (finalTranscript.isNotBlank()) {
+                        deliverFinalTranscript(finalTranscript)
                     } else {
-                        18
+                        _isListening.value = false
+                        _isProcessing.value = false
+                        _amplitude.value = 0f
+                        _errorMessage.value = "Chưa nghe rõ câu bạn nói. Hãy thử đọc lại to và rõ hơn nhé."
                     }
-                    _partialText.value = best
-                    onFinalCallback?.invoke(
-                        SpeechCaptureResult(
-                            transcript = best,
-                            durationMs = duration,
-                            hesitationPercent = hesitation,
-                            engineName = _activeEngineLabel.value
-                        )
-                    )
                 }
 
                 override fun onPartialResults(partialResults: Bundle?) {
@@ -173,7 +225,9 @@ class OfflineSpeechEngine(
                         ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                         ?.firstOrNull()
                         .orEmpty()
+                        .trim()
                     if (partial.isNotBlank()) {
+                        latestPartial = partial
                         _partialText.value = partial
                     }
                 }
@@ -183,53 +237,114 @@ class OfflineSpeechEngine(
 
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, context.packageName)
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE, locale.toLanguageTag())
+                putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, locale.toLanguageTag())
                 putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
-                putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
-                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 2200L)
-                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 1800L)
-            }
-            recognizer.startListening(intent)
-        }
-    }
-
-    fun stopListening() {
-        if (!_isListening.value) return
-        _isListening.value = false
-        _amplitude.value = 0f
-
-        if (usingSherpaMode) {
-            val stats = audioRecorder.stopRecording()
-            scope.launch(Dispatchers.Default) {
-                val transcript = runSherpaOfflineDecode(stats.pcmSamples)
-                _partialText.value = transcript
-                onFinalCallback?.invoke(
-                    SpeechCaptureResult(
-                        transcript = transcript,
-                        durationMs = stats.durationMs,
-                        hesitationPercent = stats.hesitationPercent,
-                        engineName = _activeEngineLabel.value
-                    )
-                )
-            }
-        } else {
-            scope.launch(Dispatchers.Main) {
-                try {
-                    androidRecognizer?.stopListening()
-                } catch (_: Exception) {
+                putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
+                if (preferOffline) {
+                    putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
                 }
+                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 1800L)
+                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 1400L)
+            }
+            try {
+                recognizer.startListening(intent)
+            } catch (e: Exception) {
+                _isListening.value = false
+                _isProcessing.value = false
+                _errorMessage.value = "Không khởi động được bộ nhận diện giọng nói: ${e.message}"
             }
         }
     }
 
     /**
-     * Hook for Sherpa-ONNX Whisper/Zipformer decoding when AAR + ONNX model are installed.
-     * Falls back gracefully if model files are incomplete.
+     * Stops listening and GUARANTEES submission of the captured speech.
      */
+    fun stopListening() {
+        if (!_isListening.value && !_isProcessing.value) return
+        _isListening.value = false
+        _amplitude.value = 0f
+
+        if (usingSherpaMode) {
+            _isProcessing.value = true
+            val stats = audioRecorder.stopRecording()
+            scope.launch(Dispatchers.Default) {
+                val transcript = runSherpaOfflineDecode(stats.pcmSamples)
+                deliverFinalTranscript(transcript, stats.durationMs, stats.hesitationPercent)
+            }
+            return
+        }
+
+        _isProcessing.value = true
+        scope.launch(Dispatchers.Main) {
+            try {
+                androidRecognizer?.stopListening()
+            } catch (_: Exception) {
+            }
+        }
+        // If Android SpeechRecognizer doesn't fire onResults within 1.2s after Stop,
+        // immediately deliver whatever partial transcript was captured!
+        scheduleFallbackDelivery(delayMs = 1200L)
+    }
+
+    private fun scheduleFallbackDelivery(delayMs: Long) {
+        fallbackDeliverJob?.cancel()
+        fallbackDeliverJob = scope.launch(Dispatchers.Main) {
+            delay(delayMs)
+            if (!hasDeliveredResult) {
+                if (latestPartial.isNotBlank()) {
+                    try {
+                        androidRecognizer?.cancel()
+                    } catch (_: Exception) {
+                    }
+                    deliverFinalTranscript(latestPartial)
+                } else {
+                    _isProcessing.value = false
+                    _errorMessage.value = "Không nhận được dữ liệu giọng nói sau khi dừng. Hãy kiểm tra gói ngôn ngữ English (US) hoặc thử lại gần micro hơn."
+                }
+            }
+        }
+    }
+
+    private fun deliverFinalTranscript(
+        transcript: String,
+        overrideDurationMs: Long? = null,
+        overrideHesitation: Int? = null
+    ) {
+        if (hasDeliveredResult) return
+        hasDeliveredResult = true
+        fallbackDeliverJob?.cancel()
+
+        val clean = transcript.trim()
+        val duration = overrideDurationMs ?: (System.currentTimeMillis() - listenStartMs).coerceAtLeast(800L)
+        val hesitation = overrideHesitation ?: if (totalRmsTicks > 0) {
+            ((silentRmsTicks.toFloat() / totalRmsTicks) * 100f).toInt().coerceIn(0, 100)
+        } else {
+            18
+        }
+
+        scope.launch(Dispatchers.Main) {
+            _isListening.value = false
+            _isProcessing.value = false
+            _amplitude.value = 0f
+            _partialText.value = clean
+            if (clean.isNotBlank()) {
+                onFinalCallback?.invoke(
+                    SpeechCaptureResult(
+                        transcript = clean,
+                        durationMs = duration,
+                        hesitationPercent = hesitation,
+                        engineName = _activeEngineLabel.value
+                    )
+                )
+            }
+        }
+    }
+
     private fun runSherpaOfflineDecode(pcmSamples: ShortArray): String {
         if (pcmSamples.isEmpty()) return ""
         return try {
-            // Convert 16-bit PCM to normalized float[-1, 1] for ONNX acoustic frontend
             val floatSamples = FloatArray(pcmSamples.size) { pcmSamples[it] / 32768.0f }
             SherpaOnnxReflectBridge.decode(
                 modelDir = File(context.filesDir, "models/stt"),
@@ -237,32 +352,28 @@ class OfflineSpeechEngine(
                 sampleRate = AudioRecorderPlayer.SAMPLE_RATE
             )
         } catch (e: Exception) {
-            _errorMessage.value = "Không thể chạy Sherpa-ONNX (${e.message}). Đã chuyển về Android Offline STT."
+            _errorMessage.value = "Không thể chạy Sherpa-ONNX (${e.message}). Đã chuyển về Android Speech STT."
             usingSherpaMode = false
-            _activeEngineLabel.value = "Android Offline STT"
+            _activeEngineLabel.value = "Android Speech STT"
             ""
         }
     }
 
     fun release() {
+        fallbackDeliverJob?.cancel()
         audioRecorder.release()
         scope.launch(Dispatchers.Main) {
-            androidRecognizer?.destroy()
+            try {
+                androidRecognizer?.destroy()
+            } catch (_: Exception) {
+            }
             androidRecognizer = null
         }
     }
 }
 
-/**
- * Reflection bridge so the app compiles cleanly even without bundling the large
- * sherpa-onnx.aar in Git, and seamlessly activates ONNX Whisper once the user
- * places sherpa-onnx.aar in app/libs/.
- */
 internal object SherpaOnnxReflectBridge {
     fun decode(modelDir: File, samples: FloatArray, sampleRate: Int): String {
-        // Placeholder bridge: when com.k2fsa.sherpa.onnx.OfflineRecognizer is linked,
-        // initialize OfflineWhisperModelConfig / OfflineRecognizerConfig from modelDir
-        // and invoke stream.acceptWaveform(samples, sampleRate) + recognizer.decode(stream).
         val clazz = Class.forName("com.k2fsa.sherpa.onnx.OfflineRecognizer")
         requireNotNull(clazz) { "Sherpa-ONNX AAR not found in app/libs" }
         require(modelDir.exists() && samples.isNotEmpty() && sampleRate > 0)

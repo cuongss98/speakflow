@@ -765,7 +765,602 @@ object CurriculumRepository {
                 "Total landed cost" to "Tổng chi phí về tới kho",
                 "Pre-production samples" to "Mẫu thử trước khi sản xuất hàng loạt",
                 "Secondary supplier / Dual sourcing" to "Nhà cung cấp dự phòng / Đa nguồn cung"
-            )
+            ),
+            contextTagVi = "RFQ & Đánh giá NCC"
+        ),
+
+        // ==================== EXTRA DAILY LIFE CONTEXTS ====================
+        SpeakingScenario(
+            id = "daily_dining",
+            title = "Dining Out & Restaurant Requests",
+            subtitleVi = "Gọi món, hỏi thành phần dị ứng & góp ý món ăn lịch sự",
+            category = ScenarioCategory.DAILY_LIFE,
+            level = DifficultyLevel.B1_CONVERSATIONAL,
+            estimatedMinutes = 5,
+            partnerRole = "Restaurant Server",
+            contextVi = "Ăn tối tại nhà hàng nước ngoài. Luyện cách hỏi món đặc sản, yêu cầu điều chỉnh gia vị/dị ứng và xin đổi món nếu có nhầm lẫn một cách văn minh.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "din_1",
+                    english = "Could you recommend a dish that isn't too spicy? I'm also allergic to peanuts.",
+                    ipa = "/kʊd ju ˌrekəˈmend ə dɪʃ ðæt ˈɪzənt tuː ˈspaɪsi aɪm ˈɔːlsoʊ əˈlɜːrdʒɪk tə ˈpiːnʌts/",
+                    vietnameseMeaning = "Bạn gợi ý giúp mình món nào không quá cay được không? Mình cũng bị dị ứng đậu phộng.",
+                    naturalNote = "Dùng \"Could you recommend...\" và nêu rõ dị ứng ngay khi gọi món.",
+                    linkedSpeechTip = "Âm /ʃ/ tròn môi trong \"dish\", bật âm /s/ cuối trong \"peanuts\".",
+                    focusWords = listOf("recommend", "spicy", "allergic")
+                ),
+                PracticePhrase(
+                    id = "din_2",
+                    english = "Excuse me, I hate to bother you, but I think there's a small mix-up with our order.",
+                    ipa = "/ɪkˈskjuːz mi aɪ heɪt tə ˈbɑːðər ju bʌt aɪ θɪŋk ðerz ə smɔːl ˈmɪksʌp wɪð aʊər ˈɔːrdər/",
+                    vietnameseMeaning = "Xin lỗi, ngại làm phiền bạn chút, nhưng hình như đơn gọi món của tụi mình hơi bị nhầm.",
+                    naturalNote = "\"a small mix-up\" = sự nhầm lẫn nhỏ — mềm mại và lịch sự hơn nhiều so với \"You made a mistake\".",
+                    linkedSpeechTip = "Âm /ð/ trong \"bother\", \"there's\", \"with\" và /θ/ trong \"think\".",
+                    focusWords = listOf("excuse", "think", "with", "order")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "din_t1",
+                    aiPrompt = "Good evening! Welcome in. Have you had a chance to look over the menu, or would you like a few recommendations?",
+                    aiPromptVi = "Chào buổi tối! Bạn đã kịp xem thực đơn chưa hay muốn mình gợi ý vài món đặc trưng?",
+                    suggestedNaturalResponse = "I'd love a recommendation! What's your most popular dish that isn't too heavy?",
+                    alternativeNaturalResponse = "Could you suggest something light? Also, is the grilled salmon gluten-free?",
+                    expectedKeywords = listOf("recommend", "suggest", "popular", "dish", "menu", "spicy", "salmon", "light"),
+                    naturalUpgradeTip = "Mẹo: Dùng \"something light\" (món nhẹ bụng) hoặc \"not too heavy\" (không quá ngấy) cực kỳ tự nhiên."
+                ),
+                DialogueTurn(
+                    id = "din_t2",
+                    aiPrompt = "The grilled salmon is a huge favorite! Would you like to start with any drinks or appetizers?",
+                    aiPromptVi = "Cá hồi nướng là món rất được chuộng! Bạn có muốn gọi thêm đồ uống hay khai vị trước không?",
+                    suggestedNaturalResponse = "Let's do the grilled salmon and a sparkling water with lemon, please. Could we also split the bill later?",
+                    alternativeNaturalResponse = "Sounds delicious! I'll go with the salmon and just tap water for now, thanks.",
+                    expectedKeywords = listOf("salmon", "water", "please", "thanks", "bill", "sounds", "delicious", "drink"),
+                    naturalUpgradeTip = "Mẹo: \"I'll go with...\" (Mình chọn món...) và \"split the bill\" (chia hóa đơn) là cụm giao tiếp nhà hàng chuẩn bản xứ."
+                )
+            ),
+            freeTalkPromptEn = "Describe your favorite restaurant or local food spot to a foreign friend and explain what they must order there.",
+            freeTalkPromptVi = "Giới thiệu trong 60 giây một quán ăn bạn yêu thích cho bạn nước ngoài và món nhất định phải thử.",
+            keyExpressions = listOf(
+                "A small mix-up" to "Một chút nhầm lẫn nhỏ",
+                "I'll go with..." to "Mình sẽ chọn món...",
+                "Split the bill" to "Chia hóa đơn"
+            ),
+            contextTagVi = "Nhà hàng & Gọi món"
+        ),
+
+        SpeakingScenario(
+            id = "daily_travel",
+            title = "Airport, Hotel & Travel Issues",
+            subtitleVi = "Check-in sân bay, xử lý trễ chuyến & đổi phòng khách sạn nhanh gọn",
+            category = ScenarioCategory.DAILY_LIFE,
+            level = DifficultyLevel.B1_CONVERSATIONAL,
+            estimatedMinutes = 6,
+            partnerRole = "Airline / Hotel Front Desk Agent",
+            contextVi = "Đi công tác hoặc du lịch nước ngoài gặp sự cố trễ chuyến bay hoặc phòng khách sạn ồn. Luyện cách yêu cầu hỗ trợ rõ ràng, bình tĩnh và hiệu quả.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "trv_1",
+                    english = "My connecting flight was delayed, so could you check if there's an earlier seat available?",
+                    ipa = "/maɪ kəˈnektɪŋ flaɪt wʌz dɪˈleɪd soʊ kʊd ju tʃek ɪf ðerz ən ˈɜːrliər siːt əˈveɪləbəl/",
+                    vietnameseMeaning = "Chuyến bay nối chuyến của tôi bị trễ, bạn kiểm tra giúp xem có ghế nào sớm hơn không?",
+                    naturalNote = "\"connecting flight\" = chuyến bay nối chuyến; \"check if there's...\" rất lịch sự và trực tiếp.",
+                    linkedSpeechTip = "Bật đuôi /t/ ở \"flight\", /d/ ở \"delayed\", nhấn âm 2 của \"a-VAIL-able\".",
+                    focusWords = listOf("flight", "delayed", "check", "available")
+                ),
+                PracticePhrase(
+                    id = "trv_2",
+                    english = "Would it be possible to switch to a quieter room away from the elevator, please?",
+                    ipa = "/wʊd ɪt bi ˈpɑːsəbəl tə swɪtʃ tə ə ˈkwaɪətər ruːm əˈweɪ frʌm ði ˈeləveɪtər pliːz/",
+                    vietnameseMeaning = "Có thể đổi giúp mình sang phòng yên tĩnh hơn, xa thang máy một chút được không?",
+                    naturalNote = "\"Would it be possible to...\" là mẫu câu nhờ vả lịch sự hiệu quả nhất khi đi du lịch.",
+                    linkedSpeechTip = "Âm /tʃ/ tròn môi ở \"switch\", phát âm rõ \"quieter\" (/ˈkwaɪətər/).",
+                    focusWords = listOf("would", "switch", "please")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "trv_t1",
+                    aiPrompt = "Welcome to the Grand Hotel! I see your reservation under your name. How was your flight in?",
+                    aiPromptVi = "Chào mừng đến Grand Hotel! Tôi thấy đặt phòng của bạn rồi. Chuyến bay của bạn thế nào?",
+                    suggestedNaturalResponse = "A bit tiring—my flight was delayed by two hours! If possible, could I get a quiet room on a higher floor?",
+                    alternativeNaturalResponse = "Pretty smooth, thanks! Could I also confirm whether breakfast is included in my booking?",
+                    expectedKeywords = listOf("flight", "delayed", "quiet", "room", "floor", "breakfast", "check", "early"),
+                    naturalUpgradeTip = "Mẹo: Nêu yêu cầu phòng ngay lúc check-in bằng \"If possible, could I get...\" thường dễ được nâng hạng miễn phí."
+                ),
+                DialogueTurn(
+                    id = "trv_t2",
+                    aiPrompt = "We have a quiet room on the 12th floor ready for you! Do you need help with luggage or airport shuttle info for checkout?",
+                    aiPromptVi = "Chúng tôi có phòng yên tĩnh ở tầng 12 sẵn sàng rồi! Bạn có cần hỗ trợ hành lý hay thông tin xe ra sân bay khi trả phòng không?",
+                    suggestedNaturalResponse = "That's awesome, thank you! Actually, could I also request a late checkout around 1 PM on Friday?",
+                    alternativeNaturalResponse = "I'm good with my luggage, thanks. What time does the airport shuttle leave in the morning?",
+                    expectedKeywords = listOf("thanks", "luggage", "checkout", "shuttle", "airport", "morning", "late", "time"),
+                    naturalUpgradeTip = "Mẹo: \"late checkout\" (trả phòng muộn) và \"airport shuttle\" (xe trung chuyển sân bay) là 2 cụm cực hay dùng."
+                )
+            ),
+            freeTalkPromptEn = "Share a memorable travel story—either an amazing trip or a funny travel mishap and how you solved it.",
+            freeTalkPromptVi = "Kể trong 60 giây một kỷ niệm du lịch đáng nhớ hoặc sự cố đi lại và cách bạn xoay xở.",
+            keyExpressions = listOf(
+                "Would it be possible to...?" to "Có thể giúp mình... được không?",
+                "Connecting flight" to "Chuyến bay nối chuyến",
+                "Late checkout" to "Trả phòng muộn"
+            ),
+            contextTagVi = "Du lịch & Sân bay"
+        ),
+
+        SpeakingScenario(
+            id = "daily_errands",
+            title = "Shopping, Returns & Everyday Errands",
+            subtitleVi = "Đổi trả hàng, hỏi bảo hành & xử lý việc vặt hàng ngày tự nhiên",
+            category = ScenarioCategory.DAILY_LIFE,
+            level = DifficultyLevel.B1_CONVERSATIONAL,
+            estimatedMinutes = 5,
+            partnerRole = "Store Customer Service Rep",
+            contextVi = "Bạn mua một món đồ bị lỗi hoặc sai kích cỡ cần đổi/hoàn tiền. Luyện cách trình bày rõ ràng, giữ thái độ lịch sự nhưng dứt khoát.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "err_1",
+                    english = "Hi, I bought this jacket yesterday, and I'd like to exchange it for a medium if you have one in stock.",
+                    ipa = "/haɪ aɪ bɔːt ðɪs ˈdʒækɪt ˈjestərdeɪ ænd aɪd laɪk tə ɪksˈtʃeɪndʒ ɪt fɔːr ə ˈmiːdiəm ɪf ju hæv wʌn ɪn stɑːk/",
+                    vietnameseMeaning = "Chào bạn, hôm qua mình mua chiếc áo khoác này và muốn đổi sang size M nếu cửa hàng còn hàng.",
+                    naturalNote = "\"in stock\" = còn hàng; \"exchange it for...\" = đổi lấy món khác.",
+                    linkedSpeechTip = "Nối âm \"exchange it\" -> /ɪksˈtʃeɪndʒɪt/, bật đuôi /t/ ở \"bought\".",
+                    focusWords = listOf("this", "yesterday", "exchange")
+                ),
+                PracticePhrase(
+                    id = "err_2",
+                    english = "I have the receipt right here. Could I get a refund back to my original card?",
+                    ipa = "/aɪ hæv ðə rɪˈsiːt raɪt hɪr kʊd aɪ ɡet ə ˈriːfʌnd bæk tə maɪ əˈrɪdʒənəl kɑːrd/",
+                    vietnameseMeaning = "Mình có hóa đơn ở đây. Mình có thể được hoàn tiền về thẻ gốc không?",
+                    naturalNote = "\"receipt\" phát âm là /rɪˈsiːt/ (chữ p câm hoàn toàn!).",
+                    linkedSpeechTip = "Nhấn âm 2 ở \"re-CEIPT\" (/rɪˈsiːt/) và âm 1 ở danh từ \"RE-fund\" (/ˈriːfʌnd/).",
+                    focusWords = listOf("receipt", "right", "refund")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "err_t1",
+                    aiPrompt = "Hi there! How can I help you today?",
+                    aiPromptVi = "Chào bạn! Hôm nay mình có thể giúp gì cho bạn?",
+                    suggestedNaturalResponse = "Hi! I picked up these headphones last week, but the left side stopped working. I have the receipt here—could I exchange them?",
+                    alternativeNaturalResponse = "Hey, I'd like to return this item—it didn't quite fit as expected. Here's my receipt.",
+                    expectedKeywords = listOf("return", "exchange", "receipt", "broken", "working", "size", "refund", "warranty"),
+                    naturalUpgradeTip = "Mẹo: Dùng \"picked up\" (mua) nghe tự nhiên, đời thường hơn \"purchased\"."
+                ),
+                DialogueTurn(
+                    id = "err_t2",
+                    aiPrompt = "No problem at all! Since it's within our 30-day policy, would you prefer a brand-new replacement or a full refund?",
+                    aiPromptVi = "Không vấn đề gì! Vì còn trong hạn 30 ngày, bạn muốn đổi cái mới tinh hay hoàn tiền 100%?",
+                    suggestedNaturalResponse = "A brand-new replacement would be great, thanks! Does the warranty reset from today?",
+                    alternativeNaturalResponse = "I'd prefer a full refund back to my card, please. How many business days does it usually take?",
+                    expectedKeywords = listOf("replacement", "refund", "card", "warranty", "days", "thanks", "prefer"),
+                    naturalUpgradeTip = "Mẹo: Luôn hỏi thêm 1 câu chốt thực tế: \"How many business days does it take?\" hoặc \"Does the warranty reset?\"."
+                )
+            ),
+            freeTalkPromptEn = "Talk about the best or worst customer service experience you've ever had and what made it stand out.",
+            freeTalkPromptVi = "Kể trong 60 giây trải nghiệm dịch vụ khách hàng tốt nhất hoặc tệ nhất bạn từng gặp.",
+            keyExpressions = listOf(
+                "In stock / Out of stock" to "Còn hàng / Hết hàng",
+                "Original payment method" to "Phương thức thanh toán ban đầu",
+                "Picked up (bought)" to "Mua (cách nói đời thường)"
+            ),
+            contextTagVi = "Mua sắm & Đổi trả"
+        ),
+
+        // ==================== EXTRA WORKPLACE CONTEXTS ====================
+        SpeakingScenario(
+            id = "work_feedback",
+            title = "1-on-1 Feedback & Career Growth",
+            subtitleVi = "Trao đổi góp ý 1-on-1 tinh tế, nhận feedback & đề xuất lộ trình phát triển",
+            category = ScenarioCategory.WORKPLACE,
+            level = DifficultyLevel.B2_FLUENT,
+            estimatedMinutes = 6,
+            partnerRole = "Direct Manager / Teammate",
+            contextVi = "Buổi họp 1-on-1 định kỳ. Luyện cách đưa góp ý mang tính xây dựng (constructive feedback) mà không gây khó chịu, và cách đón nhận góp ý chuyên nghiệp.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "fb_1",
+                    english = "I really appreciated how clear your analysis was; one thing that could make it even stronger is an executive summary upfront.",
+                    ipa = "/aɪ ˈrɪəli əˈpriːʃieɪtɪd haʊ klɪr jʊr əˈnæləsɪs wʌz wʌn θɪŋ ðæt kʊd meɪk ɪt ˈiːvən ˈstrɔːŋɡər ɪz ən ɪɡˈzekjətɪv ˈsʌməri ʌpˈfrʌnt/",
+                    vietnameseMeaning = "Mình rất đánh giá cao phần phân tích rõ ràng của bạn; một điểm giúp bài mạnh hơn nữa là thêm tóm tắt ngắn ở đầu.",
+                    naturalNote = "\"one thing that could make it even stronger\" là công thức góp ý đẳng cấp, tích cực hơn \"you forgot to...\".",
+                    linkedSpeechTip = "Âm /ʃ/ trong \"appreciated\", /θ/ trong \"thing\", nhấn âm 2 ở \"a-NA-lysis\".",
+                    focusWords = listOf("appreciate", "analysis", "thing", "summary")
+                ),
+                PracticePhrase(
+                    id = "fb_2",
+                    english = "Thanks for being candid with me—I'll definitely work on delegating earlier next quarter.",
+                    ipa = "/θæŋks fɔːr ˈbiːɪŋ ˈkændɪd wɪð mi aɪl ˈdefɪnətli wɜːrk ɑːn ˈdeləɡeɪtɪŋ ˈɜːrliər nekst ˈkwɔːrtər/",
+                    vietnameseMeaning = "Cảm ơn bạn đã góp ý thẳng thắn — mình chắc chắn sẽ rèn cách ủy quyền sớm hơn vào quý tới.",
+                    naturalNote = "\"Thanks for being candid\" = Cảm ơn vì sự thẳng thắn — thể hiện tinh thần cầu tiến cực cao.",
+                    linkedSpeechTip = "Bật âm /θ/ ở \"Thanks\", /ð/ ở \"with\", nhấn âm 1 ở \"DEF-initely\".",
+                    focusWords = listOf("thanks", "with", "definitely", "quarter")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "fb_t1",
+                    aiPrompt = "Hey! Thanks for the 1-on-1. Overall you've crushed your deliverables this quarter—how are you feeling about your workload and growth?",
+                    aiPromptVi = "Chào bạn! Quý này bạn hoàn thành rất xuất sắc các đầu việc — bạn cảm thấy khối lượng công việc và đà phát triển thế nào?",
+                    suggestedNaturalResponse = "Thanks! I've really enjoyed leading the client rollout. Looking ahead, I'd love more opportunities to drive cross-team strategy.",
+                    alternativeNaturalResponse = "Things have been busy in a good way. One area I'd love feedback on is how I can communicate more concisely with executives.",
+                    expectedKeywords = listOf("thanks", "growth", "opportunities", "feedback", "lead", "strategy", "workload", "focus"),
+                    naturalUpgradeTip = "Mẹo 1-on-1: Chủ động gọi tên kỹ năng bạn muốn phát triển bằng \"Looking ahead, I'd love more opportunities to...\"."
+                ),
+                DialogueTurn(
+                    id = "fb_t2",
+                    aiPrompt = "One small piece of feedback: in big meetings, don't hesitate to share your point of view earlier—your insights are super valuable.",
+                    aiPromptVi = "Một góp ý nhỏ nhé: trong các cuộc họp lớn, đừng ngại nêu quan điểm sớm hơn — góc nhìn của bạn rất giá trị.",
+                    suggestedNaturalResponse = "I really appreciate that feedback! I'll make a conscious effort to speak up earlier in next week's planning session.",
+                    alternativeNaturalResponse = "Thanks for pointing that out—that's really helpful. I'll prep two key takeaways before each meeting so I can jump in smoothly.",
+                    expectedKeywords = listOf("appreciate", "thanks", "feedback", "helpful", "speak", "meeting", "effort", "earlier"),
+                    naturalUpgradeTip = "Mẹo: Khi nhận góp ý, đừng bào chữa — hãy cảm ơn + cam kết 1 hành động cụ thể ngay."
+                )
+            ),
+            freeTalkPromptEn = "Give constructive feedback to a colleague whose slides were too text-heavy, while keeping them motivated and confident.",
+            freeTalkPromptVi = "Thực hành góp ý 60 giây cho đồng nghiệp có slide quá nhiều chữ sao cho họ vẫn thấy được ghi nhận và hào hứng sửa.",
+            keyExpressions = listOf(
+                "Make it even stronger" to "Giúp nó mạnh mẽ/tốt hơn nữa",
+                "Thanks for being candid" to "Cảm ơn bạn đã góp ý thẳng thắn",
+                "Looking ahead, I'd love to..." to "Hướng tới thời gian tới, mình rất muốn..."
+            ),
+            contextTagVi = "Họp 1-on-1 & Góp ý"
+        ),
+
+        SpeakingScenario(
+            id = "work_presentation",
+            title = "Client Presentation & Tough Q&A",
+            subtitleVi = "Dẫn dắt bài thuyết trình, chuyển slide mượt & xử lý câu hỏi hóc búa",
+            category = ScenarioCategory.WORKPLACE,
+            level = DifficultyLevel.C1_EXECUTIVE,
+            estimatedMinutes = 7,
+            partnerRole = "Enterprise Client Executive",
+            contextVi = "Thuyết trình trước khách hàng lớn bằng tiếng Anh. Luyện các cụm chuyển ý chuyên nghiệp (signposting) và cách câu giờ khéo khi gặp câu hỏi khó.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "pres_1",
+                    english = "To put these figures in perspective, our efficiency jumped by twenty-five percent in just two quarters.",
+                    ipa = "/tə pʊt ðiːz ˈfɪɡjərz ɪn pərˈspektɪv aʊər ɪˈfɪʃənsi dʒʌmpt baɪ ˈtwenti faɪv pərˈsent ɪn dʒʌst tuː ˈkwɔːrtərz/",
+                    vietnameseMeaning = "Để dễ hình dung các con số này, hiệu suất của chúng tôi đã tăng vọt 25% chỉ trong 2 quý.",
+                    naturalNote = "\"To put this in perspective\" giúp khán giả hiểu ý nghĩa đằng sau con số thay vì chỉ đọc bảng biểu.",
+                    linkedSpeechTip = "Bật đuôi /z/ trong \"figures\" và \"quarters\", âm /ʃ/ trong \"efficiency\".",
+                    focusWords = listOf("figures", "perspective", "efficiency", "quarter")
+                ),
+                PracticePhrase(
+                    id = "pres_2",
+                    english = "That's a great question—I want to give you an accurate figure, so let me follow up with the exact breakdown right after this call.",
+                    ipa = "/ðæts ə ɡreɪt ˈkwestʃən aɪ wɑːnt tə ɡɪv ju ən ˈækjərət ˈfɪɡjər soʊ let mi ˈfɑːloʊ ʌp wɪð ði ɪɡˈzækt ˈbreɪkdaʊn raɪt ˈæftər ðɪs kɔːl/",
+                    vietnameseMeaning = "Câu hỏi rất hay — tôi muốn cung cấp con số thật chính xác, nên hãy để tôi gửi bảng chi tiết ngay sau cuộc gọi này.",
+                    naturalNote = "Câu cứu nguy chuyên nghiệp khi bạn chưa nhớ chính xác số liệu: không đoán mò, không bối rối!",
+                    linkedSpeechTip = "Chú ý âm /tʃ/ trong \"question\", bật đuôi /t/ ở \"exact\" và \"right\".",
+                    focusWords = listOf("question", "figures", "follow", "with")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "pres_t1",
+                    aiPrompt = "Thanks for walking us through the roadmap. What's the single biggest ROI we should expect in the first six months?",
+                    aiPromptVi = "Cảm ơn bạn đã trình bày lộ trình. Lợi ích lớn nhất mà chúng tôi nên kỳ vọng trong 6 tháng đầu là gì?",
+                    suggestedNaturalResponse = "Great question! The biggest win in the first six months is cutting manual processing time by forty percent, which directly lowers operating costs.",
+                    alternativeNaturalResponse = "To highlight the core impact: your team will save roughly ten hours per week on reporting and see measurable ROI by Q2.",
+                    expectedKeywords = listOf("roi", "impact", "cost", "time", "efficiency", "percent", "save", "value", "months"),
+                    naturalUpgradeTip = "Mẹo Thuyết trình: Trả lời theo công thức Kết luận trước (Bottom Line Up Front) + 1 con số chứng minh."
+                ),
+                DialogueTurn(
+                    id = "pres_t2",
+                    aiPrompt = "That sounds promising. One concern from our finance team: how do you handle unexpected implementation costs?",
+                    aiPromptVi = "Nghe đầy hứa hẹn. Đội tài chính bên tôi hơi lo một điểm: bên bạn xử lý thế nào nếu phát sinh chi phí triển khai?",
+                    suggestedNaturalResponse = "Totally fair concern. We work on a fixed-scope milestone model, so there are zero surprise fees unless both teams approve a scope change in writing.",
+                    alternativeNaturalResponse = "That's a very valid point—let me share our transparent pricing breakdown after this call so your finance team has complete visibility.",
+                    expectedKeywords = listOf("concern", "fixed", "scope", "transparent", "cost", "pricing", "approval", "budget", "follow"),
+                    naturalUpgradeTip = "Mẹo: Luôn xác nhận tính hợp lý của câu hỏi (\"Totally fair concern\") trước khi trấn an khách hàng."
+                )
+            ),
+            freeTalkPromptEn = "Deliver a 60-second executive summary pitching a new idea or process improvement at work—highlight the problem, solution, and expected impact.",
+            freeTalkPromptVi = "Thuyết trình tóm tắt 60 giây đề xuất một ý tưởng cải tiến công việc: nêu vấn đề, giải pháp và tác động kỳ vọng.",
+            keyExpressions = listOf(
+                "To put these figures in perspective" to "Để dễ hình dung các con số này",
+                "Totally fair concern" to "Một lo ngại hoàn toàn hợp lý",
+                "Follow up with the exact breakdown" to "Gửi lại bảng chi tiết chính xác ngay sau đó"
+            ),
+            contextTagVi = "Thuyết trình & Hỏi đáp"
+        ),
+
+        // ==================== EXTRA IT CONTEXTS ====================
+        SpeakingScenario(
+            id = "it_sprint_debt",
+            title = "Sprint Planning & Tech Debt Pushback",
+            subtitleVi = "Ước lượng khối lượng sprint & giải thích tech debt dễ hiểu cho PM",
+            category = ScenarioCategory.TECH_IT,
+            level = DifficultyLevel.B2_FLUENT,
+            estimatedMinutes = 6,
+            partnerRole = "Product Manager (Non-Tech)",
+            contextVi = "Họp Sprint Planning. PM muốn nhồi thêm tính năng mới nhưng codebase đang có nợ kỹ thuật (tech debt). Luyện cách giải thích bằng ngôn ngữ kinh doanh/rủi ro.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "it_sp_1",
+                    english = "If we skip refactoring this legacy module now, every future feature will take twice as long to ship.",
+                    ipa = "/ɪf wi skɪp ˌriːˈfæktərɪŋ ðɪs ˈleɡəsi ˈmɑːdʒuːl naʊ ˈevri ˈfjuːtʃər ˈfiːtʃər wɪl teɪk twaɪs æz lɔːŋ tə ʃɪp/",
+                    vietnameseMeaning = "Nếu mình bỏ qua việc refactor module cũ này bây giờ, mọi tính năng tương lai sẽ tốn gấp đôi thời gian để ra mắt.",
+                    naturalNote = "Quy đổi tech debt sang \"tốc độ ra tính năng\" (delivery speed) là cách thuyết phục PM hiệu quả nhất.",
+                    linkedSpeechTip = "Nhấn âm 1 ở \"LE-gacy\", âm /ʃ/ trong \"ship\", bật đuôi /s/ ở \"twice\".",
+                    focusWords = listOf("refactoring", "legacy", "feature", "ship")
+                ),
+                PracticePhrase(
+                    id = "it_sp_2",
+                    english = "Given the external API dependencies, I'd estimate this ticket as an eight rather than a three.",
+                    ipa = "/ˈɡɪvən ði ɪkˈstɜːrnəl ˌeɪpiːˈaɪ dɪˈpendənsiz aɪd ˈestɪmət ðɪs ˈtɪkɪt æz ən eɪt ˈræðər ðæn ə θriː/",
+                    vietnameseMeaning = "Xét các phụ thuộc vào API bên ngoài, mình ước lượng task này cỡ 8 điểm thay vì 3 điểm.",
+                    naturalNote = "\"Given the dependencies...\" giúp giải thích estimate khách quan thay vì nói cảm tính.",
+                    linkedSpeechTip = "Bật đuôi /z/ trong \"dependencies\", âm /ð/ ở \"rather\", /θ/ ở \"three\".",
+                    focusWords = listOf("api", "dependencies", "estimate", "three")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "it_sp_t1",
+                    aiPrompt = "Hey! Could we squeeze the new export feature into this sprint? It looks pretty small from the UI side.",
+                    aiPromptVi = "Này! Mình nhét thêm tính năng export mới vào sprint này được không? Nhìn phía giao diện có vẻ nhỏ mà.",
+                    suggestedNaturalResponse = "The UI part is quick, though on the backend it touches our legacy billing schema. To avoid regressions, we'd need about four extra days.",
+                    alternativeNaturalResponse = "We could fit it in if we swap out one lower-priority ticket—otherwise our sprint capacity is already maxed out.",
+                    expectedKeywords = listOf("backend", "legacy", "capacity", "swap", "priority", "days", "regression", "estimate", "sprint"),
+                    naturalUpgradeTip = "Mẹo IT: Khi PM nói \"looks small\", giải thích nhẹ nhàng phần chìm ở backend/testing rồi đưa lựa chọn đánh đổi (swap out)."
+                ),
+                DialogueTurn(
+                    id = "it_sp_t2",
+                    aiPrompt = "Got it! What if we allocate twenty percent of next sprint purely to paying down that tech debt?",
+                    aiPromptVi = "Hiểu rồi! Nếu sprint sau tụi mình dành riêng 20% thời gian để trả nợ kỹ thuật đó thì sao?",
+                    suggestedNaturalResponse = "Twenty percent works great! That gives us enough bandwidth to clean up the core service and speed up releases for the rest of the quarter.",
+                    alternativeNaturalResponse = "That's a huge win—I'll break the refactoring into small, measurable tickets so you can track the progress easily.",
+                    expectedKeywords = listOf("bandwidth", "refactor", "clean", "tickets", "speed", "quarter", "progress", "works"),
+                    naturalUpgradeTip = "Mẹo IT: Chủ động cam kết tách tech debt thành ticket nhỏ đo lường được (\"small, measurable tickets\") giúp PM rất yên tâm."
+                )
+            ),
+            freeTalkPromptEn = "Convince a non-technical Product Manager in 60 seconds why your team should invest 3 days in automated testing and refactoring before launching a major feature.",
+            freeTalkPromptVi = "Thuyết phục PM không rành kỹ thuật trong 60 giây vì sao team cần dành 3 ngày viết test tự động & refactor trước khi ra mắt tính năng lớn.",
+            keyExpressions = listOf(
+                "Pay down tech debt" to "Trả nợ kỹ thuật",
+                "Capacity is maxed out" to "Năng lực sprint đã kín",
+                "Swap out a lower-priority ticket" to "Hoán đổi bớt một task ít ưu tiên hơn"
+            ),
+            contextTagVi = "Sprint & Tech Debt"
+        ),
+
+        SpeakingScenario(
+            id = "it_client_explain",
+            title = "Explaining Tech to Non-Tech Clients",
+            subtitleVi = "Diễn giải kiến trúc, bảo mật & đám mây dễ hiểu cho khách hàng doanh nghiệp",
+            category = ScenarioCategory.TECH_IT,
+            level = DifficultyLevel.B2_FLUENT,
+            estimatedMinutes = 6,
+            partnerRole = "Enterprise Business Client",
+            contextVi = "Khách hàng lo ngại về bảo mật dữ liệu và thời gian nâng cấp hệ thống lên cloud. Luyện cách giải thích kỹ thuật mạch lạc, không lạm dụng thuật ngữ khó hiểu.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "it_cl_1",
+                    english = "In plain terms, your customer data stays encrypted both while moving and while stored in the database.",
+                    ipa = "/ɪn pleɪn tɜːrmz jʊr ˈkʌstəmər ˈdeɪtə steɪz ɪnˈkrɪptɪd boʊθ waɪl ˈmuːvɪŋ ænd waɪl stɔːrd ɪn ðə ˈdeɪtəbeɪs/",
+                    vietnameseMeaning = "Nói dễ hiểu thì dữ liệu khách hàng của bạn luôn được mã hóa cả lúc truyền đi lẫn lúc lưu trong cơ sở dữ liệu.",
+                    naturalNote = "\"In plain terms\" (Nói một cách dễ hiểu) là cụm mở đầu cực ghi điểm khi nói chuyện với khách hàng không chuyên IT.",
+                    linkedSpeechTip = "Bật đuôi /z/ ở \"terms\" và \"stays\", âm /θ/ trong \"both\".",
+                    focusWords = listOf("terms", "customer", "data", "database")
+                ),
+                PracticePhrase(
+                    id = "it_cl_2",
+                    english = "We'll run the cloud migration in phases so your team experiences zero downtime during business hours.",
+                    ipa = "/wiːl rʌn ðə klaʊd maɪˈɡreɪʃən ɪn ˈfeɪzɪz soʊ jʊr tiːm ɪkˈspɪriənsɪz ˈzɪroʊ ˈdaʊntaɪm ˈdʊrɪŋ ˈbɪznəs ˈaʊərz/",
+                    vietnameseMeaning = "Chúng tôi sẽ chạy chuyển đổi lên cloud theo từng giai đoạn để đội ngũ của bạn không bị gián đoạn trong giờ làm việc.",
+                    naturalNote = "\"zero downtime\" và \"in phases\" là hai cụm trấn an khách hàng tốt nhất trong dự án IT.",
+                    linkedSpeechTip = "Bật âm /d/ cuối ở \"cloud\", nhấn âm 2 ở \"mi-GRA-tion\".",
+                    focusWords = listOf("cloud", "migration", "downtime")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "it_cl_t1",
+                    aiPrompt = "We're excited about the new platform, but honestly our leadership is worried about security and downtime during the switch.",
+                    aiPromptVi = "Chúng tôi rất hào hứng với nền tảng mới, nhưng thật lòng ban lãnh đạo hơi lo về bảo mật và gián đoạn khi chuyển đổi.",
+                    suggestedNaturalResponse = "Completely understandable! In plain terms, we encrypt all data end-to-end and roll out the migration over the weekend so there's zero downtime for your staff.",
+                    alternativeNaturalResponse = "Security is our top priority. We run automated vulnerability scans and keep your old system as a live backup until everything is verified.",
+                    expectedKeywords = listOf("encrypt", "security", "downtime", "zero", "backup", "weekend", "phases", "data", "safe"),
+                    naturalUpgradeTip = "Mẹo IT Consultant: Tránh nói quá sâu về thuật toán — hãy gắn bảo mật với kết quả kinh doanh (zero downtime, live backup)."
+                ),
+                DialogueTurn(
+                    id = "it_cl_t2",
+                    aiPrompt = "That's reassuring! How will our non-technical team get support if anything looks unusual on day one?",
+                    aiPromptVi = "Nghe yên tâm hơn rồi! Đội không rành kỹ thuật bên tôi sẽ được hỗ trợ thế nào nếu ngày đầu có gì bất thường?",
+                    suggestedNaturalResponse = "We'll have a dedicated support engineer on standby all week and real-time monitoring alerts so we spot and fix issues before your users even notice.",
+                    alternativeNaturalResponse = "We'll share a simple quick-start guide and host a live Q&A channel with your team throughout launch week.",
+                    expectedKeywords = listOf("support", "monitoring", "alerts", "channel", "guide", "standby", "team", "launch"),
+                    naturalUpgradeTip = "Mẹo: Dùng \"on standby\" (trực chiến sẵn sàng) tạo cảm giác đồng hành và tin cậy rất cao."
+                )
+            ),
+            freeTalkPromptEn = "Explain what an API or cloud backup is to a non-technical client in 60 seconds using a simple everyday analogy.",
+            freeTalkPromptVi = "Giải thích API hoặc sao lưu đám mây (cloud backup) cho khách hàng không rành công nghệ trong 60 giây bằng ví dụ đời thường.",
+            keyExpressions = listOf(
+                "In plain terms" to "Nói một cách dễ hiểu",
+                "Zero downtime" to "Không bị gián đoạn hệ thống",
+                "On standby" to "Trực chiến sẵn sàng hỗ trợ"
+            ),
+            contextTagVi = "Tư vấn khách hàng IT"
+        ),
+
+        SpeakingScenario(
+            id = "it_cross_team_debug",
+            title = "API Integration & Cross-Team Debugging",
+            subtitleVi = "Phối hợp Frontend, Backend & QA khoanh vùng lỗi tích hợp nhanh gọn",
+            category = ScenarioCategory.TECH_IT,
+            level = DifficultyLevel.B1_CONVERSATIONAL,
+            estimatedMinutes = 5,
+            partnerRole = "Backend / QA Engineer",
+            contextVi = "Họp debug nhanh giữa Frontend, Backend và QA trước giờ release. Luyện cách mô tả bước tái hiện lỗi (repro steps), payload và log thật súc tích.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "it_dbg_1",
+                    english = "I can reproduce the timeout consistently on staging whenever the payload exceeds five hundred items.",
+                    ipa = "/aɪ kæn ˌriːprəˈduːs ðə ˈtaɪmaʊt kənˈsɪstəntli ɑːn ˈsteɪdʒɪŋ wenˈevər ðə ˈpeɪloʊd ɪkˈsiːdz faɪv ˈhʌndrəd ˈaɪtəmz/",
+                    vietnameseMeaning = "Mình có thể tái hiện lỗi timeout ổn định trên staging mỗi khi payload vượt quá 500 phần tử.",
+                    naturalNote = "\"reproduce consistently\" = tái hiện lỗi ổn định — thông tin quan trọng nhất khi debug cùng đồng nghiệp.",
+                    linkedSpeechTip = "Bật đuôi /z/ ở \"exceeds\" và \"items\", nhấn âm 1 ở \"STA-ging\".",
+                    focusWords = listOf("staging", "items", "timeout")
+                ),
+                PracticePhrase(
+                    id = "it_dbg_2",
+                    english = "Let's check the authentication token logs first to rule out a configuration mismatch.",
+                    ipa = "/lets tʃek ði ɔːˌθentɪˈkeɪʃən ˈtoʊkən lɔːɡz fɜːrst tə ruːl aʊt ə kənˌfɪɡjəˈreɪʃən ˈmɪsmætʃ/",
+                    vietnameseMeaning = "Mình kiểm tra log của authentication token trước để loại trừ khả năng lệch cấu hình nhé.",
+                    naturalNote = "\"rule out\" = loại trừ nguyên nhân — cụm động từ kinh điển trong troubleshooting.",
+                    linkedSpeechTip = "Âm /θ/ trong \"authentication\", âm /tʃ/ cuối trong \"mismatch\".",
+                    focusWords = listOf("check", "authentication", "configuration", "first")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "it_dbg_t1",
+                    aiPrompt = "Hey, QA just flagged a 500 error on the user profile endpoint. Are you seeing the same thing on your local environment?",
+                    aiPromptVi = "Này, QA vừa báo lỗi 500 ở endpoint hồ sơ người dùng. Bên máy local của bạn có bị giống vậy không?",
+                    suggestedNaturalResponse = "Let me check! On staging I can reproduce it when the optional phone field is null—looks like the backend parser isn't handling empty values.",
+                    alternativeNaturalResponse = "It works fine locally, which makes me think it's an environment configuration mismatch on staging. Let's compare the logs.",
+                    expectedKeywords = listOf("reproduce", "staging", "local", "logs", "configuration", "null", "backend", "check", "error"),
+                    naturalUpgradeTip = "Mẹo Debug: Nêu rõ 3 điểm: Tái hiện được không + Ở môi trường nào + Nghi ngờ nguyên nhân gì."
+                ),
+                DialogueTurn(
+                    id = "it_dbg_t2",
+                    aiPrompt = "Aha, I see the stack trace now! I'll push a hotfix in twenty minutes—can you help verify once it's deployed to staging?",
+                    aiPromptVi = "À, mình thấy stack trace rồi! 20 phút nữa mình đẩy bản hotfix — bạn kiểm tra lại giúp khi deploy lên staging nhé?",
+                    suggestedNaturalResponse = "Sure thing! Ping me as soon as the pipeline turns green and I'll run through the regression checklist right away.",
+                    alternativeNaturalResponse = "Sounds good! Once it's live on staging, I'll retest all the edge cases and update the ticket.",
+                    expectedKeywords = listOf("sure", "ping", "pipeline", "staging", "retest", "verify", "ticket", "edge"),
+                    naturalUpgradeTip = "Mẹo IT: \"Ping me as soon as...\" và \"once the pipeline turns green\" là ngôn ngữ giao tiếp team dev cực tự nhiên."
+                )
+            ),
+            freeTalkPromptEn = "Describe how you systematically troubleshoot a tricky bug when it works on your machine but fails in staging or production.",
+            freeTalkPromptVi = "Trình bày trong 60 giây quy trình bạn khoanh vùng một lỗi chạy được ở máy mình nhưng lại lỗi trên staging/production.",
+            keyExpressions = listOf(
+                "Rule out a mismatch" to "Loại trừ khả năng lệch cấu hình",
+                "Reproduce consistently" to "Tái hiện lỗi ổn định",
+                "Ping me when it's live" to "Nhắn mình ngay khi deploy xong"
+            ),
+            contextTagVi = "Phối hợp FE/BE & Debug"
+        ),
+
+        // ==================== EXTRA PROCUREMENT CONTEXTS ====================
+        SpeakingScenario(
+            id = "proc_contract_sla",
+            title = "Contract Renewal & SLA Penalty Clauses",
+            subtitleVi = "Gia hạn hợp đồng năm, đàm phán KPI giao hàng đúng hạn & điều khoản phạt SLA",
+            category = ScenarioCategory.PROCUREMENT,
+            level = DifficultyLevel.C1_EXECUTIVE,
+            estimatedMinutes = 7,
+            partnerRole = "Supplier Key Account Director",
+            contextVi = "Họp gia hạn hợp đồng cung ứng 12 tháng. Luyện cách chốt cam kết OTD (On-Time Delivery ≥ 98%), điều khoản khóa giá nguyên liệu và cơ chế thưởng/phạt SLA.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "proc_sla_1",
+                    english = "Before we renew the annual contract, we need a clear SLA clause guaranteeing ninety-eight percent on-time delivery.",
+                    ipa = "/bɪˈfɔːr wi rɪˈnuː ði ˈænjuəl ˈkɑːntrækt wi niːd ə klɪr es el eɪ klɔːz ˌɡærənˈtiːɪŋ ˈnaɪnti eɪt pərˈsent ɑːn taɪm dɪˈlɪvəri/",
+                    vietnameseMeaning = "Trước khi gia hạn hợp đồng năm, chúng tôi cần điều khoản SLA rõ ràng cam kết tỷ lệ giao đúng hạn 98%.",
+                    naturalNote = "Đưa cam kết OTD (On-Time Delivery) vào điều khoản hợp đồng là chuẩn quản trị nhà cung cấp chuyên nghiệp.",
+                    linkedSpeechTip = "Phát âm rõ \"clause\" (/klɔːz/ bật đuôi /z/) và \"contract\" nhấn âm 1 (/ˈkɑːntrækt/).",
+                    focusWords = listOf("contract", "clause", "delivery")
+                ),
+                PracticePhrase(
+                    id = "proc_sla_2",
+                    english = "We're open to a two-year commitment if you cap any annual tariff adjustment at three percent.",
+                    ipa = "/wɪr ˈoʊpən tə ə tuː jɪr kəˈmɪtmənt ɪf ju kæp ˈeni ˈænjuəl ˈtærɪf əˈdʒʌstmənt æt θriː pərˈsent/",
+                    vietnameseMeaning = "Chúng tôi sẵn sàng cam kết 2 năm nếu bên bạn giới hạn mức điều chỉnh giá/thuế quan hàng năm tối đa 3%.",
+                    naturalNote = "\"cap ... at 3%\" = giới hạn trần ở mức 3% — từ vựng đàm phán hợp đồng cực sắc bén.",
+                    linkedSpeechTip = "Âm /θ/ trong \"three\", nhấn âm 1 ở \"TA-riff\" (/ˈtærɪf/).",
+                    focusWords = listOf("tariff", "three", "contract")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "proc_sla_t1",
+                    aiPrompt = "We'd love to renew our master supply agreement for another year! Are there any terms you'd like to revise before legal reviews it?",
+                    aiPromptVi = "Chúng tôi rất muốn gia hạn hợp đồng cung ứng thêm một năm nữa! Có điều khoản nào bên bạn muốn chỉnh trước khi pháp chế duyệt không?",
+                    suggestedNaturalResponse = "Yes, two key updates: we want to lock in a ninety-eight percent on-time delivery SLA, and cap any price adjustments with sixty days' written notice.",
+                    alternativeNaturalResponse = "We're happy to renew, provided we include a clear warranty clause and a quarterly business review to track quality metrics.",
+                    expectedKeywords = listOf("sla", "delivery", "cap", "price", "notice", "warranty", "clause", "metrics", "review"),
+                    naturalUpgradeTip = "Mẹo Hợp đồng: Luôn yêu cầu \"written notice\" (thông báo bằng văn bản trước 60 ngày) cho mọi thay đổi giá."
+                ),
+                DialogueTurn(
+                    id = "proc_sla_t2",
+                    aiPrompt = "Ninety-eight percent OTD is doable, though our legal team is hesitant about automatic financial penalties. Could we use service credits instead?",
+                    aiPromptVi = "98% giao đúng hạn thì khả thi, nhưng pháp chế bên tôi ngại điều khoản phạt tiền tự động. Mình dùng phiếu giảm trừ dịch vụ (service credits) thay thế được không?",
+                    suggestedNaturalResponse = "Service credits applied directly to the next invoice work for us, as long as chronic delays still give us the right to reallocate volume.",
+                    alternativeNaturalResponse = "That's a reasonable middle ground—let's define the exact credit tiers in the contract appendix so both sides have full clarity.",
+                    expectedKeywords = listOf("credit", "invoice", "volume", "delay", "contract", "middle", "clarity", "terms", "reallocate"),
+                    naturalUpgradeTip = "Mẹo Thu mua: \"reallocate volume\" (điều chuyển sản lượng sang NCC khác) là đòn bẩy mạnh hơn cả phạt tiền."
+                )
+            ),
+            freeTalkPromptEn = "Summarize the 3 most important contract clauses you always insist on before renewing a major supplier agreement.",
+            freeTalkPromptVi = "Trình bày trong 60 giây 3 điều khoản hợp đồng quan trọng nhất bạn luôn yêu cầu trước khi gia hạn với nhà cung cấp lớn.",
+            keyExpressions = listOf(
+                "Cap any adjustment at 3%" to "Giới hạn trần mức điều chỉnh ở 3%",
+                "Sixty days' written notice" to "Thông báo bằng văn bản trước 60 ngày",
+                "Reallocate volume" to "Điều chuyển bớt sản lượng đặt hàng"
+            ),
+            contextTagVi = "Hợp đồng & SLA"
+        ),
+
+        SpeakingScenario(
+            id = "proc_shortage_escalation",
+            title = "Emergency Shortage & Dual-Sourcing",
+            subtitleVi = "Xử lý khủng hoảng thiếu linh kiện, chốt tồn kho an toàn & báo cáo ban giám đốc",
+            category = ScenarioCategory.PROCUREMENT,
+            level = DifficultyLevel.C1_EXECUTIVE,
+            estimatedMinutes = 6,
+            partnerRole = "VP of Operations / Secondary Vendor",
+            contextVi = "Nhà cung cấp chính đột ngột thiếu nguyên liệu, đe dọa dừng dây chuyền trong 10 ngày tới. Luyện cách điều phối nguồn dự phòng (dual-sourcing) và báo cáo phương án.",
+            shadowingPhrases = listOf(
+                PracticePhrase(
+                    id = "proc_sh_1",
+                    english = "To prevent a line shutdown, we're shifting forty percent of this month's allocation to our backup vendor.",
+                    ipa = "/tə prɪˈvent ə laɪn ˈʃʌtdaʊn wɪr ˈʃɪftɪŋ ˈfɔːrti pərˈsent əv ðɪs mʌnθs ˌæləˈkeɪʃən tə aʊər ˈbækʌp ˈvendər/",
+                    vietnameseMeaning = "Để tránh dừng dây chuyền, chúng tôi đang chuyển 40% phân bổ tháng này sang nhà cung cấp dự phòng.",
+                    naturalNote = "\"prevent a line shutdown\" và \"shift allocation\" thể hiện năng lực xử lý khủng hoảng chuỗi cung ứng cấp cao.",
+                    linkedSpeechTip = "Âm /ʃ/ tròn môi trong \"shutdown\" và \"shifting\", âm /θ/ trong \"month's\".",
+                    focusWords = listOf("shift", "month", "allocation", "vendor")
+                ),
+                PracticePhrase(
+                    id = "proc_sh_2",
+                    english = "We'll maintain two weeks of safety stock in the warehouse until global supply stabilizes.",
+                    ipa = "/wiːl meɪnˈteɪn tuː wiːks əv ˈseɪfti stɑːk ɪn ðə ˈwerhaʊs ənˈtɪl ˈɡloʊbəl səˈplaɪ ˈsteɪbəlaɪzɪz/",
+                    vietnameseMeaning = "Chúng tôi sẽ duy trì 2 tuần tồn kho an toàn tại kho cho đến khi nguồn cung toàn cầu ổn định trở lại.",
+                    naturalNote = "\"safety stock\" = tồn kho an toàn — thuật ngữ cốt lõi trong quản trị tồn kho & thu mua.",
+                    linkedSpeechTip = "Bật đuôi /ks/ ở \"weeks\", phát âm rõ \"warehouse\" (/ˈwerhaʊs/).",
+                    focusWords = listOf("week", "warehouse", "supply")
+                )
+            ),
+            dialogueTurns = listOf(
+                DialogueTurn(
+                    id = "proc_sh_t1",
+                    aiPrompt = "I just heard our primary supplier has a component shortage. How many days of inventory do we have left, and what's the mitigation plan?",
+                    aiPromptVi = "Tôi vừa nghe nhà cung cấp chính bị thiếu linh kiện. Kho mình còn đủ hàng dùng mấy ngày và phương án ứng phó là gì?",
+                    suggestedNaturalResponse = "We have twelve days of inventory on hand. I've already contacted our secondary vendor to expedite a bridge order by next Wednesday so there's zero production downtime.",
+                    alternativeNaturalResponse = "We're covered for two weeks. I'm reallocating forty percent of our volume to our qualified backup supplier and locking in air freight for the urgent batch.",
+                    expectedKeywords = listOf("inventory", "days", "secondary", "backup", "expedite", "allocation", "freight", "downtime", "vendor"),
+                    naturalUpgradeTip = "Mẹo Báo cáo khủng hoảng: Nêu con số tồn kho trước (\"12 days on hand\") -> Hành động đã làm ngay -> Kết quả (\"zero downtime\")."
+                ),
+                DialogueTurn(
+                    id = "proc_sh_t2",
+                    aiPrompt = "Great fast action! What's the cost impact of the backup order, and how do we prevent another shortage in Q4?",
+                    aiPromptVi = "Phản ứng nhanh đấy! Chi phí chênh lệch của đơn hàng dự phòng là bao nhiêu và làm sao tránh thiếu hàng lặp lại ở Q4?",
+                    suggestedNaturalResponse = "The temporary cost impact is about four percent, well below the cost of a factory shutdown. For Q4, we'll formalize a 70-30 dual-sourcing split and hold two weeks of safety stock.",
+                    alternativeNaturalResponse = "Air freight adds a small premium this month, so we're negotiating a rebate with our primary supplier and building safety stock ahead of peak season.",
+                    expectedKeywords = listOf("cost", "percent", "dual", "safety", "stock", "split", "q4", "supplier", "rebate"),
+                    naturalUpgradeTip = "Mẹo: So sánh chi phí giải pháp (\"4% premium\") với chi phí rủi ro (\"factory shutdown\") giúp sếp duyệt ngân sách ngay lập tức."
+                )
+            ),
+            freeTalkPromptEn = "Brief your operations director in 60 seconds on a sudden supplier shortage: state current warehouse inventory, your emergency backup plan, and long-term risk mitigation.",
+            freeTalkPromptVi = "Báo cáo giám đốc vận hành trong 60 giây về sự cố thiếu hàng đột xuất: tồn kho hiện tại, phương án dự phòng khẩn và giải pháp dài hạn.",
+            keyExpressions = listOf(
+                "Prevent a line shutdown" to "Ngăn chặn dừng dây chuyền sản xuất",
+                "70-30 dual-sourcing split" to "Chia tỷ lệ 70-30 cho 2 nguồn cung",
+                "Safety stock" to "Tồn kho an toàn"
+            ),
+            contextTagVi = "Thiếu hàng khẩn cấp"
         )
     )
 

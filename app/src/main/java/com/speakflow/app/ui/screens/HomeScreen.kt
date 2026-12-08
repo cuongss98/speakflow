@@ -29,6 +29,7 @@ import androidx.compose.material.icons.rounded.LocalShipping
 import androidx.compose.material.icons.rounded.OfflineBolt
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -77,11 +78,21 @@ fun HomeScreen(
     val activeRoleplayMode by viewModel.roleplayEngine.activeModeLabel.collectAsState()
 
     var showCreateDialog by remember { mutableStateOf(false) }
+    var searchQuery by remember { mutableStateOf("") }
 
-    val filteredScenarios = if (uiState.selectedCategoryFilter == null) {
-        allScenarios
-    } else {
-        allScenarios.filter { it.category == uiState.selectedCategoryFilter }
+    val filteredScenarios = allScenarios.filter { scenario ->
+        val matchesCategory = uiState.selectedCategoryFilter == null || scenario.category == uiState.selectedCategoryFilter
+        val q = searchQuery.trim()
+        val matchesQuery = q.isEmpty() ||
+            scenario.title.contains(q, ignoreCase = true) ||
+            scenario.subtitleVi.contains(q, ignoreCase = true) ||
+            scenario.contextTagVi.contains(q, ignoreCase = true) ||
+            scenario.category.labelVi.contains(q, ignoreCase = true)
+        matchesCategory && matchesQuery
+    }
+
+    val groupedByTopic = remember(filteredScenarios) {
+        filteredScenarios.groupBy { it.category }
     }
 
     LazyColumn(
@@ -119,6 +130,16 @@ fun HomeScreen(
                         Text("Tạo bài riêng", fontSize = 12.sp)
                     }
                 }
+                Spacer(Modifier.height(8.dp))
+                OutlinedTextField(
+                    value = searchQuery,
+                    onValueChange = { searchQuery = it },
+                    placeholder = { Text("Tìm bài theo chủ đề, ngữ cảnh (VD: sân bay, PR, RFQ...)", fontSize = 13.sp) },
+                    leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null, modifier = Modifier.size(18.dp)) },
+                    singleLine = true,
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.fillMaxWidth()
+                )
                 Spacer(Modifier.height(8.dp))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     item {
@@ -172,15 +193,38 @@ fun HomeScreen(
             }
         }
 
-        items(filteredScenarios, key = { it.id }) { scenario ->
-            ScenarioCard(
-                scenario = scenario,
-                onStartShadowing = { onOpenScenario(scenario.id, PracticeMode.SHADOWING) },
-                onStartRoleplay = { onOpenScenario(scenario.id, PracticeMode.ROLEPLAY) },
-                onDelete = if (scenario.isCustom) {
-                    { viewModel.deleteCustomScenario(scenario.id) }
-                } else null
-            )
+        groupedByTopic.forEach { (category, topicScenarios) ->
+            item(key = "header_${category.name}") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 4.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = "${category.labelVi} · ${category.labelEn}",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = TealPrimary
+                    )
+                    Text(
+                        text = "${topicScenarios.size} bài",
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+            items(topicScenarios, key = { it.id }) { scenario ->
+                ScenarioCard(
+                    scenario = scenario,
+                    onStartShadowing = { onOpenScenario(scenario.id, PracticeMode.SHADOWING) },
+                    onStartRoleplay = { onOpenScenario(scenario.id, PracticeMode.ROLEPLAY) },
+                    onDelete = if (scenario.isCustom) {
+                        { viewModel.deleteCustomScenario(scenario.id) }
+                    } else null
+                )
+            }
         }
 
         item { Spacer(Modifier.height(12.dp)) }
@@ -376,8 +420,9 @@ private fun ScenarioCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Surface(shape = RoundedCornerShape(8.dp), color = badgeBg) {
+                    val contextPart = if (scenario.contextTagVi.isNotBlank()) " · ${scenario.contextTagVi}" else ""
                     Text(
-                        text = "${scenario.category.labelVi} · ${scenario.level.label}",
+                        text = "${scenario.category.labelVi}$contextPart · ${scenario.level.label.substringBefore(" ")}",
                         color = badgeFg,
                         fontSize = 11.sp,
                         fontWeight = FontWeight.SemiBold,

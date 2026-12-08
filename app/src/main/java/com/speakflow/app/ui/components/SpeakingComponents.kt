@@ -20,11 +20,15 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.Send
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.Stop
-import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -57,51 +61,91 @@ fun MicControlPanel(
     partialText: String,
     hintLabel: String,
     onToggleMic: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isProcessing: Boolean = false
 ) {
     Column(
         modifier = modifier.fillMaxWidth(),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        if (isListening) {
-            LiveWaveformBars(amplitude = amplitude)
-            Spacer(Modifier.height(6.dp))
-            Text(
-                text = partialText.ifBlank { "Đang nghe bạn nói tiếng Anh..." },
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.padding(horizontal = 16.dp)
-            )
-            Spacer(Modifier.height(10.dp))
-        } else {
-            Text(
-                text = hintLabel,
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-            Spacer(Modifier.height(10.dp))
+        when {
+            isProcessing -> {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    CircularProgressIndicator(modifier = Modifier.size(18.dp), strokeWidth = 2.dp)
+                    Text(
+                        text = "Đang gửi & phân tích phát âm...",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TealPrimary,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
+                Spacer(Modifier.height(10.dp))
+            }
+            isListening -> {
+                LiveWaveformBars(amplitude = amplitude)
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    text = partialText.ifBlank { "Đang nghe bạn nói tiếng Anh... (nói xong nhấn nút đỏ để Gửi)" },
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.padding(horizontal = 16.dp)
+                )
+                Spacer(Modifier.height(10.dp))
+            }
+            else -> {
+                Text(
+                    text = hintLabel,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(Modifier.height(10.dp))
+            }
         }
 
         val buttonSize by animateDpAsState(
-            targetValue = if (isListening) 74.dp else 66.dp,
+            targetValue = if (isListening) 72.dp else 64.dp,
             animationSpec = tween(180),
             label = "micSize"
         )
 
-        Surface(
-            onClick = onToggleMic,
-            shape = CircleShape,
-            color = if (isListening) ScoreRed else TealPrimary,
-            shadowElevation = 6.dp,
-            modifier = Modifier.size(buttonSize)
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            Box(contentAlignment = Alignment.Center) {
-                Icon(
-                    imageVector = if (isListening) Icons.Rounded.Stop else Icons.Rounded.Mic,
-                    contentDescription = if (isListening) "Dừng ghi âm" else "Bắt đầu nói",
-                    tint = Color.White,
-                    modifier = Modifier.size(32.dp)
-                )
+            Surface(
+                onClick = { if (!isProcessing) onToggleMic() },
+                shape = CircleShape,
+                color = when {
+                    isProcessing -> Color(0xFF94A3B8)
+                    isListening -> ScoreRed
+                    else -> TealPrimary
+                },
+                shadowElevation = 6.dp,
+                modifier = Modifier.size(buttonSize)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = if (isListening) Icons.Rounded.Stop else Icons.Rounded.Mic,
+                        contentDescription = if (isListening) "Dừng và gửi" else "Bắt đầu nói",
+                        tint = Color.White,
+                        modifier = Modifier.size(30.dp)
+                    )
+                }
+            }
+
+            if (isListening) {
+                Button(
+                    onClick = onToggleMic,
+                    colors = ButtonDefaults.buttonColors(containerColor = TealPrimary),
+                    shape = RoundedCornerShape(24.dp)
+                ) {
+                    Icon(Icons.AutoMirrored.Rounded.Send, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text("Gửi câu nói", fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                }
             }
         }
     }
@@ -170,7 +214,7 @@ fun WordPronunciationHeatmap(
                         if (fb.status != WordAssessmentStatus.CORRECT) {
                             Spacer(Modifier.width(3.dp))
                             Icon(
-                                imageVector = Icons.Rounded.VolumeUp,
+                                imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
                                 contentDescription = "Nghe phát âm chuẩn",
                                 tint = fg,
                                 modifier = Modifier.size(13.dp)
