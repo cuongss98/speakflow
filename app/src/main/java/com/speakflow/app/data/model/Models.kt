@@ -137,6 +137,8 @@ data class TroubleWord(
 @Serializable
 data class UserProgress(
     val streakDays: Int = 1,
+    val lastPracticeEpochDay: Long = 0L,
+    val scoredSessions: Int = 0,
     val totalSpeakingSeconds: Long = 0L,
     val completedSessions: Int = 0,
     val averageScore: Int = 0,
@@ -147,8 +149,13 @@ data class UserProgress(
 data class PersonalBackupBundle(
     val exportedAtEpochMs: Long,
     val progress: UserProgress,
-    val customScenarios: List<SpeakingScenario>
-)
+    val customScenarios: List<SpeakingScenario>,
+    val schemaVersion: Int = CURRENT_SCHEMA_VERSION
+) {
+    companion object {
+        const val CURRENT_SCHEMA_VERSION = 1
+    }
+}
 
 enum class ModelPackCategory(val labelVi: String) {
     STT_OFFLINE("Nhận diện giọng nói Offline (STT)"),
@@ -168,5 +175,9 @@ data class OfflineModelPack(
     val isDownloaded: Boolean = false,
     val isDownloading: Boolean = false,
     val progress: Float = 0f,
-    val statusMessage: String? = null
+    val statusMessage: String? = null,
+    /** False when the app cannot use this pack yet (download is disabled). */
+    val supported: Boolean = true,
+    /** True for gated models: the user downloads the file elsewhere and imports it. */
+    val requiresManualImport: Boolean = false
 )

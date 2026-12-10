@@ -6,20 +6,46 @@ import com.speakflow.app.data.model.DialogueTurn
 import com.speakflow.app.data.model.FreeChatPersona
 import com.speakflow.app.data.model.RoleplayMessage
 import com.speakflow.app.data.model.SpeakingScenario
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.withContext
 import java.io.File
 
+private const val LLM_TIMEOUT_MS = 45_000L
+
+/** Reads a `KEY: value` field that may span several lines, up to the next known key. */
+internal fun extractField(raw: String, key: String): String? =
+    Regex("(?s)$key:\\s*(.+?)(?=\\n\\s*(?:REPLY|BETTER|TIP_VI):|\\z)")
+        .find(raw)?.groupValues?.get(1)?.trim()?.takeIf { it.isNotBlank() }
+
 data class RoleplayEvaluation(
     val nextAiReplyEn: String,
     val nextAiReplyVi: String,
     val naturalRewriteEn: String,
     val coachingNoteVi: String,
-    val usedLocalLlm: Boolean
+    val usedLocalLlm: Boolean,
+    /** False when the learner's answer was off-topic and the same turn should be retried. */
+    val advance: Boolean = true
 )
+
+/** Max times the scripted (non-LLM) coach re-asks the same question before moving on. */
+internal const val MAX_ROLEPLAY_RETRIES = 1
+
+/** An answer counts as on-topic if it hits an expected keyword or is reasonably developed. */
+internal fun isRelevantAnswer(turn: DialogueTurn, utterance: String): Boolean {
+    if (turn.expectedKeywords.isEmpty()) return true
+    val lower = utterance.lowercase()
+    val words = utterance.trim().split(Regex("\\s+")).count { it.isNotBlank() }
+    return turn.expectedKeywords.any { lower.contains(it.lowercase()) } || words >= 8
+}
 
 /**
  * Smart Hybrid Offline Roleplay & Naturalness Engine:
@@ -41,6 +67,11 @@ class LocalLlmRoleplayEngine(private val context: Context) {
     suspend fun initializeIfAvailable() = withContext(Dispatchers.IO) {
         val modelFile = findDownloadedLlmFile()
         if (modelFile == null) {
+            try {
+                llmInference?.close()
+            } catch (_: Exception) {
+            }
+            llmInference = null
             _isLocalLlmReady.value = false
             _activeModeLabel.value = "Offline Smart Roleplay (Nhẹ)"
             return@withContext
@@ -54,19 +85,23 @@ class LocalLlmRoleplayEngine(private val context: Context) {
             llmInference = LlmInference.createFromOptions(context, options)
             _isLocalLlmReady.value = true
             _activeModeLabel.value = "Local LLM On-Device (${modelFile.nameWithoutExtension})"
-        } catch (_: Exception) {
+        } catch (e: Throwable) {
             llmInference = null
             _isLocalLlmReady.value = false
-            _activeModeLabel.value = "Offline Smart Roleplay (Nhẹ)"
+            _activeModeLabel.value =
+                "Offline Smart Roleplay (Nhẹ) — không nạp được ${modelFile.name}: ${e.message?.take(80) ?: "lỗi không rõ"}"
         }
     }
 
     fun findDownloadedLlmFile(): File? {
         val dir = File(context.filesDir, "models/llm")
         if (!dir.exists()) return null
-        return dir.listFiles()?.firstOrNull {
-            it.isFile && (it.name.endsWith(".task") || it.name.endsWith(".bin")) && it.length() > 10_000_000L
-        }
+        // If several models are installed, use the most recently added one.
+        return dir.listFiles()
+            ?.filter {
+                it.isFile && (it.name.endsWith(".task") || it.name.endsWith(".bin")) && it.length() > 10_000_000L
+            }
+            ?.maxByOrNull { it.lastModified() }
     }
 
     suspend fun respondAndCoach(
@@ -74,21 +109,38 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         currentTurn: DialogueTurn,
         nextTurn: DialogueTurn?,
         userUtterance: String,
-        pronunciationScore: Int
+        pronunciationScore: Int,
+        attempt: Int = 0
     ): RoleplayEvaluation = withContext(Dispatchers.Default) {
         val llm = llmInference
         if (llm != null && _isLocalLlmReady.value) {
             try {
                 val prompt = buildLocalLlmPrompt(scenario, currentTurn, userUtterance)
-                val raw = llm.generateResponse(prompt).orEmpty().trim()
-                val parsed = parseLlmResponse(raw, currentTurn, nextTurn)
+                val raw = generateWithTimeout(llm, prompt)
+                val parsed = raw?.let { parseLlmResponse(it, currentTurn, nextTurn) }
                 if (parsed != null) return@withContext parsed
             } catch (_: Exception) {
                 // Fall back to lightweight offline engine if inference fails
             }
         }
-        evaluateWithLightweightEngine(currentTurn, nextTurn, userUtterance, pronunciationScore)
+        evaluateWithLightweightEngine(currentTurn, nextTurn, userUtterance, pronunciationScore, attempt)
     }
+
+    /**
+     * Runs the blocking MediaPipe call off the caller's coroutine so a slow model cannot
+     * freeze the UI "thinking" state forever. On timeout the caller falls back to the
+     * lightweight engine; the stale generation is allowed to finish in the background and
+     * [inferenceLock] keeps a new request from overlapping it.
+     */
+    private suspend fun generateWithTimeout(llm: LlmInference, prompt: String): String? {
+        val job = inferenceScope.async {
+            inferenceLock.withLock { llm.generateResponse(prompt).orEmpty().trim() }
+        }
+        return withTimeoutOrNull(LLM_TIMEOUT_MS) { job.await() }
+    }
+
+    private val inferenceScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val inferenceLock = Mutex()
 
     private fun buildLocalLlmPrompt(
         scenario: SpeakingScenario,
@@ -112,9 +164,9 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         currentTurn: DialogueTurn,
         nextTurn: DialogueTurn?
     ): RoleplayEvaluation? {
-        val reply = Regex("REPLY:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
-        val better = Regex("BETTER:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
-        val tipVi = Regex("TIP_VI:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
+        val reply = extractField(raw, "REPLY")
+        val better = extractField(raw, "BETTER")
+        val tipVi = extractField(raw, "TIP_VI")
         if (reply.isNullOrBlank()) return null
 
         return RoleplayEvaluation(
@@ -130,8 +182,20 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         currentTurn: DialogueTurn,
         nextTurn: DialogueTurn?,
         userUtterance: String,
-        pronunciationScore: Int
+        pronunciationScore: Int,
+        attempt: Int = 0
     ): RoleplayEvaluation {
+        if (!isRelevantAnswer(currentTurn, userUtterance) && attempt < MAX_ROLEPLAY_RETRIES) {
+            // Off-topic or too thin: stay on this turn instead of silently skipping ahead.
+            return RoleplayEvaluation(
+                nextAiReplyEn = "Sorry, I didn't quite catch that. ${currentTurn.aiPrompt}",
+                nextAiReplyVi = "Xin lỗi, mình chưa rõ ý bạn. ${currentTurn.aiPromptVi}",
+                naturalRewriteEn = currentTurn.suggestedNaturalResponse,
+                coachingNoteVi = "Câu trả lời chưa đúng trọng tâm. Hãy thử trả lời trực tiếp câu hỏi, ví dụ: \"${currentTurn.suggestedNaturalResponse}\"",
+                usedLocalLlm = false,
+                advance = false
+            )
+        }
         val lower = userUtterance.lowercase()
         val matchedKeywords = currentTurn.expectedKeywords.count { lower.contains(it.lowercase()) }
         val naturalnessRule = PronunciationAnalyzer.detectNaturalnessTip(userUtterance)
@@ -193,10 +257,10 @@ class LocalLlmRoleplayEngine(private val context: Context) {
                     BETTER: <a slightly more natural native phrasing of what the learner said>
                     TIP_VI: <1 short Vietnamese tip on speaking fluency or vocabulary>
                 """.trimIndent()
-                val raw = llm.generateResponse(prompt).orEmpty().trim()
-                val reply = Regex("REPLY:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
-                val better = Regex("BETTER:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
-                val tipVi = Regex("TIP_VI:\\s*(.+)").find(raw)?.groupValues?.get(1)?.trim()
+                val raw = generateWithTimeout(llm, prompt).orEmpty()
+                val reply = extractField(raw, "REPLY")
+                val better = extractField(raw, "BETTER")
+                val tipVi = extractField(raw, "TIP_VI")
                 if (!reply.isNullOrBlank()) {
                     return@withContext RoleplayEvaluation(
                         nextAiReplyEn = reply,

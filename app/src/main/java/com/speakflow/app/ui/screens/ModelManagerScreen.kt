@@ -1,5 +1,7 @@
 package com.speakflow.app.ui.screens
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -53,8 +55,16 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
     val packs by viewModel.modelPacks.collectAsState()
     val uiState by viewModel.uiState.collectAsState()
     val sttLabel by viewModel.speechEngine.activeEngineLabel.collectAsState()
+    val ttsLabel by viewModel.ttsEngine.activeTtsLabel.collectAsState()
     val roleplayLabel by viewModel.roleplayEngine.activeModeLabel.collectAsState()
     val hw = viewModel.hardwareInfo
+
+    val exportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json")
+    ) { uri -> if (uri != null) viewModel.exportPersonalBackup(uri) }
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri -> if (uri != null) viewModel.importPersonalBackup(uri) }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -94,6 +104,7 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Text("• STT hiện tại: $sttLabel", fontSize = 13.sp)
+                    Text("• TTS hiện tại: $ttsLabel", fontSize = 13.sp)
                     Text("• Roleplay AI: $roleplayLabel", fontSize = 13.sp)
 
                     Surface(
@@ -120,7 +131,8 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                 pack = pack,
                 deviceSupportsRam = hw.totalRamGb >= (pack.minRamGb - 0.5),
                 onDownload = { viewModel.downloadModelPack(pack.id) },
-                onDelete = { viewModel.deleteModelPack(pack.id) }
+                onDelete = { viewModel.deleteModelPack(pack.id) },
+                onImport = { uri -> viewModel.importModelPack(pack.id, uri) }
             )
         }
 
@@ -133,12 +145,17 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                 Column(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Sao lưu dữ liệu cá nhân (Offline JSON)", style = MaterialTheme.typography.titleMedium)
                     Text(
-                        text = "Xuất toàn bộ tiến độ học, sổ lỗi phát âm và các kịch bản bạn tự tạo ra file JSON lưu trong bộ nhớ máy.",
+                        text = "Xuất toàn bộ tiến độ học, sổ lỗi phát âm và các kịch bản bạn tự tạo ra file JSON ở vị trí bạn chọn, hoặc khôi phục từ file đã xuất trước đó.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
-                    OutlinedButton(onClick = { viewModel.exportPersonalBackup() }) {
-                        Text("Xuất file sao lưu cá nhân", fontSize = 13.sp)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton(onClick = { exportLauncher.launch("speakflow_personal_backup.json") }) {
+                            Text("Xuất sao lưu", fontSize = 13.sp)
+                        }
+                        OutlinedButton(onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) }) {
+                            Text("Khôi phục", fontSize = 13.sp)
+                        }
                     }
                     if (!uiState.backupMessage.isNullOrBlank()) {
                         Text(uiState.backupMessage.orEmpty(), fontSize = 12.sp, color = TealPrimary)
@@ -154,8 +171,13 @@ private fun ModelPackCard(
     pack: OfflineModelPack,
     deviceSupportsRam: Boolean,
     onDownload: () -> Unit,
-    onDelete: () -> Unit
+    onDelete: () -> Unit,
+    onImport: (android.net.Uri) -> Unit
 ) {
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri -> if (uri != null) onImport(uri) }
+
     Card(
         shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(containerColor = Color.White),
@@ -207,10 +229,17 @@ private fun ModelPackCard(
                         Spacer(Modifier.width(4.dp))
                         Text("Xóa gói", fontSize = 12.sp)
                     }
+                } else if (pack.requiresManualImport) {
+                    Button(
+                        onClick = { importLauncher.launch(arrayOf("*/*")) },
+                        enabled = !pack.isDownloading
+                    ) {
+                        Text(if (pack.isDownloading) "Đang chép..." else "Chọn file đã tải", fontSize = 13.sp)
+                    }
                 } else {
                     Button(
                         onClick = onDownload,
-                        enabled = !pack.isDownloading
+                        enabled = !pack.isDownloading && pack.supported
                     ) {
                         Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(16.dp))
                         Spacer(Modifier.width(6.dp))

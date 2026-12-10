@@ -37,11 +37,6 @@ class SpeakFlowApp : Application() {
         customScenarioRepository = CustomScenarioRepository(this)
         modelManagerRepository = ModelManagerRepository(this)
     }
-
-    override fun onTerminate() {
-        super.onTerminate()
-        speechEngine.release()
-        ttsEngine.release()
-        roleplayEngine.release()
-    }
+    // Note: Application.onTerminate() is never called on real devices, so engines are not
+    // released here; the OS reclaims their resources when the process is killed.
 }

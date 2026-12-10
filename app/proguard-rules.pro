@@ -17,3 +17,18 @@
 
 # Keep MediaPipe GenAI classes
 -keep class com.google.mediapipe.tasks.genai.** { *; }
+
+# MediaPipe GenAI pulls in protobuf-lite and optional annotation classes
+-keep class com.google.mediapipe.** { *; }
+-keep class com.google.protobuf.** { *; }
+-dontwarn com.google.mediapipe.proto.**
+-dontwarn com.google.protobuf.**
+-dontwarn javax.lang.model.**
+-dontwarn com.google.auto.value.**
+-dontwarn autovalue.shaded.**
+
+# kotlinx.serialization: keep generated serializers of @Serializable models
+-keepclassmembers class com.speakflow.app.data.model.** {
+    *** Companion;
+    kotlinx.serialization.KSerializer serializer(...);
+}

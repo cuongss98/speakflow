@@ -6,6 +6,10 @@ import android.os.Bundle
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+import com.k2fsa.sherpa.onnx.OfflineModelConfig
+import com.k2fsa.sherpa.onnx.OfflineRecognizer
+import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig
+import com.k2fsa.sherpa.onnx.OfflineWhisperModelConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -14,6 +18,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.File
 import java.util.Locale
 
@@ -71,7 +76,12 @@ class OfflineSpeechEngine(
     private var latestPartial = ""
 
     private var fallbackDeliverJob: Job? = null
-    private var preferOfflineNextAttempt = true
+    private var amplitudeJob: Job? = null
+
+    // After an offline failure, skip the offline preference for a while, then try again.
+    private var offlineRetryAtMs = 0L
+    private val preferOfflineNextAttempt: Boolean
+        get() = System.currentTimeMillis() >= offlineRetryAtMs
 
     init {
         refreshEngineAvailability()
@@ -79,14 +89,11 @@ class OfflineSpeechEngine(
 
     fun refreshEngineAvailability() {
         val sherpaModelDir = File(context.filesDir, "models/stt")
-        val hasModelFiles = sherpaModelDir.exists() && (sherpaModelDir.listFiles()?.isNotEmpty() == true)
-        val hasSherpaClass = try {
-            Class.forName("com.k2fsa.sherpa.onnx.OfflineRecognizer")
-            true
-        } catch (_: ClassNotFoundException) {
-            false
+        val hasValidWhisper = SherpaOnnxReflectBridge.findWhisperFiles(sherpaModelDir) != null
+        usingSherpaMode = SHERPA_DECODER_IMPLEMENTED && hasValidWhisper
+        if (!usingSherpaMode) {
+            SherpaOnnxReflectBridge.release()
         }
-        usingSherpaMode = hasModelFiles && hasSherpaClass
         _activeEngineLabel.value = if (usingSherpaMode) {
             "Sherpa-ONNX Whisper (Offline)"
         } else {
@@ -113,7 +120,8 @@ class OfflineSpeechEngine(
         if (usingSherpaMode) {
             _isListening.value = true
             audioRecorder.startRecording()
-            scope.launch {
+            amplitudeJob?.cancel()
+            amplitudeJob = scope.launch {
                 audioRecorder.amplitude.collect { amp ->
                     if (_isListening.value) _amplitude.value = amp
                 }
@@ -182,7 +190,7 @@ class OfflineSpeechEngine(
                     // If offline pack is missing on device (errors 12/13/7/5 when preferOffline=true),
                     // automatically retry once without forcing EXTRA_PREFER_OFFLINE so user isn't blocked.
                     if (preferOffline && (error == 12 || error == 13 || error == SpeechRecognizer.ERROR_NETWORK || error == SpeechRecognizer.ERROR_CLIENT)) {
-                        preferOfflineNextAttempt = false
+                        offlineRetryAtMs = System.currentTimeMillis() + OFFLINE_RETRY_COOLDOWN_MS
                         startAndroidSpeechRecognizer(locale = locale, preferOffline = false)
                         return
                     }
@@ -271,7 +279,17 @@ class OfflineSpeechEngine(
             val stats = audioRecorder.stopRecording()
             scope.launch(Dispatchers.Default) {
                 val transcript = runSherpaOfflineDecode(stats.pcmSamples)
-                deliverFinalTranscript(transcript, stats.durationMs, stats.hesitationPercent)
+                if (transcript.isBlank()) {
+                    // Never leave the user hanging on an empty result.
+                    withContext(Dispatchers.Main) {
+                        _isProcessing.value = false
+                        if (_errorMessage.value == null) {
+                            _errorMessage.value = "Không nhận được giọng nói. Hãy thử nói lại."
+                        }
+                    }
+                } else {
+                    deliverFinalTranscript(transcript, stats.durationMs, stats.hesitationPercent)
+                }
             }
             return
         }
@@ -361,7 +379,9 @@ class OfflineSpeechEngine(
 
     fun release() {
         fallbackDeliverJob?.cancel()
+        amplitudeJob?.cancel()
         audioRecorder.release()
+        SherpaOnnxReflectBridge.release()
         scope.launch(Dispatchers.Main) {
             try {
                 androidRecognizer?.destroy()
@@ -372,11 +392,93 @@ class OfflineSpeechEngine(
     }
 }
 
+private const val OFFLINE_RETRY_COOLDOWN_MS = 10 * 60 * 1000L
+
+internal const val SHERPA_DECODER_IMPLEMENTED = true
+
+internal data class WhisperModelFiles(
+    val encoder: File,
+    val decoder: File,
+    val tokens: File
+)
+
+/**
+ * Real Sherpa-ONNX Whisper offline decoder backed by sherpa-onnx-2.0.4.aar.
+ * Lazily initializes and caches the native OfflineRecognizer for fast repeat decoding.
+ */
 internal object SherpaOnnxReflectBridge {
+
+    private val lock = Any()
+    private var cachedRecognizer: OfflineRecognizer? = null
+    private var cachedEncoderPath: String? = null
+
+    fun findWhisperFiles(rootDir: File): WhisperModelFiles? {
+        if (!rootDir.exists()) return null
+        val files = rootDir.walkTopDown().filter { it.isFile }.toList()
+        val encoder = files.firstOrNull { it.name.contains("encoder") && it.name.endsWith(".int8.onnx") }
+            ?: files.firstOrNull { it.name.contains("encoder") && it.name.endsWith(".onnx") }
+            ?: return null
+        val decoder = files.firstOrNull { it.name.contains("decoder") && it.name.endsWith(".int8.onnx") }
+            ?: files.firstOrNull { it.name.contains("decoder") && it.name.endsWith(".onnx") }
+            ?: return null
+        val tokens = files.firstOrNull { it.name.endsWith("tokens.txt") } ?: return null
+        return WhisperModelFiles(encoder, decoder, tokens)
+    }
+
     fun decode(modelDir: File, samples: FloatArray, sampleRate: Int): String {
-        val clazz = Class.forName("com.k2fsa.sherpa.onnx.OfflineRecognizer")
-        requireNotNull(clazz) { "Sherpa-ONNX AAR not found in app/libs" }
-        require(modelDir.exists() && samples.isNotEmpty() && sampleRate > 0)
-        return ""
+        if (samples.isEmpty() || sampleRate <= 0) return ""
+        val modelFiles = findWhisperFiles(modelDir)
+            ?: throw IllegalStateException("Thiếu file encoder/decoder/tokens của Whisper trong ${modelDir.name}")
+
+        synchronized(lock) {
+            val recognizer = getOrCreateRecognizer(modelFiles)
+            val stream = recognizer.createStream()
+            return try {
+                stream.acceptWaveform(samples, sampleRate)
+                recognizer.decode(stream)
+                recognizer.getResult(stream).text.trim()
+            } finally {
+                stream.release()
+            }
+        }
+    }
+
+    private fun getOrCreateRecognizer(files: WhisperModelFiles): OfflineRecognizer {
+        val existing = cachedRecognizer
+        if (existing != null && cachedEncoderPath == files.encoder.absolutePath) {
+            return existing
+        }
+        existing?.release()
+        val whisperConfig = OfflineWhisperModelConfig(
+            encoder = files.encoder.absolutePath,
+            decoder = files.decoder.absolutePath,
+            language = "en",
+            task = "transcribe"
+        )
+        val modelConfig = OfflineModelConfig(
+            whisper = whisperConfig,
+            tokens = files.tokens.absolutePath,
+            numThreads = 2,
+            debug = false,
+            provider = "cpu"
+        )
+        val created = OfflineRecognizer(
+            assetManager = null,
+            config = OfflineRecognizerConfig(modelConfig = modelConfig)
+        )
+        cachedRecognizer = created
+        cachedEncoderPath = files.encoder.absolutePath
+        return created
+    }
+
+    fun release() {
+        synchronized(lock) {
+            try {
+                cachedRecognizer?.release()
+            } catch (_: Exception) {
+            }
+            cachedRecognizer = null
+            cachedEncoderPath = null
+        }
     }
 }

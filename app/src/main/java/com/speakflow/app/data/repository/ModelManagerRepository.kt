@@ -10,7 +10,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
+import org.apache.commons.compress.archivers.tar.TarArchiveInputStream
+import org.apache.commons.compress.compressors.bzip2.BZip2CompressorInputStream
+import java.io.BufferedInputStream
 import java.io.File
+import java.io.FileInputStream
 import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
@@ -50,13 +54,23 @@ class ModelManagerRepository(private val context: Context) {
     fun refreshDownloadStates() {
         _packs.update { list ->
             list.map { pack ->
-                val targetFile = resolvePackFile(pack)
+                val complete = isPackInstalled(pack)
                 pack.copy(
-                    isDownloaded = targetFile.exists() && targetFile.length() > 1024L,
-                    progress = if (targetFile.exists()) 1f else 0f
+                    isDownloaded = complete,
+                    progress = if (complete) 1f else 0f
                 )
             }
         }
+    }
+
+    private fun isPackInstalled(pack: OfflineModelPack): Boolean {
+        if (pack.fileName.endsWith(".tar.bz2")) {
+            val dir = resolveExtractedDir(pack)
+            return dir.exists() && dir.walkTopDown().any { it.isFile && it.name.endsWith(".onnx") }
+        }
+        val targetFile = resolvePackFile(pack)
+        return targetFile.exists() &&
+            targetFile.length() >= pack.sizeMb * 1024L * 1024L * 8L / 10L
     }
 
     suspend fun downloadPack(packId: String) = withContext(Dispatchers.IO) {
@@ -77,11 +91,16 @@ class ModelManagerRepository(private val context: Context) {
             }
             connection.connect()
             val code = connection.responseCode
+            if (code == 401 || code == 403) {
+                throw IllegalStateException("HTTP $code — nguồn tải yêu cầu đăng nhập/chấp nhận giấy phép. Hãy tải thủ công file ${pack.fileName} vào ${targetFile.parent}")
+            }
             if (code !in 200..299) {
                 throw IllegalStateException("HTTP $code — Bạn cũng có thể chép thủ công file ${pack.fileName} vào thư mục ${targetFile.parent}")
             }
 
-            val totalBytes = connection.contentLengthLong.coerceAtLeast(1L)
+            val reportedBytes = connection.contentLengthLong
+            val totalBytes = reportedBytes.coerceAtLeast(1L)
+            var downloadedTotal = 0L
             connection.inputStream.use { input ->
                 FileOutputStream(tempFile).use { output ->
                     val buffer = ByteArray(16 * 1024)
@@ -90,6 +109,7 @@ class ModelManagerRepository(private val context: Context) {
                     while (input.read(buffer).also { read = it } != -1) {
                         output.write(buffer, 0, read)
                         downloaded += read
+                        downloadedTotal = downloaded
                         val pct = (downloaded.toFloat() / totalBytes.toFloat()).coerceIn(0f, 0.99f)
                         updatePack(packId) {
                             it.copy(
@@ -101,15 +121,33 @@ class ModelManagerRepository(private val context: Context) {
                     }
                 }
             }
-            if (targetFile.exists()) targetFile.delete()
-            tempFile.renameTo(targetFile)
+            if (reportedBytes > 0 && downloadedTotal != reportedBytes) {
+                throw IllegalStateException("File tải về bị thiếu ($downloadedTotal/$reportedBytes byte)")
+            }
+
+            if (pack.fileName.endsWith(".tar.bz2")) {
+                updatePack(packId) {
+                    it.copy(isDownloading = true, progress = 0.96f, statusMessage = "Đang giải nén mô hình ONNX...")
+                }
+                val destParent = targetFile.parentFile ?: context.filesDir
+                extractTarBz2(tempFile, destParent)
+                tempFile.delete()
+                if (!isPackInstalled(pack)) {
+                    throw IllegalStateException("Giải nén xong nhưng không tìm thấy file .onnx")
+                }
+            } else {
+                if (targetFile.exists()) targetFile.delete()
+                if (!tempFile.renameTo(targetFile)) {
+                    throw IllegalStateException("Không thể lưu file mô hình vào ${targetFile.parent}")
+                }
+            }
 
             updatePack(packId) {
                 it.copy(
                     isDownloaded = true,
                     isDownloading = false,
                     progress = 1f,
-                    statusMessage = "Đã tải xong — sẵn sàng chạy 100% offline!"
+                    statusMessage = "Đã cài xong — sẵn sàng chạy 100% offline!"
                 )
             }
         } catch (e: Exception) {
@@ -126,10 +164,57 @@ class ModelManagerRepository(private val context: Context) {
 
     fun deletePack(packId: String) {
         val pack = _packs.value.find { it.id == packId } ?: return
+        if (pack.fileName.endsWith(".tar.bz2")) {
+            resolveExtractedDir(pack).deleteRecursively()
+        }
         val file = resolvePackFile(pack)
         if (file.exists()) file.delete()
         updatePack(packId) {
             it.copy(isDownloaded = false, isDownloading = false, progress = 0f, statusMessage = "Đã xóa để giải phóng bộ nhớ.")
+        }
+    }
+
+    private fun resolveExtractedDir(pack: OfflineModelPack): File {
+        val subDir = when (pack.category) {
+            ModelPackCategory.STT_OFFLINE -> "models/stt"
+            ModelPackCategory.TTS_NATURAL -> "models/tts"
+            ModelPackCategory.LLM_ROLEPLAY -> "models/llm"
+        }
+        val folderName = pack.fileName.removeSuffix(".tar.bz2")
+        return File(File(context.filesDir, subDir), folderName)
+    }
+
+    private fun extractTarBz2(archiveFile: File, destDir: File) {
+        destDir.mkdirs()
+        val destCanonical = destDir.canonicalPath
+        FileInputStream(archiveFile).use { fis ->
+            BufferedInputStream(fis).use { bis ->
+                BZip2CompressorInputStream(bis).use { bzIn ->
+                    TarArchiveInputStream(bzIn).use { tarIn ->
+                        var entry = tarIn.nextEntry
+                        val buffer = ByteArray(16 * 1024)
+                        while (entry != null) {
+                            val outFile = File(destDir, entry.name)
+                            val outCanonical = outFile.canonicalPath
+                            if (!outCanonical.startsWith(destCanonical + File.separator) && outCanonical != destCanonical) {
+                                throw SecurityException("Unsafe archive entry: ${entry.name}")
+                            }
+                            if (entry.isDirectory) {
+                                outFile.mkdirs()
+                            } else {
+                                outFile.parentFile?.mkdirs()
+                                FileOutputStream(outFile).use { fos ->
+                                    var read: Int
+                                    while (tarIn.read(buffer).also { read = it } != -1) {
+                                        fos.write(buffer, 0, read)
+                                    }
+                                }
+                            }
+                            entry = tarIn.nextEntry
+                        }
+                    }
+                }
+            }
         }
     }
 
@@ -155,9 +240,10 @@ class ModelManagerRepository(private val context: Context) {
             category = ModelPackCategory.STT_OFFLINE,
             sizeMb = 115,
             minRamGb = 3,
-            descriptionVi = "Nhận diện giọng tiếng Anh cực chuẩn khi không có mạng, bắt tốt cả phát âm chưa chuẩn của người Việt.",
+            descriptionVi = "Nhận diện giọng tiếng Anh 100% offline bằng Whisper ONNX (tự tải & giải nén ngay trong app, không cần mạng sau khi cài).",
             downloadUrl = "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
-            fileName = "sherpa-onnx-whisper-tiny.en.tar.bz2"
+            fileName = "sherpa-onnx-whisper-tiny.en.tar.bz2",
+            supported = true
         ),
         OfflineModelPack(
             id = "tts_piper_us_amy",
@@ -165,19 +251,69 @@ class ModelManagerRepository(private val context: Context) {
             category = ModelPackCategory.TTS_NATURAL,
             sizeMb = 64,
             minRamGb = 3,
-            descriptionVi = "Giọng nữ Anh-Mỹ tự nhiên, mượt mà, đọc nối âm rõ ràng hơn TTS mặc định.",
+            descriptionVi = "Giọng đọc bản xứ Anh-Mỹ tự nhiên bằng Piper VITS ONNX, chạy 100% offline thay cho TTS mặc định.",
             downloadUrl = "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-amy-medium.tar.bz2",
-            fileName = "vits-piper-en_US-amy-medium.tar.bz2"
+            fileName = "vits-piper-en_US-amy-medium.tar.bz2",
+            supported = true
         ),
         OfflineModelPack(
-            id = "llm_gemma_2b_int4",
-            name = "Gemma 2B Instruct (MediaPipe .task)",
+            id = "llm_qwen25_15b_q8",
+            name = "Qwen 2.5 1.5B Instruct (MediaPipe .task)",
             category = ModelPackCategory.LLM_ROLEPLAY,
-            sizeMb = 1480,
+            sizeMb = 1524,
+            minRamGb = 4,
+            descriptionVi = "Mô hình chat offline, tải trực tiếp không cần đăng nhập. Dùng cho nhập vai tự do và gợi ý viết lại câu (khuyên dùng RAM >= 4GB).",
+            downloadUrl = "https://huggingface.co/litert-community/Qwen2.5-1.5B-Instruct/resolve/main/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv1280.task",
+            fileName = "Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv1280.task"
+        ),
+        OfflineModelPack(
+            id = "llm_qwen25_05b_q8",
+            name = "Qwen 2.5 0.5B Instruct (nhẹ, MediaPipe .task)",
+            category = ModelPackCategory.LLM_ROLEPLAY,
+            sizeMb = 521,
+            minRamGb = 3,
+            descriptionVi = "Bản nhỏ cho máy RAM thấp, tải trực tiếp không cần đăng nhập. Chất lượng trả lời thấp hơn bản 1.5B.",
+            downloadUrl = "https://huggingface.co/litert-community/Qwen2.5-0.5B-Instruct/resolve/main/Qwen2.5-0.5B-Instruct_multi-prefill-seq_q8_ekv1280.task",
+            fileName = "Qwen2.5-0.5B-Instruct_multi-prefill-seq_q8_ekv1280.task"
+        ),
+        OfflineModelPack(
+            id = "llm_gemma_2b_q8",
+            name = "Gemma 2 2B Instruct (MediaPipe .task)",
+            category = ModelPackCategory.LLM_ROLEPLAY,
+            sizeMb = 2000,
             minRamGb = 6,
-            descriptionVi = "Mở khóa chế độ nhập vai tự do 100% offline không giới hạn kịch bản & gợi ý viết lại câu tự nhiên theo ngữ cảnh (khuyên dùng RAM >= 6GB).",
-            downloadUrl = "https://huggingface.co/litert-community/Gemma2-2B-IT/resolve/main/gemma2-2b-it-cpu-int4.task",
-            fileName = "gemma2-2b-it-cpu-int4.task"
+            descriptionVi = "Hugging Face yêu cầu đăng nhập và chấp nhận giấy phép Gemma nên không tải trực tiếp được. Hãy tải file Gemma2-2B-IT_multi-prefill-seq_q8_ekv1280.task từ trang litert-community/Gemma2-2B-IT trên máy tính, chép sang điện thoại rồi bấm \"Chọn file đã tải\".",
+            downloadUrl = "",
+            fileName = "Gemma2-2B-IT_multi-prefill-seq_q8_ekv1280.task",
+            requiresManualImport = true
         )
     )
+
+    /** Copies a user-picked file into the pack's folder (for gated models). */
+    suspend fun importPack(packId: String, source: android.net.Uri) = withContext(Dispatchers.IO) {
+        val pack = _packs.value.find { it.id == packId } ?: return@withContext
+        val targetFile = resolvePackFile(pack)
+        targetFile.parentFile?.mkdirs()
+        val tempFile = File(targetFile.parentFile, "${pack.fileName}.part")
+        updatePack(packId) { it.copy(isDownloading = true, progress = 0f, statusMessage = "Đang chép file mô hình...") }
+        try {
+            val input = context.contentResolver.openInputStream(source)
+                ?: throw IllegalStateException("Không mở được file đã chọn")
+            input.use { src -> FileOutputStream(tempFile).use { dst -> src.copyTo(dst) } }
+            val minBytes = pack.sizeMb * 1024L * 1024L * 8L / 10L
+            if (tempFile.length() < minBytes) {
+                throw IllegalStateException("File quá nhỏ (${tempFile.length() / (1024 * 1024)} MB), có thể không đúng mô hình")
+            }
+            if (targetFile.exists()) targetFile.delete()
+            if (!tempFile.renameTo(targetFile)) throw IllegalStateException("Không thể lưu file mô hình")
+            updatePack(packId) {
+                it.copy(isDownloaded = true, isDownloading = false, progress = 1f, statusMessage = "Đã nhập xong — sẵn sàng chạy offline!")
+            }
+        } catch (e: Exception) {
+            tempFile.delete()
+            updatePack(packId) {
+                it.copy(isDownloading = false, progress = 0f, statusMessage = "Không nhập được: ${e.message ?: "lỗi không rõ"}")
+            }
+        }
+    }
 }

@@ -1,6 +1,7 @@
 package com.speakflow.app.ui.viewmodel
 
 import android.app.Application
+import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.speakflow.app.SpeakFlowApp
@@ -15,6 +16,7 @@ import com.speakflow.app.data.model.WordAssessmentStatus
 import com.speakflow.app.data.repository.CurriculumRepository
 import com.speakflow.app.data.repository.DeviceHardwareInfo
 import com.speakflow.app.engine.EnglishAccent
+import com.speakflow.app.engine.PhonemeDictionary
 import com.speakflow.app.engine.PronunciationAnalyzer
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -35,6 +37,8 @@ data class PracticeUiState(
     val lastReport: PronunciationReport? = null,
     val roleplayMessages: List<RoleplayMessage> = emptyList(),
     val roleplayTurnIndex: Int = 0,
+    val roleplayRetryCount: Int = 0,
+    val roleplayFinished: Boolean = false,
     val showRoleplayHint: Boolean = true,
     val isAiThinking: Boolean = false,
     val freeTalkRemainingSec: Int = 60,
@@ -164,6 +168,8 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
                 lastReport = null,
                 roleplayMessages = initialMessages,
                 roleplayTurnIndex = 0,
+                roleplayRetryCount = 0,
+                roleplayFinished = false,
                 showRoleplayHint = true,
                 isAiThinking = false,
                 freeTalkRemainingSec = 60,
@@ -257,6 +263,7 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
     }
 
     fun toggleRoleplayRecording() {
+        if (_uiState.value.roleplayFinished || _uiState.value.isAiThinking) return
         stopSelfVoiceIfRecording()
         if (speechEngine.isListening.value) {
             speechEngine.stopListening()
@@ -311,7 +318,8 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
                 currentTurn = currentTurn,
                 nextTurn = nextTurn,
                 userUtterance = transcript,
-                pronunciationScore = report.overallScore
+                pronunciationScore = report.overallScore,
+                attempt = state.roleplayRetryCount
             )
 
             _uiState.update { s ->
@@ -331,7 +339,14 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
 
                 s.copy(
                     roleplayMessages = updatedMsgs,
-                    roleplayTurnIndex = (s.roleplayTurnIndex + 1).coerceAtMost(turns.lastIndex),
+                    roleplayTurnIndex = if (evaluation.advance) {
+                        (s.roleplayTurnIndex + 1).coerceAtMost(turns.lastIndex)
+                    } else {
+                        s.roleplayTurnIndex
+                    },
+                    roleplayRetryCount = if (evaluation.advance) 0 else s.roleplayRetryCount + 1,
+                    // Finished once the learner has answered the last scripted turn.
+                    roleplayFinished = evaluation.advance && nextTurn == null,
                     isAiThinking = false
                 )
             }
@@ -437,9 +452,15 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
         ttsEngine.stop()
         _uiState.update { it.copy(activeDrillWord = word, drillReport = null) }
         speechEngine.startListening(locale = ttsEngine.accent.value.locale) { result ->
+            // The recognizer may return a whole phrase for a single word: keep only the
+            // token closest to the target so extra words don't distort the drill score.
+            val bestToken = result.transcript.trim().split(Regex("\\s+"))
+                .filter { it.isNotBlank() }
+                .maxByOrNull { PhonemeDictionary.wordSimilarity(word, it) }
+                ?: result.transcript
             val report = PronunciationAnalyzer.analyzeShadowing(
                 targetText = word,
-                spokenText = result.transcript,
+                spokenText = bestToken,
                 durationMs = result.durationMs,
                 hesitationPercent = result.hesitationPercent
             )
@@ -534,6 +555,14 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
         viewModelScope.launch {
             modelRepo.downloadPack(packId)
             speechEngine.refreshEngineAvailability()
+            ttsEngine.refreshPiperAvailability()
+            roleplayEngine.initializeIfAvailable()
+        }
+    }
+
+    fun importModelPack(packId: String, source: Uri) {
+        viewModelScope.launch {
+            modelRepo.importPack(packId, source)
             roleplayEngine.initializeIfAvailable()
         }
     }
@@ -541,21 +570,42 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
     fun deleteModelPack(packId: String) {
         modelRepo.deletePack(packId)
         speechEngine.refreshEngineAvailability()
+        ttsEngine.refreshPiperAvailability()
         viewModelScope.launch {
             roleplayEngine.initializeIfAvailable()
         }
     }
 
-    fun exportPersonalBackup() {
+    /** Writes the backup to a document the user picked with the system file picker. */
+    fun exportPersonalBackup(destination: Uri) {
         viewModelScope.launch {
             try {
-                val file = customScenarioRepo.exportPersonalBackup(userProgress.value)
+                val resolver = getApplication<Application>().contentResolver
+                val stream = resolver.openOutputStream(destination, "wt")
+                    ?: error("Không mở được vị trí lưu file")
+                stream.use { customScenarioRepo.writePersonalBackup(userProgress.value, it) }
+                _uiState.update { it.copy(backupMessage = "Đã xuất file sao lưu thành công.") }
+            } catch (e: Exception) {
+                _uiState.update { it.copy(backupMessage = "Lỗi xuất sao lưu: ${e.message}") }
+            }
+        }
+    }
+
+    /** Restores progress and custom scenarios from a backup file the user picked. */
+    fun importPersonalBackup(source: Uri) {
+        viewModelScope.launch {
+            try {
+                val resolver = getApplication<Application>().contentResolver
+                val bundle = resolver.openInputStream(source)?.use { customScenarioRepo.readPersonalBackup(it) }
+                    ?: error("Không mở được file sao lưu")
+                progressRepo.replaceProgress(bundle.progress)
+                val added = customScenarioRepo.mergeCustomScenarios(bundle.customScenarios)
                 _uiState.update {
-                    it.copy(backupMessage = "Đã xuất sao lưu cá nhân tại: ${file.absolutePath}")
+                    it.copy(backupMessage = "Đã khôi phục tiến độ và thêm $added kịch bản cá nhân.")
                 }
             } catch (e: Exception) {
                 _uiState.update {
-                    it.copy(backupMessage = "Lỗi xuất sao lưu: ${e.message}")
+                    it.copy(backupMessage = "File sao lưu không hợp lệ: ${e.message}")
                 }
             }
         }

@@ -518,7 +518,18 @@ private fun RoleplayModeContent(
                 }
             }
 
-            if (uiState.showRoleplayHint && !uiState.isAiThinking) {
+            if (uiState.roleplayFinished && !uiState.isAiThinking) {
+                item {
+                    Text(
+                        "🎉 Bạn đã hoàn thành hội thoại này. Nhấn biểu tượng làm mới ở trên để luyện lại.",
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = TealPrimary
+                    )
+                }
+            }
+
+            if (uiState.showRoleplayHint && !uiState.isAiThinking && !uiState.roleplayFinished) {
                 item {
                     Card(
                         shape = RoundedCornerShape(14.dp),

@@ -474,20 +474,48 @@ object PhonemeDictionary {
      */
     private fun approximateIpa(word: String): String {
         var s = word
-        s = s.replace("tion", "ʃən")
+        // Order matters: longer / more specific patterns first.
+        s = s.replace(Regex("^kn"), "n")
+            .replace(Regex("^wr"), "r")
+            .replace(Regex("^wh"), "w")
+            .replace("tion", "ʃən")
             .replace("sion", "ʒən")
             .replace("tch", "tʃ")
+            .replace("dge", "dʒ")
             .replace("ch", "tʃ")
             .replace("sh", "ʃ")
-            .replace("th", "θ")
             .replace("ph", "f")
             .replace("ng", "ŋ")
             .replace("ck", "k")
-            .replace("ee", "iː")
-            .replace("oo", "uː")
             .replace("qu", "kw")
+            .replace("x", "ks")
+        // "th" is voiced (/ð/) in function words and a few common words, voiceless otherwise.
+        s = if (word in voicedThWords || word.endsWith("the")) {
+            s.replace("th", "ð")
+        } else {
+            s.replace("th", "θ")
+        }
+        s = s.replace(Regex("c(?=[eiy])"), "s")
+            .replace("c", "k")
+            .replace(Regex("ee|ea"), "iː")
+            .replace("oo", "uː")
+            .replace(Regex("ai|ay"), "eɪ")
+            .replace("oa", "oʊ")
+            .replace("ou", "aʊ")
+            // Past tense: -ed after t/d is /ɪd/, otherwise voiced/voiceless d/t
+            .replace(Regex("(?<=[td])ed$"), "ɪd")
+            .replace(Regex("ed$"), "d")
+            // Silent final e after a consonant (make, store); keep very short words intact
+            .replace(Regex("(?<=[^aeiouy])e$")) { if (word.length > 3) "" else "e" }
+            .replace(Regex("y$"), "i")
         return "/$s/"
     }
+
+    private val voicedThWords = setOf(
+        "the", "this", "that", "these", "those", "they", "them", "then", "than", "there", "their",
+        "though", "thus", "other", "another", "mother", "father", "brother", "weather", "together",
+        "whether", "either", "neither", "rather", "further", "without", "within"
+    )
 
     /**
      * Normalized phonetic similarity in [0f, 1f] combining orthographic and IPA distance.
@@ -530,38 +558,46 @@ object PhonemeDictionary {
                 "Từ \"$expectedWord\" ($ipa) bị mất âm đuôi \"-$missingTail\" (máy nghe thành \"$spokenWord\"). Hãy bật nhẹ luồng hơi ở cuối từ để câu nghe chuẩn bản xứ."
         }
 
+        // 3-7: only blame a sound class when the spoken word actually lacks it,
+        // so each tip matches the real difference instead of the target word alone.
+        val sIpa = lookupIpa(s)
+        fun lost(sound: String) = ipa.windowed(sound.length).count { it == sound } >
+            sIpa.windowed(sound.length).count { it == sound }
+
         // 3. TH sounds (/θ/ or /ð/)
-        if (ipa.contains("θ") || ipa.contains("ð")) {
+        if (lost("θ") || lost("ð")) {
             val isVoiced = ipa.contains("ð")
             return if (isVoiced) {
                 "Âm /ð/ (TH hữu thanh)" to
-                    "Đặt nhẹ đầu lưỡi giữa hai hàm răng và rung cổ họng khi đọc \"$expectedWord\" ($ipa), tránh đọc thành /d/ hoặc /z/."
+                    "Đặt nhẹ đầu lưỡi giữa hai hàm răng và rung cổ họng khi đọc \"$expectedWord\" ($ipa), tránh đọc thành /d/ hoặc /z/ (máy nghe thành \"$spokenWord\")."
             } else {
                 "Âm /θ/ (TH vô thanh)" to
-                    "Đặt đầu lưỡi giữa hai hàm răng và thổi hơi nhẹ (không rung cổ) cho \"$expectedWord\" ($ipa), tránh đọc thành /t/ hoặc /s/."
+                    "Đặt đầu lưỡi giữa hai hàm răng và thổi hơi nhẹ (không rung cổ) cho \"$expectedWord\" ($ipa), tránh đọc thành /t/ hoặc /s/ (máy nghe thành \"$spokenWord\")."
             }
         }
 
         // 4. /ʃ/ (sh) vs /s/ or /tʃ/ (ch)
-        if (ipa.contains("ʃ") || ipa.contains("tʃ")) {
+        if (lost("ʃ")) {
             return "Âm /ʃ/ & /tʃ/ (tròn môi)" to
-                "Chu môi ra phía trước rõ hơn khi phát âm \"$expectedWord\" ($ipa) để phân biệt với âm /s/ thường."
+                "Chu môi ra phía trước rõ hơn khi phát âm \"$expectedWord\" ($ipa) để phân biệt với âm /s/ thường (máy nghe thành \"$spokenWord\")."
         }
 
         // 5. /dʒ/ or /ʒ/
-        if (ipa.contains("dʒ") || ipa.contains("ʒ")) {
+        if (lost("ʒ")) {
             return "Âm /dʒ/ (rung + tròn môi)" to
                 "Từ \"$expectedWord\" ($ipa) cần bật âm /dʒ/ tròn môi và rung cổ họng, tránh đọc nhẹ thành /z/."
         }
 
-        // 6. Consonant clusters (str-, pr-, pl-, cr-, -sts, -sks)
-        if (Regex("(str|spr|pr|tr|cr|bl|pl|sk|st|kt)").containsMatchIn(e)) {
+        // 6. Consonant clusters (str-, pr-, pl-, cr-, -sts, -sks): spoken word lost a cluster
+        val cluster = Regex("(str|spr|pr|tr|cr|bl|pl|sk|st|kt)")
+        val expectedClusters = cluster.findAll(e).map { it.value }.toList()
+        if (expectedClusters.isNotEmpty() && expectedClusters.any { !s.contains(it) }) {
             return "Cụm phụ âm (Consonant cluster)" to
                 "Từ \"$expectedWord\" ($ipa) có cụm phụ âm liền nhau. Đừng chèn âm \"ơ\" vào giữa, hãy nối mượt hai phụ âm sát nhau."
         }
 
-        // 7. Long vs short vowels (/iː/ vs /ɪ/, /uː/ vs /ʊ/)
-        if (ipa.contains("iː") || ipa.contains("uː") || ipa.contains("ɔː") || ipa.contains("ɜː")) {
+        // 7. Long vowels: spoken word has fewer long vowels than the target
+        if (lost("ː")) {
             return "Nguyên âm dài" to
                 "Kéo dài nguyên âm rõ hơn trong \"$expectedWord\" ($ipa) và chú ý trọng âm chính (dấu ˈ) để không bị nhầm nghĩa."
         }

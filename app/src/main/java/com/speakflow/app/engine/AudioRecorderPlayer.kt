@@ -51,8 +51,11 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
     private var lastPcm: ShortArray = ShortArray(0)
     private var startedAtMs: Long = 0L
 
+    // Each recording gets its own synchronized list; the record loop captures it locally so a
+    // stale loop can never write into a newer recording.
     @Volatile
-    private var collectedChunks = mutableListOf<ShortArray>()
+    private var collectedChunks: MutableList<ShortArray> =
+        java.util.Collections.synchronizedList(mutableListOf())
 
     @Volatile
     private var silentFrames = 0
@@ -89,7 +92,8 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
         }
 
         audioRecord = recorder
-        collectedChunks = mutableListOf()
+        val chunks: MutableList<ShortArray> = java.util.Collections.synchronizedList(mutableListOf())
+        collectedChunks = chunks
         silentFrames = 0
         totalFrames = 0
         startedAtMs = System.currentTimeMillis()
@@ -101,7 +105,7 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                 val read = recorder.read(buffer, 0, buffer.size)
                 if (read > 0) {
                     val copy = buffer.copyOf(read)
-                    collectedChunks.add(copy)
+                    chunks.add(copy)
 
                     var sumSq = 0.0
                     for (i in 0 until read) {
@@ -121,10 +125,11 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
     fun stopRecording(): RecordedAudioStats {
         stopRecordingInternal()
         val durationMs = (System.currentTimeMillis() - startedAtMs).coerceAtLeast(0L)
-        val totalLen = collectedChunks.sumOf { it.size }
+        val snapshot = synchronized(collectedChunks) { collectedChunks.toList() }
+        val totalLen = snapshot.sumOf { it.size }
         val merged = ShortArray(totalLen)
         var offset = 0
-        for (chunk in collectedChunks) {
+        for (chunk in snapshot) {
             chunk.copyInto(merged, offset)
             offset += chunk.size
         }

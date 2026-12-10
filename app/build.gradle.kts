@@ -92,6 +92,9 @@ dependencies {
     // On-device Local LLM (MediaPipe Tasks GenAI — runs Gemma / Qwen .task models 100% offline)
     implementation("com.google.mediapipe:tasks-genai:0.10.22")
 
+    // Archive extraction for Sherpa-ONNX Whisper & Piper (.tar.bz2) model packs
+    implementation("org.apache.commons:commons-compress:1.26.2")
+
     // Testing
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")

@@ -19,7 +19,8 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
-import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
 import java.util.UUID
 
 private val Context.customScenarioDataStore by preferencesDataStore(name = "speakflow_custom_scenarios")
@@ -33,6 +34,7 @@ class CustomScenarioRepository(private val context: Context) {
     private val json = Json {
         ignoreUnknownKeys = true
         prettyPrint = true
+        encodeDefaults = true // so schemaVersion is always written to backups
     }
     private val scenariosKey = stringPreferencesKey("custom_scenarios_json")
 
@@ -118,9 +120,7 @@ class CustomScenarioRepository(private val context: Context) {
         )
 
         context.customScenarioDataStore.edit { prefs ->
-            val current = prefs[scenariosKey]?.let {
-                runCatching { json.decodeFromString<List<SpeakingScenario>>(it) }.getOrDefault(emptyList())
-            } ?: emptyList()
+            val current = readScenariosForUpdate(prefs)
             prefs[scenariosKey] = json.encodeToString(listOf(newScenario) + current)
         }
         return newScenario
@@ -128,22 +128,61 @@ class CustomScenarioRepository(private val context: Context) {
 
     suspend fun deleteCustomScenario(scenarioId: String) {
         context.customScenarioDataStore.edit { prefs ->
-            val current = prefs[scenariosKey]?.let {
-                runCatching { json.decodeFromString<List<SpeakingScenario>>(it) }.getOrDefault(emptyList())
-            } ?: return@edit
+            val current = readScenariosForUpdate(prefs)
             prefs[scenariosKey] = json.encodeToString(current.filterNot { it.id == scenarioId })
         }
     }
 
-    suspend fun exportPersonalBackup(progress: UserProgress): File = withContext(Dispatchers.IO) {
-        val customs = customScenariosFlow.first()
-        val bundle = PersonalBackupBundle(
-            exportedAtEpochMs = System.currentTimeMillis(),
-            progress = progress,
-            customScenarios = customs
-        )
-        val outFile = File(context.filesDir, "speakflow_personal_backup.json")
-        outFile.writeText(json.encodeToString(bundle))
-        outFile
+    private val corruptKey = stringPreferencesKey("custom_scenarios_json_corrupt")
+
+    /** Decodes stored scenarios; on failure keeps the raw text under a separate key. */
+    private fun readScenariosForUpdate(
+        prefs: androidx.datastore.preferences.core.MutablePreferences
+    ): List<SpeakingScenario> {
+        val raw = prefs[scenariosKey]
+        if (raw.isNullOrBlank()) return emptyList()
+        return try {
+            json.decodeFromString<List<SpeakingScenario>>(raw)
+        } catch (_: Exception) {
+            prefs[corruptKey] = raw
+            emptyList()
+        }
+    }
+
+    /** Writes the personal backup JSON to a user-chosen destination (Storage Access Framework). */
+    suspend fun writePersonalBackup(progress: UserProgress, output: OutputStream) =
+        withContext(Dispatchers.IO) {
+            val bundle = PersonalBackupBundle(
+                exportedAtEpochMs = System.currentTimeMillis(),
+                progress = progress,
+                customScenarios = customScenariosFlow.first()
+            )
+            output.write(json.encodeToString(bundle).toByteArray(Charsets.UTF_8))
+            output.flush()
+        }
+
+    /** Parses a backup file; throws if it is not a valid SpeakFlow backup. */
+    suspend fun readPersonalBackup(input: InputStream): PersonalBackupBundle =
+        withContext(Dispatchers.IO) {
+            val bundle = json.decodeFromString<PersonalBackupBundle>(
+                input.readBytes().toString(Charsets.UTF_8)
+            )
+            require(bundle.schemaVersion <= PersonalBackupBundle.CURRENT_SCHEMA_VERSION) {
+                "File sao lưu được tạo bởi phiên bản app mới hơn"
+            }
+            bundle
+        }
+
+    /** Adds scenarios from a backup, skipping ids that already exist. Returns how many were added. */
+    suspend fun mergeCustomScenarios(imported: List<SpeakingScenario>): Int {
+        var added = 0
+        context.customScenarioDataStore.edit { prefs ->
+            val current = readScenariosForUpdate(prefs)
+            val existingIds = current.map { it.id }.toSet()
+            val fresh = imported.filter { it.id !in existingIds }
+            added = fresh.size
+            prefs[scenariosKey] = json.encodeToString(fresh + current)
+        }
+        return added
     }
 }
