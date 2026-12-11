@@ -1,0 +1,36 @@
+4
+5
+6
+Match the questions to the answers.
+Receptionist
+1 Good afternoon. How can I help you?
+2 Could you wear this badge, please?
+3 Can I have your name, please?
+4 Please can you complete this form?
+Visitor
+A Ali Khan.
+B I'm here to see Diane Kennedy.
+C Can you give me a pen?
+D Of course.
+Look at John Carter's business card and complete the details on the
+visitor form.
+Lowis Engineering - Visitor Form
+Surname / Last name
+First / Given name
+Company address
+Email
+Visiting
+Time in
+Signature
+Time out
+Io/uo Carter
+Australian Power Utilities
+John Carter
+Managing Director
+Australian Power Utilities lnc
+Block 7 Industrial Park
+Canberra
+Email: carteddapu.com
+Complete the visitor form with information about yourself.
+8
+Workplace English

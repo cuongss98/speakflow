@@ -19,3 +19,18 @@
 .externalNativeBuild
 .cxx
 *.aab
+
+# Speak Now 2 (Oxford University Press) - copyrighted source, local use only.
+# The built lesson data lives in app/src/main/assets/speaknow2/ and is tracked.
+/Speak Now 2/
+
+# Speak Now 3 (Oxford University Press) - same rule; includes its _extracted/ working files.
+# The built lesson data lives in app/src/main/assets/speaknow3/ and is tracked.
+/Speak Now 3/
+
+# Split zip backups made by tools/make-archives.ps1 (contain copyrighted course data).
+/archives/
+
+# Speaking Naturally (Cambridge University Press) source: scanned PDF + mp3, not tracked.
+# OCR output is in tools/speakingnaturally/ocr/, built lesson data in app/src/main/assets/speakingnaturally/.
+/Speaking Naturally/

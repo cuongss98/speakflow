@@ -1,0 +1,27 @@
+# Conversation clips in the DVD video of each book (one long file): book, unit, start s, end s.
+# Cut at the black frames found with ffmpeg blackdetect (d=0.3, pix_th=0.12); book 2 numbers its
+# clips DVD 01-12 in the margin. Checked against the dialogue on the unit page (review<N>.md).
+1	1	3.4	64.47
+1	2	68.33	108.33
+1	3	112.47	148.07
+1	4	151.87	199.0
+1	5	203.13	271.6
+1	6	275.4	311.87
+1	19	315.73	379.33
+1	20	379.8	455.0
+1	21	459.47	541.47
+1	22	542.07	597.4
+1	23	601.2	674.0
+1	24	677.8	733.6
+2	1	0.0	88.67
+2	2	90.6	157.2
+2	3	158.13	228.13
+2	4	228.73	299.27
+2	5	301.53	390.8
+2	6	391.67	475.2
+2	19	476.4	554.13
+2	20	554.6	657.27
+2	21	659.47	751.8
+2	22	752.4	849.67
+2	23	850.2	931.8
+2	24	932.87	1021.73

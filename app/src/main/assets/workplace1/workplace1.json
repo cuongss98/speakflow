@@ -1,0 +1,5033 @@
+{
+ "schema": 1,
+ "title": "Workplace English 1",
+ "stats": {
+  "units": 24,
+  "lessons": 24,
+  "tracks": 64,
+  "byActivity": {
+   "conversation": 53,
+   "listening": 9,
+   "phrases": 2
+  },
+  "videoConversations": 12,
+  "turns": 692,
+  "phraseItems": 76,
+  "textDocs": 100,
+  "audioMinutes": 69.6,
+  "warnings": 7
+ },
+ "units": [
+  {
+   "unit": 1,
+   "topic": "At reception",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U1_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Greeting visitors\n• Asking somebody's name Completing a form"
+    },
+    {
+     "id": "W1_U1_1",
+     "title": "Did you know?",
+     "text": "In English we do not use the 24-hour-clock in everyday conversation. If we want to make it clear it is morning or afternoon, we normally use am or pm, or say in the morning or in the afternoon / evening."
+    },
+    {
+     "id": "W1_U1_2",
+     "title": "Key phrases",
+     "text": "Dealing with visitors at reception\n• Good morning / afternoon / evening\n• How can I help you?\n• Can I have your name(s), please?\n• I'll just call Ms\n• Can you complete this form / these forms, please?\n\n• Please could you wear this badge / these badges?\n• Someone will come down to get you.\n• Please have a seat."
+    },
+    {
+     "id": "W1_U1_3",
+     "title": "Language tip",
+     "text": "Telling the time Say nine o'clock or nine am for 9.00. For 11.15 you can say a quarter past/ after (US) eleven or eleven fifteen (am). For 14.30 you can say half past two or two thirty (pm). For 19.45 you can say a quarter to eight or seven forty-five (pm)."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 1,
+     "title": "At reception",
+     "tracks": [
+      {
+       "id": "V01",
+       "cd": 0,
+       "track": 1,
+       "unit": 1,
+       "lesson": 1,
+       "page": 6,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nSally Smith is the receptionist at Lowis Engineering in London. John Carter and Paul Rogers are visiting the company today. Read their conversation and watch the video. Who do they want to see?",
+       "audio": "audio/V01.ogg",
+       "durationMs": 61129,
+       "turns": [
+        {
+         "speaker": "Sally",
+         "text": "Good morning, how can I help you?"
+        },
+        {
+         "speaker": "John",
+         "text": "Good morning. We're here to see Diane Kennedy at 10 o'clock."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Can I have your names, please?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, it's John Carter and Paul Rogers from Australian Power Utilities. Here's my business card."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Thank you. I'll just call Ms Kennedy."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Sally",
+         "text": "And can you complete these security forms, please?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Of course. Excuse me, can I have a pen?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "Here you are. Diane? I have Mr Rogers and Mr Carter in reception for you. Right. Thank you."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Thank you. Please could you wear these visitors' badges? Someone will come down to get you in a moment. Please have a seat."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "John",
+         "text": "OK."
+        }
+       ],
+       "speakers": [
+        "Sally",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T01",
+       "cd": 1,
+       "track": 1,
+       "page": 9,
+       "audio": "audio/T01.ogg",
+       "durationMs": 69707,
+       "unit": 1,
+       "lesson": 1,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou work at the reception of Lowis Engineering when a visitor arrives. Read the instructions and welcome the visitor. Play Track 01 and speak after the beep. You start. Then listen to Track 02 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "Good morning madam, can I help you?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Yes, I have an appointment with Diane Kennedy for 11 o'clock."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask her name.)"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Jane Taylor from Taylor and Curtiss Consultants."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask her to complete a security form.)"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Can you give me a pen?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer a pen.)"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask her to weara visitor badge.)"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Of course."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask her to have a seat and say someone will come to get her.)"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Good! Thanks for your help!"
+        }
+       ],
+       "speakers": [
+        "You",
+        "Guest"
+       ]
+      },
+      {
+       "id": "T02",
+       "cd": 1,
+       "track": 2,
+       "page": 9,
+       "audio": "audio/T02.ogg",
+       "durationMs": 39807,
+       "unit": 1,
+       "lesson": 1,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou work at the reception of Lowis Engineering when a visitor arrives. Read the instructions and welcome the visitor. Play Track 01 and speak after the beep. You start. Then listen to Track 02 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "Good morning madam, can I help you?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Yes, I have an appointment with Diane Kennedy for 11 o'clock."
+        },
+        {
+         "speaker": "You",
+         "text": "Can I have your name, please?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Jane Taylor from Taylor and Curtiss Consultants."
+        },
+        {
+         "speaker": "You",
+         "text": "Right. Can you complete this security form, please?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Can you give me a pen?"
+        },
+        {
+         "speaker": "You",
+         "text": "Here you are."
+        },
+        {
+         "speaker": "Guest",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "Thank you. And could you wear this visitor badge, please?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Of course."
+        },
+        {
+         "speaker": "You",
+         "text": "Please have a seat. Someone will come down to get you soon."
+        },
+        {
+         "speaker": "Guest",
+         "text": "Good! Thanks for your help!"
+        }
+       ],
+       "speakers": [
+        "You",
+        "Guest"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "topic": "Company visitors",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U2_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Welcoming visitors to a company\n• Introducing yourself\n• Taking visitors to a meeting"
+    },
+    {
+     "id": "W1_U2_1",
+     "title": "Did you know?",
+     "text": "In American English it is elevator. In British English it is lift. Also, the first floor in American English is the ground floor in British English."
+    },
+    {
+     "id": "W1_U2_2",
+     "title": "Key phrases",
+     "text": "Meeting company guests\n• Excuse me, are you ...?\n• I'm ... I this is\n• Diane Kennedy asked me to meet you.\n• Welcome to.\n\n• Come this way, please.\n• We need to take the lift/ elevator/ stairs to the 3rd floor."
+    },
+    {
+     "id": "W1_U2_3",
+     "title": "Language tip",
+     "text": "Use Excuse me to start a conversation with someone you do not know or to interrupt someone when they are speaking. Use ordinals - first, second, third, fourth, fifth, and so on - for floor numbers."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 2,
+     "title": "Company visitors",
+     "tracks": [
+      {
+       "id": "V02",
+       "cd": 0,
+       "track": 2,
+       "unit": 2,
+       "lesson": 2,
+       "page": 10,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine Goodman is Diane Kennedy's personal assistant at Lowis Engineering. She comes down to meet the visitors in reception. Read their conversation and watch the video. Who asked Jasmine to meet the guests?",
+       "audio": "audio/V02.ogg",
+       "durationMs": 40007,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Excuse me, are you John Carter and Paul Rogers?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, we are. I'm John Carter and this is my colleague, Paul Rogers."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hello, I'm Jasmine Goodman."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Hi."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Diane Kennedy asked me to meet you. Welcome to Lowis Engineering."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "John",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Come this way, please. We need to take the lift or, as you'd say, the elevator to the 3rd floor."
+        },
+        {
+         "speaker": "Paul",
+         "text": "It's a great building."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, it is. It's a nice place to work."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T03",
+       "cd": 1,
+       "track": 3,
+       "page": 12,
+       "audio": "audio/T03.ogg",
+       "durationMs": 28407,
+       "unit": 2,
+       "lesson": 2,
+       "activity": "listening",
+       "part": "Nghe và kiểm tra – bài 5",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine Goodman is meeting another visitor at reception. Complete the sentences. Then listen to Track 03 and check your answers.",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Excuse me, are you Ms Ringwood?"
+        },
+        {
+         "speaker": "Guest",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm Jasmine Goodman. Diane Kennedy asked me to meet you."
+        },
+        {
+         "speaker": "Guest",
+         "text": "Oh, hello Jasmine."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Welcome to Lowis Engineering."
+        },
+        {
+         "speaker": "Guest",
+         "text": "Thank you!"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "This way, please. We need to take the lift to the 3rd floor."
+        },
+        {
+         "speaker": "Guest",
+         "text": "OK."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Guest"
+       ]
+      },
+      {
+       "id": "T04",
+       "cd": 1,
+       "track": 4,
+       "page": 13,
+       "audio": "audio/T04.ogg",
+       "durationMs": 44007,
+       "unit": 2,
+       "lesson": 2,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nMeet Mr Stenson at reception. Read the cues and welcome him. Play Track 04 and speak after the beep. You start. Then listen to Track 05 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "Excuse me, are you Mr Stenson?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "You",
+         "text": "(Give your name and say your boss, Mr Brown, asked you to meet him welcome him.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Thank you very much."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask him to follow you to the lift -you need to go to the 8th floor.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Of course. This is a great building."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say it's a nice place to work.)"
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor"
+       ]
+      },
+      {
+       "id": "T05",
+       "cd": 1,
+       "track": 5,
+       "page": 13,
+       "audio": "audio/T05.ogg",
+       "durationMs": 31007,
+       "unit": 2,
+       "lesson": 2,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nMeet Mr Stenson at reception. Read the cues and welcome him. Play Track 04 and speak after the beep. You start. Then listen to Track 05 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "Excuse me, are you Mr Stenson?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "You",
+         "text": "Hello. I'm Jan Smith. Mr Brown asked me to meet you. Welcome to our company."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Thank you very much."
+        },
+        {
+         "speaker": "You",
+         "text": "Come this way, please. We need take the lift to the 8th floor."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Of course. This is a great building."
+        },
+        {
+         "speaker": "You",
+         "text": "Yes, it's a nice place to work."
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "topic": "What do you do?",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U3_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Talking about your work\n• Describing your job\n• Asking about somebody's job"
+    },
+    {
+     "id": "W1_U3_1",
+     "title": "Did you know?",
+     "text": "You can say 'skedule' or 'shedule' with the word schedule. In American English it is 'skedule' but with British English speakers you will hear both forms."
+    },
+    {
+     "id": "W1_U3_2",
+     "title": "Key phrases",
+     "text": "Asking about and describing responsibilities\n• What do you do?\n• Is (s)he / Are you busy?\n• Do you travel with her?\n• I'm a personal assistant / salesman / receptionist.\n• I book all her plane tickets / hotels.\n\n• I answer the phone.\n• I reply to emails.\n• I'm responsible for ....\n• I deal with.\n• I take the minutes at meetings.\n• I look after guests / visitors."
+    },
+    {
+     "id": "W1_U3_3",
+     "title": "Language tip",
+     "text": "When visitors ask you questions about your job, give as much information as you possibly can to keep the conversation going. Give full answers, for example, Yes. And at meetings / take the minutes not Yes, I do."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 3,
+     "title": "What do you do?",
+     "tracks": [
+      {
+       "id": "V03",
+       "cd": 0,
+       "track": 3,
+       "unit": 3,
+       "lesson": 3,
+       "page": 14,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine Goodman is taking the visitors, John Carter and Paul Rogers, to the meeting room. They are waiting for the lift. Read their conversation and watch the video. What does Jasmine have to do in meetings?",
+       "audio": "audio/V03.ogg",
+       "durationMs": 35706,
+       "turns": [
+        {
+         "speaker": "John",
+         "text": "So what do you do, Jasmine?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, I'm Diane's personal assistant so I answer the phone and manage her schedule."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Is she very busy then?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes! She travels a lot. I book all her plane tickets and hotels."
+        },
+        {
+         "speaker": "John",
+         "text": "I see. And do you travel with her sometimes?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No, not usually. I stay here and then I'm responsible for the office and deal with any problems."
+        },
+        {
+         "speaker": "Paul",
+         "text": "You have a lot to do!"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes. And in meetings, of course, I take the minutes."
+        },
+        {
+         "speaker": "Paul",
+         "text": "and you look after visitors to the company."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, that's right! Ah, here it is. After you."
+        },
+        {
+         "speaker": "John",
+         "text": "Thanks."
+        }
+       ],
+       "speakers": [
+        "John",
+        "Jasmine",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T06",
+       "cd": 1,
+       "track": 6,
+       "page": 17,
+       "audio": "audio/T06.ogg",
+       "durationMs": 56107,
+       "unit": 3,
+       "lesson": 3,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA visitor asks you about your job. Play Track 06 and speak after the beep. Then listen to Track 07 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Visitor",
+         "text": "So, what do you do?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Answer the question.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "I see, that's interesting. Are you very busy?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Answer the question.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "And are you responsible for anything?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Answer the question.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Do you do anything else?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Answer the question.)"
+        }
+       ],
+       "speakers": [
+        "Visitor",
+        "You"
+       ]
+      },
+      {
+       "id": "T07",
+       "cd": 1,
+       "track": 7,
+       "page": 17,
+       "audio": "audio/T07.ogg",
+       "durationMs": 36907,
+       "unit": 3,
+       "lesson": 3,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA visitor asks you about your job. Play Track 06 and speak after the beep. Then listen to Track 07 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Visitor",
+         "text": "So, what do you do?"
+        },
+        {
+         "speaker": "You",
+         "text": "I'm a sales and marketing assistant."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "I see, that's interesting. Are you very busy?"
+        },
+        {
+         "speaker": "You",
+         "text": "Really busy! The sales team travels a lot and I make all the flight and hotel reservations."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "And are you responsible for anything?"
+        },
+        {
+         "speaker": "You",
+         "text": "I deal with inquiries and send out information about our products."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Do you do anything else?"
+        },
+        {
+         "speaker": "You",
+         "text": "Yes, I also help to organize the sales conference which is a big job!"
+        }
+       ],
+       "speakers": [
+        "Visitor",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "topic": "Making visitors feel welcome",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U4_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Looking after visitors\n• Offering visitors refreshments\n• Apologizing for a delay"
+    },
+    {
+     "id": "W1_U4_1",
+     "title": "Did you know?",
+     "text": "Another way to say Don't worry when someone apologizes is No problem. Australians also use the phrase No worries. In American English people often ask if you want cream in your coffee, not milk."
+    },
+    {
+     "id": "W1_U4_2",
+     "title": "Key phrases",
+     "text": "Polite offers and apologies\n• Can / take your coat(s)?\n• Would you like to sit down I have a seat?\n• I'm afraid that ... is (still) in a meeting.\n• Would you like some / a cup of coffee?\n• Would you like milk and sugar?\n\n• How/ What about you, ...?\n• I'd like some orange juice, please.\n• Here you are.\n• I'm sorry you have to wait, but ... should be here soon."
+    },
+    {
+     "id": "W1_U4_3",
+     "title": "Language tip",
+     "text": "When you offer a visitor refreshments, make sure you sound friendly and enthusiastic. You can do this by making your voice go up at the end of the question, for example, Would you like a cup of coffee? 7"
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 4,
+     "title": "Making visitors feel welcome",
+     "tracks": [
+      {
+       "id": "V04",
+       "cd": 0,
+       "track": 4,
+       "unit": 4,
+       "lesson": 4,
+       "page": 18,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine takes John and Paul to the meeting room. Read their conversation and watch the video. Why does Jasmine call Paul 'Mr Rogers'?",
+       "audio": "audio/V04.ogg",
+       "durationMs": 47206,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Here we are. Can I take your coat?"
+        },
+        {
+         "speaker": "John",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Would you like to sit down? I'm afraid Diane is still in a meeting. Would you like a cup of coffee?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Or a glass of water or juice?"
+        },
+        {
+         "speaker": "John",
+         "text": "I think I'd like some coffee, please."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Would you like milk and sugar?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, please. Both. Thanks."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "And how about you, Mr Rogers?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Please call me Paul. I'd like some orange juice, please."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Here you are, Paul."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thanks very much."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm sorry you have to wait, but Diane should be here soon."
+        },
+        {
+         "speaker": "John",
+         "text": "That's fine. Don't worry."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T08",
+       "cd": 1,
+       "track": 8,
+       "page": 21,
+       "audio": "audio/T08.ogg",
+       "durationMs": 53907,
+       "unit": 4,
+       "lesson": 4,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou have two visitors to your office. Read the instructions and look after them until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "(Ask if you can take the visitors' coats.)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Here you are."
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer them a seat.)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if they want some coffee or juice.)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "I'd like some coffee, please."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask what Visitor 2 - Mr Carter - would like.)"
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "I'd like some orange juice."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say your boss, Ms Kennedy, is in a meeting.)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say she will arrive soon.)"
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Thanks."
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor 1",
+        "Visitor 2"
+       ]
+      },
+      {
+       "id": "T09",
+       "cd": 1,
+       "track": 9,
+       "page": 21,
+       "audio": "audio/T09.ogg",
+       "durationMs": 33107,
+       "unit": 4,
+       "lesson": 4,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou have two visitors to your office. Read the instructions and look after them until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "Can / take your coats?"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Here you are."
+        },
+        {
+         "speaker": "You",
+         "text": "Would you like to sit down?"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "Would you like some coffee or juice?"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "I'd like some coffee, please."
+        },
+        {
+         "speaker": "You",
+         "text": "What about you, Mr Carter?"
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "I'd like some orange juice."
+        },
+        {
+         "speaker": "You",
+         "text": "I'm afraid Ms Kennedy is in a meeting."
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "She should be here soon."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Thanks."
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor 1",
+        "Visitor 2"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "topic": "Small talk",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U5_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Making conversation\n• Checking things are OK\n• Finding out what people like"
+    },
+    {
+     "id": "W1_U5_1",
+     "title": "Did you know?",
+     "text": "Soccer in American English is called football in British English. Football in American English refers to American football."
+    },
+    {
+     "id": "W1_U5_2",
+     "title": "Key phrases",
+     "text": "Making small talk\n• How was your flight / trip / journey?\n• How's / How is the hotel?\n• Is this your first time here?\n• How long are you staying in.\n• What should we do ...?\n\n• Do you like ...?\n• Would you like to.\n• I'll find out where .. is and tell her/ him you're here."
+    },
+    {
+     "id": "W1_U5_3",
+     "title": "Language tip",
+     "text": "Use Do you like ...? when you want to know somebody's opinion, for example, Do you like football?\nUse Would you like ...? to make an offer, for example, Would you like a cup of coffee?\nUse By the way when you want to change the topic of conversation.\nWhen someone says Thank you, reply with My pleasure or You're welcome."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 5,
+     "title": "Small talk",
+     "tracks": [
+      {
+       "id": "V05",
+       "cd": 0,
+       "track": 5,
+       "unit": 5,
+       "lesson": 5,
+       "page": 22,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine is talking to John and Paul while they wait for Diane Kennedy, her boss. Read their conversation and watch the video. Does Diane arrive for the meeting?",
+       "audio": "audio/V05.ogg",
+       "durationMs": 68506,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "So, how was your flight?"
+        },
+        {
+         "speaker": "John",
+         "text": "Oh, it was fine. But we had to check in very early this morning at Frankfurt airport."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh yes, airport security takes such a long time these days. How's the hotel?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Very nice. Thank you for making the reservation for us."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "My pleasure. Is this your first time here?"
+        },
+        {
+         "speaker": "John",
+         "text": "Well, not to London, of course. But it's our first time to your company."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yes. And we're very interested in your products."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good. How long are you staying in London?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "A week. What should we do at the weekend?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Mmm... do you like football? You know, soccer?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, very much."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Would you like to see a Chelsea match this weekend? I could get you some tickets."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thank you, that's a great idea!"
+        },
+        {
+         "speaker": "John",
+         "text": "Fantastic!"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "You're welcome. By the way, I've made reservation for lunch for you and Diane at a French restaurant near here. Is that OK?"
+        },
+        {
+         "speaker": "John",
+         "text": "Excellent! Thank you."
+        },
+        {
+         "speaker": "Paul",
+         "text": "That sounds great."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good. Well, I'll find out where Diane is and let her know you're here."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Fine."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T10",
+       "cd": 1,
+       "track": 10,
+       "page": 25,
+       "audio": "audio/T10.ogg",
+       "durationMs": 81907,
+       "unit": 5,
+       "lesson": 5,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nMake small talk with a visitor from London. Read the instructions and talk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "(Ask about the flight from London.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Oh, not very good. The weather in London is terrible at the moment. It's nice to see some sunshine here."
+        },
+        {
+         "speaker": "You",
+         "text": "(Agree. Ask about her hotel.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "It's very nice. Thank you for organizing it."
+        },
+        {
+         "speaker": "You",
+         "text": "(Reply then ask if she has visited your town before)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Yes, this is my first time. What should I do in the evening?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if she likes your country's food.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Very much!"
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if she wants to try a local restaurant this evening.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Oh, yes! Very much. Thank you."
+        },
+        {
+         "speaker": "You",
+         "text": "(Reply. Then ask how long she is staying in your town.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Until Friday. Then I fly back to London."
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer to go to find your boss.)"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Thanks a lot."
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor"
+       ]
+      },
+      {
+       "id": "T11",
+       "cd": 1,
+       "track": 11,
+       "page": 25,
+       "audio": "audio/T11.ogg",
+       "durationMs": 55507,
+       "unit": 5,
+       "lesson": 5,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nMake small talk with a visitor from London. Read the instructions and talk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "You",
+         "text": "How was your flight from London?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Oh, not very good. The weather in London is terrible at the moment. It's nice to see some sunshine"
+        },
+        {
+         "speaker": "You",
+         "text": "Yes, it is. How is the hotel?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "It's very nice. Thank you for organizing it."
+        },
+        {
+         "speaker": "You",
+         "text": "My pleasure. Is this your first time here?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Yes, this is my first time. What should I do in the evening?"
+        },
+        {
+         "speaker": "You",
+         "text": "Do you like Spanish food?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Very much!"
+        },
+        {
+         "speaker": "You",
+         "text": "Would you like to try a local restaurant this evening?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Oh, yes! Very much. Thank you."
+        },
+        {
+         "speaker": "You",
+         "text": "You're welcome. How long are you staying here?"
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Until Friday. Then I fly back to London."
+        },
+        {
+         "speaker": "You",
+         "text": "Well, I'll check where my boss is and tell him you're here."
+        },
+        {
+         "speaker": "Visitor",
+         "text": "Thanks a lot."
+        }
+       ],
+       "speakers": [
+        "You",
+        "Visitor"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "topic": "Introductions",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U6_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Making introductions\n• Meeting people\n• Using first or given names"
+    },
+    {
+     "id": "W1_U6_1",
+     "title": "Did you know?",
+     "text": "Sometimes people say How do you do? when you meet them for the first time but it is a bit formal. The correct reply is also How do you do? It is not a real question."
+    },
+    {
+     "id": "W1_U6_2",
+     "title": "Key phrases",
+     "text": "Introductions\n• I'd like to introduce. from.\n• Nice to meet you.\n• Nice to meet you too.\n• Please, call me.\n• Fine. And I'm.\n\n• This is my colleague.\n• Pleased to meet you.\n• Pleased to meet you too.\n• I see you've met ... already."
+    },
+    {
+     "id": "W1_U6_3",
+     "title": "Language tip",
+     "text": "Always check that visitors have been introduced to everybody in the room. Notice how Diane does this with And I see you've met my assistant Jasmine already."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 6,
+     "title": "Introductions",
+     "tracks": [
+      {
+       "id": "V06",
+       "cd": 0,
+       "track": 6,
+       "unit": 6,
+       "lesson": 6,
+       "page": 26,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine finds her boss, Diane Kennedy, and brings her to meet two visitors. Read their conversation and watch the video. Why doesn't Diane introduce Jasmine to Paul and John?",
+       "audio": "audio/V06.ogg",
+       "durationMs": 36516,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Here she is! Diane, I'd like to introduce John Carter and Paul Rogers from Australian Power Utilities."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Nice to meet you!"
+        },
+        {
+         "speaker": "John",
+         "text": "Nice to meet you too, Ms Kennedy. I'm John Carter."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Please, call me Diane!"
+        },
+        {
+         "speaker": "John",
+         "text": "Fine, Diane. And I'm John. This is my colleague Paul Rogers."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Pleased to meet you, Diane."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Pleased to meet you too, Paul. And I see you've met my assistant Jasmine already. I'm very sorry I'm late. I'm afraid my last meeting went on for a while."
+        },
+        {
+         "speaker": "John",
+         "text": "Oh, don't worry. Jasmine took care of us."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Good. So, please have a seat."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thanks."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Diane",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T12",
+       "cd": 1,
+       "track": 12,
+       "page": 28,
+       "audio": "audio/T12.ogg",
+       "durationMs": 33907,
+       "unit": 6,
+       "lesson": 6,
+       "activity": "listening",
+       "part": "Nghe và kiểm tra – bài 4",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nPut the sentences into the correct order to make a conversation. Then listen to Track 12 to check your answers.",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Diane, can I introduce you to Mr Kline?"
+        },
+        {
+         "speaker": "Diane",
+         "text": "Nice to meet you, Mr Kline."
+        },
+        {
+         "speaker": "Mr Kline",
+         "text": "Nice to meet you too. But please call me Mike."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Of course. And I'm Diane. Would you like to take a seat?"
+        },
+        {
+         "speaker": "Mr Kline",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "Diane",
+         "text": "And would you like some coffee?"
+        },
+        {
+         "speaker": "Mr Kline",
+         "text": "No, thanks."
+        },
+        {
+         "speaker": "Diane",
+         "text": "So how was your flight?"
+        },
+        {
+         "speaker": "Mr Kline",
+         "text": "OK, but it was a bit late taking off."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Diane",
+        "Mr Kline"
+       ]
+      },
+      {
+       "id": "T13",
+       "cd": 1,
+       "track": 13,
+       "page": 29,
+       "audio": "audio/T13.ogg",
+       "durationMs": 47607,
+       "unit": 6,
+       "lesson": 6,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 4",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are meeting a visitor to your company. Your colleague introduces you. Play Track 13 and speak after the beep. Then listen to Track 14 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Colleague",
+         "text": "So here we are! I'd like to introduce Lee Toms from DPU."
+        },
+        {
+         "speaker": "You",
+         "text": "(Greet Mr Toms.)"
+        },
+        {
+         "speaker": "Lee",
+         "text": "Nice to meet you too but please call me Lee."
+        },
+        {
+         "speaker": "You",
+         "text": "(Tell him your first name and ask him to take a seat.)"
+        },
+        {
+         "speaker": "Lee",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "You",
+         "text": "(Apologize for being late.)"
+        },
+        {
+         "speaker": "Lee",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer coffee.)"
+        },
+        {
+         "speaker": "Lee",
+         "text": "No, thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask about Lee's journey.)"
+        },
+        {
+         "speaker": "Lee",
+         "text": "It was fine. No problem."
+        }
+       ],
+       "speakers": [
+        "Colleague",
+        "You",
+        "Lee"
+       ]
+      },
+      {
+       "id": "T14",
+       "cd": 1,
+       "track": 14,
+       "page": 29,
+       "audio": "audio/T14.ogg",
+       "durationMs": 35407,
+       "unit": 6,
+       "lesson": 6,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 4",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are meeting a visitor to your company. Your colleague introduces you. Play Track 13 and speak after the beep. Then listen to Track 14 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Colleague",
+         "text": "So here we are! I'd like to introduce Lee Toms from DPU."
+        },
+        {
+         "speaker": "You",
+         "text": "Nice to meet you, Mr Toms. Nice to meet you too but please call me Lee."
+        },
+        {
+         "speaker": "You",
+         "text": "And I'm Sue. Please take a seat."
+        },
+        {
+         "speaker": "Lee",
+         "text": "Thank you."
+        },
+        {
+         "speaker": "You",
+         "text": "I'm sorry I'm late."
+        },
+        {
+         "speaker": "Lee",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "Would you like some coffee?"
+        },
+        {
+         "speaker": "Lee",
+         "text": "No, thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "How was your journey here?"
+        },
+        {
+         "speaker": "Lee",
+         "text": "It was fine. No problems."
+        }
+       ],
+       "speakers": [
+        "Colleague",
+        "You",
+        "Lee"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "topic": "An inquiry by email",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U7_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Writing a formal email\n• Explaining what you need\n• Asking for information"
+    },
+    {
+     "id": "W1_U7_email",
+     "title": "Email mẫu",
+     "text": "Jasmine Goodman from Lowis Engineering is organizing a conference. Who is she writing to?\nFrom:  jasmine.goodman@lowis.com\ninfo@anchorhotels.co.uk\nDate:  February 7 Subject:  Event for Lowis Engineering Dear Sir or Madam I am writing to ask about conference facilities at your London hotel. On May 3, Lowis Engineering is organizing an event for 500 major customers. We would like to demonstrate some of our equipment and present information about our products to our guests. Please let me know if your conference facilities are available on this date. I would be grateful if you could send me information about the presentation equipment, room sizes and catering facilities in your hotel. Please include a telephone number and a contact person I can call to discuss details. I look forward to hearing from you. Yours faithfully Jasmine Goodman Lowis Engineering"
+    },
+    {
+     "id": "W1_U7_1",
+     "title": "Did you know?",
+     "text": "In American English, when you do not know the name of the person you are writing to, you begin an email like this To Whom It May Concern and finish Best regards. In British English you begin Dear Sir or Madam and end Yours faithfully, as above."
+    },
+    {
+     "id": "W1_U7_2",
+     "title": "Key phrases",
+     "text": "Asking for information\n• I am writing to ask about\n• We would like to Please let me know if\n\n• I would be grateful if you could\n• Please include\n• I look forward to hearing from you."
+    },
+    {
+     "id": "W1_U7_3",
+     "title": "Language tip",
+     "text": "Use the present continuous tense to talk about what you are doing now, for example, I am writing to ask about ... and to talk about future plans, for example, On May 3, Lowis Engineering is organizing ....\nIn formal emails use the uncontracted forms, for example, I am writing ... not I'm writing ... or I would be grateful ... not I'd be grateful\nSee page 149 for more information on the present continuous."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 7,
+     "title": "An inquiry by email",
+     "tracks": [],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "topic": "A reply to an inquiry",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U8_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Sending information\n• Describing special offers\n• Providing contact details"
+    },
+    {
+     "id": "W1_U8_email",
+     "title": "Email mẫu",
+     "text": "Jon Martin from Anchor Hotels writes an email to Jasmine Goodman to tell her about their conference facilities. What special offer does he mention?\nFrom:  j.martin@anchorhotels.co.uk\njasmine.goodman@lowis.com\nDate:  February 8 Subject:  Re: Event for Lowis Engineering Dear Ms Goodman Thank you for your email of February 7. With reference to your request for conference facility information, please find attached a PDF file with a description of our London hotel. The information can also be seen online at www.Anchorhotels.com. I am pleased to inform you that we are offering a discount of 25% for any reservation made before the end of February. We still have rooms available for the date of your conference, May 3. If you would like further information about our services, please contact me on 020 8307 4001. Yours sincerely Jon Martin Conference Manager - Anchor Hotels"
+    },
+    {
+     "id": "W1_U8_1",
+     "title": "Did you know?",
+     "text": "In American English when you write 01/03/2012 you mean January 3, 2012. In British English when you write 01/03/2012 you mean March 1, 2012. To make sure there is no misunderstanding, spell it out, for example, February 7, 2014."
+    },
+    {
+     "id": "W1_U8_2",
+     "title": "Key phrases",
+     "text": "Giving information\n• Thank you for your email of\n\nWith reference to your\n• Please find attached / enclosed\n• I am pleased to inform you that ....\n\n• We are offering a discount ofX%.\n\nIf you would like further information\n• about ....\n• Please contact me on ...."
+    },
+    {
+     "id": "W1_U8_3",
+     "title": "Language tip",
+     "text": "If you have a lot of similar emails to write, use one that has several key phrases as a model which you can change slightly according to each different situation."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 8,
+     "title": "A reply to an inquiry",
+     "tracks": [
+      {
+       "id": "T15",
+       "cd": 1,
+       "track": 15,
+       "page": 37,
+       "audio": "audio/T15.ogg",
+       "durationMs": 56207,
+       "unit": 8,
+       "lesson": 8,
+       "activity": "listening",
+       "part": "Bài nghe – bài 6",
+       "instruction": "Bài nghe.\nYou work in a hotel. Listen to Track 15 to hear this voicemail from your boss, Fran Stein, and then complete the email to the customer. Fro m: You b.carter@apu.com Date: February 9 Subject: Meeting March 27",
+       "turns": [
+        {
+         "text": "Hi! This is Fran here. I'm in a meeting this afternoon. Can you answer the email from John Carter from Australian Power Utilities to say that if he wants to organize a meeting here on March 27th then it's 0k? Send him also the price information for the meeting room and presentation equipment and tell him about the 5% discount on catering if he makes a reservation this week. He can call me tomorrow morning if he wants to speak to me. Thanks!"
+        }
+       ],
+       "speakers": []
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "topic": "A follow-up email",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U9_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Writing an informal email\n• Making a request\n• Asking for help"
+    },
+    {
+     "id": "W1_U9_email",
+     "title": "Email mẫu",
+     "text": "Jasmine Goodman writes to Jon Martin about the Lowis event. How many things does she want Jon to do?\nFrom:  jasmine.goodman@lowis.com\nj.martin@anchorhotels.co.uk\nDate:  March 20 Subject:  Lowis event on May 3 Dear Jon Can you help me? Would you mind arranging a visit for my manager, Diane Kennedy, to see your conference facilities at the hotel? She wants to see what they are like. Would you be able to arrange this for next week? Secondly, could you arrange a gift for each guest at the event? Are you able to do this for less than €50 per guest? If that is OK, then could you send a new offer with the total price? Many thanks for your help. Best wishes Jasmine PS I can't open the pictures of the conference rooms you sent. Please advise."
+    },
+    {
+     "id": "W1_U9_1",
+     "title": "Did you know?",
+     "text": "You can use Best wishes or Best regards at the end of an email either to somebody you know well or don't know at all."
+    },
+    {
+     "id": "W1_U9_2",
+     "title": "Key phrases",
+     "text": "Asking for help\n• Can you help me?\n• Would you mind +ing\n• Would you be able to ...?\n\n• Could you ?\n• Are you able to ...?\n• Please advise."
+    },
+    {
+     "id": "W1_U9_3",
+     "title": "Language tip",
+     "text": "Use Would you mind +ing ...? when you want to ask somebody to do something difficult. Note it is always followed by the +ing form, for example, Would you mind organizing / calling / visiting / presenting\nTo say yes to a request with Would you mind ...? use No, not at all or Of course not."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 9,
+     "title": "A follow-up email",
+     "tracks": [],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "topic": "A reply to a follow-up email",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U10_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Writing an informal reply\n• Making suggestions\n• Offering help"
+    },
+    {
+     "id": "W1_U10_email",
+     "title": "Email mẫu",
+     "text": "Jon Martin, the conference manager from Anchor Hotels, writes to Jasmine Goodman at Lowis Engineering with some suggestions. How many suggestions does he make?\nFrom:  j.martin@anchorhotels.co.uk\njasmine.goodman@lowis.com\nDate:  March 21 Subject:  Lowis event on May 3 Dear Jasmine\nThanks for your email and your requests. I have put my answer after your questions: 1) Would you mind arranging a visit for my manager, Diane Kennedy? Not at all. If you like, we could give Ms Kennedy a tour of the facilities and offer her lunch.\n2) Could you arrange a gift for each guest at the event? Yes, no problem. What about including a personal card from you or Ms Kennedy with the gift? 3) Are you able to do this for less than €50 per guest? Of course. Why don't you look at the attached list of possible gifts and tell me what you think is best? 4) Could you send a new offer with the total price? Yes. I haven't finished the new offer yet, but I will do it tomorrow. Would you like me to send it to Ms Kennedy as well? 5) I can't open the pictures of the conference rooms you sent. Have you tried opening the pictures in Microsoft PowerPoint? Or should I send you the photos in the post? I hope these suggestions help. Let me know if you need anything else. Best regards Jon"
+    },
+    {
+     "id": "W1_U10_1",
+     "title": "Did you know?",
+     "text": "You can respond to email requests by using the original email and adding comments or replies below in a different colour or preceded by your initials."
+    },
+    {
+     "id": "W1_U10_2",
+     "title": "Key phrases",
+     "text": "Making suggestions\n• What / How about +ing\n• Why don 't you ?\n• Have you tried +ing.\n\nOffering help\n\nIf you like, we could\n• Would you like me to ...?\n• Should I ?\n• Let me know if you need anything else."
+    },
+    {
+     "id": "W1_U10_3",
+     "title": "Language tip",
+     "text": "Use the present perfect tense - I have put my answers afteryour questions - to talk about something done in the past that is still relevant now. We never use it with a fixed time expression, for example, yesterday / last year.\nSee page 153 for more information about the present perfect tense."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 10,
+     "title": "A reply to a follow-up email",
+     "tracks": [],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "topic": "Invitations",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U11_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Writing invitations\n• Describing events\n• Giving information about events"
+    },
+    {
+     "id": "W1_U11_email",
+     "title": "Email mẫu",
+     "text": "Jasmine Goodman is inviting different people to the Lowis event that she is organizing. What is the difference between the two emails?\nDear Mr Cao\nI am writing on behalf of Diane Kennedy, Sales Director for Lowis Engineering. We would like to invite you to our Lowis event on Thursday May 3 from 12 pm to 6 pm, followed by dinner, at the Anchor Hotel, London. At the event, we are presenting our newest products to our major customers and partners. It will be an opportunity for you to meet and talk to our top engineers and designers. Please find attached an agenda for the day and the venue. We hope you are able to attend and we look forward to meeting you on May 3.\nYours sincerely\nJasmine Goodman\nDear John\nDiane asked me to write to you. On May 3 we are organizing a Lowis event for our major customers and partners to present our latest products at the Anchor Hotel, London. It starts at noon and there will be a dinner in the evening. Are you free on this date, and would you and Paul like to come? The agenda for the day and the location details are attached. I hope to see you on May 3.\nBest wishes\nJasmine"
+    },
+    {
+     "id": "W1_U11_1",
+     "title": "Did you know?",
+     "text": "Another way to say noon in British English is midday."
+    },
+    {
+     "id": "W1_U11_2",
+     "title": "Key phrases",
+     "text": "Invitations\n• I am writing on behalf of (formal)\n• We would like to invite you to (formal)\n• It will be an opportunity for you .... (formal)\n• We hope you are able to attend .... (formal)\n• We look forward to meeting you / seeing you there. (formal)\n\n• X asked me to write to you. (informal)\n• Are you free on this date / at this time/ in\n\nJune? (informal)\n• Would you like to come? (informal)\n• I hope to see you on (informal)"
+    },
+    {
+     "id": "W1_U11_3",
+     "title": "Language tip",
+     "text": "Use in with months and seasons, for example, in January, in the summer. Use on with days of the week, for example, on Saturday. Use at with exact times, for example, at six o'clock. Use at with public holidays, for example, at Christmas(time). In British English, use at the weekend, and in American English on the weekend."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 11,
+     "title": "Invitations",
+     "tracks": [],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "topic": "Replies to invitations",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U12_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Accepting an invitation\n• Saying no to an invitation Giving reasons"
+    },
+    {
+     "id": "W1_U12_email",
+     "title": "Email mẫu",
+     "text": "Look at these three replies to Jasmine Goodman's invitations to the Lowis Engineering event. Who accepts the invitation and who doesn't?\nDear Ms Goodman\nThank you for your invitation to my manager, Mr Cao, for the event at Lowis Engineering on May 3. Mr Cao is pleased to accept your invitation and will attend from 12.00 until 18.00 and the dinner event at the Anchor Hotel.\nYours sincerely Jenny Chang\nDear Ms Goodman\nWith reference to your email of March 7, unfortunately Ms Schmidt is unable to attend the Lowis Engineering event on May 3 due to a business trip on that date. We wish you success with your event. Best regards Eva Fleck\nHi Jasmine\nThanks for the invitation to the event on May 3. I'm afraid I can't come because I'm on vacation at the time. But Paul is free and he's looking forward to seeing you and Diane again. I hope everything goes well.\nRegards\nJohn"
+    },
+    {
+     "id": "W1_U12_1",
+     "title": "Key phrases",
+     "text": "Accepting or declining an invitation\n• Thank you for your invitation to Thanks for the invitation to XYZ is pleased to accept your invitation.\n• XYZ is free and is looking forward to seeing\n\n• Unfortunately, XYZ is unable to attend. due to I'm afraid I can 't come because.\n• We wish you success with your event.\n• I hope everything goes well."
+    },
+    {
+     "id": "W1_U12_2",
+     "title": "Language tip",
+     "text": "If you cannot accept an invitation, always give a reason why, for example, due to a business trip or because I'm on holiday (UK) / vacation (US). Use something like unfortunately or I'm afraid to make your reason sound more polite."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 12,
+     "title": "Replies to invitations",
+     "tracks": [],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "topic": "Incoming calls",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U13_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Answering the phone\n• Explaining somebody is not available\n• Calling back"
+    },
+    {
+     "id": "W1_U13_1",
+     "title": "Did you know?",
+     "text": "In some companies, you can dial somebody's number directly. In other companies, you need to speak to a receptionist or operator first."
+    },
+    {
+     "id": "W1_U13_2",
+     "title": "Key phrases",
+     "text": "Dealing with calls\n• Please hold.\n• I'll put you through to.\n• I'm sorry but her line's busy at the moment.\n• Can you hold?\n• I'm afraid she's still engaged (UK) / on the line (US).\n\n• Can you call back later?\n• I'm afraid she's not available at the moment.\n• I'll call back at (Maybe) speak to you later."
+    },
+    {
+     "id": "W1_U13_3",
+     "title": "Language tip",
+     "text": "Use will to show that you have decided to do something, for example, The phone's ringing! - Don 't worry, I'll answer it!\nI'll call back at 11.00.\nSee page 152 for more information."
+    },
+    {
+     "id": "W1_U13_4",
+     "title": "Language tip",
+     "text": "If you have to say a colleague isn't available to speak on the phone, it's polite to apologize and explain what they are doing, for example, I'm afraid he's in a meeting/ on a business trip."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 13,
+     "title": "Incoming calls",
+     "tracks": [
+      {
+       "id": "T16",
+       "cd": 1,
+       "track": 16,
+       "page": 54,
+       "audio": "audio/T16.ogg",
+       "durationMs": 100607,
+       "unit": 13,
+       "lesson": 13,
+       "activity": "conversation",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nListen to the two telephone conversations. Which department does Alan want? Why can't Diane answer the phone?",
+       "turns": [
+        {
+         "speaker": "Sally",
+         "text": "Lowis Engineering, Sally Tyrone speaking. Can I help you?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Hello, this is Alan Jay from Texas Consultants. I'd like to speak to somebody in your Sales Department, please."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Please hold. I'll put you through to Ms Kennedy.... Hello, Mr Jay? I'm sorry but her line's busy at the moment. Can you hold?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Er, yes, OK."
+        },
+        {
+         "speaker": "Sally",
+         "text": "I'm afraid she's still engaged. Can you call back later? Hm. All right. Goodbye."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Goodbye."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Diane Kennedy's phone, Jasmine Goodman speaking."
+        },
+        {
+         "speaker": "John",
+         "text": "Hello, Jasmine. John Carter from APU here. Is Diane there?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh hi, John. I'm afraid she's not available at the moment. She's in a meeting."
+        },
+        {
+         "speaker": "John",
+         "text": "Oh, I see. I need to speak to her today."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Well, the meeting is until 11 o'clock. Can you call back later?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, OK. I'll call back at 11.30. Is that OK?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, that's fine."
+        },
+        {
+         "speaker": "John",
+         "text": "Good. Thanks, Jasmine. Bye."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Bye, bye John. Maybe speak to you later."
+        }
+       ],
+       "speakers": [
+        "Sally",
+        "Alan",
+        "Jasmine",
+        "John"
+       ]
+      },
+      {
+       "id": "T17",
+       "cd": 1,
+       "track": 17,
+       "page": 57,
+       "audio": "audio/T17.ogg",
+       "durationMs": 61807,
+       "unit": 13,
+       "lesson": 13,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA customer calls your company to speak to a colleague. Play Track 17 and speak after the beep. Then listen to Track 18 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "Can I speak to Mr Rogers, please?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Tell him Mr Rogers is in a meeting.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see. Well, can I speak to Pauline Coates in the Sales Department?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Tell him you will put him through.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "(Apologize and tell him that Ms Coates' line is busy.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if he wants to hold.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Hmm, I don't think so."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if he can call back later.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, OK, thank you. Bye."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say goodbye.)"
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      },
+      {
+       "id": "T18",
+       "cd": 1,
+       "track": 18,
+       "page": 57,
+       "audio": "audio/T18.ogg",
+       "durationMs": 42607,
+       "unit": 13,
+       "lesson": 13,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA customer calls your company to speak to a colleague. Play Track 17 and speak after the beep. Then listen to Track 18 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "Can I speak to Mr Rogers,"
+        },
+        {
+         "speaker": "You",
+         "text": "I'm afraid Mr Rogers is in a meeting."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see. Well, can I speak to Pauline Coates in the Sales Department?"
+        },
+        {
+         "speaker": "You",
+         "text": "I'll put you through."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "I'm sorry but Ms Coates' line is busy at the moment."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see."
+        },
+        {
+         "speaker": "You",
+         "text": "Can you hold?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Hmm, I don't think so."
+        },
+        {
+         "speaker": "You",
+         "text": "Can you call back later?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, OK, thank you. Bye."
+        },
+        {
+         "speaker": "You",
+         "text": "Bye!"
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      },
+      {
+       "id": "T52",
+       "cd": 1,
+       "track": 52,
+       "page": 162,
+       "audio": "audio/T52.ogg",
+       "durationMs": 291107,
+       "unit": 13,
+       "lesson": 13,
+       "activity": "phrases",
+       "part": "On the phone – useful phrases",
+       "instruction": "Cụm câu hay dùng khi gọi điện thoại (phần cuối sách). Nghe và nhắc lại.",
+       "groups": [
+        {
+         "heading": "Asking for identification on the phone",
+         "items": [
+          "Who's calling, please?",
+          "Who's speaking?",
+          "Who shall I say is calling?",
+          "Could I have your name (again), please?",
+          "Could you give me your name, please?",
+          "I'm sorry I didn't quite catch / get your name.",
+          "Would you mind spelling that (your name / first name / surname) for me?",
+          "Could you spell that for me?"
+         ]
+        },
+        {
+         "heading": "Asking for repetition / clarification on the phone",
+         "items": [
+          "I'm sorry, I didn't quite catch / get that. Could you repeat it?",
+          "I'm afraid that was a little (bit) too fast. Would you mind repeating it more slowly for me?",
+          "I didn't understand the last word of the address. Could you give it to me again?",
+          "Is that Mr Smith or Mrs?",
+          "I'm sorry, did you say Oxford Road or Oxford Parade?",
+          "I beg your pardon? / Pardon?",
+          "Sorry?",
+          "I'm (very) sorry. I'm not familiar with English / French / Japanese surnames.",
+          "Could you spell that for me?",
+          "Could you repeat that a little more slowly, please?",
+          "Keep next to your phone for easy reference"
+         ]
+        },
+        {
+         "heading": "Asking the caller to wait",
+         "items": [
+          "Hold the line, please.",
+          "Please hold the line.",
+          "Would you (just) hold the line a moment, please?",
+          "(Just) One moment, please. I'm just putting you through to that room / department.",
+          "Could you hold on a moment, please?",
+          "Could you wait a moment, please?",
+          "One moment, please. I'll be with you in a second."
+         ]
+        },
+        {
+         "heading": "Answering the phone",
+         "items": [
+          "Good morning, Lowis Engineering. Simon speaking. How can I help you?",
+          "Good morning, Lowis Engineering. Simon speaking. How may I direct your call?"
+         ]
+        },
+        {
+         "heading": "Offering to help",
+         "items": [
+          "I'm sorry, the line's busy. Can I help?",
+          "I'm sorry, there's no one answering. Can I take a message?",
+          "Would you like to leave a message?",
+          "The aviation alphabet",
+          "Use the following words to check spelling.",
+          "My name's Mr Whyte - that's W for Whisky, H for Hotel, Y for Yankee, T for Tango and",
+          "E for Echo.",
+          "A for Alpha",
+          "G for Golf",
+          "M for Mike",
+          "S for Sierra",
+          "Y for Yankee",
+          "B for Bravo",
+          "H for Hotel",
+          "N for November",
+          "T for Tango",
+          "Z for Zulu",
+          "C for Charlie",
+          "I for India",
+          "O for Oscar",
+          "U for Uniform",
+          "D for Delta",
+          "J for Juliet",
+          "P for Papa",
+          "V for Victor",
+          "E for Echo",
+          "K for Kilo",
+          "Q for Quebec",
+          "W for Whisky",
+          "F for Foxtrot",
+          "L for Lima",
+          "R for Romeo",
+          "X for X-Ray",
+          "Note that Z is pronounced zee in American English and zed in British English."
+         ]
+        }
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "topic": "Outgoing calls",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U14_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Asking to speak to somebody\n• Checking telephone numbers Thanking people"
+    },
+    {
+     "id": "W1_U14_1",
+     "title": "Did you know?",
+     "text": "A mobile phone in British English is a cell phone in American English.\nGenerally, in American English you say zero for O and 'Oh' in British English."
+    },
+    {
+     "id": "W1_U14_2",
+     "title": "Key phrases",
+     "text": "Making telephone calls\n• Could I speak to XYZ, please?\n• Hi, I'd like to speak to XYZ, please.\n• This is XYZ calling from\n• Can you give me his extension number, please?\n• Can you put me through to ...?\n\n• I'm calling about\n• I just want to check.\n• Many thanks for your help!\n• Thanks very much.\n• Thanks a lot."
+    },
+    {
+     "id": "W1_U14_3",
+     "title": "Language tip",
+     "text": "Say telephone numbers individually, for example, 3156 is three one five six. Two numbers the same are given either individually or with the word double, for example, 004 is zero zero four or double oh four. 55 is double 5.\nIf you want to end a telephone conversation, use the word Well followed by a thank you to let the person you are speaking to know that you have finished, for example, Well, many thanks for your help! or All right. Well, thanks a lot!"
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 14,
+     "title": "Outgoing calls",
+     "tracks": [
+      {
+       "id": "T19",
+       "cd": 1,
+       "track": 19,
+       "page": 58,
+       "audio": "audio/T19.ogg",
+       "durationMs": 117407,
+       "unit": 14,
+       "lesson": 14,
+       "activity": "listening",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman from Lowis Engineering wants to call three people to check arrangements for meetings. Listen to her side of the telephone conversations. Does she speak to the people she wants to contact?",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Ah, good morning. Could I speak to Alan Jay, please?... He's in a meeting. OK, I'll call back later.... Is 12 o'clock OK?... Great! Can you give me his extension number, please?... 8 - 6 - 5-1. Well, many thanks for your help!"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hi, I'd like to speak to Andrea Schmidt, please.... Hello, Ms Schmidt. This is Jasmine Goodman calling from Lowis Engineering.... I'm calling about our meeting next Wednesday in London. I just want to check if that is OK for you.... Good. Well, thanks very much, Ms Schmidt.... See you next week."
+        }
+       ],
+       "speakers": [
+        "Jasmine"
+       ]
+      },
+      {
+       "id": "T20",
+       "cd": 1,
+       "track": 20,
+       "page": 60,
+       "audio": "audio/T20.ogg",
+       "durationMs": 40607,
+       "unit": 14,
+       "lesson": 14,
+       "activity": "listening",
+       "part": "Nghe và kiểm tra – bài 5",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine phones Anton White in Paris to check if he is coming to the meeting at Lowis Engineering. Put the sentences into the correct order to make a conversation. Then listen to Track 20 to check.",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Could I speak to Mr White, please?"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "I'll put you through."
+        },
+        {
+         "speaker": "White",
+         "text": "Anton White."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hi MrWhite, this is Jasmine Goodman calling from Lowis Engineering."
+        },
+        {
+         "speaker": "White",
+         "text": "Hello, Jasmine."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm just calling about the meeting next Tuesday at 10 o'clock. I just want to check if the time is OK for you."
+        },
+        {
+         "speaker": "White",
+         "text": "The time is fine. No problem at all."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh good! Well, thanks a lot Mr White and see you next week."
+        },
+        {
+         "speaker": "White",
+         "text": "See you then. Bye."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Bye."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Receptionist",
+        "White"
+       ]
+      },
+      {
+       "id": "T21",
+       "cd": 1,
+       "track": 21,
+       "page": 61,
+       "audio": "audio/T21.ogg",
+       "durationMs": 56107,
+       "unit": 14,
+       "lesson": 14,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou want to try to call your contact at a hotel to arrange a meeting. Play Track 21 and speak after the beep. Then listen to Track 22 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Receptionist",
+         "text": "Apelles Hotels, how can I help you?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Give your name and company and ask to speak to Cindy Fox.)"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "I'll put you through.... Oh, I'm sorry she's on a business trip."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask for Ms Fox's mobile phone number.)"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "Yes, of course. It's 0155 289 6645."
+        },
+        {
+         "speaker": "You",
+         "text": "(Repeat the number, thank the receptionist and say goodbye.)"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "Goodbye."
+        }
+       ],
+       "speakers": [
+        "Receptionist",
+        "You"
+       ]
+      },
+      {
+       "id": "T22",
+       "cd": 1,
+       "track": 22,
+       "page": 61,
+       "audio": "audio/T22.ogg",
+       "durationMs": 48807,
+       "unit": 14,
+       "lesson": 14,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou want to try to call your contact at a hotel to arrange a meeting. Play Track 21 and speak after the beep. Then listen to Track 22 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Receptionist",
+         "text": "Apelles Hotels how can I help you?"
+        },
+        {
+         "speaker": "You",
+         "text": "Hello this is Mary James from Capital Investments. Can you put me through to Cindy Fox?"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "I'll put you through...oh, I'm sorry she's on a business trip."
+        },
+        {
+         "speaker": "You",
+         "text": "Oh, can you give me her mobile number, please?"
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "Yes, of course. It's 0155 289 6645."
+        },
+        {
+         "speaker": "You",
+         "text": "That' 0155289 6645. well, many thanks. Goodbye."
+        },
+        {
+         "speaker": "Receptionist",
+         "text": "Goodbye."
+        }
+       ],
+       "speakers": [
+        "Receptionist",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "topic": "When things go wrong",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U15_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Checking deliveries\n• Dealing with delivery problems\n• Asking for information"
+    },
+    {
+     "id": "W1_U15_1",
+     "title": "Did you know?",
+     "text": "With automated phone menus you sometimes press the hash (#), pound (C) or star keys."
+    },
+    {
+     "id": "W1_U15_2",
+     "title": "Key phrases",
+     "text": "Describing problems and asking for information\n\nThere's a problem with\n• It's concerning\n• You sent the wrong delivery/ order.\n\nSomething's gone wrong with\n\n• Could you collect it / pick it up\n• Can you give us a refund?\n• What's happened to ...?\n• Can you tell me when it'll be delivered?"
+    },
+    {
+     "id": "W1_U15_3",
+     "title": "Language tip",
+     "text": "Be careful when giving the following numbers to a business partner. They frequently cause problems. Listen to the pairs. 13-30  14-40  15-50  16-60  17-70  18-80  19-90 Make sure your pronunciation is clear, and, if you are not sure what your partner says, check carefully to avoid mistakes.\nHere is a way to remember how to pronounce similar sounding letters of the alphabet in English. Listen to the letters.\nBCDEGPTZ(US)  QUW FL MNSXZ(UK)"
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 15,
+     "title": "When things go wrong",
+     "tracks": [
+      {
+       "id": "T23",
+       "cd": 1,
+       "track": 23,
+       "page": 62,
+       "audio": "audio/T23.ogg",
+       "durationMs": 145907,
+       "unit": 15,
+       "lesson": 15,
+       "activity": "conversation",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman has to make a phone call to a catering supplier, Benji's, and to a package delivery company, TPS. What are the two problems?",
+       "turns": [
+        {
+         "speaker": "Benji's",
+         "text": "Benji's Catering, can I help you?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yeah, this is Jasmine Goodman from Lowis Engineering. I'm calling about an order for food I made for today."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "BenjÜs There's a problem with the lunchtime special executive menu for ten I ordered. You sent the wrong delivery."
+        },
+        {
+         "speaker": "Benji's",
+         "text": "What did you receive?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Er, let me see the delivery note. Ah yes, the children's party special."
+        },
+        {
+         "speaker": "Benji's",
+         "text": "Ah, I see."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Could you pick it up from our office?"
+        },
+        {
+         "speaker": "Benji's",
+         "text": "Yes, of course."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "And can you give us a refund, please? We really don't need the lunch special now."
+        },
+        {
+         "speaker": "Tony",
+         "text": "Thank you for calling T PS. To arrange a pickup, press 1. For TPS the latest information on a package sent with T PS, press 2. T PS, good morning. This is Tony speaking, how can I help you?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, hi. My name's Jasmine Goodman. It's concerning a package I sent to Singapore. Something's gone wrong with the delivery. It hasn't arrived yet."
+        },
+        {
+         "speaker": "Tony",
+         "text": "OK. Can I have your tracking number, please?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Er, it's MU 76344 HJ."
+        },
+        {
+         "speaker": "Tony",
+         "text": "Let me just check for you.... Yes, sorry to keep you waiting. I'm afraid it's been delayed. It's in the Singapore depot at the moment. Apparently, there was a problem with the delivery address."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, really? What's happened to it?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "It seems the house number didn't exist. Can I check it with you? Was it to 40 Golden Orchard Road?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No, 14!"
+        },
+        {
+         "speaker": "Tony",
+         "text": "Right - one four. I see."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Can you tell me when it'll be delivered?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "We'll put it on a truck right away so it will arrive today. I sincerely apologize for any inconvenience."
+        }
+       ],
+       "speakers": [
+        "Benji's",
+        "Jasmine",
+        "Tony"
+       ]
+      },
+      {
+       "id": "T24",
+       "cd": 1,
+       "track": 24,
+       "page": 65,
+       "audio": "audio/T24.ogg",
+       "durationMs": 80407,
+       "unit": 15,
+       "lesson": 15,
+       "activity": "phrases",
+       "part": "Nghe và nhắc lại – bài 5",
+       "instruction": "Nghe và nhắc lại từng câu.\nBe careful when giving the following numbers to a business partner. They frequently cause problems. Listen to the pairs. 13-30 14-40 15-50 16-60 17-70 18-80 19-90 Make sure your pronunciation is clear, and, if you are not sure what your partner says, check carefully to avoid mistakes. Here is a way to remember how to pronounce similar sounding letters of the alphabet in English. Listen to the letters. BCDEGPTZ(US) QUW FL MNSXZ(UK)",
+       "groups": [
+        {
+         "heading": "Numbers (Language tip)",
+         "items": [
+          "13 – 30",
+          "14 – 40",
+          "15 – 50",
+          "16 – 60",
+          "17 – 70",
+          "18 – 80",
+          "19 – 90"
+         ]
+        },
+        {
+         "heading": "Letters that sound alike",
+         "items": [
+          "A H J K",
+          "B C D E G P T Z (US)",
+          "F L M N S X Z (UK)",
+          "I Y",
+          "O",
+          "Q U W",
+          "R"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "T25",
+       "cd": 1,
+       "track": 25,
+       "page": 65,
+       "audio": "audio/T25.ogg",
+       "durationMs": 73707,
+       "unit": 15,
+       "lesson": 15,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou call a supplier to complain about a delivery. Play Track 25 and speak after the beep. Then listen to Track 26 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Supplier",
+         "text": "Jackson Office Supplies. How can I help you?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Give your name and company. Say you have a problem with an order you made last week.)"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "I'm sorry to hear that. Can you give me the order number?"
+        },
+        {
+         "speaker": "You",
+         "text": "(JYG 723 / 19/ BP. Say they sent the wrong ink for the printers.)"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "Oh, I see."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask them to pick up the wrong ink and bring the right ink - TP2000.)"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask when they will come.)"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "I think tomorrow should be possible. Is that OK?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Say that's OK and goodbye.)"
+        }
+       ],
+       "speakers": [
+        "Supplier",
+        "You"
+       ]
+      },
+      {
+       "id": "T26",
+       "cd": 1,
+       "track": 26,
+       "page": 65,
+       "audio": "audio/T26.ogg",
+       "durationMs": 55307,
+       "unit": 15,
+       "lesson": 15,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou call a supplier to complain about a delivery. Play Track 25 and speak after the beep. Then listen to Track 26 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Supplier",
+         "text": "Jackson Office Supplies. How can I help you?"
+        },
+        {
+         "speaker": "You",
+         "text": "This is Cathy King from Apcos Ltd. There's a problem with an order I made last week."
+        },
+        {
+         "speaker": "Supplier",
+         "text": "I'm sorry to hear that. Can you give me the order number?"
+        },
+        {
+         "speaker": "You",
+         "text": "Yes, it's JYG 723/ 19/BP. You sent the wrong ink for our printers."
+        },
+        {
+         "speaker": "Supplier",
+         "text": "Oh, I see."
+        },
+        {
+         "speaker": "You",
+         "text": "Could you pick it up and bring the right ink, TP2000?"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "No problem."
+        },
+        {
+         "speaker": "You",
+         "text": "Can you tell me when it'll be delivered?"
+        },
+        {
+         "speaker": "Supplier",
+         "text": "I think tomorrow should be possible. Is that OK?"
+        },
+        {
+         "speaker": "You",
+         "text": "That's OK. Thanks very much. Goodbye."
+        }
+       ],
+       "speakers": [
+        "Supplier",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "topic": "Telephone messages",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U16_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Taking messages\n• Leaving messages\n• Confirming information"
+    },
+    {
+     "id": "W1_U16_1",
+     "title": "Did you know?",
+     "text": "In email addresses, '@' is at,  is hyphen,  is dot and  is underscore."
+    },
+    {
+     "id": "W1_U16_2",
+     "title": "Key phrases",
+     "text": "Taking and leaving a message\n• Can / take a message?\n• Could you take a message?\n• Do you want to leave a message for her?\n\n• Can I just check that?\n• Let me repeat that:.\n• I'll read that back to you•"
+    },
+    {
+     "id": "W1_U16_3",
+     "title": "Language tip",
+     "text": "Don't be afraid to repeat something back if you are not sure you have the right information. Speak slowly and clearly, especially when you repeat back numbers and names."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 16,
+     "title": "Telephone messages",
+     "tracks": [
+      {
+       "id": "T27",
+       "cd": 1,
+       "track": 27,
+       "page": 67,
+       "audio": "audio/T27.ogg",
+       "durationMs": 136907,
+       "unit": 16,
+       "lesson": 16,
+       "activity": "conversation",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman has to answer her boss's telephone this week. Listen to extracts from three telephone conversations. Where is Diane?",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Jasmine Goodman."
+        },
+        {
+         "speaker": "Alan",
+         "text": "Good morning, Jasmine. This is Alan Jay from Texas Consultants. I'd like to speak to Diane Kennedy, please."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm afraid she's away this week, Mr Jay. Can I take a message?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Yes. Can you tell her I'm flying to London next week and I'll see her at the sales conference?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Can I just check that? You're coming to London next week and you'll see her at the sales conference."
+        },
+        {
+         "speaker": "Alan",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hello, Jasmine Goodman."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Hi, Tina Jones here, Jasmine. Can I speak to Diane, please?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm sorry, Ms Jones, but she's not here. She's back on Monday next week."
+        },
+        {
+         "speaker": "Tina",
+         "text": "OK. Well, could you take a message?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, of course."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Tell her I can come to the meeting on the 14th and that my colleague, Marco Toncini, is coming too. But we won't get to you until 10 o'clock. Our flight from Milan only arrives at 8.30."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "All right, let me repeat that: you and Mr Toncini will be at the meeting on the 14th from 10 o'clock. Is there anything else I can help you with?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Jasmine Goodman."
+        },
+        {
+         "speaker": "Mark",
+         "text": "Hello, Jasmine. It's Mark Pole here."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hi, Mark."
+        },
+        {
+         "speaker": "Mark",
+         "text": "Is Diane in the office?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "She's on holiday this week, Mark. Do you want to leave a message for her?"
+        },
+        {
+         "speaker": "Mark",
+         "text": "Well, you can tell her I called, but I also want to send her an email. Could you give me her email address?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, of course. It's diane.kennedy(dlowis-engineering.com."
+        },
+        {
+         "speaker": "Mark",
+         "text": "I'll read that back to you: diane dot kennedy at lowis hyphen engineering dot com."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Right. And I'll tell her you called."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Alan",
+        "Tina",
+        "Mark"
+       ]
+      },
+      {
+       "id": "T28",
+       "cd": 1,
+       "track": 28,
+       "page": 68,
+       "audio": "audio/T28.ogg",
+       "durationMs": 76507,
+       "unit": 16,
+       "lesson": 16,
+       "activity": "listening",
+       "part": "Bài nghe – bài 4",
+       "instruction": "Bài nghe.\nJohn Carter wants Jasmine to give Diane a message. Listen to Track 28 and complete the form. Telephone message From: John Carter TO: Diane Kennedy Date: may",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Jasmine Goodman."
+        },
+        {
+         "speaker": "John",
+         "text": "Good morning, Jasmine. It's John Carter here."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hello John, how are you?"
+        },
+        {
+         "speaker": "John",
+         "text": "Fine thanks. Um... can I speak to Diane?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm afraid she's away this week. Would you like me to take a message? Or do you want to send her an email?"
+        },
+        {
+         "speaker": "John",
+         "text": "Actually, could you take a message? I'm driving to the airport at the moment."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No problem."
+        },
+        {
+         "speaker": "John",
+         "text": "Can you tell her that I want to change the date of our meeting from the 13th to the 30th of this month if that's OK. And I've also changed the restaurant for our lunch. Tell her to meet me at The Anchor Hotel in Mayfair at 1 o'clock. I think she knows the place."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "So, I'll read the information back to you: 'John would like to change the date of your meeting from the 13th to the 30th. Please meet him for lunch at The Anchor Hotel in Mayfair at 12 o'clock.'"
+        },
+        {
+         "speaker": "John",
+         "text": "No, 1 o'clock, not 12."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oops, sorry! 1 o'clock Telephone message"
+        },
+        {
+         "speaker": "John",
+         "text": "Carter would like to change the date of your meeting from the 13th to the 30th. Please meet him for lunch at The Anchor Hotel in Mayfair at 1 o'clock."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John"
+       ]
+      },
+      {
+       "id": "T29",
+       "cd": 1,
+       "track": 29,
+       "page": 69,
+       "audio": "audio/T29.ogg",
+       "durationMs": 80207,
+       "unit": 16,
+       "lesson": 16,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA customer calls you to speak to your boss. You have to take a message. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "Can I speak to Mr Rogers, please?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Say you're sorry but he's in a meeting.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see. I have some information for him."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if you can take a message.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Um...yes, OK. Can you tell him that my conference in June is cancelled? If he wants to speak to me about it, he can call me on my new mobile. The number is 01521 300 9957."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say that you want to check the information. Repeat the information and the mobile phone number.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "That's right. Thanks very much. Goodbye."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say goodbye.)"
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      },
+      {
+       "id": "T30",
+       "cd": 1,
+       "track": 30,
+       "page": 69,
+       "audio": "audio/T30.ogg",
+       "durationMs": 64607,
+       "unit": 16,
+       "lesson": 16,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA customer calls you to speak to your boss. You have to take a message. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "Can I speak to Mr Rogers, please?"
+        },
+        {
+         "speaker": "You",
+         "text": "I'm afraid Mr Rogers is in a meeting."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Oh, I see. I have some some information for him."
+        },
+        {
+         "speaker": "You",
+         "text": "Do you want to leave a message for Mr Rogers?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "IJm... yes, OK. Can you tell him that my conference in June is cancelled. If he wants to speak to me about it, he can call me on my new mobile. The number is 01521 300 9957."
+        },
+        {
+         "speaker": "You",
+         "text": "Can I just check the information? The conference in June is cancelled and Mr Rogers can call you on 01521 300 9957."
+        },
+        {
+         "speaker": "Customer",
+         "text": "That's right. Thanks very much. Goodbye."
+        },
+        {
+         "speaker": "You",
+         "text": "Goodbye."
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "topic": "Conference arrangements",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U17_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Reserving a meeting room\n• Checking equipment\n• Arranging refreshments"
+    },
+    {
+     "id": "W1_U17_1",
+     "title": "Did you know?",
+     "text": "A pinboard in British English is called a bulletin board in American English."
+    },
+    {
+     "id": "W1_U17_2",
+     "title": "Key phrases",
+     "text": "• Making a hotel reservation for a meeting\n• I'd like to reserve / book a room for a Does the room have a ...?\n• Could you provide a ...?\n• Can you organize / set up a coffee break for ?\n\n• Please could you reserve / book tables in the hotel restaurant?\n• Would you mind repeating that back to me?\n• Don't forget the ...."
+    },
+    {
+     "id": "W1_U17_3",
+     "title": "Language tip",
+     "text": "When you are calling to make a reservation, use I'd like to reserve.... Then to make any particular requests, use Could you ...? or Can you ... ?, for example, Could you provide tea and coffee?\nWhen making arrangements over the phone, it is always worth asking for written confirmation, for example, Could you confirm the details in an email?"
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 17,
+     "title": "Conference arrangements",
+     "tracks": [
+      {
+       "id": "T31",
+       "cd": 1,
+       "track": 31,
+       "page": 70,
+       "audio": "audio/T31.ogg",
+       "durationMs": 131907,
+       "unit": 17,
+       "lesson": 17,
+       "activity": "conversation",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine wants to organize a large business meeting in a hotel. Listen to her phone call. Where will the participants eat lunch?",
+       "turns": [
+        {
+         "speaker": "Cindy",
+         "text": "Apelles Hotel Reservation Department, Cindy Fox speaking. How can I help you?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good morning. My name's Jasmine Goodman. I'd like to reserve a room for a meeting from 9 o'clock until 6 o'clock for next Friday, April 27th."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Are you a customer of ours already, Ms Goodman?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes. It's Lowis Engineering."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "All right. How many participants will there be?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "20 to 25."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "OK, let me check.... Yes, that's fine, Ms Goodman. The Napoleon and the Wellington Suites are both available."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Excellent. I'd like the Wellington Suite, please. Now, does the room have a projector?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes, and Internet. Is there anything else you need?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Could you provide a flipchart and four pinboards?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good. Now, can you set up a coffee break for 10.15, and another break for 4.30, please?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "OK. What about water and juice during the meeting?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, good idea! Next, lunch: Please could you reserve tables in the hotel restaurant for 1 o'clock?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Certainly, Ms Goodman."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good. Now, would you mind repeating that back to me?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Of course. Friday 27th, the Wellington Suite from 9.00 until 6.00 for 20 to 25 people. Coffee at 10.15, lunch at one, and a coffee break again at 4.30, plus water and juice in the meeting room."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "And don't forget the equipment!"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "One projector, one flipchart and three pinboards."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No. One projector, one flipchart and four pinboards."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Sorry, got that. I'll confirm it all in an email to you."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Thanks. My email address is...."
+        }
+       ],
+       "speakers": [
+        "Cindy",
+        "Jasmine"
+       ]
+      },
+      {
+       "id": "T32",
+       "cd": 1,
+       "track": 32,
+       "page": 72,
+       "audio": "audio/T32.ogg",
+       "durationMs": 104107,
+       "unit": 17,
+       "lesson": 17,
+       "activity": "listening",
+       "part": "Bài nghe – bài 5",
+       "instruction": "Bài nghe.\nPlay Track 32 and listen to another customer speaking to Cindy Fox. Complete the reservation form. Apelles Reservation Form Customer name: Company: Topaz Lighting",
+       "turns": [
+        {
+         "speaker": "Cindy",
+         "text": "Apelles Hotel Reservation Department, Cindy Fox speaking. How can I help"
+        },
+        {
+         "speaker": "John",
+         "text": "Good morning. My name's John Pitt. I'd like to reserve a room for a meeting from 2 o'clock until 7 o'clock for October 19th."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Are you a customer of ours already Mr Pitt?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes. It's Topaz Lighting."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "All right. How many participants will there be?"
+        },
+        {
+         "speaker": "John",
+         "text": "15."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "OK, let me check. Yes, that's fine, Mr Pitt. The Napoleon Suite is available."
+        },
+        {
+         "speaker": "John",
+         "text": "Excellent, that's fine. Now, does the room include a multimedia projector?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes, and Internet access. Is there anything else you need?"
+        },
+        {
+         "speaker": "John",
+         "text": "Could you provide a flipchart and DVD player?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes."
+        },
+        {
+         "speaker": "John",
+         "text": "Good. Now, can you arrange a coffee break for 4.30, please?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "OK. What about water and juice during the meeting?"
+        },
+        {
+         "speaker": "John",
+         "text": "Oh, good idea! Next, dinner: Would you reserve tables in the hotel restaurant for 7 o'clock?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Certainly, Mr Pitt."
+        },
+        {
+         "speaker": "John",
+         "text": "Good. Now, would you mind repeating that back to me?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Of course. October 19th, the Napoleon Suite from 2 until 7 for 15 people. Dinner at seven and a coffee break at 4.30 plus water and juice in the meeting room. And you need a multimedia projector, flip chart and DVD player."
+        },
+        {
+         "speaker": "John",
+         "text": "That's correct. Customer name: John Piff Company: Topaz Li9hting Date: October 19 Time: 2-7 pm Meeting room: Napoleon Suite Participant numbers: 15 Equipment required: multimedia projector, flip chart, DVD player Refreshments: Coffee break + dinner in hotel restaurant, Water and juice for the meeting Time required: 4.30 coffee, 7.00 dinner"
+        }
+       ],
+       "speakers": [
+        "Cindy",
+        "John"
+       ]
+      },
+      {
+       "id": "T33",
+       "cd": 1,
+       "track": 33,
+       "page": 73,
+       "audio": "audio/T33.ogg",
+       "durationMs": 78307,
+       "unit": 17,
+       "lesson": 17,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are calling Cindy Fox to make a reservation for your company. Play Track 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Hotel",
+         "text": "Apelles Hotel reservation department, Cindy Fox speaking. How can I help you?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Give your name and company. Say you want to reserve a meeting room forJuly30, 10.00 - 3.00.)"
+        },
+        {
+         "speaker": "Hotel",
+         "text": "All right. For how many participants?"
+        },
+        {
+         "speaker": "Hotel",
+         "text": "Yes, that's fine. The Napoleon Suite is available."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if the room has an Internet connection.)"
+        },
+        {
+         "speaker": "Hotel",
+         "text": "Yes, it does. Is there anything else you need?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if the hotel could provide a multimedia projector and flip chart.)"
+        },
+        {
+         "speaker": "Hotel",
+         "text": "No problem. What about refreshments?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Say you would like sandwiches and coffee at 12.00.)"
+        },
+        {
+         "speaker": "Hotel",
+         "text": "Fine. I'll confirm this in an email."
+        },
+        {
+         "speaker": "You",
+         "text": "(Say thanks and goodbye.)"
+        }
+       ],
+       "speakers": [
+        "Hotel",
+        "You"
+       ]
+      },
+      {
+       "id": "T34",
+       "cd": 1,
+       "track": 34,
+       "page": 73,
+       "audio": "audio/T34.ogg",
+       "durationMs": 56807,
+       "unit": 17,
+       "lesson": 17,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are calling Cindy Fox to make a reservation for your company. Play Track 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Cindy",
+         "text": "Apelles Hotel Reservation Department, Cindy Fox speaking. How can I help"
+        },
+        {
+         "speaker": "You",
+         "text": "Hello, this is Jasmine Goodman. I'd like to reserve a meeting room for July 30th from 10 o'clock until 3 o'clock."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "All, right. For how many participants?"
+        },
+        {
+         "speaker": "You",
+         "text": "For 14 participants."
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes, that's fine. The Napoleon Suite is available."
+        },
+        {
+         "speaker": "You",
+         "text": "Does the room have an Internet connection?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Yes, it does. Is there anything else you need?"
+        },
+        {
+         "speaker": "You",
+         "text": "Could you provide a multimedia projector and flip chart?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "No problem. What about refreshments?"
+        },
+        {
+         "speaker": "You",
+         "text": "Can you set up coffee and sandwiches for 12 o'clock, please?"
+        },
+        {
+         "speaker": "Cindy",
+         "text": "Fine. I'll confirm this is in an email."
+        },
+        {
+         "speaker": "You",
+         "text": "Thanks very much. Bye."
+        }
+       ],
+       "speakers": [
+        "Cindy",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "topic": "Travel plans",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U18_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Arranging a meeting\n• Checking availability\n• Agreeing a convenient time"
+    },
+    {
+     "id": "W1_U18_1",
+     "title": "Did you know?",
+     "text": "Use Ms for both married and unmarried women, or Mrs for married women. There is no similar distinction for men in English. It is always Mr."
+    },
+    {
+     "id": "W1_U18_2",
+     "title": "Key phrases",
+     "text": "Asking for an appointment\n• Would it be possible for her to see you then / on ... I at ?\n• Do you have time on Friday/ next Tuesday?\n• Would Monday/ Thursday be convenient for you?\n\n• Are you / Is she available tomorrow/ on\n• Thursday?\n• Could you meet her at 4.30?\n• Does that work for you?"
+    },
+    {
+     "id": "W1_U18_3",
+     "title": "Language tip",
+     "text": "Use until to describe a complete period of time during which an action takes place, for example, I've got a meeting from 2 until 6 o'clock. = The meeting starts at 2.00 and finishes at 6.00.\nUse byto set the latest point when an action has to take place, for example, She has to be back in London by noon on Thursday. = 12.00 Thursday is the latest time when Diane must be back in the office in London."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 18,
+     "title": "Travel plans",
+     "tracks": [
+      {
+       "id": "T35",
+       "cd": 1,
+       "track": 35,
+       "page": 74,
+       "audio": "audio/T35.ogg",
+       "durationMs": 80107,
+       "unit": 18,
+       "lesson": 18,
+       "activity": "conversation",
+       "part": "Hội thoại – bài 1",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman wants to make an appointment for her boss, Diane Kennedy, with Peter Wasilewski in Gdansk next week. Jasmine phones him. Listen to the conversation. When do they set up the meeting for?",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Diane is flying to Warsaw the day after tomorrow and visiting Gdansk next week. Would it be possible for her to see you then, Mr Wasilewski?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Hmm, I'm quite busy, but I'm sure we can find time."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I see. Do you have time on Tuesday afternoon at 2 pm?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Er, no. I'm afraid I have a meeting from 2 until 6 o'clock."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "OK. Well, would Wednesday morning be convenient for you?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Ah, I'm sorry but I have an appointment at the dentist at 9.00. Is Ms Kennedy available on the day after? I mean Thursday?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh sorry, no, I'm afraid not. She has to be back in London by noon on Thursday. Are you available on Wednesday afternoon?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Hmm, let me see. Yes, I can do that."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Excellent! So, could you meet Ms Kennedy at 2.30 in your office? Does that work for you?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Yes, that's fine. I look forward to seeing her then."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Thanks very much. I'll tell her. Bye. Pete r Bye."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Peter"
+       ]
+      },
+      {
+       "id": "T36",
+       "cd": 1,
+       "track": 36,
+       "page": 76,
+       "audio": "audio/T36.ogg",
+       "durationMs": 41407,
+       "unit": 18,
+       "lesson": 18,
+       "activity": "listening",
+       "part": "Nghe và kiểm tra – bài 5",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine phones Eva Miskiewicz in Warsaw to make another appointment for Diane. Put the sentences into the correct order to make a conversation. Then listen to Track 36 to check.",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Diane will be flying to Warsaw on Monday. Do you have time on Monday?"
+        },
+        {
+         "speaker": "Eva",
+         "text": "On Monday? Hmm, that's difficult"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Well are you available on Monday evening? Ms Kennedy would like to take you to dinner. I Eva That's very kind, but I have another appointment in the"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Mmm, well, would Tuesday morning be convenient for you? I Eva Well after 10.00 perhaps."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Great! How about 11 o'clock? Does that work for you?"
+        },
+        {
+         "speaker": "Eva",
+         "text": "Sure. That would be fine."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Eva"
+       ]
+      },
+      {
+       "id": "T37",
+       "cd": 1,
+       "track": 37,
+       "page": 77,
+       "audio": "audio/T37.ogg",
+       "durationMs": 71507,
+       "unit": 18,
+       "lesson": 18,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are calling a customer to arrange a time for a meeting. Play Track 37 and speak after the beep. Then listen to Track 38 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "So you are flying to Madrid next week? Hmm, when can we meet?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if he is free on Tuesday.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Tuesday? No sorry, I'm away on a business trip."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask about Wednesday morning.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "I'm afraid Wednesday morning is no good. I have to go to the doctor."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask about Wednesday afternoon.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Um... yes... I think so."
+        },
+        {
+         "speaker": "You",
+         "text": "(Suggest 3 o'clock.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Is a little later possible?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Suggest 4 0 'clock at the latest because you have to leave by 6.00.)"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, that's fine. I'll see you then!"
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      },
+      {
+       "id": "T38",
+       "cd": 1,
+       "track": 38,
+       "page": 77,
+       "audio": "audio/T38.ogg",
+       "durationMs": 54007,
+       "unit": 18,
+       "lesson": 18,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are calling a customer to arrange a time for a meeting. Play Track 37 and speak after the beep. Then listen to Track 38 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Customer",
+         "text": "So you are flying to Madrid next week? Hmm, when can we meet?"
+        },
+        {
+         "speaker": "You",
+         "text": "Would it be possible for me to see you on Tuesday?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Tuesday? No sorry, I'm away on a business trip."
+        },
+        {
+         "speaker": "You",
+         "text": "Are you available on Wednesday morning?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "I'm afraid Wednesday morning is no good. I have to go to the doctor."
+        },
+        {
+         "speaker": "You",
+         "text": "Could you meet on Wednesday afternoon?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "IJm... yes... I think so."
+        },
+        {
+         "speaker": "You",
+         "text": "Would 3 o'clock be convenient for you?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Is a little later possible?"
+        },
+        {
+         "speaker": "You",
+         "text": "I could meet at 4 o'clock at the latest because I have to leave by 6.00."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, that's fine. I'll see you then!"
+        }
+       ],
+       "speakers": [
+        "Customer",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 19,
+   "topic": "Welcome back",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U19_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Greeting people you know Giving a gift\n• Thanking somebody fora gift"
+    },
+    {
+     "id": "W1_U19_1",
+     "title": "Did you know?",
+     "text": "In some cultures it is impolite to open a present or gift immediately."
+    },
+    {
+     "id": "W1_U19_2",
+     "title": "Key phrases",
+     "text": "• Greeting acquaintances, giving and receiving a gift\n• Good to see you again!\n• Nice to see you again too!\n• How are you?\n• I'm fine, thanks. And you? / How about you?\n\n• Very well, thanks.\n• This is a small present from\n• Thank you very much! That's really kind of you."
+    },
+    {
+     "id": "W1_U19_3",
+     "title": "Language tip",
+     "text": "When somebody thanks you, use one of the following replies: My pleasure. You're welcome! Not at all! No worries. (Informal)"
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 19,
+     "title": "Welcome back",
+     "tracks": [
+      {
+       "id": "V19",
+       "cd": 0,
+       "track": 19,
+       "unit": 19,
+       "lesson": 19,
+       "page": 78,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJohn Carter and Paul Rogers return to Lowis Engineering. Jasmine comes down to reception to meet them. Read their conversation and watch the video. Why does Paul give Jasmine a present?",
+       "audio": "audio/V19.ogg",
+       "durationMs": 63607,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Jasmine Goodman. Hello, Sally.... John Carter and Paul Rogers? Yes, that's fine. I'll come and get them.... Great, thanks very much, Sally."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Jasmine, good to see you again!"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Hello, Paul. Hi, John. Nice to see you again too!"
+        },
+        {
+         "speaker": "John",
+         "text": "How are you, Jasmine?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'm fine, thanks. And you?"
+        },
+        {
+         "speaker": "John",
+         "text": "Very well, thanks."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Have you checked into your hotel OK?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, we have."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good, good."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thank you for organizing everything for us again."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No problem."
+        },
+        {
+         "speaker": "Paul",
+         "text": "And this is a small present from our company to say thank you for all your help."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "... Oh, thank you very much! That's really kind of you!"
+        },
+        {
+         "speaker": "Paul",
+         "text": "No worries."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I'll open it upstairs. Ready to go up?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yeah."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Paul",
+        "John"
+       ]
+      },
+      {
+       "id": "T39",
+       "cd": 1,
+       "track": 39,
+       "page": 81,
+       "audio": "audio/T39.ogg",
+       "durationMs": 48707,
+       "unit": 19,
+       "lesson": 19,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are meeting Colin, a colleague from another country, at your company. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Colin",
+         "text": "Hello! Good to see you again!"
+        },
+        {
+         "speaker": "You",
+         "text": "(Reply.)"
+        },
+        {
+         "speaker": "Colin",
+         "text": "How are you?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Say you're fine and ask about him)"
+        },
+        {
+         "speaker": "Colin",
+         "text": "Very well. And thank you so much for arranging my hotel room."
+        },
+        {
+         "speaker": "You",
+         "text": "(Reply.)"
+        },
+        {
+         "speaker": "Colin",
+         "text": "And here is a small thank-you present for all your hard work."
+        },
+        {
+         "speaker": "You",
+         "text": "(Reply.)"
+        },
+        {
+         "speaker": "Colin",
+         "text": "My pleasure!"
+        }
+       ],
+       "speakers": [
+        "Colin",
+        "You"
+       ]
+      },
+      {
+       "id": "T40",
+       "cd": 1,
+       "track": 40,
+       "page": 81,
+       "audio": "audio/T40.ogg",
+       "durationMs": 32307,
+       "unit": 19,
+       "lesson": 19,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are meeting Colin, a colleague from another country, at your company. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Colin",
+         "text": "Hello! Good to see you again!"
+        },
+        {
+         "speaker": "You",
+         "text": "Nice to see you again, too, Colin."
+        },
+        {
+         "speaker": "Colin",
+         "text": "How are you?"
+        },
+        {
+         "speaker": "You",
+         "text": "Fine thanks, and you?"
+        },
+        {
+         "speaker": "Colin",
+         "text": "Very well. And thank you so much for arranging my hotel room."
+        },
+        {
+         "speaker": "You",
+         "text": "You're welcome!"
+        },
+        {
+         "speaker": "Colin",
+         "text": "And here is a small thank you present for all your hard work."
+        },
+        {
+         "speaker": "You",
+         "text": "Oh, that's really kind of you!"
+        },
+        {
+         "speaker": "Colin",
+         "text": "My pleasure!"
+        }
+       ],
+       "speakers": [
+        "Colin",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 20,
+   "topic": "Plans",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U20_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Explaining a schedule\n• Describing a sequence of events Talking about future plans"
+    },
+    {
+     "id": "W1_U20_1",
+     "title": "Key phrases",
+     "text": "Outlining a schedule\n• First of all,.\n\nAfter/ After that\n\nAnd then\n\n• Next,.\n\nWhile\n• Finally,"
+    },
+    {
+     "id": "W1_U20_2",
+     "title": "Language tip",
+     "text": "Use the present continuous tense to talk about definite future plans, for example, This afternoon you're meeting Chris Fox.\nSee page 149 for more information on the present continuous."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 20,
+     "title": "Plans",
+     "tracks": [
+      {
+       "id": "V20",
+       "cd": 0,
+       "track": 20,
+       "unit": 20,
+       "lesson": 20,
+       "page": 82,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine has put together a schedule for John Carter and Paul Rogers. Read their conversation and watch the video. Who has John met before?",
+       "audio": "audio/V20.ogg",
+       "durationMs": 75227,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "So, here's the schedule for the next two days. Can I just run through it?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, of course."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "All right. First of all, this afternoon you're meeting Chris Fox, the factory manager, together with Diane. They want to show you the factory."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Interesting."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "After Chris has given you the tour, Diane wants to show you some of our ideas for the new equipment and you can talk to some of our engineers. And then Diane is taking you to dinner, together with Mr Harris, the Managing Director of Lowis Engineering."
+        },
+        {
+         "speaker": "John",
+         "text": "Sounds good."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Next, tomorrow morning at 9.30, Diane and I are picking you up from your hotel to take you by car to our test facility just outside of London and you can see some of our equipment in action."
+        },
+        {
+         "speaker": "Paul",
+         "text": "That'll be interesting."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I hope so. While you're there, you're meeting the test manager, Jim Gibson, and he can show you everything."
+        },
+        {
+         "speaker": "John",
+         "text": "Great, I know Jim already, in fact."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Ah, good. Finally, at about 4 o'clock a taxi's picking you up from here and taking you to the airport. Your flight back to Australia is at 7 o'clock, I think."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yes, that's right. Well, that all sounds very well organized. Thanks again, Jasmine."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "You're welcome."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T41",
+       "cd": 1,
+       "track": 41,
+       "page": 85,
+       "audio": "audio/T41.ogg",
+       "durationMs": 73207,
+       "unit": 20,
+       "lesson": 20,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYour manager wants you to explain her schedule for tomorrow with an important customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "Ah, there you are. Can you tell me about my schedule for tomorrow with Ms Sahdi?"
+        },
+        {
+         "speaker": "You",
+         "text": "(First of all, at 10.00 you're picking up Ms Sahdi at the airport and....)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. What next?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Next, at 11.00..."
+        },
+        {
+         "speaker": "Manager",
+         "text": "Very well. And then?"
+        },
+        {
+         "speaker": "You",
+         "text": "(And then"
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. After that?"
+        },
+        {
+         "speaker": "You",
+         "text": "(After that"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Good! Anything else?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Finally,..."
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      },
+      {
+       "id": "T42",
+       "cd": 1,
+       "track": 42,
+       "page": 85,
+       "audio": "audio/T42.ogg",
+       "durationMs": 51107,
+       "unit": 20,
+       "lesson": 20,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYour manager wants you to explain her schedule for tomorrow with an important customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "Ah, there you are. Can you tell me about my schedule for tomorrow with Ms Sahdi?"
+        },
+        {
+         "speaker": "You",
+         "text": "First of all, at 10 o'clock, you're picking up Ms Sahdi at the airport and showing her the new office."
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. What next?"
+        },
+        {
+         "speaker": "You",
+         "text": "Next, at 11.00, you're having a meeting with Ms Sahdi and the sales team."
+        },
+        {
+         "speaker": "Manager",
+         "text": "Very well. And then?"
+        },
+        {
+         "speaker": "You",
+         "text": "And then you're taking Ms Sahdi to lunch at 1.00."
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. After that?"
+        },
+        {
+         "speaker": "You",
+         "text": "After that you're visiting the factory at 3.00 to see the new equipment."
+        },
+        {
+         "speaker": "Manager",
+         "text": "Good! Anything else?"
+        },
+        {
+         "speaker": "You",
+         "text": "Finally, at 7 o'clock, you're going to the theatre and then having dinner"
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 21,
+   "topic": "A change of plan",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U21_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Changing arrangements\n• Apologizing Giving reasons for changes"
+    },
+    {
+     "id": "W1_U21_1",
+     "title": "Did you know?",
+     "text": "Use to move or bring forward in British English or move up in American English to say that something will be done earlier than planned. In British English, to move back or put back means to do something at a later time or date."
+    },
+    {
+     "id": "W1_U21_2",
+     "title": "Key phrases",
+     "text": "Apologizing\n• I'm afraid there's a problem.\n• I truly apologize but\n\nShe sends her apologies for\n• I'd love to XYZ but\n• I'm so sorry. / I'm so sorry for ....\n\nChanging arrangements\n• We need to adjust the schedule / change the plan.\n• I want to move / bring forward (UK)/ move up\n• I want to move back/ put back (UK) .... [9]"
+    },
+    {
+     "id": "W1_U21_3",
+     "title": "Language tip",
+     "text": "If you want someone to understand that something is important, use the auxiliary verb do, or emphasizing words like truly, really or so.\nShe does need to take her to the doctor. She really wants to do that with you. I truly apologize. I'm so sorry."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 21,
+     "title": "A change of plan",
+     "tracks": [
+      {
+       "id": "V21",
+       "cd": 0,
+       "track": 21,
+       "unit": 21,
+       "lesson": 21,
+       "page": 86,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine has put together a schedule for John Carter and Paul Rogers. Read their conversation and watch the video. What's the problem?",
+       "audio": "audio/V21.ogg",
+       "durationMs": 82106,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "and I think that Diane can explain that later. Just a momentl Jasmine Goodman... Oh, hello Diane... yes, John and Paul are don't worry. Yes... yes.... No problem... OK... Well, I hope she's better soon.... Right, bye Bye. here already... Oh dear!... Right...Yes I'll tell them... No,"
+        },
+        {
+         "speaker": "John",
+         "text": "Is there a problem?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, I'm afraid there is. That was Diane. Her daughter's sick."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Nothing serious, I hope?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No, I don't think so but she does need to take her to the doctor. I truly apologize but she can't come around the factory with you today. So we need to adjust the schedule because she really wants to do that with you."
+        },
+        {
+         "speaker": "John",
+         "text": "OK."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "So I want to move forward the visit to our test facility that we planned for tomorrow, to today."
+        },
+        {
+         "speaker": "John",
+         "text": "All right."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "and move back the visit to the factory to tomorrow so Diane can come as well. She sends her apologies for changing the plan."
+        },
+        {
+         "speaker": "Paul",
+         "text": "No problem. And... at dinner this evening? Will you come as well, or is it just Mr Harris?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Just Mr Harris. I'd love to come but unfortunately I have to babysit for a friend this evening. I'm really sorry!"
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T43",
+       "cd": 1,
+       "track": 43,
+       "page": 89,
+       "audio": "audio/T43.ogg",
+       "durationMs": 74307,
+       "unit": 21,
+       "lesson": 21,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou have to telephone an important customer, Ms Sahdi, about some changes to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
+       "turns": [
+        {
+         "speaker": "Ms Sahdi",
+         "text": "You need to make some changes to the schedule for tomorrow? No problem. Tell me."
+        },
+        {
+         "speaker": "You",
+         "text": "(Apologize because Mr King is sick. You will pick her up from the airport.)"
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "I see."
+        },
+        {
+         "speaker": "You",
+         "text": "(Bring forward the visit to the factory to 11 o'clock.)"
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "I see. After that?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Apologize that you want to cancel lunch in a restaurant. Sandwiches in the office after the factory visit.)"
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "That's fine. I don't eat lunch normally. Any other changes?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Move back the meeting with the sales team to 3 o'clock.)"
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "That's a good idea. And in the evening?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Tell her you are taking her to the theatre and then to dinner.) 1"
+        }
+       ],
+       "speakers": [
+        "Ms Sahdi",
+        "You"
+       ]
+      },
+      {
+       "id": "T44",
+       "cd": 1,
+       "track": 44,
+       "page": 89,
+       "audio": "audio/T44.ogg",
+       "durationMs": 54007,
+       "unit": 21,
+       "lesson": 21,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou have to telephone an important customer, Ms Sahdi, about some changes to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
+       "turns": [
+        {
+         "speaker": "Ms Sahdi",
+         "text": "You need to make some changes to the schedule for tomorrow? No problem. Tell me."
+        },
+        {
+         "speaker": "You",
+         "text": "I'm so sorry but Mr King is sick, so I'm picking you up at the airport."
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "I see."
+        },
+        {
+         "speaker": "You",
+         "text": "And I'm bringing forward the visit to the factory to 11 o'clock."
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "I see. After that?"
+        },
+        {
+         "speaker": "You",
+         "text": "I truly apologize but I want to cancel the lunch in the restaurant at 1 o'clock and have sandwiches in the office instead."
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "That's fine. I don't eat lunch normally. Any other changes?"
+        },
+        {
+         "speaker": "You",
+         "text": "I'm moving back the meeting with the sales team to 3 o'clock."
+        },
+        {
+         "speaker": "Ms Sahdi",
+         "text": "That's a good idea. And in the evening?"
+        },
+        {
+         "speaker": "You",
+         "text": "I'm taking you to the theatre and then to dinnen"
+        }
+       ],
+       "speakers": [
+        "Ms Sahdi",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 22,
+   "topic": "How was your visit?",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U22_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Asking about past events Answering questions about the past\n• Asking opinions"
+    },
+    {
+     "id": "W1_U22_1",
+     "title": "Did you know?",
+     "text": "There are small spelling differences between British and American English, for example centre (UK) and center (US). Another one is color (US) and colour (UK)."
+    },
+    {
+     "id": "W1_U22_2",
+     "title": "Key phrases",
+     "text": "Asking opinions\n• How was your visit?\n• What did you think of...?\n\nTalking about the past\n• It was.\n• Did you see ...? Yes, we did. / We saw\n• How much did it cost? It cost.\n\n• Did you like the.\n• I didn't see it. // thought it was ....\n• How long did you stay? + We stayed\n• + / liked it a lot/ very much."
+    },
+    {
+     "id": "W1_U22_3",
+     "title": "Language tip",
+     "text": "Use the past simple tense to talk about something that happened in the past at a particular time and is now finished, for example, We stayed at least three hours or It cost a lot of money.\nAlso, when you want to give your opinion, start your sentence with I think or / thought (if talking about the past).\nSee page 150 for more information on the past simple and page 154 for a list of irregular verbs like cost."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 22,
+     "title": "How was your visit?",
+     "tracks": [
+      {
+       "id": "V22",
+       "cd": 0,
+       "track": 22,
+       "unit": 22,
+       "lesson": 22,
+       "page": 90,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine asks John Carter and Paul Rogers about what they did yesterday. Read their conversation and watch the video. What didn't Paul see?",
+       "audio": "audio/V22.ogg",
+       "durationMs": 55406,
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "and Diane is just in a short meeting with Mr Harris. She'll be here in five minutes to go with us to the factory. But how was your visit to our test facility yesterday?"
+        },
+        {
+         "speaker": "John",
+         "text": "It was very interesting. We saw a lot."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Did you see the new computer centre?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yeah, we did. Very impressive! How much did it cost?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, it cost a lot of money! I'm sure Diane knows how much. You can ask her later. What did you think of the testing equipment for the pumps?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "I didn't see it, I'm afraid. I stayed in the computer centre. But John did."
+        },
+        {
+         "speaker": "John",
+         "text": "I thought it was fantastic. Very important for checking quality."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "How long did you stay?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "A couple of hours, I guess."
+        },
+        {
+         "speaker": "John",
+         "text": "It was longer than that, Paul! We stayed at least three hours. And then your Managing Director, Mr Harris, met us and took us to dinner."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Did you like the restaurant?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yeah, it was great."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "How about you, John?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, I liked it a lot. I can always eat Italian food."
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "John",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T45",
+       "cd": 1,
+       "track": 45,
+       "page": 93,
+       "audio": "audio/T45.ogg",
+       "durationMs": 69907,
+       "unit": 22,
+       "lesson": 22,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nIt's Friday. Your manager wants to know what you did this week. Answer his questions using the key words below to help you. Play Track 45 and speak after the beep. Then listen to Track 46 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "And can you tell me about this week? What did you do on Monday?"
+        },
+        {
+         "speaker": "You",
+         "text": "(check / sales figures)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. What about the sales presentation?"
+        },
+        {
+         "speaker": "You",
+         "text": "(go / sales presentation / Wednesday)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "How was it?"
+        },
+        {
+         "speaker": "You",
+         "text": "(think / excellent)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Very good. And did you visit the customer afterwards?"
+        },
+        {
+         "speaker": "You",
+         "text": "(visit / customer/ Thursday)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "That's fine. Was Paul Rogers there?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Mr Rogers / not come / meeting)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "That's too bad."
+        },
+        {
+         "speaker": "You",
+         "text": "(What/ you I do / this week?)"
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      },
+      {
+       "id": "T46",
+       "cd": 1,
+       "track": 46,
+       "page": 93,
+       "audio": "audio/T46.ogg",
+       "durationMs": 47107,
+       "unit": 22,
+       "lesson": 22,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 5",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nIt's Friday. Your manager wants to know what you did this week. Answer his questions using the key words below to help you. Play Track 45 and speak after the beep. Then listen to Track 46 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "And can you tell me about this week. What did you do on Monday?"
+        },
+        {
+         "speaker": "You",
+         "text": "I checked the sales figures."
+        },
+        {
+         "speaker": "Manager",
+         "text": "I see. What about the sales presentation?"
+        },
+        {
+         "speaker": "You",
+         "text": "I went to the sales presentation on Wednesday."
+        },
+        {
+         "speaker": "Manager",
+         "text": "How was it?"
+        },
+        {
+         "speaker": "You",
+         "text": "I thought it was excellent."
+        },
+        {
+         "speaker": "Manager",
+         "text": "Very good. And did you visit the customer afterwards?"
+        },
+        {
+         "speaker": "You",
+         "text": "I visited the customer on Thursday."
+        },
+        {
+         "speaker": "Manager",
+         "text": "That's fine. Was Paul Rogers there?"
+        },
+        {
+         "speaker": "You",
+         "text": "Mr Rogers didn't come to the meeting."
+        },
+        {
+         "speaker": "Manager",
+         "text": "That's too bad."
+        },
+        {
+         "speaker": "You",
+         "text": "And what did you do this"
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 23,
+   "topic": "What can I do for you?",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U23_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Asking for help\n• Offering help\n• Looking after guests"
+    },
+    {
+     "id": "W1_U23_1",
+     "title": "Key phrases",
+     "text": "Offering help\n• What can I do for you?\n• Which document / file / folder is it?\n• Shall / ?\n• Would you like me to ...?\n\n• There / Here you are.\n• Can I do anything else for you?\n• Let me know if you need anything."
+    },
+    {
+     "id": "W1_U23_2",
+     "title": "Language tip",
+     "text": "Use There/ Here you are when you give something to somebody."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 23,
+     "title": "What can I do for you?",
+     "tracks": [
+      {
+       "id": "V23",
+       "cd": 0,
+       "track": 23,
+       "unit": 23,
+       "lesson": 23,
+       "page": 94,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nPaul needs Jasmine to help him. Read their conversation and watch the video. How many different things does she do for him?",
+       "audio": "audio/V23.ogg",
+       "durationMs": 72815,
+       "turns": [
+        {
+         "speaker": "Paul",
+         "text": "Jasmine, can you help me?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, of course. What can I do for you?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "I want to print the draft contract from this flash drive."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No problem. Which document is it?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "There! The APU and Lowis Engineering contract document."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Shall I print one copy or two?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Er, two please, if that's all right."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Fine. Would you like me to staple them together?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "Yeah. Thanks very much."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "There you are. Can I do anything else for you?"
+        },
+        {
+         "speaker": "Paul",
+         "text": "No. That's all thanks."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Well, let me know if you need anything."
+        },
+        {
+         "speaker": "Paul",
+         "text": "All right. Thanks very much, Jasmine. Almost ready."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Ah, good. Thanks. Paul? John's downstairs when you're ready."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Great. Tell him I'll be with him in a moment."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yeah. He'll be with him in a moment."
+        }
+       ],
+       "speakers": [
+        "Paul",
+        "Jasmine"
+       ]
+      },
+      {
+       "id": "T47",
+       "cd": 1,
+       "track": 47,
+       "page": 96,
+       "audio": "audio/T47.ogg",
+       "durationMs": 48507,
+       "unit": 23,
+       "lesson": 23,
+       "activity": "listening",
+       "part": "Nghe và kiểm tra – bài 5",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine needs some help from Sally at reception. Put the sentences into the correct order to make a conversation. Then listen to Track 47 to check.",
+       "turns": [
+        {
+         "speaker": "Jasmine",
+         "text": "Sally, can you help me with something?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "Sure. What can I do for you?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "I need to rent a car for Diane, but I haven't done it before."
+        },
+        {
+         "speaker": "Sally",
+         "text": "OK. Well, which type of car does she want? 1.6"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Oh, a BMW I think."
+        },
+        {
+         "speaker": "Sally",
+         "text": "No problem. Shall I order one for 9 o'clock?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes. 9 o'clock is fine."
+        },
+        {
+         "speaker": "Sally",
+         "text": "All right, a BMW. Would you like me to ask them to deliver it to the company?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Good idea. Then she can get the keys from you."
+        },
+        {
+         "speaker": "Sally",
+         "text": "OK. Can I do anything else for you?"
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "No, that's all. Thanks a lot."
+        },
+        {
+         "speaker": "Sally",
+         "text": "You're welcome!"
+        }
+       ],
+       "speakers": [
+        "Jasmine",
+        "Sally"
+       ]
+      },
+      {
+       "id": "T48",
+       "cd": 1,
+       "track": 48,
+       "page": 97,
+       "audio": "audio/T48.ogg",
+       "durationMs": 50407,
+       "unit": 23,
+       "lesson": 23,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYour manager needs your help with a business trip. Make suggestions. Play Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "Can you help me?"
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask what he wants.)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "I need to fly to London on Thursday morning."
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer to make a flight reservation for him.)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Oh, thanks very much. And I need a hotel for Thursday and Friday."
+        },
+        {
+         "speaker": "You",
+         "text": "(Offer to reserve a room at the Anchor Hotel.)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Yeah, that's a nice hotel."
+        },
+        {
+         "speaker": "You",
+         "text": "(Ask if he wants anything else.)"
+        },
+        {
+         "speaker": "Manager",
+         "text": "No, that's all at the moment, thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "(Tell him to ask if he needs anything else.)"
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      },
+      {
+       "id": "T49",
+       "cd": 1,
+       "track": 49,
+       "page": 97,
+       "audio": "audio/T49.ogg",
+       "durationMs": 35107,
+       "unit": 23,
+       "lesson": 23,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYour manager needs your help with a business trip. Make suggestions. Play Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Manager",
+         "text": "Can you help me?"
+        },
+        {
+         "speaker": "You",
+         "text": "What can I do for you?"
+        },
+        {
+         "speaker": "Manager",
+         "text": "I need to fly to London on Thursday morning."
+        },
+        {
+         "speaker": "You",
+         "text": "Would you like me to book you a flight?"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Oh, thanks very much. And I need a hotel for Thursday and Friday."
+        },
+        {
+         "speaker": "You",
+         "text": "Shall / reserve a room at the Anchor Hotel?"
+        },
+        {
+         "speaker": "Manager",
+         "text": "Yeah, that's a nice hotel."
+        },
+        {
+         "speaker": "You",
+         "text": "Can I do anything else for you?"
+        },
+        {
+         "speaker": "Manager",
+         "text": "No, that's all at the moment, thanks."
+        },
+        {
+         "speaker": "You",
+         "text": "Well, let me know if you need anything else."
+        }
+       ],
+       "speakers": [
+        "Manager",
+        "You"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  },
+  {
+   "unit": 24,
+   "topic": "Goodbye",
+   "video": null,
+   "grammar": [
+    {
+     "id": "W1_U24_goals",
+     "title": "Mục tiêu bài",
+     "text": "• Saying goodbye politely\n• Thanking people\n• Wishing people a good trip"
+    },
+    {
+     "id": "W1_U24_1",
+     "title": "Did you know?",
+     "text": "When you say goodbye in English to somebody who is important to you, you very often repeat yourself several times like in the example above. It is unusual to simply say Bye and just go. That is seen as unfriendly."
+    },
+    {
+     "id": "W1_U24_2",
+     "title": "Key phrases",
+     "text": "Saying goodbye\n• Well, goodbye then.\n• Yes, goodbye. It was nice seeing you again.\n• Thanks very much for ....\n• I hope you enjoyed your visit.\n\n• Good. I'm glad you enjoyed it.\n• So, see you again soon, I hope.\n• Bye, bye. Take care.\n• Bye. Have a good flight!"
+    },
+    {
+     "id": "W1_U24_3",
+     "title": "Language tip",
+     "text": "When you are thanking someone, make sure you sound enthusiastic about what you did with them. You can use these adjectives to say what you think of something:\nIt was great / fantastic / wonderful / terrific."
+    }
+   ],
+   "lessons": [
+    {
+     "lesson": 24,
+     "title": "Goodbye",
+     "tracks": [
+      {
+       "id": "V24",
+       "cd": 0,
+       "track": 24,
+       "unit": 24,
+       "lesson": 24,
+       "page": 98,
+       "activity": "conversation",
+       "part": "Hội thoại (video)",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine is saying goodbye to John and Paul. Read their conversation",
+       "audio": "audio/V24.ogg",
+       "durationMs": 55832,
+       "turns": [
+        {
+         "speaker": "VD",
+         "text": "and watch the video. Why does it sometimes take longer to get to the airport on Friday? Jasmine So, your taxi should be here soon. John How long is it from here to the airport? Oh, only half an hour normally. But on Friday there's Jasmine sometimes lots of traffic. Paul Well, our flight isn't until 7.00, so we have lots of time. Jasmine Oh, look, there's the taxi! John Well, goodbye then, Jasmine. Jasmine Yes, goodbye. It was nice seeing you again. Paul Yeah, and thanks very much for organizing everything for us. Jasmine My pleasure. I hope you enjoyed your visit. Definitely. It was great visiting the factory and seeing the John equipment in action. Jasmine Good. I'm glad you enjoyed it."
+        },
+        {
+         "speaker": "John",
+         "text": "All right. We must go then."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Yes, the taxi's waiting."
+        },
+        {
+         "speaker": "Paul",
+         "text": "So, see you again soon, I hope."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Bye, bye. Take care."
+        },
+        {
+         "speaker": "Paul",
+         "text": "Thanks, Jasmine. Bye."
+        },
+        {
+         "speaker": "Jasmine",
+         "text": "Bye. Have a good flight!"
+        }
+       ],
+       "speakers": [
+        "VD",
+        "John",
+        "Jasmine",
+        "Paul"
+       ]
+      },
+      {
+       "id": "T50",
+       "cd": 1,
+       "track": 50,
+       "page": 101,
+       "audio": "audio/T50.ogg",
+       "durationMs": 59907,
+       "unit": 24,
+       "lesson": 24,
+       "activity": "conversation",
+       "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are saying goodbye to two visitors to your company. Play Track 50 and speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Visitor 1",
+         "text": "Well, we must go. Goodbye then."
+        },
+        {
+         "speaker": "You",
+         "text": "(goodbye / nice / meet / again)"
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Yes, it was. And thanks for making the hotel reservation."
+        },
+        {
+         "speaker": "You",
+         "text": "(My pleasure I hope / enjoy / visit)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Oh yes, it was great. I learned a lot."
+        },
+        {
+         "speaker": "You",
+         "text": "(l / glad / visit / useful)"
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Definitely. So, see you again soon, I hope."
+        },
+        {
+         "speaker": "You",
+         "text": "(Yes I hope so / too I have / good / flight / goodbye)"
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thanks. Bye."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Bye bye."
+        },
+        {
+         "speaker": "You",
+         "text": "(goodbye)"
+        }
+       ],
+       "speakers": [
+        "Visitor 1",
+        "You",
+        "Visitor 2"
+       ]
+      },
+      {
+       "id": "T51",
+       "cd": 1,
+       "track": 51,
+       "page": 101,
+       "audio": "audio/T51.ogg",
+       "durationMs": 40107,
+       "unit": 24,
+       "lesson": 24,
+       "activity": "conversation",
+       "part": "Hội thoại mẫu – bài 6",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are saying goodbye to two visitors to your company. Play Track 50 and speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
+       "turns": [
+        {
+         "speaker": "Visitor 1",
+         "text": "Well, we must go. Goodbye then."
+        },
+        {
+         "speaker": "You",
+         "text": "Goodbye, it was nice meeting you again."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Yes, it was. And thanks for making the hotel reservation."
+        },
+        {
+         "speaker": "You",
+         "text": "My pleasure. I hope you enjoyed your visit."
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Oh yes, it was great. I learned a lot."
+        },
+        {
+         "speaker": "You",
+         "text": "I'm glad you found your visit useful."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Definitely. So see you again soon, I hope."
+        },
+        {
+         "speaker": "You",
+         "text": "Yes, I hope so too. Have a good flight. Goodbye."
+        },
+        {
+         "speaker": "Visitor 1",
+         "text": "Thanks. Bye."
+        },
+        {
+         "speaker": "Visitor 2",
+         "text": "Bye bye."
+        },
+        {
+         "speaker": "You",
+         "text": "Bye."
+        }
+       ],
+       "speakers": [
+        "Visitor 1",
+        "You",
+        "Visitor 2"
+       ]
+      }
+     ],
+     "vocabulary": null,
+     "readingWriting": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+29
+Getting information
+4
+28
+27
+26
+25
+30
+31
+32
+Green
+Concourse
+Restrooms
+X-ray
+Airport Security
+Bookstore
+Blue
+Concourse
+Restrooms
+X-ray
+Airport Security
+Flower Shop
+3
+2
+1
+To Main Terminal
+Seattle/Tacoma airport: Agent X's map.
+5
+6
+7
+8
+115

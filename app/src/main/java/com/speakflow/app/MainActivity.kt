@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoStories
 import androidx.compose.material.icons.rounded.Forum
+import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Memory
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material3.Icon
@@ -20,17 +21,23 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
 import com.speakflow.app.ui.screens.FreeChatScreen
 import com.speakflow.app.ui.screens.HomeScreen
 import com.speakflow.app.ui.screens.ModelManagerScreen
 import com.speakflow.app.ui.screens.PracticeScreen
 import com.speakflow.app.ui.screens.PronunciationBankScreen
+import com.speakflow.app.data.model.SnBook
+import com.speakflow.app.ui.screens.SpeakNowCourseScreen
+import com.speakflow.app.ui.screens.SpeakNowLessonScreen
 import com.speakflow.app.ui.theme.SpeakFlowTheme
 import com.speakflow.app.ui.viewmodel.SpeakFlowViewModel
+import com.speakflow.app.ui.viewmodel.SpeakNowViewModel
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -46,13 +53,17 @@ class MainActivity : ComponentActivity() {
 
 private enum class MainTab(val route: String, val label: String) {
     HOME("home", "Luyện nói"),
+    SPEAK_NOW("speaknow", "Speak Now"),
     FREE_CHAT("free_chat", "Chat tự do"),
     IPA_BANK("ipa_bank", "Sổ lỗi IPA"),
     MODELS("models", "Mô hình AI")
 }
 
 @Composable
-private fun SpeakFlowRoot(viewModel: SpeakFlowViewModel = viewModel()) {
+private fun SpeakFlowRoot(
+    viewModel: SpeakFlowViewModel = viewModel(),
+    speakNowViewModel: SpeakNowViewModel = viewModel()
+) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
@@ -65,6 +76,7 @@ private fun SpeakFlowRoot(viewModel: SpeakFlowViewModel = viewModel()) {
                     MainTab.entries.forEach { tab ->
                         val icon = when (tab) {
                             MainTab.HOME -> Icons.Rounded.RecordVoiceOver
+                            MainTab.SPEAK_NOW -> Icons.Rounded.School
                             MainTab.FREE_CHAT -> Icons.Rounded.Forum
                             MainTab.IPA_BANK -> Icons.Rounded.AutoStories
                             MainTab.MODELS -> Icons.Rounded.Memory
@@ -100,6 +112,26 @@ private fun SpeakFlowRoot(viewModel: SpeakFlowViewModel = viewModel()) {
                         viewModel.openScenario(scenarioId, mode)
                         navController.navigate("practice")
                     }
+                )
+            }
+            composable(MainTab.SPEAK_NOW.route) {
+                SpeakNowCourseScreen(
+                    viewModel = speakNowViewModel,
+                    onOpenLesson = { book, lesson -> navController.navigate("speaknow/${book.id}/lesson/$lesson") }
+                )
+            }
+            composable(
+                route = "speaknow/{book}/lesson/{lesson}",
+                arguments = listOf(
+                    navArgument("book") { type = NavType.StringType },
+                    navArgument("lesson") { type = NavType.IntType }
+                )
+            ) { entry ->
+                SpeakNowLessonScreen(
+                    viewModel = speakNowViewModel,
+                    book = SnBook.fromId(entry.arguments?.getString("book")),
+                    lessonNumber = entry.arguments?.getInt("lesson") ?: 1,
+                    onBack = { navController.popBackStack() }
                 )
             }
             composable(MainTab.FREE_CHAT.route) {

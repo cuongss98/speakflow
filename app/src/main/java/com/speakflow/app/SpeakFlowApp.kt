@@ -4,6 +4,7 @@ import android.app.Application
 import com.speakflow.app.data.repository.CustomScenarioRepository
 import com.speakflow.app.data.repository.ModelManagerRepository
 import com.speakflow.app.data.repository.ProgressRepository
+import com.speakflow.app.data.repository.SpeakNowRepository
 import com.speakflow.app.engine.LocalLlmRoleplayEngine
 import com.speakflow.app.engine.OfflineSpeechEngine
 import com.speakflow.app.engine.OfflineTtsEngine
@@ -27,6 +28,8 @@ class SpeakFlowApp : Application() {
         private set
     lateinit var modelManagerRepository: ModelManagerRepository
         private set
+    lateinit var speakNowRepository: SpeakNowRepository
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -36,6 +39,7 @@ class SpeakFlowApp : Application() {
         progressRepository = ProgressRepository(this)
         customScenarioRepository = CustomScenarioRepository(this)
         modelManagerRepository = ModelManagerRepository(this)
+        speakNowRepository = SpeakNowRepository(this)
     }
     // Note: Application.onTerminate() is never called on real devices, so engines are not
     // released here; the OS reclaims their resources when the process is killed.

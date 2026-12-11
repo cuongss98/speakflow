@@ -369,7 +369,7 @@ class OfflineSpeechEngine(
                 samples = floatSamples,
                 sampleRate = AudioRecorderPlayer.SAMPLE_RATE
             )
-        } catch (e: Exception) {
+        } catch (e: Throwable) {
             _errorMessage.value = "Không thể chạy Sherpa-ONNX (${e.message}). Đã chuyển về Android Speech STT."
             usingSherpaMode = false
             _activeEngineLabel.value = "Android Speech STT"
