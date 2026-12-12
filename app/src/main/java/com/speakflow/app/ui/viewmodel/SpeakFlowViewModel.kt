@@ -583,7 +583,8 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
                 val resolver = getApplication<Application>().contentResolver
                 val stream = resolver.openOutputStream(destination, "wt")
                     ?: error("Không mở được vị trí lưu file")
-                stream.use { customScenarioRepo.writePersonalBackup(userProgress.value, it) }
+                val academyState = progressRepo.getAcademyStateSnapshot()
+                stream.use { customScenarioRepo.writePersonalBackup(userProgress.value, it, academyState) }
                 _uiState.update { it.copy(backupMessage = "Đã xuất file sao lưu thành công.") }
             } catch (e: Exception) {
                 _uiState.update { it.copy(backupMessage = "Lỗi xuất sao lưu: ${e.message}") }
@@ -599,6 +600,9 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
                 val bundle = resolver.openInputStream(source)?.use { customScenarioRepo.readPersonalBackup(it) }
                     ?: error("Không mở được file sao lưu")
                 progressRepo.replaceProgress(bundle.progress)
+                if (bundle.academyProgress != null) {
+                    progressRepo.replaceAcademyState(bundle.academyProgress)
+                }
                 val added = customScenarioRepo.mergeCustomScenarios(bundle.customScenarios)
                 _uiState.update {
                     it.copy(backupMessage = "Đã khôi phục tiến độ và thêm $added kịch bản cá nhân.")

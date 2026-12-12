@@ -48,9 +48,13 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.material3.Tab
+import androidx.compose.material3.TabRow
+import com.speakflow.app.ui.viewmodel.AcademyViewModel
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
@@ -70,13 +74,19 @@ import com.speakflow.app.ui.viewmodel.SpeakFlowViewModel
 @Composable
 fun HomeScreen(
     viewModel: SpeakFlowViewModel,
-    onOpenScenario: (String, PracticeMode) -> Unit
+    academyViewModel: AcademyViewModel,
+    onOpenScenario: (String, PracticeMode) -> Unit,
+    onOpenAcademyLesson: (String, Int?) -> Unit,
+    onOpenAcademyReview: () -> Unit,
+    onOpenAcademyProgress: () -> Unit
 ) {
     val uiState by viewModel.uiState.collectAsState()
     val progress by viewModel.userProgress.collectAsState()
     val allScenarios by viewModel.allScenarios.collectAsState()
     val activeRoleplayMode by viewModel.roleplayEngine.activeModeLabel.collectAsState()
+    val academyDash by academyViewModel.dashboardState.collectAsState()
 
+    var homeModeTab by remember { mutableIntStateOf(0) }
     var showCreateDialog by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
 
@@ -110,6 +120,33 @@ fun HomeScreen(
             )
         }
 
+        item {
+            TabRow(selectedTabIndex = homeModeTab) {
+                Tab(
+                    selected = homeModeTab == 0,
+                    onClick = { homeModeTab = 0 },
+                    text = { Text("Lộ trình 350–990", fontSize = 13.sp, fontWeight = FontWeight.SemiBold) }
+                )
+                Tab(
+                    selected = homeModeTab == 1,
+                    onClick = { homeModeTab = 1 },
+                    text = { Text("Tình huống nhanh (${allScenarios.size})", fontSize = 13.sp, fontWeight = FontWeight.SemiBold) }
+                )
+            }
+        }
+
+        if (homeModeTab == 0) {
+            academyRoadmapItems(
+                dash = academyDash,
+                isLessonUnlocked = academyViewModel::isLessonUnlocked,
+                onSelectLevel = academyViewModel::selectLevel,
+                onToggleUnlockAll = academyViewModel::toggleUnlockAll,
+                onSelectPillar = academyViewModel::setPillarFilter,
+                onOpenLesson = onOpenAcademyLesson,
+                onOpenReviewCenter = onOpenAcademyReview,
+                onOpenProgress = onOpenAcademyProgress
+            )
+        } else {
         item {
             Column {
                 Row(
@@ -225,6 +262,7 @@ fun HomeScreen(
                     } else null
                 )
             }
+        }
         }
 
         item { Spacer(Modifier.height(12.dp)) }

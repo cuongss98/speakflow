@@ -1,6 +1,7 @@
 package com.speakflow.app
 
 import android.app.Application
+import com.speakflow.app.data.repository.AcademyRepository
 import com.speakflow.app.data.repository.CustomScenarioRepository
 import com.speakflow.app.data.repository.ModelManagerRepository
 import com.speakflow.app.data.repository.ProgressRepository
@@ -30,6 +31,8 @@ class SpeakFlowApp : Application() {
         private set
     lateinit var speakNowRepository: SpeakNowRepository
         private set
+    lateinit var academyRepository: AcademyRepository
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -40,6 +43,7 @@ class SpeakFlowApp : Application() {
         customScenarioRepository = CustomScenarioRepository(this)
         modelManagerRepository = ModelManagerRepository(this)
         speakNowRepository = SpeakNowRepository(this)
+        academyRepository = AcademyRepository(this)
     }
     // Note: Application.onTerminate() is never called on real devices, so engines are not
     // released here; the OS reclaims their resources when the process is killed.

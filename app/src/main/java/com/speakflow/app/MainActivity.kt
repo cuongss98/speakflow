@@ -27,15 +27,19 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.speakflow.app.ui.screens.AcademyLessonScreen
 import com.speakflow.app.ui.screens.FreeChatScreen
 import com.speakflow.app.ui.screens.HomeScreen
+import com.speakflow.app.ui.screens.LearningProgressScreen
 import com.speakflow.app.ui.screens.ModelManagerScreen
 import com.speakflow.app.ui.screens.PracticeScreen
 import com.speakflow.app.ui.screens.PronunciationBankScreen
+import com.speakflow.app.ui.screens.ReviewCenterScreen
 import com.speakflow.app.data.model.SnBook
 import com.speakflow.app.ui.screens.SpeakNowCourseScreen
 import com.speakflow.app.ui.screens.SpeakNowLessonScreen
 import com.speakflow.app.ui.theme.SpeakFlowTheme
+import com.speakflow.app.ui.viewmodel.AcademyViewModel
 import com.speakflow.app.ui.viewmodel.SpeakFlowViewModel
 import com.speakflow.app.ui.viewmodel.SpeakNowViewModel
 
@@ -62,7 +66,8 @@ private enum class MainTab(val route: String, val label: String) {
 @Composable
 private fun SpeakFlowRoot(
     viewModel: SpeakFlowViewModel = viewModel(),
-    speakNowViewModel: SpeakNowViewModel = viewModel()
+    speakNowViewModel: SpeakNowViewModel = viewModel(),
+    academyViewModel: AcademyViewModel = viewModel()
 ) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -108,10 +113,36 @@ private fun SpeakFlowRoot(
             composable(MainTab.HOME.route) {
                 HomeScreen(
                     viewModel = viewModel,
+                    academyViewModel = academyViewModel,
                     onOpenScenario = { scenarioId, mode ->
                         viewModel.openScenario(scenarioId, mode)
                         navController.navigate("practice")
-                    }
+                    },
+                    onOpenAcademyLesson = { lessonId, step ->
+                        academyViewModel.openLesson(lessonId, step)
+                        navController.navigate("academy/lesson/$lessonId")
+                    },
+                    onOpenAcademyReview = { navController.navigate("academy/review") },
+                    onOpenAcademyProgress = { navController.navigate("academy/progress") }
+                )
+            }
+            composable("academy/lesson/{lessonId}") {
+                AcademyLessonScreen(
+                    viewModel = academyViewModel,
+                    onBack = { navController.popBackStack() },
+                    onOpenReviewCenter = { navController.navigate("academy/review") }
+                )
+            }
+            composable("academy/review") {
+                ReviewCenterScreen(
+                    viewModel = academyViewModel,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+            composable("academy/progress") {
+                LearningProgressScreen(
+                    viewModel = academyViewModel,
+                    onBack = { navController.popBackStack() }
                 )
             }
             composable(MainTab.SPEAK_NOW.route) {

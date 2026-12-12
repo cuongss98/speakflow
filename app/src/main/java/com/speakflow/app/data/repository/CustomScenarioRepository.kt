@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.speakflow.app.data.model.AcademyProgressState
 import com.speakflow.app.data.model.DialogueTurn
 import com.speakflow.app.data.model.DifficultyLevel
 import com.speakflow.app.data.model.PersonalBackupBundle
@@ -150,12 +151,17 @@ class CustomScenarioRepository(private val context: Context) {
     }
 
     /** Writes the personal backup JSON to a user-chosen destination (Storage Access Framework). */
-    suspend fun writePersonalBackup(progress: UserProgress, output: OutputStream) =
+    suspend fun writePersonalBackup(
+        progress: UserProgress,
+        output: OutputStream,
+        academyProgress: AcademyProgressState? = null
+    ) =
         withContext(Dispatchers.IO) {
             val bundle = PersonalBackupBundle(
                 exportedAtEpochMs = System.currentTimeMillis(),
                 progress = progress,
-                customScenarios = customScenariosFlow.first()
+                customScenarios = customScenariosFlow.first(),
+                academyProgress = academyProgress
             )
             output.write(json.encodeToString(bundle).toByteArray(Charsets.UTF_8))
             output.flush()
