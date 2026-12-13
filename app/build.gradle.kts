@@ -5,6 +5,11 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+val versionFile = rootProject.file("version.json")
+val versionText = if (versionFile.exists()) versionFile.readText() else ""
+val appVersionCode = Regex("\"versionCode\"\\s*:\\s*(\\d+)").find(versionText)?.groupValues?.get(1)?.toIntOrNull() ?: 2
+val appVersionName = Regex("\"versionName\"\\s*:\\s*\"([^\"]+)\"").find(versionText)?.groupValues?.get(1) ?: "3.1.0"
+
 android {
     namespace = "com.speakflow.app"
     compileSdk = 35
@@ -13,8 +18,8 @@ android {
         applicationId = "com.speakflow.app"
         minSdk = 28
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = appVersionCode
+        versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

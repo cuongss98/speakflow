@@ -182,3 +182,18 @@ data class OfflineModelPack(
     /** True for gated models: the user downloads the file elsewhere and imports it. */
     val requiresManualImport: Boolean = false
 )
+
+@Serializable
+data class RemoteAppVersion(
+    val versionCode: Int,
+    val versionName: String,
+    val apkUrl: String = DEFAULT_MASTER_APK_URL,
+    val releaseNotesVi: String = ""
+) {
+    companion object {
+        const val MASTER_VERSION_URL =
+            "https://raw.githubusercontent.com/cuongss98/speakflow/master/version.json"
+        const val DEFAULT_MASTER_APK_URL =
+            "https://media.githubusercontent.com/media/cuongss98/speakflow/master/app/build/outputs/apk/debug/app-debug.apk"
+    }
+}
