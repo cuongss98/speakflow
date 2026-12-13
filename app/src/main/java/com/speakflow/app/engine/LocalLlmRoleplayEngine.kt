@@ -1,7 +1,10 @@
 package com.speakflow.app.engine
 
+import android.app.ActivityManager
 import android.content.Context
+import android.util.Log
 import com.google.mediapipe.tasks.genai.llminference.LlmInference
+import com.google.mediapipe.tasks.genai.llminference.LlmInferenceSession
 import com.speakflow.app.data.model.DialogueTurn
 import com.speakflow.app.data.model.FreeChatPersona
 import com.speakflow.app.data.model.RoleplayMessage
@@ -10,6 +13,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withTimeoutOrNull
@@ -20,6 +24,51 @@ import kotlinx.coroutines.withContext
 import java.io.File
 
 private const val LLM_TIMEOUT_MS = 45_000L
+private const val LLM_MAX_TOTAL_TOKENS = 1024
+private const val LLM_MAX_PROMPT_TOKENS = 620
+private const val MIN_AVAIL_RAM_LARGE_BYTES = 1_100L * 1024L * 1024L
+private const val MIN_AVAIL_RAM_SMALL_BYTES = 450L * 1024L * 1024L
+
+internal fun isQwenModelFile(fileName: String): Boolean =
+    fileName.contains("qwen", ignoreCase = true)
+
+internal fun formatPromptForModel(
+    modelFileName: String,
+    systemPrompt: String,
+    userPrompt: String
+): String {
+    return if (isQwenModelFile(modelFileName)) {
+        buildString {
+            append("<|im_start|>system\n")
+            append(systemPrompt.trim())
+            append("<|im_end|>\n<|im_start|>user\n")
+            append(userPrompt.trim())
+            append("<|im_end|>\n<|im_start|>assistant\n")
+        }
+    } else {
+        "${systemPrompt.trim()}\n\n${userPrompt.trim()}"
+    }
+}
+
+internal fun buildCompactHistorySnippet(
+    recentHistory: List<RoleplayMessage>,
+    partnerName: String,
+    maxTurns: Int = 3,
+    maxCharsPerTurn: Int = 140
+): String {
+    return recentHistory
+        .takeLast(maxTurns)
+        .joinToString("\n") { msg ->
+            val role = if (msg.isUser) "Learner" else partnerName
+            val cleaned = msg.text.replace(Regex("\\s+"), " ").trim()
+            val clipped = if (cleaned.length > maxCharsPerTurn) {
+                cleaned.take(maxCharsPerTurn - 3).trimEnd() + "..."
+            } else {
+                cleaned
+            }
+            "$role: $clipped"
+        }
+}
 
 /** Reads a `KEY: value` field that may span several lines, up to the next known key. */
 internal fun extractField(raw: String, key: String): String? =
@@ -57,6 +106,8 @@ internal fun isRelevantAnswer(turn: DialogueTurn, utterance: String): Boolean {
 class LocalLlmRoleplayEngine(private val context: Context) {
 
     private var llmInference: LlmInference? = null
+    private var loadedModelPath: String? = null
+    private var loadedModelName: String = ""
 
     private val _isLocalLlmReady = MutableStateFlow(false)
     val isLocalLlmReady: StateFlow<Boolean> = _isLocalLlmReady.asStateFlow()
@@ -64,32 +115,92 @@ class LocalLlmRoleplayEngine(private val context: Context) {
     private val _activeModeLabel = MutableStateFlow("Offline Smart Roleplay (Nhẹ)")
     val activeModeLabel: StateFlow<String> = _activeModeLabel.asStateFlow()
 
+    private val inferenceScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val inferenceLock = Mutex()
+
+    /**
+     * Checks installed LLM packs without eagerly allocating gigabytes of native KV-cache at
+     * app startup. Actual MediaPipe model creation happens lazily on the first inference turn
+     * under [inferenceLock] with memory-budget checks.
+     */
     suspend fun initializeIfAvailable() = withContext(Dispatchers.IO) {
         val modelFile = findDownloadedLlmFile()
-        if (modelFile == null) {
-            try {
-                llmInference?.close()
-            } catch (_: Exception) {
+        inferenceLock.withLock {
+            if (modelFile == null) {
+                releaseLocked()
+                _isLocalLlmReady.value = false
+                _activeModeLabel.value = "Offline Smart Roleplay (Nhẹ)"
+                return@withLock
             }
-            llmInference = null
-            _isLocalLlmReady.value = false
-            _activeModeLabel.value = "Offline Smart Roleplay (Nhẹ)"
-            return@withContext
+            if (loadedModelPath != null && loadedModelPath != modelFile.absolutePath) {
+                releaseLocked()
+            }
+            _isLocalLlmReady.value = true
+            _activeModeLabel.value = if (llmInference != null && loadedModelPath == modelFile.absolutePath) {
+                "Local LLM On-Device (${modelFile.nameWithoutExtension})"
+            } else {
+                "Local LLM (${modelFile.nameWithoutExtension}) — sẵn sàng"
+            }
         }
+    }
+
+    private fun releaseLocked() {
         try {
             llmInference?.close()
+        } catch (_: Throwable) {
+        }
+        llmInference = null
+        loadedModelPath = null
+        loadedModelName = ""
+    }
+
+    private fun hasSufficientMemoryForModel(modelFile: File): Boolean {
+        return try {
+            val am = context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
+                ?: return true
+            val memInfo = ActivityManager.MemoryInfo()
+            am.getMemoryInfo(memInfo)
+            val minRequired = if (modelFile.length() > 900_000_000L) {
+                MIN_AVAIL_RAM_LARGE_BYTES
+            } else {
+                MIN_AVAIL_RAM_SMALL_BYTES
+            }
+            !memInfo.lowMemory && memInfo.availMem >= minRequired
+        } catch (_: Throwable) {
+            true
+        }
+    }
+
+    private fun ensureLlmLoadedLocked(modelFile: File): LlmInference? {
+        val existing = llmInference
+        if (existing != null && loadedModelPath == modelFile.absolutePath) {
+            return existing
+        }
+        releaseLocked()
+        if (!hasSufficientMemoryForModel(modelFile)) {
+            _activeModeLabel.value = "Offline Smart Roleplay (RAM trống thấp — đã tạm tắt LLM)"
+            Log.w("LocalLlmRoleplayEngine", "Skipping LLM load due to low free RAM for ${modelFile.name}")
+            return null
+        }
+        return try {
             val options = LlmInference.LlmInferenceOptions.builder()
                 .setModelPath(modelFile.absolutePath)
-                .setMaxTokens(256)
+                .setMaxTokens(LLM_MAX_TOTAL_TOKENS)
+                .setMaxTopK(40)
+                .setPreferredBackend(LlmInference.Backend.CPU)
                 .build()
-            llmInference = LlmInference.createFromOptions(context, options)
-            _isLocalLlmReady.value = true
+            val created = LlmInference.createFromOptions(context, options)
+            llmInference = created
+            loadedModelPath = modelFile.absolutePath
+            loadedModelName = modelFile.name
             _activeModeLabel.value = "Local LLM On-Device (${modelFile.nameWithoutExtension})"
-        } catch (e: Throwable) {
-            llmInference = null
-            _isLocalLlmReady.value = false
+            created
+        } catch (t: Throwable) {
+            releaseLocked()
             _activeModeLabel.value =
-                "Offline Smart Roleplay (Nhẹ) — không nạp được ${modelFile.name}: ${e.message?.take(80) ?: "lỗi không rõ"}"
+                "Offline Smart Roleplay (Nhẹ) — không nạp được ${modelFile.name}: ${t.message?.take(60) ?: "lỗi RAM/native"}"
+            Log.e("LocalLlmRoleplayEngine", "Failed to load ${modelFile.name}", t)
+            null
         }
     }
 
@@ -112,14 +223,18 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         pronunciationScore: Int,
         attempt: Int = 0
     ): RoleplayEvaluation = withContext(Dispatchers.Default) {
-        val llm = llmInference
-        if (llm != null && _isLocalLlmReady.value) {
+        if (_isLocalLlmReady.value) {
             try {
-                val prompt = buildLocalLlmPrompt(scenario, currentTurn, userUtterance)
-                val raw = generateWithTimeout(llm, prompt)
+                val (sysPrompt, userPrompt) = buildRoleplayPromptParts(scenario, currentTurn, userUtterance)
+                val shortUserPrompt = buildRoleplayPromptParts(
+                    scenario = scenario,
+                    currentTurn = currentTurn,
+                    userUtterance = userUtterance.take(240)
+                ).second
+                val raw = generateWithTimeout(sysPrompt, userPrompt, shortUserPrompt)
                 val parsed = raw?.let { parseLlmResponse(it, currentTurn, nextTurn) }
                 if (parsed != null) return@withContext parsed
-            } catch (_: Exception) {
+            } catch (_: Throwable) {
                 // Fall back to lightweight offline engine if inference fails
             }
         }
@@ -127,36 +242,77 @@ class LocalLlmRoleplayEngine(private val context: Context) {
     }
 
     /**
-     * Runs the blocking MediaPipe call off the caller's coroutine so a slow model cannot
-     * freeze the UI "thinking" state forever. On timeout the caller falls back to the
-     * lightweight engine; the stale generation is allowed to finish in the background and
-     * [inferenceLock] keeps a new request from overlapping it.
+     * Runs the blocking MediaPipe call in an isolated [LlmInferenceSession] under [inferenceLock]
+     * with token-budget enforcement and a timeout so long multi-turn chats cannot crash KV cache.
      */
-    private suspend fun generateWithTimeout(llm: LlmInference, prompt: String): String? {
+    private suspend fun generateWithTimeout(
+        systemPrompt: String,
+        userPrompt: String,
+        fallbackShortUserPrompt: String? = null
+    ): String? {
         val job = inferenceScope.async {
-            inferenceLock.withLock { llm.generateResponse(prompt).orEmpty().trim() }
+            inferenceLock.withLock {
+                val modelFile = findDownloadedLlmFile() ?: return@withLock null
+                val llm = ensureLlmLoadedLocked(modelFile) ?: return@withLock null
+                try {
+                    var prompt = formatPromptForModel(modelFile.name, systemPrompt, userPrompt)
+                    val initialTokens = try {
+                        llm.sizeInTokens(prompt)
+                    } catch (_: Throwable) {
+                        prompt.length / 3
+                    }
+                    if (initialTokens > LLM_MAX_PROMPT_TOKENS) {
+                        val compactedUser = (fallbackShortUserPrompt ?: userPrompt).take(800)
+                        prompt = formatPromptForModel(modelFile.name, systemPrompt, compactedUser)
+                        val compactedTokens = try {
+                            llm.sizeInTokens(prompt)
+                        } catch (_: Throwable) {
+                            prompt.length / 3
+                        }
+                        if (compactedTokens > LLM_MAX_PROMPT_TOKENS) {
+                            val hardClippedUser = compactedUser.take(400)
+                            prompt = formatPromptForModel(modelFile.name, systemPrompt, hardClippedUser)
+                        }
+                    }
+
+                    val sessionOptions = LlmInferenceSession.LlmInferenceSessionOptions.builder()
+                        .setTopK(40)
+                        .setTopP(0.9f)
+                        .setTemperature(0.7f)
+                        .build()
+                    LlmInferenceSession.createFromOptions(llm, sessionOptions).use { session ->
+                        session.addQueryChunk(prompt)
+                        session.generateResponse().orEmpty().trim()
+                    }
+                } catch (t: Throwable) {
+                    Log.e("LocalLlmRoleplayEngine", "LLM inference error, falling back safely", t)
+                    if (t is OutOfMemoryError || t.message?.contains("memory", ignoreCase = true) == true) {
+                        releaseLocked()
+                    }
+                    null
+                }
+            }
         }
         return withTimeoutOrNull(LLM_TIMEOUT_MS) { job.await() }
     }
 
-    private val inferenceScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
-    private val inferenceLock = Mutex()
-
-    private fun buildLocalLlmPrompt(
+    private fun buildRoleplayPromptParts(
         scenario: SpeakingScenario,
         currentTurn: DialogueTurn,
         userUtterance: String
-    ): String {
-        return """
+    ): Pair<String, String> {
+        val sysPrompt = """
             You are an English speaking coach playing the role of "${scenario.partnerRole}" in "${scenario.title}".
-            You just asked: "${currentTurn.aiPrompt}"
-            The learner answered: "$userUtterance"
-
-            Reply strictly in 3 short lines:
+            Always reply strictly in 3 short lines:
             REPLY: <natural conversational reply in English, 1-2 sentences, keeping the conversation going>
             BETTER: <a more natural native way the learner could have said their sentence>
             TIP_VI: <1 concise Vietnamese tip on naturalness or phrasing>
         """.trimIndent()
+        val userPrompt = """
+            You just asked: "${currentTurn.aiPrompt}"
+            The learner answered: "$userUtterance"
+        """.trimIndent()
+        return sysPrompt to userPrompt
     }
 
     private fun parseLlmResponse(
@@ -239,25 +395,29 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         userUtterance: String,
         pronunciationScore: Int
     ): RoleplayEvaluation = withContext(Dispatchers.Default) {
-        val llm = llmInference
-        if (llm != null && _isLocalLlmReady.value) {
+        if (_isLocalLlmReady.value) {
             try {
-                val historySnippet = recentHistory.takeLast(4).joinToString("\n") {
-                    (if (it.isUser) "Learner: " else "${persona.name}: ") + it.text
-                }
-                val prompt = """
+                val historySnippet = buildCompactHistorySnippet(
+                    recentHistory = recentHistory,
+                    partnerName = persona.name,
+                    maxTurns = 3,
+                    maxCharsPerTurn = 140
+                )
+                val sysPrompt = """
                     You are ${persona.name}, a ${persona.roleEn}.
                     Have a natural, engaging spoken English conversation.
-                    Recent turns:
-                    $historySnippet
-                    Learner just said: "$userUtterance"
-
                     Reply strictly in 3 short lines:
                     REPLY: <natural 1-2 sentence conversational response asking a relevant follow-up question>
                     BETTER: <a slightly more natural native phrasing of what the learner said>
                     TIP_VI: <1 short Vietnamese tip on speaking fluency or vocabulary>
                 """.trimIndent()
-                val raw = generateWithTimeout(llm, prompt).orEmpty()
+                val userPrompt = """
+                    Recent turns:
+                    $historySnippet
+                    Learner just said: "$userUtterance"
+                """.trimIndent()
+                val shortUserPrompt = "Learner just said: \"${userUtterance.take(240)}\""
+                val raw = generateWithTimeout(sysPrompt, userPrompt, shortUserPrompt).orEmpty()
                 val reply = extractField(raw, "REPLY")
                 val better = extractField(raw, "BETTER")
                 val tipVi = extractField(raw, "TIP_VI")
@@ -270,7 +430,7 @@ class LocalLlmRoleplayEngine(private val context: Context) {
                         usedLocalLlm = true
                     )
                 }
-            } catch (_: Exception) {
+            } catch (_: Throwable) {
                 // Fall back to domain-aware offline partner
             }
         }
@@ -386,11 +546,21 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         )
     }
 
-    fun release() {
-        try {
-            llmInference?.close()
-        } catch (_: Exception) {
+    fun releaseForMemoryPressure() {
+        inferenceScope.launch {
+            inferenceLock.withLock {
+                releaseLocked()
+                if (_isLocalLlmReady.value) {
+                    val file = findDownloadedLlmFile()
+                    if (file != null) {
+                        _activeModeLabel.value = "Local LLM (${file.nameWithoutExtension}) — sẵn sàng"
+                    }
+                }
+            }
         }
-        llmInference = null
+    }
+
+    fun release() {
+        releaseForMemoryPressure()
     }
 }

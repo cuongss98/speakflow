@@ -105,6 +105,12 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                     )
                     Text("• STT hiện tại: $sttLabel", fontSize = 13.sp)
                     Text("• TTS hiện tại: $ttsLabel", fontSize = 13.sp)
+                    OutlinedButton(
+                        onClick = { viewModel.speakText("Hello! SpeakFlow offline voice is ready to practice with you.") },
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)
+                    ) {
+                        Text("Nghe thử giọng TTS", fontSize = 12.sp)
+                    }
                     Text("• Roleplay AI: $roleplayLabel", fontSize = 13.sp)
 
                     Surface(

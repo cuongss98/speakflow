@@ -9,6 +9,7 @@ import android.media.MediaRecorder
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -48,6 +49,9 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
     private var recordJob: Job? = null
     private var playJob: Job? = null
     private var audioRecord: AudioRecord? = null
+    private val recordLock = Any()
+    @Volatile
+    private var isRecordingActive = false
     private var lastPcm: ShortArray = ShortArray(0)
     private var startedAtMs: Long = 0L
 
@@ -64,7 +68,7 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
     private var totalFrames = 0
 
     @SuppressLint("MissingPermission")
-    fun startRecording() {
+    fun startRecording(): Boolean {
         stopPlayback()
         stopRecordingInternal()
 
@@ -72,7 +76,9 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
             SAMPLE_RATE,
             AudioFormat.CHANNEL_IN_MONO,
             AudioFormat.ENCODING_PCM_16BIT
-        ).coerceAtLeast(SAMPLE_RATE / 5)
+        )
+        if (minBuf <= 0) return false
+        val recBufSize = (minBuf * 2).coerceAtLeast(SAMPLE_RATE / 2)
 
         val recorder = try {
             AudioRecord(
@@ -80,29 +86,45 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                 SAMPLE_RATE,
                 AudioFormat.CHANNEL_IN_MONO,
                 AudioFormat.ENCODING_PCM_16BIT,
-                minBuf * 2
+                recBufSize
             )
         } catch (_: Exception) {
-            return
+            return false
         }
 
         if (recorder.state != AudioRecord.STATE_INITIALIZED) {
             recorder.release()
-            return
+            return false
         }
 
-        audioRecord = recorder
+        synchronized(recordLock) {
+            audioRecord = recorder
+            isRecordingActive = true
+        }
         val chunks: MutableList<ShortArray> = java.util.Collections.synchronizedList(mutableListOf())
         collectedChunks = chunks
         silentFrames = 0
         totalFrames = 0
         startedAtMs = System.currentTimeMillis()
-        recorder.startRecording()
+        try {
+            recorder.startRecording()
+        } catch (_: Exception) {
+            synchronized(recordLock) {
+                isRecordingActive = false
+                audioRecord = null
+            }
+            recorder.release()
+            return false
+        }
 
         recordJob = scope.launch(Dispatchers.IO) {
             val buffer = ShortArray(1024)
-            while (isActive && recorder.recordingState == AudioRecord.RECORDSTATE_RECORDING) {
-                val read = recorder.read(buffer, 0, buffer.size)
+            while (isActive && isRecordingActive) {
+                val read = try {
+                    if (!isRecordingActive) -1 else recorder.read(buffer, 0, buffer.size)
+                } catch (_: Exception) {
+                    -1
+                }
                 if (read > 0) {
                     val copy = buffer.copyOf(read)
                     chunks.add(copy)
@@ -117,14 +139,17 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                     if (rms < SILENCE_RMS_THRESHOLD) silentFrames++
                     val normalized = (rms / 6000.0).toFloat().coerceIn(0f, 1f)
                     _amplitude.value = normalized
+                } else if (read < 0) {
+                    break
                 }
             }
         }
+        return true
     }
 
     fun stopRecording(): RecordedAudioStats {
         stopRecordingInternal()
-        val durationMs = (System.currentTimeMillis() - startedAtMs).coerceAtLeast(0L)
+        val wallDurationMs = (System.currentTimeMillis() - startedAtMs).coerceAtLeast(0L)
         val snapshot = synchronized(collectedChunks) { collectedChunks.toList() }
         val totalLen = snapshot.sumOf { it.size }
         val merged = ShortArray(totalLen)
@@ -136,6 +161,12 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
         if (merged.isNotEmpty()) {
             lastPcm = merged
             _hasLastRecording.value = true
+        }
+        val sampleDurationMs = if (merged.isNotEmpty()) (merged.size * 1000L) / SAMPLE_RATE else 0L
+        val durationMs = if (merged.isNotEmpty()) {
+            maxOf(wallDurationMs, sampleDurationMs).coerceAtLeast(300L)
+        } else {
+            wallDurationMs
         }
         val hesitation = if (totalFrames > 0) {
             ((silentFrames.toFloat() / totalFrames) * 100f).toInt().coerceIn(0, 100)
@@ -150,6 +181,10 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
         if (lastPcm.isEmpty()) return
         stopPlayback()
         val samples = lastPcm
+        val padFrames = (SAMPLE_RATE * 0.08f).toInt().coerceAtLeast(256)
+        val padded = ShortArray(samples.size + padFrames) { i ->
+            if (i < samples.size) samples[i] else 0
+        }
 
         playJob = scope.launch(Dispatchers.IO) {
             _isPlayingBack.value = true
@@ -157,7 +192,13 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                 SAMPLE_RATE,
                 AudioFormat.CHANNEL_OUT_MONO,
                 AudioFormat.ENCODING_PCM_16BIT
-            ).coerceAtLeast(4096)
+            )
+            if (minBuf <= 0) {
+                _isPlayingBack.value = false
+                return@launch
+            }
+            val rawBuf = maxOf(minBuf * 2, 8192)
+            val bufferSize = if (rawBuf % 2 == 0) rawBuf else rawBuf + 1
 
             val track = AudioTrack.Builder()
                 .setAudioAttributes(
@@ -173,20 +214,51 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                         .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
                         .build()
                 )
-                .setBufferSizeInBytes(minBuf)
+                .setBufferSizeInBytes(bufferSize)
                 .setTransferMode(AudioTrack.MODE_STREAM)
                 .build()
 
+            if (track.state != AudioTrack.STATE_INITIALIZED) {
+                track.release()
+                _isPlayingBack.value = false
+                return@launch
+            }
+
             try {
+                track.setVolume(AudioTrack.getMaxVolume())
                 track.play()
                 var pos = 0
                 val chunkSize = 1024
-                while (isActive && pos < samples.size) {
-                    val len = minOf(chunkSize, samples.size - pos)
-                    track.write(samples, pos, len)
-                    pos += len
+                while (isActive && pos < padded.size) {
+                    val len = minOf(chunkSize, padded.size - pos)
+                    val written = track.write(padded, pos, len, AudioTrack.WRITE_BLOCKING)
+                    if (written < 0) break
+                    pos += written
                 }
-                track.stop()
+                if (isActive) {
+                    val totalFrames = padded.size
+                    val expectedMs = (totalFrames * 1000L / SAMPLE_RATE).coerceAtLeast(200L)
+                    val deadline = System.currentTimeMillis() + expectedMs + 1200L
+                    var lastHead = -1
+                    var stagnantSinceMs = System.currentTimeMillis()
+                    while (isActive && System.currentTimeMillis() < deadline) {
+                        val head = track.playbackHeadPosition
+                        if (head >= totalFrames) break
+                        val now = System.currentTimeMillis()
+                        if (head != lastHead) {
+                            lastHead = head
+                            stagnantSinceMs = now
+                        } else if (head >= (totalFrames * 0.9f).toInt() && now - stagnantSinceMs > 600L) {
+                            break
+                        }
+                        delay(25L)
+                    }
+                    track.stop()
+                } else {
+                    track.pause()
+                    track.flush()
+                    track.stop()
+                }
             } catch (_: Exception) {
                 // Ignore playback interruption
             } finally {
@@ -203,14 +275,22 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
     }
 
     private fun stopRecordingInternal() {
+        val recorderToStop: AudioRecord?
+        synchronized(recordLock) {
+            isRecordingActive = false
+            recorderToStop = audioRecord
+            audioRecord = null
+        }
+        try {
+            recorderToStop?.stop()
+        } catch (_: Exception) {
+        }
         recordJob?.cancel()
         recordJob = null
         try {
-            audioRecord?.stop()
+            recorderToStop?.release()
         } catch (_: Exception) {
         }
-        audioRecord?.release()
-        audioRecord = null
     }
 
     fun release() {

@@ -150,10 +150,11 @@ data class PersonalBackupBundle(
     val exportedAtEpochMs: Long,
     val progress: UserProgress,
     val customScenarios: List<SpeakingScenario>,
-    val schemaVersion: Int = CURRENT_SCHEMA_VERSION
+    val schemaVersion: Int = CURRENT_SCHEMA_VERSION,
+    val academyProgress: AcademyProgressState? = null
 ) {
     companion object {
-        const val CURRENT_SCHEMA_VERSION = 1
+        const val CURRENT_SCHEMA_VERSION = 2
     }
 }
 

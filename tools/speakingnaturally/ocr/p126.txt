@@ -1,0 +1,36 @@
+Unit 11
+Agent X
+General situation: You and your partner are undercover agents work-
+ing for an international agency that is trying to promote world peace.
+You have an envelope of top secret information that your partner,
+Agent Y, is going to pick up from you at the Seattlerracoma airport.
+Agent Y will be flying in from Chicago. Your organization in Chicago
+needs this secret information immediately.
+Agent Y is supposed to call you to make arrangements with you to
+pick up the envelope. You have some scheduling information that Y
+will need.
+Since Agent Y is known in Seattle, it is very dangerous for Y to be
+there very long. Y must make the return flight as soon as possible
+after landing.
+Your goal in this conversation will be to give Agent Y the informa-
+tion needed to make travel plans and to arrange the time and place of
+your meeting. You have never met before.
+Your specific information: You have a map of the airport (page 115).
+Agent Y does not.
+DAILY FLIGHT SCHEDULE - NORTHWEST ORIENT
+(all times are local)
+DEPARTS SEATTLE/TACOMA
+7:25 a.m.
+3:05 p.m.
+5:45 p.m.
+10:00 p.m.
+ARRIVES CHICAGO/O'HARE
+11:30 a.m. non-stop
+7:10 p.m. non-stop
+10:45 p.m. 2 stops
+2:05 a.m. non-stop
+All flights depart from Gate 30, on the Green Concourse.
+You know that the airport security check will take 3 minutes to get
+through, since there may be a line. You also know that check-in and
+seating at Gate 30 will take at least 5 minutes.
+114

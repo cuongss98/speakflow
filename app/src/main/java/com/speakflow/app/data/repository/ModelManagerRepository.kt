@@ -130,7 +130,25 @@ class ModelManagerRepository(private val context: Context) {
                     it.copy(isDownloading = true, progress = 0.96f, statusMessage = "Đang giải nén mô hình ONNX...")
                 }
                 val destParent = targetFile.parentFile ?: context.filesDir
-                extractTarBz2(tempFile, destParent)
+                val stagingDir = File(destParent, ".extract_${pack.id}")
+                try {
+                    stagingDir.deleteRecursively()
+                    extractTarBz2(tempFile, stagingDir)
+                    // Only publish the extracted files once the whole archive is unpacked.
+                    resolveExtractedDir(pack).deleteRecursively()
+                    stagingDir.listFiles()?.forEach { child ->
+                        val dest = File(destParent, child.name)
+                        if (dest.exists()) dest.deleteRecursively()
+                        if (!child.renameTo(dest)) {
+                            throw IllegalStateException("Không thể lưu mô hình vào ${destParent.name}")
+                        }
+                    }
+                } catch (t: Throwable) {
+                    resolveExtractedDir(pack).deleteRecursively()
+                    throw t
+                } finally {
+                    stagingDir.deleteRecursively()
+                }
                 tempFile.delete()
                 if (!isPackInstalled(pack)) {
                     throw IllegalStateException("Giải nén xong nhưng không tìm thấy file .onnx")

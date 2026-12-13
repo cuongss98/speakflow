@@ -118,8 +118,14 @@ class OfflineSpeechEngine(
         totalRmsTicks = 0
 
         if (usingSherpaMode) {
+            val started = audioRecorder.startRecording()
+            if (!started) {
+                _isListening.value = false
+                _isProcessing.value = false
+                _errorMessage.value = "Không mở được micro. Hãy kiểm tra quyền Micro hoặc đóng ứng dụng khác đang dùng micro."
+                return
+            }
             _isListening.value = true
-            audioRecorder.startRecording()
             amplitudeJob?.cancel()
             amplitudeJob = scope.launch {
                 audioRecorder.amplitude.collect { amp ->
@@ -278,6 +284,15 @@ class OfflineSpeechEngine(
             _isProcessing.value = true
             val stats = audioRecorder.stopRecording()
             scope.launch(Dispatchers.Default) {
+                if (isLikelySilence(stats.pcmSamples, AudioRecorderPlayer.SAMPLE_RATE)) {
+                    withContext(Dispatchers.Main) {
+                        _isProcessing.value = false
+                        if (_errorMessage.value == null) {
+                            _errorMessage.value = "Âm thanh quá nhỏ hoặc chưa có giọng nói. Hãy nói to và gần micro hơn."
+                        }
+                    }
+                    return@launch
+                }
                 val transcript = runSherpaOfflineDecode(stats.pcmSamples)
                 if (transcript.isBlank()) {
                     // Never leave the user hanging on an empty result.
@@ -369,7 +384,7 @@ class OfflineSpeechEngine(
                 samples = floatSamples,
                 sampleRate = AudioRecorderPlayer.SAMPLE_RATE
             )
-        } catch (e: Exception) {
+        } catch (e: Throwable) {
             _errorMessage.value = "Không thể chạy Sherpa-ONNX (${e.message}). Đã chuyển về Android Speech STT."
             usingSherpaMode = false
             _activeEngineLabel.value = "Android Speech STT"
@@ -395,6 +410,42 @@ class OfflineSpeechEngine(
 private const val OFFLINE_RETRY_COOLDOWN_MS = 10 * 60 * 1000L
 
 internal const val SHERPA_DECODER_IMPLEMENTED = true
+private const val WHISPER_MAX_CHUNK_SEC = 28
+
+private val WHISPER_TAG_REGEX = Regex("\\[[^\\]]*\\]|\\([^)]*\\)|♪[^♪]*♪|[♪♫]+")
+
+internal fun cleanWhisperTranscript(raw: String): String {
+    return raw
+        .replace(WHISPER_TAG_REGEX, " ")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+}
+
+internal fun isLikelySilence(pcmSamples: ShortArray, sampleRate: Int = 16_000): Boolean {
+    if (pcmSamples.size < sampleRate / 5) return true
+    var peak = 0
+    var sumSq = 0.0
+    for (s in pcmSamples) {
+        val v = s.toInt()
+        val absV = if (v < 0) -v else v
+        if (absV > peak) peak = absV
+        sumSq += v.toDouble() * v.toDouble()
+    }
+    val rms = kotlin.math.sqrt(sumSq / pcmSamples.size)
+    return peak < 250 || rms < 90.0
+}
+
+internal fun splitAudioChunks(totalSamples: Int, maxChunkSamples: Int): List<IntRange> {
+    if (totalSamples <= 0 || maxChunkSamples <= 0) return emptyList()
+    val ranges = mutableListOf<IntRange>()
+    var start = 0
+    while (start < totalSamples) {
+        val endExclusive = minOf(start + maxChunkSamples, totalSamples)
+        ranges.add(start until endExclusive)
+        start = endExclusive
+    }
+    return ranges
+}
 
 internal data class WhisperModelFiles(
     val encoder: File,
@@ -430,16 +481,27 @@ internal object SherpaOnnxReflectBridge {
         val modelFiles = findWhisperFiles(modelDir)
             ?: throw IllegalStateException("Thiếu file encoder/decoder/tokens của Whisper trong ${modelDir.name}")
 
+        val chunkRanges = splitAudioChunks(samples.size, WHISPER_MAX_CHUNK_SEC * sampleRate)
         synchronized(lock) {
             val recognizer = getOrCreateRecognizer(modelFiles)
-            val stream = recognizer.createStream()
-            return try {
-                stream.acceptWaveform(samples, sampleRate)
-                recognizer.decode(stream)
-                recognizer.getResult(stream).text.trim()
-            } finally {
-                stream.release()
+            val parts = mutableListOf<String>()
+            for (range in chunkRanges) {
+                val slice = if (range.first == 0 && range.last + 1 == samples.size) {
+                    samples
+                } else {
+                    samples.copyOfRange(range.first, range.last + 1)
+                }
+                val stream = recognizer.createStream()
+                try {
+                    stream.acceptWaveform(slice, sampleRate)
+                    recognizer.decode(stream)
+                    val cleaned = cleanWhisperTranscript(recognizer.getResult(stream).text)
+                    if (cleaned.isNotBlank()) parts += cleaned
+                } finally {
+                    stream.release()
+                }
             }
+            return parts.joinToString(" ").trim()
         }
     }
 

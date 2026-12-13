@@ -1,0 +1,242 @@
+# Speak Now 2 → SpeakFlow: nén audio & lộ trình module
+
+Nguồn: thư mục `Speak Now 2/` (đã xóa vào Thùng rác ngày 2026-12-11 sau khi dựng xong dữ liệu; app không dùng thư mục này). Muốn chạy lại script dựng nội dung thì phải khôi phục hoặc chép lại thư mục này vào gốc project.
+
+## 1. Hiện trạng dữ liệu nguồn
+
+| Nguồn | Số liệu đo được | Dùng được cho app? |
+|---|---|---|
+| `Video & Audio/*.mp3` | 84 file, MP3 128 kbps, tổng **98,3 phút / 90,6 MB** | Có – lõi của module |
+| `Video & Audio/*.mp4` | 8 video (mỗi video 4 bài), tổng **221 MB** | Tùy chọn, không đưa vào APK |
+| `Class Audio Script.docx` | 1.082 dòng, **84 mục `[CD n Track m]`** khớp 1-1 với 84 mp3 | **Rất tốt**: chữ sạch, có tên người nói, số trang, loại hoạt động |
+| `iTools/.../document/SN2_Vocab_L*.pdf` (32) | PDF có lớp chữ thật, từ vựng + bài tập | Có |
+| `iTools/.../SN2_RW_L*.pdf` (32), `SN2_Grammar_W*.pdf` (8), `SN2_VIDEO_*.pdf` (8) | PDF chữ thật | Có (Reading & Writing, ngữ pháp) |
+| `Student_s book/*.pdf`, `Workbook.pdf`, `Teacher_s book.pdf` | **Ảnh quét**, lớp OCR có sẵn rất lỗi ("Hes I nan") | Không dùng trực tiếp (xem 5) |
+| `iTools` còn lại (`.swf`, `.exe`, `.dll`, ~4.000 xml) | Bài tương tác Flash, trình chạy Windows | Không dùng |
+
+Cấu trúc nội dung rút ra từ audio script:
+- 32 bài (Lesson 1 “Where are you from?” … Lesson 32 “Then what happened?”), 8 unit × 4 bài.
+- Loại track: Conversation 46, Pronunciation 18, Listening 15.
+- Quy ước tên: `SN2_SB_CD1_T02.mp3` = `[CD1 Track 2]` trong script → ghép tự động được, không cần gán tay.
+- Đoạn hội thoại có tên người nói (`Nicole:`, `Brian:`) → tách lượt (turn) được bằng script.
+
+## 2. Nén audio (đã đo thật bằng ffmpeg 9.0.2)
+
+Nguồn: MP3 44,1 kHz **stereo nhưng thực chất là mono** (chênh lệch L−R −49 dB so với tín hiệu −25 dB), nên chuyển mono không mất gì.
+
+Nén thử Unit 1 (10 track, 10,1 MB gốc):
+
+| Phương án | Unit 1 | Toàn bộ 84 track | So với gốc |
+|---|---|---|---|
+| Gốc MP3 128 kbps stereo | 10,10 MB | 90,6 MB | 100% |
+| Opus mono 16 kbps | 1,25 MB | ~11 MB (ước) | ~12% |
+| **Opus mono 24 kbps (đã chọn)** | **1,83 MB** | **17,3 MB (đo thật)** | **~19%** |
+| Opus mono 32 kbps | 2,43 MB | ~22 MB (ước) | ~24% |
+
+Kiểm tra băng tần cao (vùng âm gió s, f, th, sh – quan trọng khi học phát âm): ở 16/24/32 kbps vẫn còn năng lượng tới 16 kHz, không bị cắt dải. Chế độ `-application voip` và `audio` cho dung lượng gần như nhau; chọn `audio` để giữ âm sắc tự nhiên. Đây là phép đo gián tiếp, **vẫn cần nghe thử** (file mẫu 16/24/32 kbps trong scratchpad).
+
+Lệnh đã dùng:
+```
+ffmpeg -i in.mp3 -ac 1 -af "loudnorm=I=-18:TP=-1.5:LRA=11" -ar 48000 \
+       -c:a libopus -b:a 24k -application audio -vbr on -compression_level 10 out.ogg
+```
+- Android phát Opus trong Ogg từ API 21 (`MediaPlayer`/Media3); app `minSdk 28` nên an toàn. Dùng đuôi `.ogg`.
+- Loudnorm −18 LUFS để các track to đều nhau.
+- Giữ **1 file/track** + mốc thời gian từng lượt trong JSON.
+- Phát chậm 0,75× bằng `PlaybackParams` (không đổi cao độ), không cần bản chậm riêng.
+
+## 2b. Nén video
+
+Nguồn: 8 video phim hội thoại người thật (cảnh tĩnh, ít chuyển động), H.264 960×540 23,976 fps ~1,3 Mbps + AAC stereo 112 kbps, tổng ~21,8 phút / 221 MB.
+
+Nén thử Unit 1 (157 s, 27,9 MB gốc), SSIM so với gốc (1,0 = giống hệt):
+
+| Phương án | Dung lượng | % gốc | SSIM |
+|---|---|---|---|
+| H.264 540p CRF 26 | 10,0 MB | 36% | 0,985 |
+| H.264 360p CRF 26 | 5,6 MB | 20% | 0,966 |
+| **HEVC 540p CRF 28 (đã chọn)** | **6,6 MB** | **24%** | **0,982** |
+| HEVC 360p CRF 28 | 4,2 MB | 15% | 0,963 |
+
+Audio trong video: AAC mono 64 kbps (giữ AAC vì Opus trong MP4 trên Android cũ kém chắc chắn hơn). HEVC giải mã được trên Android 5.0+ (có bộ giải mã phần mềm), máy thật hầu hết có giải mã phần cứng. Nếu gặp máy không phát được HEVC thì dùng H.264 360p (~44 MB tổng).
+
+Kết quả nén toàn bộ: xem mục 7.
+
+## 2c. Phân phối
+
+- Audio ~17 MB: đặt trong `assets/` được.
+- Video ~50 MB: nên là **gói tải thêm tùy chọn** (giống gói model hiện có trong `ModelManagerRepository`) hoặc Play Asset Delivery, không nhét vào APK (APK đã nặng thêm ~60 MB do Sherpa).
+
+## 3. Pipeline xử lý nội dung (đã có script, chạy trên máy dev)
+
+Script: `tools/speaknow2/build-content.mjs` (Node, không cần thư viện ngoài; cần `pdftotext`, tùy chọn `FFPROBE`).
+
+```
+node tools/speaknow2/build-content.mjs .
+```
+
+Đầu ra nằm thẳng trong app, `app/src/main/assets/speaknow2/` (được theo dõi trong git; chỉ `Speak Now 2/` bị `.gitignore`):
+- `audio/*.ogg` – 84 track Opus 24 kbps.
+- `video/*.mp4` – 8 video HEVC 540p.
+- `speaknow2.json` – nội dung bài học: unit → lesson → track.
+
+Báo cáo kiểm tay: `tools/speaknow2/review.md` (thống kê + cảnh báo).
+
+Script làm gì:
+1. Đọc thẳng `Class Audio Script.docx` (tự giải zip), tách theo `[CD n Track m]` → bài, trang, loại hoạt động, phần (A/C/A and B), câu lệnh, lượt thoại (người nói + câu; bài nghe được đánh số `item`).
+2. Track phát âm → nhóm theo tiêu đề (“of + vowel sound”, “First syllable”…) và danh sách cụm từ.
+3. Track Conversation C (“Write the two extra sentences”) → tự so với Conversation A để tìm **2 câu thêm** làm đáp án.
+4. `SN2_Vocab_L*.pdf` → toàn văn + **126 câu thoại ngắn** (A:/B:/Mother:...) dùng làm bài luyện nói câu ngắn (hợp với chấm điểm hơn hội thoại dài).
+5. `SN2_RW_L*.pdf`, `SN2_Grammar_W*.pdf`, `SN2_VIDEO_L*.pdf` → toàn văn.
+6. `SN2_WKS_AK.pdf` (đáp án) → chủ đề unit (Friends & Family, Restaurants, Health, Jobs, Free Time, Travel, Style & Fashion, Opinions), đáp án từ vựng, đọc-viết và **đáp án video cloze** (điền từ khi xem video).
+7. Kiểm tra khớp script ↔ file mp3, đọc thời lượng, ghi cảnh báo.
+
+Việc còn lại của pipeline: mốc thời gian từng lượt (chạy Whisper/Sherpa hoặc `silencedetect` rồi căn với script).
+
+## 4. Module trong app (tận dụng cái đã có)
+
+Mô hình dữ liệu mới: `SnLesson(id, unit, title)`, `SnTrack(id, lessonId, page, type, instruction, audioFile)`, `SnTurn(speaker, text, startMs, endMs)`.
+
+| Tính năng | Dựa trên | Tái dùng |
+|---|---|---|
+| **Nghe & bắt chước (shadowing)**: phát từng lượt, lặp A–B, tốc độ 0,75/1,0, ẩn/hiện chữ | Track Conversation (46) | Trình phát âm thanh của `AudioRecorderPlayer` |
+| **Đóng vai hội thoại**: người học đóng một nhân vật, app phát đúng lượt của nhân vật kia bằng audio gốc, chấm lượt của người học | Track Conversation | `OfflineSpeechEngine` + `PronunciationAnalyzer` |
+| **Luyện phát âm theo bài**: nghe mẫu, đọc lại, chấm từng từ | Track Pronunciation (18) | `PhonemeDictionary` (IPA, mẹo lỗi tiếng Việt) |
+| **Nghe hiểu**: nghe rồi trả lời câu hỏi | Track Listening (15) | Câu hỏi lấy từ phần instruction; đáp án cần kiểm tay (script không có đáp án) |
+| **Câu thoại ngắn (luyện nói nhanh)** | 126 câu từ `SN2_Vocab_L*.pdf` | Chấm bằng `PronunciationAnalyzer`; câu ngắn nên STT ổn định hơn |
+| **Từ vựng bài học** | `SN2_Vocab_L*.pdf` + đáp án | Ngân hàng từ phát âm hiện có |
+| **Xem video & điền từ** | 8 video + `SN2_VIDEO_L*` + đáp án cloze | Trình phát video (Media3/`VideoView`), sau đó luyện nói lại các câu trong video |
+| **Đọc – viết / ngữ pháp** | `SN2_RW_L*`, `SN2_Grammar_*` + đáp án T/F | Giai đoạn sau |
+| **Ôn tập, tiến độ** | – | `ProgressRepository` (streak, mastery), gắn theo bài |
+
+Với AI roleplay offline hiện có: dùng nội dung hội thoại gốc làm “kịch bản” để model đóng vai người còn lại, bài nào chưa hợp thì quay về audio gốc.
+
+## 5. Lộ trình đề xuất
+
+| Giai đoạn | Việc | Kết quả kiểm chứng |
+|---|---|---|
+| 0 – Chuẩn bị ✅ | Cài ffmpeg, `.gitignore`, nén thử Unit 1 | Chọn Opus 24 kbps (chờ nghe thử xác nhận) |
+| 1 – Pipeline ✅ (trừ mốc thời gian) | Script docx/PDF → JSON, nén toàn bộ audio + video | 84/84 track khớp audio; còn mốc thời gian từng lượt |
+| 2 – Dữ liệu & màn hình bài học ✅ (chưa build) | Repository, danh sách Unit/Lesson/Track, nghe audio gốc | Duyệt được 32 bài |
+| 3 – Nghe & bắt chước | Phát theo lượt, lặp, đổi tốc độ | Dùng được với Unit 1 |
+| 4 – Đóng vai & chấm | Nối STT + chấm điểm, tiến độ theo bài | Hoàn thành 1 bài end-to-end |
+| 5 – Phát âm, từ vựng, nghe hiểu | 3 module còn lại | Đủ 8 unit |
+| 6 – Hoàn thiện | Gói asset, test, tối ưu bộ nhớ | Build release, thử trên máy thật |
+
+Làm Unit 1 end-to-end trước (giai đoạn 0–4) để kiểm chứng chất lượng nén và chất lượng chấm, rồi mới nhân ra 7 unit còn lại.
+
+## 6. Rủi ro và lưu ý
+
+- **Bản quyền**: nội dung thuộc Oxford University Press. Dùng cá nhân/local thì ổn; không đưa lên git công khai, không phát hành app kèm nội dung này. Thư mục hiện đang là *chưa theo dõi* trong git và nặng ~800 MB – dễ bị `git add .` nhầm.
+- **PDF quét**: sách học viên, workbook, teacher's book chỉ là ảnh. Muốn dùng phải OCR lại bằng công cụ tốt; đáp án bài nghe nằm trong teacher's book nên hiện chưa có nguồn sạch.
+- **Mốc thời gian lượt nói** cần căn tự động rồi kiểm tay; nếu lệch thì phải chỉnh JSON.
+- **Chưa xác minh**: chưa nghe thử chất lượng nén, chưa thử phát Opus/HEVC trên máy Android thật, chưa build app.
+
+## 7. Kết quả build (2026-12-11)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Audio | 84 file `.ogg`, **17,3 MB** (gốc 90,6 MB → 19%), tổng 99,2 phút |
+| Video | 8 file HEVC 540p, **61,8 MB** (gốc 221 MB → 28%) |
+| `speaknow2.json` | 360 KB: 8 unit, 32 bài, 84 track (48 hội thoại, 20 phát âm, 16 nghe), 673 lượt thoại, 124 câu thoại ngắn, 8 video với đáp án cloze (U1–U7: 15 chỗ trống, U8: 13) |
+| Cảnh báo cần kiểm tay | 5 – lỗi trong chính file script gốc: CD1_T09 thiếu câu đầu của Luke/Ellen, CD2_T10 Lisa nói 2 lượt liền, CD1_T40 một đoạn không đánh số, CD1_T10/T15 tìm ra 3 câu thêm thay vì 2 |
+
+Tổng nội dung offline: **~79 MB** (audio 17 MB bắt buộc + video 62 MB tùy chọn).
+
+## 8. Giai đoạn 2 – đã làm (2026-12-11, chưa build/chạy thử)
+
+| File | Nội dung |
+|---|---|
+| `data/model/SpeakNowModels.kt` | Model `SnCourse/SnUnit/SnLesson/SnTrack/SnLine/...` khớp `speaknow2.json` (kotlinx.serialization, bỏ qua trường lạ) |
+| `data/repository/SpeakNowRepository.kt` | Đọc JSON từ assets một lần (IO thread, có cache, kiểm tra `schema`), mở audio/video bằng `openFd` |
+| `engine/AssetAudioPlayer.kt` | `MediaPlayer` phát 1 track, đổi tốc độ 0,75×/1,0× giữ cao độ |
+| `ui/viewmodel/SpeakNowViewModel.kt` | Trạng thái tải dữ liệu + phát audio |
+| `ui/screens/SpeakNowScreens.kt` | Danh sách 8 unit × 4 bài; màn hình bài: từng track (loại, trang, thời lượng, câu lệnh, nút nghe), ẩn/hiện lời thoại, nhóm phát âm, đáp án “2 câu thêm”, câu thoại ngắn, worksheet đọc-viết + đáp án |
+| `MainActivity.kt` | Tab mới “Speak Now”, route `speaknow/lesson/{lesson}` |
+| `test/SpeakNowContentTest.kt` | Kiểm tra dữ liệu thật: 8 unit, 32 bài, 84 track có file audio + thời lượng, 8 video có đáp án cloze, chặn schema lạ |
+
+Chưa có trong giai đoạn 2: phát video (giai đoạn 5), phát theo từng lượt và lặp A–B (cần mốc thời gian, giai đoạn 3), chấm điểm (giai đoạn 4).
+
+## 9. Speak Now 3 (2026-12-11, chưa build/chạy thử)
+
+Khóa thứ hai, cùng định dạng JSON (`schema: 1`) và cùng màn hình với Speak Now 2. Nguồn: thư mục `Speak Now 3/` (380 MB, bị `.gitignore`) – đã chuyển vào Thùng rác (2026-12-11); app không dùng nó, chỉ cần khôi phục khi muốn chạy lại các script dưới đây.
+
+**Nguồn khác SN2 thế nào**
+
+| Nguồn | Dùng? | Ghi chú |
+|---|---|---|
+| `Class Audio Script.doc` (Word 97) | Có | Chuyển sang .docx bằng Word (COM) rồi đọc như SN2 |
+| 88 mp3 + 8 mp4 | Có | Giống SN2: stereo thực chất mono (L−R −91 dB), video 960×540 ~1,3 Mbps |
+| `Video Scripts.docx` | Có | Lời thoại 8 video, 259 dòng – SN2 không có |
+| `Grammar Presentations/*.ppt` (13 file) | Có | Trích chữ bằng PowerPoint (COM), bỏ dòng lặp do hiệu ứng slide; "Unit 1 to 4" trong tên file = bài 1–4 = Unit 1 |
+| Workbook, Teacher's book, Student's book (PDF) | Không | Bản scan, lớp OCR hỏng nặng; chỉ đọc tay mục lục để lấy 8 chủ đề unit. Không có worksheet từ vựng/đọc-viết/cloze như SN2 |
+
+**Các bước dựng lại** (từ thư mục `speakflow-master`):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/speaknow3/extract-office.ps1 .
+```
+```bash
+FFMPEG=<ffmpeg.exe> bash tools/speaknow3/encode-media.sh .
+FFPROBE=<ffprobe.exe> node tools/speaknow3/build-content.mjs .
+```
+
+`encode-media.sh` dùng đúng thông số SN2 (Opus 24 kbps mono −18 LUFS; HEVC 540p CRF 28 + AAC 64k mono), ghi ra file `.part` rồi mới đổi tên nên không để lại file dở. Lưu ý: lần chạy thứ hai của `extract-office.ps1` trên máy này bị Word treo im lặng (không thấy hộp thoại); lần đầu chạy bình thường. Nếu treo: tắt WINWORD rồi chạy lại.
+
+**Kết quả**
+
+| Hạng mục | Kết quả |
+|---|---|
+| Audio | 88 file `.ogg`, **19,1 MB** (gốc 103,6 MB → 18%), độ lớn −18,4 LUFS, thời lượng khớp gốc |
+| Video | 8 file HEVC 540p, **56,2 MB** (gốc 220 MB → 26%), SSIM U1 = 0,985 |
+| `speaknow3.json` | 209 KB: 8 unit (People, Vacation, Errands, Stories, Friends, Business, Culture, Future), 32 bài, 88 track (48 hội thoại, 22 phát âm, 18 nghe), 722 lượt thoại, 16 hội thoại C với đáp án 3 câu thêm, 8 lời thoại video, 13 bài ngữ pháp |
+| Lỗi trong script gốc đã sửa tự động (ghi ở `tools/speaknow3/review.md`) | `[CD1 Track 38]` ghi 2 lần → lần 2 là Track 40 (đã đối chiếu thời lượng: 73 s, khớp hội thoại C); CD2_T34 thiếu "Page N"; 3 dòng "Brandon …" thiếu dấu hai chấm; số bài dính cuối dòng ("dog food23"); tên bài 27 thiếu "What" |
+
+Script tìm "câu thêm" theo từng lượt thoại (không theo cả bài), vì một câu như "I'm not sure." có thể mới ở lượt này nhưng đã có ở lượt khác.
+
+**App**
+
+| File | Thay đổi |
+|---|---|
+| `SpeakNowModels.kt` | `enum SnBook` (SN2, SN3: thư mục assets + tên JSON); `SnVideo.script` (lời thoại video) |
+| `SpeakNowRepository.kt` | Cache theo từng khóa; `course(book)`, `openMedia(book, path)` |
+| `SpeakNowViewModel.kt` | Chọn khóa (`selectBook`), id phát audio có tiền tố khóa (CD1_T02 có ở cả hai khóa) |
+| `SpeakNowScreens.kt` | Chip chọn Speak Now 2 / 3; số "câu thêm" lấy theo dữ liệu (SN2: 2, SN3: 3); mục "Tài liệu Unit" dưới mỗi bài: lời thoại video, worksheet cloze (SN2), ngữ pháp |
+| `MainActivity.kt` | Route `speaknow/{book}/lesson/{lesson}` |
+| `SpeakNowContentTest.kt` | Kiểm tra cả hai khóa; SN3 thêm lời thoại video + ngữ pháp |
+
+APK thêm ~75 MB nữa (tổng nội dung Speak Now ~151 MB, chưa kể ~60 MB Sherpa) – càng nên tách video thành gói tải thêm (mục 2c).
+
+## 10. Speaking Naturally (2026-12-11, chưa build/chạy thử)
+
+**Nguồn**: `C:\Dev\Speaking naturally Cambridge.zip` (Tillitt & Bruder, Cambridge University Press 1985 – có bản quyền, chỉ dùng cá nhân, repo riêng tư). Đã chép vào `Speaking Naturally/` (git-ignore): `book.pdf` (128 trang scan, **không có lớp text**) và `audio/` (47 mp3 từ băng cassette, 128 kbps stereo, ~−12 LUFS, đỉnh bị méo, tên file bị cắt cụt).
+
+Sau khi build xong, thư mục `Speaking Naturally/` đã được chuyển vào Thùng rác (app chỉ dùng assets). Muốn chạy lại bước 2 thì giải nén zip gốc và đặt lại: PDF thành `Speaking Naturally/book.pdf`, 47 mp3 vào `Speaking Naturally/audio/` (giữ tên gốc, khớp `audio-map.tsv`). Bước 3 chỉ cần `ocr/` và assets, không cần nguồn.
+
+**Các bước** (chạy lại được từ đầu):
+
+1. `powershell -ExecutionPolicy Bypass -File tools/speakingnaturally/ocr-pdf.ps1 -Pdf "Speaking Naturally/book.pdf" -OutDir tools/speakingnaturally/ocr` – render trang bằng `Windows.Data.Pdf` và OCR bằng `Windows.Media.Ocr` (có sẵn trên Windows 10/11, không cài thêm). Kết quả `ocr/pNNN.txt` + `ocr/pNNN.tsv` (tọa độ từng từ, 1,6 MB) **được commit**, nên build không cần OCR lại.
+2. `FFMPEG=<ffmpeg> bash tools/speakingnaturally/encode-audio.sh .` – thông số SN2 (Opus 24 kbps mono, loudnorm −18, 48 kHz); tên file theo `audio-map.tsv`.
+3. `FFPROBE=<ffprobe> node tools/speakingnaturally/build-content.mjs .` → `app/src/main/assets/speakingnaturally/speakingnaturally.json` + `tools/speakingnaturally/review.md`.
+
+**Cách tách nội dung**: OCR trả cột tên người nói và cột lời thoại thành các dòng riêng, nên script dựng lại trang từ tọa độ từ: cắt ô ở khoảng trống > 50 px (khoảng cách từ thường 16–24 px, căn đều ≤ 44 px), gom ô thành hàng theo chiều cao. Bảng "Phrases" (2–3 cột) lấy vị trí cột từ dòng tiêu đề viết hoa; dòng nối tiếp trong ô nhận ra nhờ thụt lề treo hoặc chữ thường. Chữ trong tranh minh họa (toàn chữ hoa) bị bỏ và liệt kê trong `review.md`.
+
+**Đã soát với ảnh trang** (Unit 1–11 Phrases, các hội thoại nghi lỗi): OCR rất chính xác, lỗi chính là dấu "…" in thưa (". . .") hay bị mất. Đã sửa: `FIXES` (0K→OK, GETr1NG, uretchen, "well, OK."…), `TURN_PATCHES` (Unit 10 A "Mel: No…" bị mất), `PHRASE_PATCHES` (Unit 9 "No way!*", "Uh-uh!*" đọc sai/mất), câu bắt đầu giữa chừng ("… you know") được thêm "…", cụm câu kết thúc bằng giới từ ("I apologize for…") được trả lại "…". Mỗi bản sửa không còn dùng tới sẽ bị báo trong `review.md`.
+
+**Ghép audio**: file "(1)", "(2)" là hội thoại thứ 2, 3 của unit. Đã kiểm tra bằng tốc độ nói (29 hội thoại đều 2,3–3,3 từ/giây, bảng trong `review.md`) và, với Unit 4 và Unit 6 (độ dài gần bằng nhau), bằng nhận dạng giọng nói của Windows trên 12 giây đầu.
+
+**Kết quả**
+
+| Hạng mục | Kết quả |
+|---|---|
+| Audio | 47 file `.ogg`, **6,9 MB** (gốc 38 MB), 40,7 phút, ~−19,3 LUFS (gốc méo đỉnh nên loudnorm 1 lượt thấp hơn đích ~1 LU) |
+| `speakingnaturally.json` | 199 KB: 11 unit × 1 bài, 47 track (29 hội thoại, 353 lượt; 18 track cụm câu, 207 cụm câu kèm câu đáp), 44 tài liệu (giới thiệu, từ vựng + câu hỏi thảo luận, bài đọc, luyện tập nhóm) |
+| Còn lại | Phần "Luyện tập nhóm" có chữ viết tay của người dùng sách cũ: phần lớn bị lọc, vài ví dụ còn sót ký tự rác |
+
+**App**
+
+| File | Thay đổi |
+|---|---|
+| `SpeakNowModels.kt` | `SnBook.SPEAKING_NATURALLY` ("snat"); `SnActivity.PHRASES` ("Cụm câu"); `SnTextDoc.title` |
+| `SpeakNowScreens.kt` | Chip chọn sách cuộn ngang (3 sách); track cụm câu hiện bảng như phát âm; tài liệu dùng `title` nếu có |
+| `SpeakNowContentTest.kt` | Kiểm tra 8×4/video/biến thể chỉ cho Speak Now; Speaking Naturally: 11 unit × 1 bài, ≥ 2 hội thoại + cụm câu mỗi unit, người nói, tài liệu có tiêu đề |

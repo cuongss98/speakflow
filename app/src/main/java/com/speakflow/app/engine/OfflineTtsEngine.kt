@@ -6,14 +6,18 @@ import android.media.AudioFormat
 import android.media.AudioTrack
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.util.Log
 import com.k2fsa.sherpa.onnx.OfflineTts
 import com.k2fsa.sherpa.onnx.OfflineTtsConfig
 import com.k2fsa.sherpa.onnx.OfflineTtsModelConfig
 import com.k2fsa.sherpa.onnx.OfflineTtsVitsModelConfig
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -50,6 +54,9 @@ class OfflineTtsEngine(context: Context) {
     private var piperModelPath: String? = null
     private val piperLock = Any()
     private var piperPlayJob: Job? = null
+
+    @Volatile
+    private var activePlaybackToken: Long = 0L
 
     @Volatile
     private var currentUtteranceId: String? = null
@@ -145,6 +152,7 @@ class OfflineTtsEngine(context: Context) {
     }
 
     fun stop() {
+        activePlaybackToken++
         piperPlayJob?.cancel()
         piperPlayJob = null
         currentUtteranceId = null
@@ -154,6 +162,7 @@ class OfflineTtsEngine(context: Context) {
 
     private fun speakWithPiper(text: String, rate: Float) {
         stop()
+        val token = ++activePlaybackToken
         val ttsRoot = File(appContext.filesDir, "models/tts")
         val files = findPiperFiles(ttsRoot)
         if (files == null) {
@@ -165,19 +174,29 @@ class OfflineTtsEngine(context: Context) {
 
         piperPlayJob = ttsScope.launch {
             _isSpeaking.value = true
+            var fellBackToAndroid = false
             try {
                 val audio = synchronized(piperLock) {
                     val engine = getOrCreatePiper(files)
                     engine.generate(text = text, sid = 0, speed = rate)
                 }
                 if (!isActive) return@launch
+                if (audio.samples.isEmpty() || audio.sampleRate <= 0) {
+                    throw IllegalStateException("Piper returned empty audio (samples=${audio.samples.size}, sr=${audio.sampleRate})")
+                }
                 playFloatAudio(audio.samples, audio.sampleRate)
-            } catch (_: Throwable) {
+            } catch (ce: CancellationException) {
+                throw ce
+            } catch (t: Throwable) {
+                Log.e("OfflineTtsEngine", "Piper TTS failed, falling back to Android TTS", t)
                 if (isActive) {
+                    fellBackToAndroid = true
                     speakWithAndroidTts(text, rate)
                 }
             } finally {
-                _isSpeaking.value = false
+                if (!fellBackToAndroid && activePlaybackToken == token) {
+                    _isSpeaking.value = false
+                }
             }
         }
     }
@@ -207,16 +226,28 @@ class OfflineTtsEngine(context: Context) {
         return created
     }
 
-    private fun playFloatAudio(samples: FloatArray, sampleRate: Int) {
-        if (samples.isEmpty() || sampleRate <= 0) return
-        val pcm16 = ShortArray(samples.size) { i ->
-            (samples[i].coerceIn(-1f, 1f) * Short.MAX_VALUE).toInt().toShort()
+    private suspend fun playFloatAudio(samples: FloatArray, sampleRate: Int) {
+        if (samples.isEmpty() || sampleRate <= 0) {
+            throw IllegalStateException("Invalid audio payload (samples=${samples.size}, sr=$sampleRate)")
+        }
+        val padFrames = (sampleRate * 0.08f).toInt().coerceAtLeast(256)
+        val pcmWithPad = ShortArray(samples.size + padFrames) { i ->
+            if (i < samples.size) {
+                (samples[i].coerceIn(-1f, 1f) * Short.MAX_VALUE).toInt().toShort()
+            } else {
+                0
+            }
         }
         val minBuf = AudioTrack.getMinBufferSize(
             sampleRate,
             AudioFormat.CHANNEL_OUT_MONO,
             AudioFormat.ENCODING_PCM_16BIT
-        ).coerceAtLeast(4096)
+        )
+        if (minBuf <= 0) {
+            throw IllegalStateException("Invalid AudioTrack minBufferSize=$minBuf for sr=$sampleRate")
+        }
+        val rawBuf = maxOf(minBuf * 2, 8192)
+        val bufferSize = if (rawBuf % 2 == 0) rawBuf else rawBuf + 1
 
         val track = AudioTrack.Builder()
             .setAudioAttributes(
@@ -232,21 +263,59 @@ class OfflineTtsEngine(context: Context) {
                     .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
                     .build()
             )
-            .setBufferSizeInBytes(minBuf)
+            .setBufferSizeInBytes(bufferSize)
             .setTransferMode(AudioTrack.MODE_STREAM)
             .build()
 
+        if (track.state != AudioTrack.STATE_INITIALIZED) {
+            track.release()
+            throw IllegalStateException("AudioTrack failed to initialize (state=${track.state})")
+        }
+
         try {
+            track.setVolume(AudioTrack.getMaxVolume())
             track.play()
             var offset = 0
             val chunk = 2048
-            while (offset < pcm16.size && piperPlayJob?.isActive == true) {
-                val len = minOf(chunk, pcm16.size - offset)
-                track.write(pcm16, offset, len)
-                offset += len
+            while (offset < pcmWithPad.size && currentCoroutineContext().isActive) {
+                val len = minOf(chunk, pcmWithPad.size - offset)
+                val written = track.write(pcmWithPad, offset, len, AudioTrack.WRITE_BLOCKING)
+                if (written < 0) {
+                    throw IllegalStateException("AudioTrack.write error: $written")
+                }
+                offset += written
             }
-            track.stop()
-        } catch (_: Exception) {
+
+            if (currentCoroutineContext().isActive) {
+                val totalFrames = pcmWithPad.size
+                val expectedMs = (totalFrames * 1000L / sampleRate).coerceAtLeast(200L)
+                val deadline = System.currentTimeMillis() + expectedMs + 1500L
+                var lastHead = -1
+                var stagnantSinceMs = System.currentTimeMillis()
+                while (currentCoroutineContext().isActive && System.currentTimeMillis() < deadline) {
+                    val head = track.playbackHeadPosition
+                    if (head >= totalFrames) break
+                    val now = System.currentTimeMillis()
+                    if (head != lastHead) {
+                        lastHead = head
+                        stagnantSinceMs = now
+                    } else if (head >= (totalFrames * 0.9f).toInt() && now - stagnantSinceMs > 600L) {
+                        break
+                    }
+                    delay(25L)
+                }
+                try {
+                    track.stop()
+                } catch (_: Exception) {
+                }
+            } else {
+                try {
+                    track.pause()
+                    track.flush()
+                    track.stop()
+                } catch (_: Exception) {
+                }
+            }
         } finally {
             track.release()
         }
@@ -281,6 +350,11 @@ class OfflineTtsEngine(context: Context) {
         val tokensTxt = files.firstOrNull { it.isFile && it.name == "tokens.txt" } ?: return null
         val espeakDir = files.firstOrNull { it.isDirectory && it.name == "espeak-ng-data" } ?: return null
         return PiperModelFiles(modelOnnx, tokensTxt, espeakDir)
+    }
+
+    fun releasePiperCache() {
+        stop()
+        releasePiper()
     }
 
     private fun releasePiper() {
