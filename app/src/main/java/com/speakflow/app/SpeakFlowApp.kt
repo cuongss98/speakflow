@@ -6,6 +6,7 @@ import com.speakflow.app.data.repository.CustomScenarioRepository
 import com.speakflow.app.data.repository.ModelManagerRepository
 import com.speakflow.app.data.repository.ProgressRepository
 import com.speakflow.app.data.repository.SpeakNowRepository
+import com.speakflow.app.engine.AppUpdateManager
 import com.speakflow.app.engine.LocalLlmRoleplayEngine
 import com.speakflow.app.engine.OfflineSpeechEngine
 import com.speakflow.app.engine.OfflineTtsEngine
@@ -33,6 +34,8 @@ class SpeakFlowApp : Application() {
         private set
     lateinit var academyRepository: AcademyRepository
         private set
+    lateinit var appUpdateManager: AppUpdateManager
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -44,6 +47,7 @@ class SpeakFlowApp : Application() {
         modelManagerRepository = ModelManagerRepository(this)
         speakNowRepository = SpeakNowRepository(this)
         academyRepository = AcademyRepository(this)
+        appUpdateManager = AppUpdateManager(this)
     }
 
     @Suppress("DEPRECATION")

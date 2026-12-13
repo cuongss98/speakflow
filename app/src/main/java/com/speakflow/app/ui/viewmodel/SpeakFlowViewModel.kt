@@ -73,7 +73,9 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
     private val progressRepo = app.progressRepository
     private val customScenarioRepo = app.customScenarioRepository
     private val modelRepo = app.modelManagerRepository
+    private val updateManager = app.appUpdateManager
 
+    val appUpdateState = updateManager.state
     val freeChatPersonas: List<FreeChatPersona> = CurriculumRepository.freeChatPersonas
     val modelPacks = modelRepo.packs
     val hardwareInfo: DeviceHardwareInfo = modelRepo.getDeviceHardwareInfo()
@@ -574,6 +576,22 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
         viewModelScope.launch {
             roleplayEngine.initializeIfAvailable()
         }
+    }
+
+    fun checkForAppUpdate() {
+        viewModelScope.launch {
+            updateManager.checkForUpdate()
+        }
+    }
+
+    fun downloadAppUpdate() {
+        viewModelScope.launch {
+            updateManager.downloadUpdate()
+        }
+    }
+
+    fun installDownloadedUpdate() {
+        updateManager.installDownloadedApk()
     }
 
     /** Writes the backup to a document the user picked with the system file picker. */
