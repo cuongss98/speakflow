@@ -45,11 +45,14 @@ class AcademyContentAndEngineTest {
         assertEquals("7 TOEIC-referenced speaking levels", 7, index.levels.size)
         assertEquals(SpeakingLevelId.entries.toList(), index.levels.map { it.id })
         assertEquals("25 curriculum topics", 25, index.topics.size)
+        index.topics.forEach { topic ->
+            assertTrue("${topic.id} has at least 1 lesson", topic.lessonIds.isNotEmpty())
+        }
         assertEquals("all 5 pillars represented", AcademyPillarId.entries.toSet(), index.topics.map { it.pillarId }.toSet())
-        assertEquals("14 full lessons indexed", 14, index.lessons.size)
+        assertEquals("25 full lessons indexed", 25, index.lessons.size)
 
         val bundled = allLessons
-        assertEquals("14 lessons across bundles", 14, bundled.size)
+        assertEquals("25 lessons across bundles", 25, bundled.size)
         assertEquals("unique lesson IDs", bundled.size, bundled.map { it.id }.toSet().size)
         assertEquals("index matches bundles", index.lessons.map { it.id }.toSet(), bundled.map { it.id }.toSet())
 
@@ -180,6 +183,7 @@ class AcademyContentAndEngineTest {
     fun progressReducersRecommendationsAndV1BackupCompatibilityWork() {
         val lesson1 = allLessons.first { it.id == "L1_U1_INTRO" }
         val lesson2 = allLessons.first { it.id == "L1_U2_ROUTINE" }
+        val lesson3 = allLessons.first { it.id == "L1_U3_HEALTH_HOBBIES" }
         val day = 20_400L
 
         var state = AcademyProgressState(currentLevel = SpeakingLevelId.FOUNDATION)
@@ -203,6 +207,7 @@ class AcademyContentAndEngineTest {
 
         // Completing all level 1 lessons recommends leveling up to Elementary
         state = completeAcademyLesson(state, lesson2, finalScore = 88, dimensionScore = dims, durationSec = 390L, todayEpochDay = day)
+        state = completeAcademyLesson(state, lesson3, finalScore = 90, dimensionScore = dims, durationSec = 410L, todayEpochDay = day)
         val recsLevelUp = AcademyRecommendationEngine.buildRecommendations(state, index, day)
         assertTrue(recsLevelUp.any { it.kind == RecommendationKind.LEVEL_UP_READY && it.targetLevel == SpeakingLevelId.ELEMENTARY })
 

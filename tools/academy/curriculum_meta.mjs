@@ -196,9 +196,9 @@ export const topics = [
   { id: "T_GREETINGS", pillarId: "DAILY_COMMUNICATION", titleEn: "Greetings & Introductions", titleVi: "Chào hỏi & Giới thiệu", descriptionVi: "Mở đầu cuộc trò chuyện tự nhiên trong đời sống và công việc.", lessonIds: ["L1_U1_INTRO"] },
   { id: "T_ROUTINES", pillarId: "DAILY_COMMUNICATION", titleEn: "Daily Routines & Lifestyle", titleVi: "Thói quen & Lối sống", descriptionVi: "Kể về lịch sinh hoạt, di chuyển và cân bằng công việc.", lessonIds: ["L1_U2_ROUTINE"] },
   { id: "T_FOOD_PLANS", pillarId: "DAILY_COMMUNICATION", titleEn: "Food, Shopping & Making Plans", titleVi: "Ăn uống, Hẹn lịch & Hỏi đường", descriptionVi: "Gọi món, hỏi đường, mời hẹn và dời lịch khéo léo.", lessonIds: ["L2_U2_PLANS_FOOD"] },
-  { id: "T_OPINIONS_STORIES", pillarId: "DAILY_COMMUNICATION", titleEn: "Opinions & Everyday Experiences", titleVi: "Nêu quan điểm & Kể trải nghiệm", descriptionVi: "Chia sẻ cảm nhận và kể chuyện đời thường có chiều sâu.", lessonIds: [] },
-  { id: "T_TRAVEL_HOTELS", pillarId: "DAILY_COMMUNICATION", titleEn: "Travel, Hotels & Transportation", titleVi: "Du lịch, Khách sạn & Di chuyển", descriptionVi: "Check-in sân bay, đặt phòng và xử lý sự cố đi lại.", lessonIds: [] },
-  { id: "T_HEALTH_LIFESTYLE", pillarId: "DAILY_COMMUNICATION", titleEn: "Health, Hobbies & Social Talk", titleVi: "Sức khỏe, Sở thích & Trò chuyện", descriptionVi: "Trao đổi về thể thao, giải trí và lối sống lành mạnh.", lessonIds: [] },
+  { id: "T_OPINIONS_STORIES", pillarId: "DAILY_COMMUNICATION", titleEn: "Opinions & Everyday Experiences", titleVi: "Nêu quan điểm & Kể trải nghiệm", descriptionVi: "Chia sẻ cảm nhận và kể chuyện đời thường có chiều sâu.", lessonIds: ["L3_U3_OPINIONS_STORIES"] },
+  { id: "T_TRAVEL_HOTELS", pillarId: "DAILY_COMMUNICATION", titleEn: "Travel, Hotels & Transportation", titleVi: "Du lịch, Khách sạn & Di chuyển", descriptionVi: "Check-in sân bay, đặt phòng và xử lý sự cố đi lại.", lessonIds: ["L2_U3_TRAVEL_HOTELS"] },
+  { id: "T_HEALTH_LIFESTYLE", pillarId: "DAILY_COMMUNICATION", titleEn: "Health, Hobbies & Social Talk", titleVi: "Sức khỏe, Sở thích & Trò chuyện", descriptionVi: "Trao đổi về thể thao, giải trí và lối sống lành mạnh.", lessonIds: ["L1_U3_HEALTH_HOBBIES"] },
 
   // Workplace English
   { id: "T_WORK_SMALLTALK", pillarId: "WORKPLACE_ENGLISH", titleEn: "New Colleagues & Office Small Talk", titleVi: "Đồng nghiệp mới & Small Talk", descriptionVi: "Làm quen với đồng nghiệp mới và trò chuyện ngắn tự nhiên.", lessonIds: ["L2_U1_COLLEAGUES"] },
@@ -207,25 +207,25 @@ export const topics = [
   { id: "T_PROBLEMS_SOLUTIONS", pillarId: "WORKPLACE_ENGLISH", titleEn: "Explaining Problems & Solutions", titleVi: "Giải thích sự cố & Đề xuất giải pháp", descriptionVi: "Trình bày vấn đề bình tĩnh và đưa ra phương án xử lý.", lessonIds: ["L4_U1_PROBLEMS_SOLUTIONS"] },
   { id: "T_MEETINGS", pillarId: "WORKPLACE_ENGLISH", titleEn: "Meetings, Opinions & Disagreement", titleVi: "Họp nhóm, Ý kiến & Phản biện", descriptionVi: "Xin phát biểu, đồng thuận và phản biện mềm mại trong họp.", lessonIds: ["L4_U2_MEETINGS_OPINIONS"] },
   { id: "T_DEADLINES", pillarId: "WORKPLACE_ENGLISH", titleEn: "Deadlines & Negotiating Priorities", titleVi: "Deadline & Đàm phán ưu tiên", descriptionVi: "Từ chối khéo khi quá tải và thương lượng mốc thời gian khả thi.", lessonIds: ["L5_U1_DEADLINES_PRIORITIES"] },
-  { id: "T_FEEDBACK", pillarId: "WORKPLACE_ENGLISH", titleEn: "Handling & Giving Feedback", titleVi: "Góp ý 1-on-1 & Phản hồi", descriptionVi: "Đón nhận và đưa ra góp ý mang tính xây dựng trong đội nhóm.", lessonIds: ["L6_U2_NETWORKING_FEEDBACK"] },
-  { id: "T_PRESENTING_IDEAS", pillarId: "WORKPLACE_ENGLISH", titleEn: "Presenting Ideas & Suggestions", titleVi: "Trình bày ý tưởng & Đề xuất", descriptionVi: "Dẫn dắt slide, nêu lợi ích và trả lời Q&A với quản lý/khách hàng.", lessonIds: [] },
-  { id: "T_TECH_EXPLANATION", pillarId: "WORKPLACE_ENGLISH", titleEn: "Explaining Technical Issues Clearly", titleVi: "Giải thích vấn đề kỹ thuật dễ hiểu", descriptionVi: "Diễn giải sự cố kỹ thuật cho người không chuyên.", lessonIds: [] },
+  { id: "T_FEEDBACK", pillarId: "WORKPLACE_ENGLISH", titleEn: "Handling & Giving Feedback", titleVi: "Góp ý 1-on-1 & Phản hồi", descriptionVi: "Đón nhận và đưa ra góp ý mang tính xây dựng trong đội nhóm.", lessonIds: ["L3_U4_HANDLING_FEEDBACK", "L6_U2_NETWORKING_FEEDBACK"] },
+  { id: "T_PRESENTING_IDEAS", pillarId: "WORKPLACE_ENGLISH", titleEn: "Presenting Ideas & Suggestions", titleVi: "Trình bày ý tưởng & Đề xuất", descriptionVi: "Dẫn dắt slide, nêu lợi ích và trả lời Q&A với quản lý/khách hàng.", lessonIds: ["L4_U3_PRESENTING_IDEAS"] },
+  { id: "T_TECH_EXPLANATION", pillarId: "WORKPLACE_ENGLISH", titleEn: "Explaining Technical Issues Clearly", titleVi: "Giải thích vấn đề kỹ thuật dễ hiểu", descriptionVi: "Diễn giải sự cố kỹ thuật cho người không chuyên.", lessonIds: ["L4_U4_TECH_EXPLANATION"] },
 
   // Professional Communication
   { id: "T_NEGOTIATION", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Client Complaints & Negotiation", titleVi: "Xử lý khiếu nại & Đàm phán", descriptionVi: "Làm dịu khách hàng bức xúc và đàm phán điều khoản win-win.", lessonIds: ["L6_U1_CLIENT_NEGOTIATION"] },
   { id: "T_NETWORKING", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Executive Networking & Cross-Culture", titleVi: "Networking & Giao tiếp đa văn hóa", descriptionVi: "Kết nối đối tác quốc tế tự nhiên và tôn trọng khác biệt văn hóa.", lessonIds: ["L6_U2_NETWORKING_FEEDBACK"] },
-  { id: "T_DECISION_CONFLICT", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Decision Making & Conflict Resolution", titleVi: "Ra quyết định & Giải quyết xung đột", descriptionVi: "Dung hòa lợi ích giữa các bên và thống nhất phương án cuối.", lessonIds: [] },
-  { id: "T_BUSINESS_PROCESS", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Explaining Business Processes", titleVi: "Trình bày quy trình nghiệp vụ", descriptionVi: "Mô tả luồng vận hành, chuỗi cung ứng và SLA mạch lạc.", lessonIds: [] },
+  { id: "T_DECISION_CONFLICT", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Decision Making & Conflict Resolution", titleVi: "Ra quyết định & Giải quyết xung đột", descriptionVi: "Dung hòa lợi ích giữa các bên và thống nhất phương án cuối.", lessonIds: ["L6_U3_DECISION_CONFLICT"] },
+  { id: "T_BUSINESS_PROCESS", pillarId: "PROFESSIONAL_COMMUNICATION", titleEn: "Explaining Business Processes", titleVi: "Trình bày quy trình nghiệp vụ", descriptionVi: "Mô tả luồng vận hành, chuỗi cung ứng và SLA mạch lạc.", lessonIds: ["L5_U3_BUSINESS_PROCESS"] },
 
   // Career Development
   { id: "T_INTERVIEW_STAR", pillarId: "CAREER_DEVELOPMENT", titleEn: "Job Interview & STAR Stories", titleVi: "Phỏng vấn & Thành tựu (STAR)", descriptionVi: "Giới thiệu bản thân, thành tựu và trả lời câu hỏi hành vi ấn tượng.", lessonIds: ["L5_U2_INTERVIEW_STAR"] },
-  { id: "T_SALARY_CAREER", pillarId: "CAREER_DEVELOPMENT", titleEn: "Salary Negotiation & Career Goals", titleVi: "Thương lượng lương & Mục tiêu nghề nghiệp", descriptionVi: "Định giá năng lực và trao đổi lộ trình thăng tiến tự tin.", lessonIds: [] },
-  { id: "T_STRENGTHS_SKILLS", pillarId: "CAREER_DEVELOPMENT", titleEn: "Technical Skills, Strengths & Weaknesses", titleVi: "Kỹ năng chuyên môn & Điểm mạnh/yếu", descriptionVi: "Trình bày thế mạnh thực chiến và hướng cải thiện điểm yếu.", lessonIds: [] },
+  { id: "T_SALARY_CAREER", pillarId: "CAREER_DEVELOPMENT", titleEn: "Salary Negotiation & Career Goals", titleVi: "Thương lượng lương & Mục tiêu nghề nghiệp", descriptionVi: "Định giá năng lực và trao đổi lộ trình thăng tiến tự tin.", lessonIds: ["L6_U4_SALARY_CAREER"] },
+  { id: "T_STRENGTHS_SKILLS", pillarId: "CAREER_DEVELOPMENT", titleEn: "Technical Skills, Strengths & Weaknesses", titleVi: "Kỹ năng chuyên môn & Điểm mạnh/yếu", descriptionVi: "Trình bày thế mạnh thực chiến và hướng cải thiện điểm yếu.", lessonIds: ["L5_U4_STRENGTHS_SKILLS"] },
 
   // Advanced Communication
   { id: "T_DEBATE", pillarId: "ADVANCED_COMMUNICATION", titleEn: "Critical Debate & Tough Q&A", titleVi: "Tranh luận & Ứng biến câu hỏi khó", descriptionVi: "Bảo vệ quan điểm sắc bén và xử lý câu hỏi bất ngờ.", lessonIds: ["L7_U1_CRITICAL_DEBATE"] },
   { id: "T_STORYTELLING", pillarId: "ADVANCED_COMMUNICATION", titleEn: "Persuasive Executive Storytelling", titleVi: "Kể chuyện thuyết phục cấp điều hành", descriptionVi: "Dẫn dắt câu chuyện truyền cảm hứng và định vị lãnh đạo.", lessonIds: ["L7_U2_EXECUTIVE_STORYTELLING"] },
-  { id: "T_SPONTANEOUS_NATIVE", pillarId: "ADVANCED_COMMUNICATION", titleEn: "Spontaneous Speaking with Native Speakers", titleVi: "Phản xạ tự nhiên với người bản xứ", descriptionVi: "Bắt nhịp tốc độ cao, thành ngữ và câu nói tự phát.", lessonIds: [] }
+  { id: "T_SPONTANEOUS_NATIVE", pillarId: "ADVANCED_COMMUNICATION", titleEn: "Spontaneous Speaking with Native Speakers", titleVi: "Phản xạ tự nhiên với người bản xứ", descriptionVi: "Bắt nhịp tốc độ cao, thành ngữ và câu nói tự phát.", lessonIds: ["L7_U3_SPONTANEOUS_NATIVE"] }
 ];
 
 export const lessonSummaries = [
@@ -256,6 +256,19 @@ export const lessonSummaries = [
     lessonFile: "lessons_foundation_elementary.json"
   },
   {
+    id: "L1_U3_HEALTH_HOBBIES",
+    topicId: "T_HEALTH_LIFESTYLE",
+    pillarId: "DAILY_COMMUNICATION",
+    levelId: "FOUNDATION",
+    orderInLevel: 3,
+    difficulty: 1,
+    title: "Hobbies, Health & Staying Active After Work",
+    subtitleVi: "Chia sẻ sở thích, tập thể dục và thói quen chăm sóc sức khỏe",
+    estimatedMinutes: 8,
+    prerequisiteIds: ["L1_U2_ROUTINE"],
+    lessonFile: "lessons_foundation_elementary.json"
+  },
+  {
     id: "L2_U1_COLLEAGUES",
     topicId: "T_WORK_SMALLTALK",
     pillarId: "WORKPLACE_ENGLISH",
@@ -279,6 +292,19 @@ export const lessonSummaries = [
     subtitleVi: "Gọi món, hỏi đường và rủ đồng nghiệp/bạn bè đi ăn trưa",
     estimatedMinutes: 9,
     prerequisiteIds: ["L2_U1_COLLEAGUES"],
+    lessonFile: "lessons_foundation_elementary.json"
+  },
+  {
+    id: "L2_U3_TRAVEL_HOTELS",
+    topicId: "T_TRAVEL_HOTELS",
+    pillarId: "DAILY_COMMUNICATION",
+    levelId: "ELEMENTARY",
+    orderInLevel: 3,
+    difficulty: 2,
+    title: "Business Travel, Hotels & Getting Around",
+    subtitleVi: "Làm thủ tục sân bay, nhận phòng khách sạn và xử lý tình huống di chuyển",
+    estimatedMinutes: 9,
+    prerequisiteIds: ["L2_U2_PLANS_FOOD"],
     lessonFile: "lessons_foundation_elementary.json"
   },
   {
@@ -308,6 +334,32 @@ export const lessonSummaries = [
     lessonFile: "lessons_preint_intermediate.json"
   },
   {
+    id: "L3_U3_OPINIONS_STORIES",
+    topicId: "T_OPINIONS_STORIES",
+    pillarId: "DAILY_COMMUNICATION",
+    levelId: "PRE_INTERMEDIATE",
+    orderInLevel: 3,
+    difficulty: 3,
+    title: "Sharing Opinions & Everyday Work-Life Stories",
+    subtitleVi: "Nêu cảm nhận tự nhiên và kể lại một trải nghiệm ngắn có đầu có đuôi",
+    estimatedMinutes: 10,
+    prerequisiteIds: ["L3_U2_HELP_UPDATES"],
+    lessonFile: "lessons_preint_intermediate.json"
+  },
+  {
+    id: "L3_U4_HANDLING_FEEDBACK",
+    topicId: "T_FEEDBACK",
+    pillarId: "WORKPLACE_ENGLISH",
+    levelId: "PRE_INTERMEDIATE",
+    orderInLevel: 4,
+    difficulty: 3,
+    title: "Receiving & Giving Constructive Feedback at Work",
+    subtitleVi: "Đón nhận góp ý tích cực và đưa ra nhận xét tinh tế, không gây mất lòng",
+    estimatedMinutes: 10,
+    prerequisiteIds: ["L3_U3_OPINIONS_STORIES"],
+    lessonFile: "lessons_preint_intermediate.json"
+  },
+  {
     id: "L4_U1_PROBLEMS_SOLUTIONS",
     topicId: "T_PROBLEMS_SOLUTIONS",
     pillarId: "WORKPLACE_ENGLISH",
@@ -331,6 +383,32 @@ export const lessonSummaries = [
     subtitleVi: "Xin phát biểu, nêu quan điểm và phản biện lịch sự trong họp",
     estimatedMinutes: 11,
     prerequisiteIds: ["L4_U1_PROBLEMS_SOLUTIONS"],
+    lessonFile: "lessons_preint_intermediate.json"
+  },
+  {
+    id: "L4_U3_PRESENTING_IDEAS",
+    topicId: "T_PRESENTING_IDEAS",
+    pillarId: "WORKPLACE_ENGLISH",
+    levelId: "INTERMEDIATE",
+    orderInLevel: 3,
+    difficulty: 4,
+    title: "Presenting Ideas, Proposals & Handling Q&A",
+    subtitleVi: "Dẫn dắt ý tưởng mạch lạc, nêu giá trị cốt lõi và xử lý Q&A tự tin",
+    estimatedMinutes: 11,
+    prerequisiteIds: ["L4_U2_MEETINGS_OPINIONS"],
+    lessonFile: "lessons_preint_intermediate.json"
+  },
+  {
+    id: "L4_U4_TECH_EXPLANATION",
+    topicId: "T_TECH_EXPLANATION",
+    pillarId: "WORKPLACE_ENGLISH",
+    levelId: "INTERMEDIATE",
+    orderInLevel: 4,
+    difficulty: 4,
+    title: "Explaining Technical Issues to Non-Technical Teams",
+    subtitleVi: "Diễn giải sự cố kỹ thuật dễ hiểu cho sếp, khách hàng hoặc phòng ban khác",
+    estimatedMinutes: 11,
+    prerequisiteIds: ["L4_U3_PRESENTING_IDEAS"],
     lessonFile: "lessons_preint_intermediate.json"
   },
   {
@@ -360,6 +438,32 @@ export const lessonSummaries = [
     lessonFile: "lessons_upper_advanced_proficient.json"
   },
   {
+    id: "L5_U3_BUSINESS_PROCESS",
+    topicId: "T_BUSINESS_PROCESS",
+    pillarId: "PROFESSIONAL_COMMUNICATION",
+    levelId: "UPPER_INTERMEDIATE",
+    orderInLevel: 3,
+    difficulty: 5,
+    title: "Walking Stakeholders Through Business Processes & SLAs",
+    subtitleVi: "Trình bày luồng quy trình nghiệp vụ, bàn giao và cam kết SLA mạch lạc",
+    estimatedMinutes: 12,
+    prerequisiteIds: ["L5_U2_INTERVIEW_STAR"],
+    lessonFile: "lessons_upper_advanced_proficient.json"
+  },
+  {
+    id: "L5_U4_STRENGTHS_SKILLS",
+    topicId: "T_STRENGTHS_SKILLS",
+    pillarId: "CAREER_DEVELOPMENT",
+    levelId: "UPPER_INTERMEDIATE",
+    orderInLevel: 4,
+    difficulty: 5,
+    title: "Articulating Technical Skills, Strengths & Growth Areas",
+    subtitleVi: "Diễn đạt năng lực chuyên môn sắc bén và trả lời câu hỏi điểm mạnh/điểm yếu khôn khéo",
+    estimatedMinutes: 12,
+    prerequisiteIds: ["L5_U3_BUSINESS_PROCESS"],
+    lessonFile: "lessons_upper_advanced_proficient.json"
+  },
+  {
     id: "L6_U1_CLIENT_NEGOTIATION",
     topicId: "T_NEGOTIATION",
     pillarId: "PROFESSIONAL_COMMUNICATION",
@@ -386,6 +490,32 @@ export const lessonSummaries = [
     lessonFile: "lessons_upper_advanced_proficient.json"
   },
   {
+    id: "L6_U3_DECISION_CONFLICT",
+    topicId: "T_DECISION_CONFLICT",
+    pillarId: "PROFESSIONAL_COMMUNICATION",
+    levelId: "ADVANCED",
+    orderInLevel: 3,
+    difficulty: 6,
+    title: "Cross-Team Decision Making & Conflict Resolution",
+    subtitleVi: "Dung hòa mâu thuẫn giữa các phòng ban và dẫn dắt chốt quyết định đồng thuận",
+    estimatedMinutes: 12,
+    prerequisiteIds: ["L6_U2_NETWORKING_FEEDBACK"],
+    lessonFile: "lessons_upper_advanced_proficient.json"
+  },
+  {
+    id: "L6_U4_SALARY_CAREER",
+    topicId: "T_SALARY_CAREER",
+    pillarId: "CAREER_DEVELOPMENT",
+    levelId: "ADVANCED",
+    orderInLevel: 4,
+    difficulty: 6,
+    title: "Salary Negotiation, Performance Reviews & Career Growth",
+    subtitleVi: "Định giá đóng góp, thương lượng đãi ngộ và trao đổi lộ trình thăng tiến tự tin",
+    estimatedMinutes: 12,
+    prerequisiteIds: ["L6_U3_DECISION_CONFLICT"],
+    lessonFile: "lessons_upper_advanced_proficient.json"
+  },
+  {
     id: "L7_U1_CRITICAL_DEBATE",
     topicId: "T_DEBATE",
     pillarId: "ADVANCED_COMMUNICATION",
@@ -409,6 +539,19 @@ export const lessonSummaries = [
     subtitleVi: "Kể chuyện truyền cảm hứng & thuyết phục đối tác đa văn hóa",
     estimatedMinutes: 13,
     prerequisiteIds: ["L7_U1_CRITICAL_DEBATE"],
+    lessonFile: "lessons_upper_advanced_proficient.json"
+  },
+  {
+    id: "L7_U3_SPONTANEOUS_NATIVE",
+    topicId: "T_SPONTANEOUS_NATIVE",
+    pillarId: "ADVANCED_COMMUNICATION",
+    levelId: "PROFICIENT",
+    orderInLevel: 3,
+    difficulty: 7,
+    title: "Spontaneous Conversation, Idioms & Native Pacing",
+    subtitleVi: "Bắt nhịp hội thoại tự phát tốc độ cao, dùng thành ngữ tinh tế và phản xạ như người bản xứ",
+    estimatedMinutes: 13,
+    prerequisiteIds: ["L7_U2_EXECUTIVE_STORYTELLING"],
     lessonFile: "lessons_upper_advanced_proficient.json"
   }
 ];

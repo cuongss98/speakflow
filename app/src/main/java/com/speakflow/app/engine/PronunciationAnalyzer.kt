@@ -244,11 +244,37 @@ object PronunciationAnalyzer {
         return (paceScore - hesitationPenalty - fillerPenalty).coerceIn(25, 100)
     }
 
+    private val contractionMap = mapOf(
+        "i'm" to listOf("i", "am"),
+        "don't" to listOf("do", "not"),
+        "doesn't" to listOf("does", "not"),
+        "didn't" to listOf("did", "not"),
+        "can't" to listOf("cannot"),
+        "won't" to listOf("will", "not"),
+        "it's" to listOf("it", "is"),
+        "that's" to listOf("that", "is"),
+        "we're" to listOf("we", "are"),
+        "they're" to listOf("they", "are"),
+        "you're" to listOf("you", "are"),
+        "i've" to listOf("i", "have"),
+        "we've" to listOf("we", "have"),
+        "i'll" to listOf("i", "will"),
+        "we'll" to listOf("we", "will"),
+        "isn't" to listOf("is", "not"),
+        "aren't" to listOf("are", "not"),
+        "let's" to listOf("let", "us"),
+        "what's" to listOf("what", "is")
+    )
+
     private fun tokenize(text: String): List<String> {
         return text.trim()
+            .replace(Regex("[-—–]+"), " ")
             .split(Regex("\\s+"))
             .map { it.replace(Regex("^[^a-zA-Z']+|[^a-zA-Z']+$"), "") }
             .filter { it.isNotBlank() }
+            .flatMap { token ->
+                contractionMap[token.lowercase()] ?: listOf(token)
+            }
     }
 
     /**

@@ -45,6 +45,17 @@ class SpeakFlowApp : Application() {
         speakNowRepository = SpeakNowRepository(this)
         academyRepository = AcademyRepository(this)
     }
+
+    @Suppress("DEPRECATION")
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (level >= TRIM_MEMORY_RUNNING_LOW || level == TRIM_MEMORY_UI_HIDDEN) {
+            roleplayEngine.releaseForMemoryPressure()
+        }
+        if (level >= TRIM_MEMORY_RUNNING_CRITICAL) {
+            ttsEngine.releasePiperCache()
+        }
+    }
     // Note: Application.onTerminate() is never called on real devices, so engines are not
     // released here; the OS reclaims their resources when the process is killed.
 }

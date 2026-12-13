@@ -5,12 +5,18 @@ import { levels, topics, lessonSummaries } from "./curriculum_meta.mjs";
 import { tier1Lessons } from "./lessons_tier1.mjs";
 import { tier2Lessons } from "./lessons_tier2.mjs";
 import { tier3Lessons } from "./lessons_tier3.mjs";
+import { tier1ExpansionLessons } from "./lessons_expansion_tier1.mjs";
+import { tier2ExpansionLessons } from "./lessons_expansion_tier2.mjs";
+import { tier3ExpansionLessons } from "./lessons_expansion_tier3.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.resolve(__dirname, "../../app/src/main/assets/academy");
 fs.mkdirSync(outDir, { recursive: true });
 
-const allLessons = [...tier1Lessons, ...tier2Lessons, ...tier3Lessons];
+const allTier1 = [...tier1Lessons, ...tier1ExpansionLessons];
+const allTier2 = [...tier2Lessons, ...tier2ExpansionLessons];
+const allTier3 = [...tier3Lessons, ...tier3ExpansionLessons];
+const allLessons = [...allTier1, ...allTier2, ...allTier3];
 
 // Validate 17 exercise types coverage
 const EXPECTED_TYPES = new Set([
@@ -65,6 +71,17 @@ for (const sum of lessonSummaries) {
   }
 }
 
+for (const topic of topics) {
+  if (!topic.lessonIds || topic.lessonIds.length === 0) {
+    throw new Error(`Topic ${topic.id} has no assigned lessons`);
+  }
+  for (const lid of topic.lessonIds) {
+    if (!lessonIds.has(lid)) {
+      throw new Error(`Topic ${topic.id} references missing lesson ${lid}`);
+    }
+  }
+}
+
 const indexData = {
   schemaVersion: 1,
   levels,
@@ -75,17 +92,17 @@ const indexData = {
 fs.writeFileSync(path.join(outDir, "curriculum_index.json"), JSON.stringify(indexData, null, 2), "utf8");
 fs.writeFileSync(
   path.join(outDir, "lessons_foundation_elementary.json"),
-  JSON.stringify({ schemaVersion: 1, lessons: tier1Lessons }, null, 2),
+  JSON.stringify({ schemaVersion: 1, lessons: allTier1 }, null, 2),
   "utf8"
 );
 fs.writeFileSync(
   path.join(outDir, "lessons_preint_intermediate.json"),
-  JSON.stringify({ schemaVersion: 1, lessons: tier2Lessons }, null, 2),
+  JSON.stringify({ schemaVersion: 1, lessons: allTier2 }, null, 2),
   "utf8"
 );
 fs.writeFileSync(
   path.join(outDir, "lessons_upper_advanced_proficient.json"),
-  JSON.stringify({ schemaVersion: 1, lessons: tier3Lessons }, null, 2),
+  JSON.stringify({ schemaVersion: 1, lessons: allTier3 }, null, 2),
   "utf8"
 );
 
