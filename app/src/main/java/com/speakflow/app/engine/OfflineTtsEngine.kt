@@ -78,6 +78,8 @@ class OfflineTtsEngine(context: Context) {
 
     @Volatile
     private var hasPiperModel = false
+    /** Found by refreshPiperAvailability(); speak() reuses it instead of walking espeak-ng-data each time. */
+    @Volatile private var piperFiles: PiperModelFiles? = null
 
     init {
         refreshPiperAvailability()
@@ -114,6 +116,7 @@ class OfflineTtsEngine(context: Context) {
     fun refreshPiperAvailability() {
         val ttsRoot = File(appContext.filesDir, "models/tts")
         val found = findPiperFiles(ttsRoot)
+        piperFiles = found
         hasPiperModel = found != null
         if (!hasPiperModel) {
             releasePiper()
@@ -163,8 +166,9 @@ class OfflineTtsEngine(context: Context) {
     private fun speakWithPiper(text: String, rate: Float) {
         stop()
         val token = ++activePlaybackToken
-        val ttsRoot = File(appContext.filesDir, "models/tts")
-        val files = findPiperFiles(ttsRoot)
+        val files = piperFiles?.takeIf {
+            it.modelOnnx.isFile && it.tokensTxt.isFile && it.espeakDataDir.isDirectory
+        } ?: findPiperFiles(File(appContext.filesDir, "models/tts")).also { piperFiles = it }
         if (files == null) {
             hasPiperModel = false
             _activeTtsLabel.value = "Android System TTS"
@@ -345,16 +349,18 @@ class OfflineTtsEngine(context: Context) {
 
     private fun findPiperFiles(rootDir: File): PiperModelFiles? {
         if (!rootDir.exists()) return null
-        val files = rootDir.walkTopDown().toList()
+        // skip ".extract_*" staging folders of an extraction in progress (ModelManagerRepository)
+        val files = rootDir.walkTopDown().onEnter { it == rootDir || !it.name.startsWith(".") }.toList()
         val modelOnnx = files.firstOrNull { it.isFile && it.name.endsWith(".onnx") } ?: return null
         val tokensTxt = files.firstOrNull { it.isFile && it.name == "tokens.txt" } ?: return null
         val espeakDir = files.firstOrNull { it.isDirectory && it.name == "espeak-ng-data" } ?: return null
         return PiperModelFiles(modelOnnx, tokensTxt, espeakDir)
     }
 
+    /** Called from onTrimMemory (main thread): the native release waits for a running synthesis, so do it off the main thread. */
     fun releasePiperCache() {
         stop()
-        releasePiper()
+        ttsScope.launch { releasePiper() }
     }
 
     private fun releasePiper() {

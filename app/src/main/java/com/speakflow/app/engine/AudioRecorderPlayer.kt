@@ -34,6 +34,9 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
 
     companion object {
         const val SAMPLE_RATE = 16_000
+        /** Longest answer kept (the longest exercise is a 60 s talk). Beyond it the mic stays on but
+         *  samples are dropped, so a forgotten recording cannot grow to tens of MB and minutes of decoding. */
+        const val MAX_RECORDING_SEC = 120
         private const val SILENCE_RMS_THRESHOLD = 450.0
     }
 
@@ -119,6 +122,8 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
 
         recordJob = scope.launch(Dispatchers.IO) {
             val buffer = ShortArray(1024)
+            var storedSamples = 0L
+            val maxSamples = MAX_RECORDING_SEC.toLong() * SAMPLE_RATE
             while (isActive && isRecordingActive) {
                 val read = try {
                     if (!isRecordingActive) -1 else recorder.read(buffer, 0, buffer.size)
@@ -126,8 +131,10 @@ class AudioRecorderPlayer(private val scope: CoroutineScope) {
                     -1
                 }
                 if (read > 0) {
-                    val copy = buffer.copyOf(read)
-                    chunks.add(copy)
+                    if (storedSamples < maxSamples) {
+                        chunks.add(buffer.copyOf(read))
+                        storedSamples += read
+                    }
 
                     var sumSq = 0.0
                     for (i in 0 until read) {

@@ -24,7 +24,10 @@ class SpeakNowContentTest {
     }
 
     /** Number of audio tracks in each course (CD intro tracks excluded). */
-    private val expectedTracks = mapOf(SnBook.SPEAK_NOW_2 to 84, SnBook.SPEAK_NOW_3 to 88, SnBook.SPEAKING_NATURALLY to 47)
+    private val expectedTracks = mapOf(
+        SnBook.SPEAK_NOW_2 to 84, SnBook.SPEAK_NOW_3 to 88, SnBook.SPEAKING_NATURALLY to 47,
+        SnBook.WORKPLACE_1 to 64, SnBook.WORKPLACE_2 to 85
+    )
 
     /** The Speak Now books: 8 units of 4 lessons, a video per unit, conversation variants. */
     private val speakNow = listOf(SnBook.SPEAK_NOW_2, SnBook.SPEAK_NOW_3)
@@ -127,6 +130,29 @@ class SpeakNowContentTest {
                 assertFalse("unit ${unit.unit} ${it.id} title", it.title.isNullOrBlank())
                 assertTrue("unit ${unit.unit} ${it.id} text", it.text.isNotBlank())
             }
+        }
+    }
+
+    @Test
+    fun workplaceHasTwentyFourUnitsOfOneLesson() {
+        listOf(SnBook.WORKPLACE_1, SnBook.WORKPLACE_2).forEach { book ->
+            val course = courses.getValue(book)
+            assertEquals("$book units", (1..24).toList(), course.units.map { it.unit })
+            course.units.forEach { unit ->
+                assertEquals("$book unit ${unit.unit} lessons", listOf(unit.unit), unit.lessons.map { it.lesson })
+                assertFalse("$book unit ${unit.unit} topic", unit.topic.isNullOrBlank())
+                // goals, tips and key phrases of the unit, each with its own title
+                assertTrue("$book unit ${unit.unit} texts", unit.grammar.size >= 3)
+                unit.grammar.forEach {
+                    assertFalse("$book unit ${unit.unit} ${it.id} title", it.title.isNullOrBlank())
+                    assertTrue("$book unit ${unit.unit} ${it.id} text", it.text.isNotBlank())
+                }
+                unit.lessons.single().tracks.forEach { t -> t.turns.forEach { assertTrue("$book ${t.id} empty turn", it.text.isNotBlank()) } }
+            }
+            // the 12 face-to-face units open with the conversation cut from the DVD (V01..V24)
+            val video = course.units.flatMap { it.lessons }.flatMap { it.tracks }.filter { it.id.startsWith("V") }
+            assertEquals("$book video conversations", 12, video.size)
+            video.forEach { assertEquals("$book ${it.id}", SnActivity.CONVERSATION, it.activityType) }
         }
     }
 

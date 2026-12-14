@@ -6,7 +6,9 @@ import kotlinx.serialization.Serializable
 enum class SnBook(val id: String, val title: String, val assetDir: String, val courseFile: String) {
     SPEAK_NOW_2("sn2", "Speak Now 2", "speaknow2", "speaknow2.json"),
     SPEAK_NOW_3("sn3", "Speak Now 3", "speaknow3", "speaknow3.json"),
-    SPEAKING_NATURALLY("snat", "Speaking Naturally", "speakingnaturally", "speakingnaturally.json");
+    SPEAKING_NATURALLY("snat", "Speaking Naturally", "speakingnaturally", "speakingnaturally.json"),
+    WORKPLACE_1("cwe1", "Workplace English 1", "workplace1", "workplace1.json"),
+    WORKPLACE_2("cwe2", "Workplace English 2", "workplace2", "workplace2.json");
 
     companion object {
         val DEFAULT = SPEAK_NOW_2
@@ -15,10 +17,11 @@ enum class SnBook(val id: String, val title: String, val assetDir: String, val c
 }
 
 /**
- * Lesson content built by tools/speaknow2|speaknow3|speakingnaturally/build-content.mjs and shipped
- * in assets/<assetDir>/<courseFile>. Field names match that JSON. Speaking Naturally has one lesson
- * per unit, no video, and "phrases" tracks (tables of phrases with their answers) in place of
- * pronunciation drills.
+ * Lesson content built by tools/speaknow2|speaknow3|speakingnaturally|workplace/build-content.mjs and
+ * shipped in assets/<assetDir>/<courseFile>. Field names match that JSON. Speaking Naturally has one
+ * lesson per unit, no video, and "phrases" tracks (tables of phrases with their answers) in place of
+ * pronunciation drills. Workplace English 1 and 2 are laid out the same way (24 units of one lesson);
+ * the conversation of their video units is audio cut from the DVD, and their email units have texts only.
  */
 @Serializable
 data class SnCourse(

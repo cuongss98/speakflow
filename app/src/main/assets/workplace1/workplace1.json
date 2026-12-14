@@ -15,7 +15,7 @@
   "phraseItems": 76,
   "textDocs": 100,
   "audioMinutes": 69.6,
-  "warnings": 7
+  "warnings": 9
  },
  "units": [
   {
@@ -58,7 +58,7 @@
        "page": 6,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nSally Smith is the receptionist at Lowis Engineering in London. John Carter and Paul Rogers are visiting the company today. Read their conversation and watch the video. Who do they want to see?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nCarter and Paul Rogers are visiting the company today. Read their conversation and watch the video. Who do they want to see?",
        "audio": "audio/V01.ogg",
        "durationMs": 61129,
        "turns": [
@@ -297,7 +297,7 @@
        "page": 10,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine Goodman is Diane Kennedy's personal assistant at Lowis Engineering. She comes down to meet the visitors in reception. Read their conversation and watch the video. Who asked Jasmine to meet the guests?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nEngineering. She comes down to meet the visitors in reception. Read their conversation and watch the video. Who asked Jasmine to meet the guests?",
        "audio": "audio/V02.ogg",
        "durationMs": 40007,
        "turns": [
@@ -359,7 +359,7 @@
        "lesson": 2,
        "activity": "listening",
        "part": "Nghe và kiểm tra – bài 5",
-       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine Goodman is meeting another visitor at reception. Complete the sentences. Then listen to Track 03 and check your answers.",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nsentences. Then listen to Track 03 and check your answers.",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -539,7 +539,7 @@
        "page": 14,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine Goodman is taking the visitors, John Carter and Paul Rogers, to the meeting room. They are waiting for the lift. Read their conversation and watch the video. What does Jasmine have to do in meetings?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nthe meeting room. They are waiting for the lift. Read their conversation and watch the video. What does Jasmine have to do in meetings?",
        "audio": "audio/V03.ogg",
        "durationMs": 35706,
        "turns": [
@@ -605,7 +605,7 @@
        "lesson": 3,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA visitor asks you about your job. Play Track 06 and speak after the beep. Then listen to Track 07 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nThen listen to Track 07 to compare your conversation.",
        "turns": [
         {
          "speaker": "Visitor",
@@ -656,7 +656,7 @@
        "lesson": 3,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA visitor asks you about your job. Play Track 06 and speak after the beep. Then listen to Track 07 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nThen listen to Track 07 to compare your conversation.",
        "turns": [
         {
          "speaker": "Visitor",
@@ -742,7 +742,7 @@
        "page": 18,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine takes John and Paul to the meeting room. Read their conversation and watch the video. Why does Jasmine call Paul 'Mr Rogers'?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nconversation and watch the video. Why does Jasmine call Paul 'Mr Rogers'?",
        "audio": "audio/V04.ogg",
        "durationMs": 47206,
        "turns": [
@@ -816,7 +816,7 @@
        "lesson": 4,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou have two visitors to your office. Read the instructions and look after them until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nthem until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -888,7 +888,7 @@
        "lesson": 4,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou have two visitors to your office. Read the instructions and look after them until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nthem until your boss arrives. Play Track 08 and speak after the beep. You start. Then listen to Track 09 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -995,7 +995,7 @@
        "page": 22,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine is talking to John and Paul while they wait for Diane Kennedy, her boss. Read their conversation and watch the video. Does Diane arrive for the meeting?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nher boss. Read their conversation and watch the video. Does Diane arrive for the meeting?",
        "audio": "audio/V05.ogg",
        "durationMs": 68506,
        "turns": [
@@ -1093,7 +1093,7 @@
        "lesson": 5,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nMake small talk with a visitor from London. Read the instructions and talk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\ntalk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -1168,7 +1168,7 @@
        "lesson": 5,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 5",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nMake small talk with a visitor from London. Read the instructions and talk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\ntalk to your visitor while you are waiting for your boss to arrive. Play Track 10 and speak after the beep. You start. Then listen to Track 1 1 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -1278,7 +1278,7 @@
        "page": 26,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine finds her boss, Diane Kennedy, and brings her to meet two visitors. Read their conversation and watch the video. Why doesn't Diane introduce Jasmine to Paul and John?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nvisitors. Read their conversation and watch the video. Why doesn't Diane introduce Jasmine to Paul and John?",
        "audio": "audio/V06.ogg",
        "durationMs": 36516,
        "turns": [
@@ -1604,7 +1604,7 @@
        "lesson": 8,
        "activity": "listening",
        "part": "Bài nghe – bài 6",
-       "instruction": "Bài nghe.\nYou work in a hotel. Listen to Track 15 to hear this voicemail from your boss, Fran Stein, and then complete the email to the customer. Fro m: You b.carter@apu.com Date: February 9 Subject: Meeting March 27",
+       "instruction": "Bài nghe.\nboss, Fran Stein, and then complete the email to the customer. Fro m: You b.carter@apu.com Date: February 9 Subject: Meeting March 27",
        "turns": [
         {
          "text": "Hi! This is Fran here. I'm in a meeting this afternoon. Can you answer the email from John Carter from Australian Power Utilities to say that if he wants to organize a meeting here on March 27th then it's 0k? Send him also the price information for the meeting room and presentation equipment and tell him about the 5% discount on catering if he makes a reservation this week. He can call me tomorrow morning if he wants to speak to me. Thanks!"
@@ -1824,7 +1824,7 @@
        "lesson": 13,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nListen to the two telephone conversations. Which department does Alan want? Why can't Diane answer the phone?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nwant? Why can't Diane answer the phone?",
        "turns": [
         {
          "speaker": "Sally",
@@ -1905,7 +1905,7 @@
        "lesson": 13,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA customer calls your company to speak to a colleague. Play Track 17 and speak after the beep. Then listen to Track 18 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nand speak after the beep. Then listen to Track 18 to compare your conversation.",
        "turns": [
         {
          "speaker": "Customer",
@@ -1972,7 +1972,7 @@
        "lesson": 13,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA customer calls your company to speak to a colleague. Play Track 17 and speak after the beep. Then listen to Track 18 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nand speak after the beep. Then listen to Track 18 to compare your conversation.",
        "turns": [
         {
          "speaker": "Customer",
@@ -2178,7 +2178,7 @@
        "lesson": 14,
        "activity": "listening",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman from Lowis Engineering wants to call three people to check arrangements for meetings. Listen to her side of the telephone conversations. Does she speak to the people she wants to contact?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\ncheck arrangements for meetings. Listen to her side of the telephone conversations. Does she speak to the people she wants to contact?",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -2204,7 +2204,7 @@
        "lesson": 14,
        "activity": "listening",
        "part": "Nghe và kiểm tra – bài 5",
-       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine phones Anton White in Paris to check if he is coming to the meeting at Lowis Engineering. Put the sentences into the correct order to make a conversation. Then listen to Track 20 to check.",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nmeeting at Lowis Engineering. Put the sentences into the correct order to make a conversation. Then listen to Track 20 to check.",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -2395,7 +2395,7 @@
        "lesson": 15,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman has to make a phone call to a catering supplier, Benji's, and to a package delivery company, TPS. What are the two problems?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nand to a package delivery company, TPS. What are the two problems?",
        "turns": [
         {
          "speaker": "Benji's",
@@ -2534,7 +2534,7 @@
        "lesson": 15,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou call a supplier to complain about a delivery. Play Track 25 and speak after the beep. Then listen to Track 26 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nafter the beep. Then listen to Track 26 to compare your conversation.",
        "turns": [
         {
          "speaker": "Supplier",
@@ -2593,7 +2593,7 @@
        "lesson": 15,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou call a supplier to complain about a delivery. Play Track 25 and speak after the beep. Then listen to Track 26 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nafter the beep. Then listen to Track 26 to compare your conversation.",
        "turns": [
         {
          "speaker": "Supplier",
@@ -2689,7 +2689,7 @@
        "lesson": 16,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman has to answer her boss's telephone this week. Listen to extracts from three telephone conversations. Where is Diane?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nto extracts from three telephone conversations. Where is Diane?",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -2865,7 +2865,7 @@
        "lesson": 16,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 5",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nA customer calls you to speak to your boss. You have to take a message. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nPlay Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
        "turns": [
         {
          "speaker": "Customer",
@@ -2916,7 +2916,7 @@
        "lesson": 16,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 5",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nA customer calls you to speak to your boss. You have to take a message. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nPlay Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
        "turns": [
         {
          "speaker": "Customer",
@@ -3004,7 +3004,7 @@
        "lesson": 17,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine wants to organize a large business meeting in a hotel. Listen to her phone call. Where will the participants eat lunch?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nher phone call. Where will the participants eat lunch?",
        "turns": [
         {
          "speaker": "Cindy",
@@ -3111,7 +3111,7 @@
        "lesson": 17,
        "activity": "listening",
        "part": "Bài nghe – bài 5",
-       "instruction": "Bài nghe.\nPlay Track 32 and listen to another customer speaking to Cindy Fox. Complete the reservation form. Apelles Reservation Form Customer name: Company: Topaz Lighting",
+       "instruction": "Bài nghe.\nComplete the reservation form. Apelles Reservation Form Customer name: Company: Topaz Lighting",
        "turns": [
         {
          "speaker": "Cindy",
@@ -3202,7 +3202,7 @@
        "lesson": 17,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are calling Cindy Fox to make a reservation for your company. Play Track 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nTrack 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
        "turns": [
         {
          "speaker": "Hotel",
@@ -3265,7 +3265,7 @@
        "lesson": 17,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are calling Cindy Fox to make a reservation for your company. Play Track 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nTrack 33 and speak after the beep. Then listen to Track 34 to compare your conversation.",
        "turns": [
         {
          "speaker": "Cindy",
@@ -3369,7 +3369,7 @@
        "lesson": 18,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJasmine Goodman wants to make an appointment for her boss, Diane Kennedy, with Peter Wasilewski in Gdansk next week. Jasmine phones him. Listen to the conversation. When do they set up the meeting for?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nKennedy, with Peter Wasilewski in Gdansk next week. Jasmine phones him. Listen to the conversation. When do they set up the meeting for?",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -3432,7 +3432,7 @@
        "lesson": 18,
        "activity": "listening",
        "part": "Nghe và kiểm tra – bài 5",
-       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine phones Eva Miskiewicz in Warsaw to make another appointment for Diane. Put the sentences into the correct order to make a conversation. Then listen to Track 36 to check.",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nappointment for Diane. Put the sentences into the correct order to make a conversation. Then listen to Track 36 to check.",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -3636,7 +3636,7 @@
        "page": 78,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJohn Carter and Paul Rogers return to Lowis Engineering. Jasmine comes down to reception to meet them. Read their conversation and watch the video. Why does Paul give Jasmine a present?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\ncomes down to reception to meet them. Read their conversation and watch the video. Why does Paul give Jasmine a present?",
        "audio": "audio/V19.ogg",
        "durationMs": 63607,
        "turns": [
@@ -3722,7 +3722,7 @@
        "lesson": 19,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are meeting Colin, a colleague from another country, at your company. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\ncompany. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
        "turns": [
         {
          "speaker": "Colin",
@@ -3777,7 +3777,7 @@
        "lesson": 19,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are meeting Colin, a colleague from another country, at your company. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\ncompany. Play Track 39 and speak after the beep. Then listen to Track 40 to compare your conversation.",
        "turns": [
         {
          "speaker": "Colin",
@@ -3862,7 +3862,7 @@
        "page": 82,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine has put together a schedule for John Carter and Paul Rogers. Read their conversation and watch the video. Who has John met before?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nRead their conversation and watch the video. Who has John met before?",
        "audio": "audio/V20.ogg",
        "durationMs": 75227,
        "turns": [
@@ -3936,7 +3936,7 @@
        "lesson": 20,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYour manager wants you to explain her schedule for tomorrow with an important customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nimportant customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
        "turns": [
         {
          "speaker": "Manager",
@@ -3995,7 +3995,7 @@
        "lesson": 20,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYour manager wants you to explain her schedule for tomorrow with an important customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nimportant customer, Ms Sahdi. Use the diary below to help you. Play Track 41 and speak after the beep. Then listen to Track 42 to compare your conversation. Tomorrow 10.00 am - pick vp ms Sandi at airport, show her the new office 11.00 am— meeting Sandi, you and sales team 1.00 pm — Take Sandi to Jvnch 3.00 pm — visit factory and explain about new equipment 7.00 pm — 90 to theatre and have dinner",
        "turns": [
         {
          "speaker": "Manager",
@@ -4089,7 +4089,7 @@
        "page": 86,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine has put together a schedule for John Carter and Paul Rogers. Read their conversation and watch the video. What's the problem?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nRead their conversation and watch the video. What's the problem?",
        "audio": "audio/V21.ogg",
        "durationMs": 82106,
        "turns": [
@@ -4155,7 +4155,7 @@
        "lesson": 21,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou have to telephone an important customer, Ms Sahdi, about some changes to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nchanges to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
        "turns": [
         {
          "speaker": "Ms Sahdi",
@@ -4214,7 +4214,7 @@
        "lesson": 21,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou have to telephone an important customer, Ms Sahdi, about some changes to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nchanges to the schedule for April 7 that you sent her. Use the diary below to help you. Play Track 43 and speak after the beep. Then listen to Track 44 to compare your conversation. Ms Sahdi's schedule, Tuesday - April 7 10.00 am — met by mr King at the airport show Joer the new office 11.00 am- meetin9 With mr King and Sales team 1.00 pm — lunch in restaurant 3.00 pm — visit factory and see new equipment 7.00 pm - Theatre and dinner",
        "turns": [
         {
          "speaker": "Ms Sahdi",
@@ -4308,7 +4308,7 @@
        "page": 90,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine asks John Carter and Paul Rogers about what they did yesterday. Read their conversation and watch the video. What didn't Paul see?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nRead their conversation and watch the video. What didn't Paul see?",
        "audio": "audio/V22.ogg",
        "durationMs": 55406,
        "turns": [
@@ -4550,7 +4550,7 @@
        "page": 94,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nPaul needs Jasmine to help him. Read their conversation and watch the video. How many different things does she do for him?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nvideo. How many different things does she do for him?",
        "audio": "audio/V23.ogg",
        "durationMs": 72815,
        "turns": [
@@ -4635,7 +4635,7 @@
        "lesson": 23,
        "activity": "listening",
        "part": "Nghe và kiểm tra – bài 5",
-       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nJasmine needs some help from Sally at reception. Put the sentences into the correct order to make a conversation. Then listen to Track 47 to check.",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nthe correct order to make a conversation. Then listen to Track 47 to check.",
        "turns": [
         {
          "speaker": "Jasmine",
@@ -4702,7 +4702,7 @@
        "lesson": 23,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYour manager needs your help with a business trip. Make suggestions. Play Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nPlay Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
        "turns": [
         {
          "speaker": "Manager",
@@ -4761,7 +4761,7 @@
        "lesson": 23,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYour manager needs your help with a business trip. Make suggestions. Play Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nPlay Track 48 and speak after the beep. Then listen to Track 49 to compare your conversation.",
        "turns": [
         {
          "speaker": "Manager",
@@ -4855,7 +4855,7 @@
        "page": 98,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nJasmine is saying goodbye to John and Paul. Read their conversation",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.",
        "audio": "audio/V24.ogg",
        "durationMs": 55832,
        "turns": [
@@ -4906,7 +4906,7 @@
        "lesson": 24,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are saying goodbye to two visitors to your company. Play Track 50 and speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nand speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
        "turns": [
         {
          "speaker": "Visitor 1",
@@ -4970,7 +4970,7 @@
        "lesson": 24,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are saying goodbye to two visitors to your company. Play Track 50 and speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nand speak after the beep. Use the key words to help you. Then listen to Track 51 to compare your conversation.",
        "turns": [
         {
          "speaker": "Visitor 1",

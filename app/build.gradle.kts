@@ -10,6 +10,13 @@ val versionText = if (versionFile.exists()) versionFile.readText() else ""
 val appVersionCode = Regex("\"versionCode\"\\s*:\\s*(\\d+)").find(versionText)?.groupValues?.get(1)?.toIntOrNull() ?: 2
 val appVersionName = Regex("\"versionName\"\\s*:\\s*\"([^\"]+)\"").find(versionText)?.groupValues?.get(1) ?: "3.1.0"
 
+// APK size switches (docs/APK_SIZE.md). Defaults give the smallest APK that keeps every feature:
+//   -Pspeakflow.abis=arm64-v8a,armeabi-v7a   also ship 32-bit native libs (old / Android Go phones)
+//   -Pspeakflow.bundleVideo=true             ship assets/*/video/*.mp4 (the app has no video player yet)
+val targetAbis = (findProperty("speakflow.abis") as String? ?: "arm64-v8a")
+    .split(",").map { it.trim() }.filter { it.isNotEmpty() }
+val bundleVideo = (findProperty("speakflow.bundleVideo") as String?)?.toBoolean() ?: false
+
 android {
     namespace = "com.speakflow.app"
     compileSdk = 35
@@ -27,8 +34,19 @@ android {
         }
 
         ndk {
-            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+            // 64-bit only by default: sherpa-onnx + MediaPipe add ~25 MB per extra ABI, and the
+            // local LLM needs a 64-bit phone with several GB of RAM anyway.
+            abiFilters += targetAbis
         }
+    }
+
+    androidResources {
+        // AAPT defaults, plus the unit videos unless bundleVideo: nothing in the app plays them
+        // (only their transcript / cloze text from the JSON is shown), and they are ~115 MB.
+        ignoreAssetsPattern = listOfNotNull(
+            "!.svn", "!.git", "!.ds_store", "!*.scc", ".*", "<dir>_*", "!CVS", "!thumbs.db", "!picasa.ini", "!*~",
+            if (bundleVideo) null else "!*.mp4"
+        ).joinToString(":")
     }
 
     buildTypes {
@@ -43,6 +61,21 @@ android {
         debug {
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
+        }
+        // The APK that is shared / self-updated: same package and debug signing as "debug" (so it
+        // installs over it and AppUpdateManager keeps working), but shrunk with R8 and not debuggable
+        // (smaller dex, faster Compose). Build: gradlew :app:assembleDist → app/build/outputs/apk/dist/.
+        create("dist") {
+            initWith(getByName("debug"))
+            isDebuggable = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += listOf("debug")
         }
     }
 
@@ -63,6 +96,13 @@ android {
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+        jniLibs {
+            // Only libsherpa-onnx-jni.so is loaded (System.loadLibrary in the AAR); it links to
+            // libonnxruntime.so alone. The C / C++ API libs are for native callers: ~8 MB per ABI.
+            excludes += listOf("**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so")
+            // Store native libs compressed (~60% smaller download); Android extracts them once on install.
+            useLegacyPackaging = true
         }
     }
 }

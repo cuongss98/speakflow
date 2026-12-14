@@ -92,7 +92,8 @@ class OfflineSpeechEngine(
         val hasValidWhisper = SherpaOnnxReflectBridge.findWhisperFiles(sherpaModelDir) != null
         usingSherpaMode = SHERPA_DECODER_IMPLEMENTED && hasValidWhisper
         if (!usingSherpaMode) {
-            SherpaOnnxReflectBridge.release()
+            // the release waits for a decode in progress: keep it off the main thread (model deleted from the UI)
+            scope.launch(Dispatchers.IO) { SherpaOnnxReflectBridge.release() }
         }
         _activeEngineLabel.value = if (usingSherpaMode) {
             "Sherpa-ONNX Whisper (Offline)"
@@ -465,7 +466,8 @@ internal object SherpaOnnxReflectBridge {
 
     fun findWhisperFiles(rootDir: File): WhisperModelFiles? {
         if (!rootDir.exists()) return null
-        val files = rootDir.walkTopDown().filter { it.isFile }.toList()
+        // skip ".extract_*" staging folders of an extraction in progress (ModelManagerRepository)
+        val files = rootDir.walkTopDown().onEnter { it == rootDir || !it.name.startsWith(".") }.filter { it.isFile }.toList()
         val encoder = files.firstOrNull { it.name.contains("encoder") && it.name.endsWith(".int8.onnx") }
             ?: files.firstOrNull { it.name.contains("encoder") && it.name.endsWith(".onnx") }
             ?: return null
