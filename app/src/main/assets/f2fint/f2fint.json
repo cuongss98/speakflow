@@ -1,0 +1,2938 @@
+{
+ "schema": 1,
+ "title": "face2face Intermediate",
+ "units": [
+  {
+   "unit": 1,
+   "topic": "How do you feel?",
+   "lessons": [
+    {
+     "lesson": 1,
+     "title": "Unit 1: How do you feel?",
+     "tracks": [
+      {
+       "id": "R1.8",
+       "cd": 1,
+       "track": 8,
+       "unit": 1,
+       "lesson": 1,
+       "page": 143,
+       "activity": "conversation",
+       "audio": "audio/R1_8.ogg",
+       "durationMs": 115840,
+       "turns": [
+        {
+         "speaker": "John",
+         "text": "Sure, I'll text it to you. So, um ... why do you want him to come to your party?"
+        },
+        {
+         "speaker": "Evelyn",
+         "text": "I think he's nice, that's all."
+        },
+        {
+         "speaker": "John",
+         "text": "Really ..."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Hi, Gary."
+        },
+        {
+         "speaker": "Gary",
+         "text": "Hello, Steve."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Are Kate and Stuart here?"
+        },
+        {
+         "speaker": "C",
+         "text": "No, not yet. They'll be here later, though."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Kate went to Bristol University, didn't she?"
+        },
+        {
+         "speaker": "Gary",
+         "text": "Yes, she did. lend of RI.7)"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Did she like it there?"
+        },
+        {
+         "speaker": "Gary",
+         "text": "Yes, she had a great time, I think. Why?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Well, my brother wants to go there. To study law."
+        },
+        {
+         "speaker": "Gary",
+         "text": "Oh, right. c"
+        },
+        {
+         "speaker": "Juliet",
+         "text": "... and I got back last week."
+        },
+        {
+         "speaker": "Ingrid",
+         "text": "It sounds a great trip."
+        },
+        {
+         "speaker": "Juliet",
+         "text": "Yes, it was."
+        },
+        {
+         "speaker": "Ingrid",
+         "text": "You haven't been to China, have you?"
+        },
+        {
+         "speaker": "Juliet",
+         "text": "No, I haven't. Why? end of RI .71 1 I'm going there next month, and I'm looking for some travel tips."
+        },
+        {
+         "speaker": "Juliet",
+         "text": "Well, do you know my friend, Tom? Yes, of course I do."
+        },
+        {
+         "speaker": "Juliet",
+         "text": "He went there last year. Perhaps you could talk to him. 1 Yeah, that'd be good. Cheers. D"
+        },
+        {
+         "speaker": "Bruce",
+         "text": "Hi, Alice. Are you and Jack hungry?"
+        },
+        {
+         "speaker": "Auce",
+         "text": "Yes, thats why I'm here. What have you got?"
+        },
+        {
+         "speaker": "Bruce",
+         "text": "Jack's vegetarian, isn't he?"
+        },
+        {
+         "speaker": "Auce",
+         "text": "No, he isnt, actually. end of RI .71 He just doesn't eat red meat."
+        },
+        {
+         "speaker": "Bruce",
+         "text": "Oh, right. So do you think he wants some of this chicken?"
+        },
+        {
+         "speaker": "Auce",
+         "text": "Yes, probably. I'll go and ask him. Jack do you want some chicken?"
+        }
+       ],
+       "speakers": [
+        "John",
+        "Evelyn",
+        "Steve",
+        "Gary",
+        "C",
+        "Juliet",
+        "Ingrid",
+        "Bruce",
+        "Auce"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "topic": "We haven't got time",
+   "lessons": [
+    {
+     "lesson": 2,
+     "title": "Unit 2: We haven't got time",
+     "tracks": [
+      {
+       "id": "R2.6",
+       "cd": 1,
+       "track": 16,
+       "unit": 2,
+       "lesson": 2,
+       "page": 15,
+       "activity": "conversation",
+       "part": "2B",
+       "instruction": "2B Ready, steady, eat",
+       "audio": "audio/R2_6.ogg",
+       "durationMs": 145960,
+       "turns": [
+        {
+         "speaker": "Man",
+         "text": "Do people you know have problems sleeping at night? Or maybe you just can't get to sleep yourself. For many people, insomnia is a way of life and Ion not being able to Ito ggt to Ito sl&p Isn't just annoying — it can also be very dangerous."
+        },
+        {
+         "speaker": "Woman",
+         "text": "yes, and /øn with us today is sleep scientist, Doctor Iris Saunders."
+        },
+        {
+         "speaker": "Iris",
+         "text": "God afternoon."
+        },
+        {
+         "speaker": "Woman",
+         "text": "Dr Saunders, how m6ch of a problem is this, do Ida you Ijo think?"
+        },
+        {
+         "speaker": "Iris",
+         "text": "we know that tiredness can (ken cause accidents. More than fifty per cent of lev road accidents in the USA are because of lev people driving when they're tired."
+        },
+        {
+         "speaker": "Woman",
+         "text": "ThatS amazing!"
+        },
+        {
+         "speaker": "Iris",
+         "text": "ln9eed. And Ion when you think glat thirty per cent of lev people in the UK have problems getting to Ito sleep or staying asleep and Ian ten per cho of those suffer from serious insomnia — that's a lot of lov accidents waiting to happen."
+        },
+        {
+         "speaker": "Woman",
+         "text": "So how mdch sleep are people getting these days?"
+        },
+        {
+         "speaker": "Iris",
+         "text": "well, a handred years ago, before electr;city, people went to sleep when it got dark and woke up when it got light. But now in our twenty-four-hour society we sleep about one and Ion a half hotrrs less than we did a century ago."
+        },
+        {
+         "speaker": "Woman",
+         "text": "well, we have two teenage kids and Ion no one can likes say they're sleeping less."
+        },
+        {
+         "speaker": "Iris",
+         "text": "Ah well, that's interesting. Scientists now think that managers really d3 need more sl&p than adfilts. Its because they're still growing. Of course they dont need as much as babies and small children — they need the most sl&p. It's actually older people who gherally need the least amount of lev sleep."
+        },
+        {
+         "speaker": "Man",
+         "text": "So whi do we need sleep?"
+        },
+        {
+         "speaker": "Iris",
+         "text": "We don't actually know. Scientists ased to Ito think that sleep was the ;nly time you /j9/ had complete rest, but in fact we use about the same amount of energy when we're asleep as when we're sitting on the sofa resting."
+        },
+        {
+         "speaker": "Man",
+         "text": "Really? That's surprising."
+        },
+        {
+         "speaker": "T",
+         "text": "yes, and our brains are very active for some of lev the time we're asleep. Apparently that's when our brains organise information they've collected daring the day. w What about calt es where they have naps in the day; you know, siestas?"
+        },
+        {
+         "speaker": "Iris",
+         "text": "They were unp;pular for a while but now they're coming back. In Spain, for example, they now IGve 'siesta salons'. Because people don't have time to Ito go home, they g; to Ito these p)aces for a quick nap, then go back to work."
+        },
+        {
+         "speaker": "Man",
+         "text": "R&ally? What a gooe idea."
+        },
+        {
+         "speaker": "Iris",
+         "text": "yes, apparently a thirty-minute nap in the /oo day can improve our performance at let work for /fol three to four hours."
+        },
+        {
+         "speaker": "Woman",
+         "text": "Well, that's absolutely fiscinating. Thank you, Doctor Saunders."
+        }
+       ],
+       "speakers": [
+        "Man",
+        "Woman",
+        "Iris",
+        "T"
+       ]
+      },
+      {
+       "id": "R2.8",
+       "cd": 1,
+       "track": 18,
+       "unit": 2,
+       "lesson": 2,
+       "page": 19,
+       "activity": "conversation",
+       "part": "2D",
+       "instruction": "2D What's the matter?",
+       "audio": "audio/R2_8.ogg",
+       "durationMs": 196790,
+       "turns": [
+        {
+         "speaker": "Diane",
+         "text": "So, ... how are things, Lorna?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Well, Andy and I aren't getting on too well at the moment."
+        },
+        {
+         "speaker": "O",
+         "text": "Oh, dear. What's the matter? He's working so hard he's hardly ever home. And when he is, heS absolutely shattered and really moody."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Hmm, I can see why you're upset. Have you tried talking to him about it?"
+        },
+        {
+         "speaker": "T",
+         "text": "Yes, but he says I'm spending too much money and then just gets really angry."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Oh, how awful! But I'm only buying things for the house and the kids. Oht I'm so miserable, Diane. What do you think I should do?"
+        },
+        {
+         "speaker": "Diane",
+         "text": "Well, maybe you should talk to him again. Tell him you're concerned about him and that you're worried that he's going to make himself ill."
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Well, it's worth a try, guess. Thanks. 2"
+        },
+        {
+         "speaker": "Robin",
+         "text": "Hi, Andy. You look a bit fed up. Is everything OK?"
+        },
+        {
+         "speaker": "Andy",
+         "text": "Yeah, I suppose so. Just got a few money worries, that's all."
+        },
+        {
+         "speaker": "Robin",
+         "text": "Oh, 'm sorry to hear that. What's the problem?"
+        },
+        {
+         "speaker": "Andy",
+         "text": "Well, you know — 2 kids, new house, and Tomas spending more and more every month. Not on herself, but she buys lots of things for the house and the kids that we don't need."
+        },
+        {
+         "speaker": "Robin",
+         "text": "Well, why don't you talk to her about it?"
+        },
+        {
+         "speaker": "Andy",
+         "text": "I tried that, but she doesn't listen and then she goes on about me being tired all the time. Y%ich is true, I am."
+        },
+        {
+         "speaker": "Robin",
+         "text": "Yeah, I see what you mean. But I guess it can't be much fun for her, at home all day with the kids."
+        },
+        {
+         "speaker": "Andy",
+         "text": "Yes, good point. So what should I do?"
+        },
+        {
+         "speaker": "Robin",
+         "text": "Well, I'd take her out for a really nice meal and talk to her about it."
+        },
+        {
+         "speaker": "Andy",
+         "text": "Yes, thatS a good idea. I might try that. Thanks, Robin."
+        },
+        {
+         "speaker": "Robin",
+         "text": "No problem. 3"
+        },
+        {
+         "speaker": "Mother",
+         "text": "Hello?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Hi, Mum, it's Lorna."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Oh, hello, darling. How are you?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Er, well, not bad, I suppose. I'm still not getting on very well with Andy."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Oh, dear. What a shame. Is he still working all the time?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Yeah, he is."
+        },
+        {
+         "speaker": "Mother",
+         "text": "It can't be good for him, working so hard."
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Yes, you could be right."
+        },
+        {
+         "speaker": "Mother",
+         "text": "And maybe you ought to spend some time together, you know, just the two of you. You both need a night off, dear."
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Actually, I'm so glad you said that."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Oh, ',vhy's that?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "AndyS just phoned. He's asked me to go out to dinner with him tonight and we need a babysitter."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Eri well, actually. You did say I needed a night off."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Yes, fine, of course I'll do it. What time do you want me to come round?"
+        },
+        {
+         "speaker": "Lorna",
+         "text": "Urn, at about 7?"
+        },
+        {
+         "speaker": "Mother",
+         "text": "OK, see you then. Thanks a lot, Mum. Bye."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Goodbye, darling."
+        }
+       ],
+       "speakers": [
+        "Diane",
+        "Lorna",
+        "O",
+        "T",
+        "Robin",
+        "Andy",
+        "Mother"
+       ]
+      },
+      {
+       "id": "R2.9",
+       "cd": 1,
+       "track": 19,
+       "unit": 2,
+       "lesson": 2,
+       "page": 19,
+       "activity": "pronunciation",
+       "part": "2D",
+       "instruction": "2D What's the matter?",
+       "audio": "audio/R2_9.ogg",
+       "durationMs": 64480,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Oh, dear. What's the matter? b)",
+          "local see why you're upset. a)",
+          "Oh, I'm sorry to hear that. b)",
+          "Y's, I see what you mean. a)",
+          "Oh, de r. What a shame. a)"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Oh, dear. What's the matter? b)",
+         "item": 1
+        },
+        {
+         "text": "local see why you're upset. a)",
+         "item": 2
+        },
+        {
+         "text": "Oh, I'm sorry to hear that. b)",
+         "item": 3
+        },
+        {
+         "text": "Y's, I see what you mean. a)",
+         "item": 4
+        },
+        {
+         "text": "Oh, de r. What a shame. a)",
+         "item": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "topic": "The tourist trade",
+   "lessons": [
+    {
+     "lesson": 3,
+     "title": "Unit 3: The tourist trade",
+     "tracks": [
+      {
+       "id": "R3.4",
+       "cd": 1,
+       "track": 25,
+       "unit": 3,
+       "lesson": 3,
+       "page": 21,
+       "activity": "pronunciation",
+       "part": "3A",
+       "instruction": "3A Your holiday, my Job",
+       "audio": "audio/R3_4.ogg",
+       "durationMs": 43280,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "They had their hotel for IO years.",
+          "We've opened a restaurant.",
+          "1 lost a lot of money.",
+          "She's visited some interesting places.",
+          "He called all his friends."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "They had their hotel for IO years.",
+         "item": 1
+        },
+        {
+         "text": "We've opened a restaurant.",
+         "item": 2
+        },
+        {
+         "text": "1 lost a lot of money.",
+         "item": 3
+        },
+        {
+         "text": "She's visited some interesting places.",
+         "item": 4
+        },
+        {
+         "text": "He called all his friends.",
+         "item": 5
+        }
+       ]
+      },
+      {
+       "id": "R3.7",
+       "cd": 1,
+       "track": 28,
+       "unit": 3,
+       "lesson": 3,
+       "page": 23,
+       "activity": "conversation",
+       "part": "3B",
+       "instruction": "3B Lonely Planet",
+       "audio": "audio/R3_7.ogg",
+       "durationMs": 139150,
+       "turns": [
+        {
+         "speaker": "Judith",
+         "text": "So let's meet our first holidaymaker. Hello there, can you tell us a bit.bout yourself?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Hi, Judith. My name'seAIan March. I'm in my fifties and J work in advertising."
+        },
+        {
+         "speaker": "Judith",
+         "text": "And which of our holidays ware you going on?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Well, I'm flying out to Cape Town Jn South Africa next week too er, have bit Of cosmetic surgery."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Oh, and why have you chosen this holiday?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "Wella l've been workincin advertising for more than 30 years. It's a very competitive business and how you My facewis gettinca bit old these days, and WI thought J needed to do"
+        },
+        {
+         "speaker": "Judith",
+         "text": "But the holiday's not justwabout havinca facelift, is it?"
+        },
+        {
+         "speaker": "Alan",
+         "text": "No, not —t wall. After I've had my operation 3nd, you know, had a bit of time to recover, I'm a weekS safari, which I think will be quite exciting. I'd love to see a lionwup close."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Hmm, that sounds. bit frightening."
+        },
+        {
+         "speaker": "Alan",
+         "text": "Well, when I've had my facelift all the lions will probably be scared of me!"
+        },
+        {
+         "speaker": "Judith",
+         "text": "Well, we hope you have a fantastic timEAlan."
+        },
+        {
+         "speaker": "Alan",
+         "text": "Thanks a lot."
+        },
+        {
+         "speaker": "Judith",
+         "text": "And our next holidaymaker isEmily."
+        },
+        {
+         "speaker": "Emily",
+         "text": "Hi, Judith."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Can you tell us a bitwabout yourself?"
+        },
+        {
+         "speaker": "Emily",
+         "text": "Well, my name'sEmiIy Ward andvl'm an editor for a weekly women's magazine. I'm thirty-one, and, um, I'm not married."
+        },
+        {
+         "speaker": "Judith",
+         "text": "And which holiday are you going on?"
+        },
+        {
+         "speaker": "Emily",
+         "text": "Wellt I'm settincoff tomorrow morning to fly to Byron Bay inAustralia to work on an organic farm."
+        },
+        {
+         "speaker": "Judith",
+         "text": "And why did you choose this holiday?"
+        },
+        {
+         "speaker": "Emily",
+         "text": "Ert the main reason is that I'm bored with going on the same old package holidays year after year. This time I just wanted. ... you know, a different kind of holiday."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Right, I see."
+        },
+        {
+         "speaker": "Emily",
+         "text": "And l hope I'll learnwa bicaboucorganic farming, which I'm interested jn. Is there anything about the holiday that you're worried about?"
+        },
+        {
+         "speaker": "Emily",
+         "text": "Well, let me think ... I know that I'll have to do quite a Iot of physical workwand l'm not very fit. But I hope it won't be too bad."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Well, we look forward to hearing all about it. Have a great time, Emily."
+        },
+        {
+         "speaker": "Emily",
+         "text": "Thanks very much."
+        },
+        {
+         "speaker": "Judith",
+         "text": "Right, movincon to our third holidaymaker."
+        }
+       ],
+       "speakers": [
+        "Judith",
+        "Alan",
+        "Emily"
+       ]
+      },
+      {
+       "id": "R3.9",
+       "cd": 1,
+       "track": 30,
+       "unit": 3,
+       "lesson": 3,
+       "page": 27,
+       "activity": "conversation",
+       "part": "3D",
+       "instruction": "3D A trip to India",
+       "audio": "audio/R3_9.ogg",
+       "durationMs": 151590,
+       "turns": [
+        {
+         "speaker": "Michael",
+         "text": "Ellen, you've been to Delhi, havent you?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Yes, I have. Three times, actually. It's an amazing place."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Oh, good. I'm going there next week. Maybe you can give me some tips."
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Sure. What do you want to know?"
+        },
+        {
+         "speaker": "Michael",
+         "text": "Well, firstly, do you know any good places to stay?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "There ate lots of good hotels in Connaught Place — that's right in the centre of New Delhi. The place I always stay in is called The Raj Hotel. I can give you the address if you like. -roac,"
+        },
+        {
+         "speaker": "Michael",
+         "text": "Great, thanks. And whats the best way to get around?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "In Delhi it's probably best to use rickshaws. They're quicker than taxis, and quite cheap. OK."
+        },
+        {
+         "speaker": "Ellen",
+         "text": "And to travel to other cities I'd recommend the trains. Theyre a lot safer than the buses, especially at night."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Hmm, that's good to know. So what are the things I shouldn't miss — any good museums? Er no, don't bother going to the museums. There are much better things to see in Delhi. You should definitely see the Red Fort, in Old Delhi — its absolutely huge."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Right. Is there anything else worth visiting?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Well, er, there is a much older fort about half an hour from the centre. But it isn't really worth visiting, I dont think. But there's the Jami Masjid — that's the biggest mosque in India and its very near the Red Fort. That's well worth seeing."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Hmm, that sounds good. And what about places outside Delhi?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Well, you really must go to Agra to see the Taj Mahal. It's only 3 hours away by train. You can do it in a day if you start early."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Great. And, er, what about the food? Do you know any good places to eat?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Yes, there are lots of really good restaurants in Connaught Place. I remember one called the Shanti — the food there is delicious. We ate there every night!"
+        },
+        {
+         "speaker": "Michael",
+         "text": "Thanks, that's really useful. Er ... have you got any other tips?"
+        },
+        {
+         "speaker": "Ellen",
+         "text": "Like most places, don't drink the water. Buy bottled water instead. And I wouldn't eat anything that's sold in the street. You can get ill quite easily there."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Yes, I've heard that before. Thanks a lot, Ellen, you've been really helpful."
+        },
+        {
+         "speaker": "Ellen",
+         "text": "No problem. Send me a postcard."
+        },
+        {
+         "speaker": "Michael",
+         "text": "Yes, I will!"
+        }
+       ],
+       "speakers": [
+        "Michael",
+        "Ellen"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "topic": "Born to be wild",
+   "lessons": [
+    {
+     "lesson": 4,
+     "title": "Unit 4: Born to be wild",
+     "tracks": [
+      {
+       "id": "R4.4",
+       "cd": 1,
+       "track": 35,
+       "unit": 4,
+       "lesson": 4,
+       "page": 31,
+       "activity": "conversation",
+       "part": "4B",
+       "instruction": "4B Adventurers",
+       "audio": "audio/R4_4.ogg",
+       "durationMs": 147300,
+       "turns": [
+        {
+         "speaker": "Luke",
+         "text": "What are you working on at the moment, Beth?"
+        },
+        {
+         "speaker": "Beth",
+         "text": "I'm making a TV series about famous women in history."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Hmm, that sounds interesting."
+        },
+        {
+         "speaker": "Beth",
+         "text": "Yes, it is. decided to make the series because lid seen an article in the newspaper about men and women adventurers. I realised that I'd leamed about some of the men at school, but I hadn't heard of any of the women before I read the article. But when I read about them I was absolutely amazed by what they'd achieved. They were incredibly brave and adventurous."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Women like who?"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Harriet Quimby, for example. She's the star of the first programme."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Never heard of her."
+        },
+        {
+         "speaker": "Beth",
+         "text": "That's exactly my point. Harriet was a beautiful New York journalist. She was very independent, extremely determined and she wanted to do everything that men could do. For example, she was the first woman in New York to get her driving licence. And in 1911 she became the first woman to get a pilot's licence in the whole of the USA."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Really? wow!"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Yes, and she was also very ambitious. She'd only had her licence for a few months when she decided to become the first woman to fly across the English Channel. And didn't that make her famous?"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Er no, it didn't. She arrived in England in April 1912, on a Sunday, and the weather was perfect. Unfortunately, by the time she got up the next day, the weather had changed. She waited for it to get better, but it didn't. So she set off on the Tuesday, even though the weather was still really bad."
+        },
+        {
+         "speaker": "Luke",
+         "text": "And planes in those days were fairly basic."
+        },
+        {
+         "speaker": "Beth",
+         "text": "Yeah. She couldn't see anything and she got lost. So, when she landed she didn't know which country she was in. But luckily, it was France."
+        },
+        {
+         "speaker": "Luke",
+         "text": "So why wasn't that front-page news?"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Well, it was the same day the story of the Titanic was on the front page of every newspaper in the world."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Oh no!"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Yes, it's true. Actually, the Titanic had sunk on the Monday — the day before Harriet landed in France."
+        },
+        {
+         "speaker": "Luke",
+         "text": "So, everyone was interested in the Titanic, not Harriet's flight?"
+        },
+        {
+         "speaker": "Beth",
+         "text": "Yes, then she died two months later in a flying accident in the USA. She was only 37."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Oh, how sad! So when's this series going to be on TV ...?"
+        }
+       ],
+       "speakers": [
+        "Luke",
+        "Beth"
+       ]
+      },
+      {
+       "id": "R4.7",
+       "cd": 1,
+       "track": 38,
+       "unit": 4,
+       "lesson": 4,
+       "page": 31,
+       "activity": "pronunciation",
+       "part": "4B",
+       "instruction": "4B Adventurers",
+       "audio": "audio/R4_7.ogg",
+       "durationMs": 63590,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I had a bad day. I'd had a bad day.",
+          "John had arrived early. John arrived early",
+          "She made her mistake. She'd made her mistake.",
+          "Tom had thought it was wrong. Tom thought it was wrong.",
+          "They asked for a bigger room. They'd asked for a bigger room.",
+          "We'd told him the news. We told him the news."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I had a bad day. I'd had a bad day.",
+         "item": 1
+        },
+        {
+         "text": "John had arrived early. John arrived early",
+         "item": 2
+        },
+        {
+         "text": "She made her mistake. She'd made her mistake.",
+         "item": 3
+        },
+        {
+         "text": "Tom had thought it was wrong. Tom thought it was wrong.",
+         "item": 4
+        },
+        {
+         "text": "They asked for a bigger room. They'd asked for a bigger room.",
+         "item": 5
+        },
+        {
+         "text": "We'd told him the news. We told him the news.",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R4.9",
+       "cd": 1,
+       "track": 40,
+       "unit": 4,
+       "lesson": 4,
+       "page": 31,
+       "activity": "conversation",
+       "part": "4B",
+       "instruction": "4B Adventurers",
+       "audio": "audio/R4_9.ogg",
+       "durationMs": 51890,
+       "turns": [
+        {
+         "speaker": "Interviewer",
+         "text": "Still on the subject of plants, I'm talking to Monica and Kaz Janowski about an amazing story that happened while they were living in the jungle in Borneo and their daughter, Molly, was badly bumed. First of all, why were you living there, Monica?"
+        },
+        {
+         "speaker": "Monica",
+         "text": "Well, I'm an anthropologist and I was studying how the people of PaiDalih grow rice."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Right. And how old was Molly then?"
+        },
+        {
+         "speaker": "Monica",
+         "text": "Erm ... about 18 months."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "And can you tell us what happened?"
+        },
+        {
+         "speaker": "Kaz",
+         "text": "Well, we were living in one of the village longhouses and we had a place where we could make a small fire. That's where we used to cook all our meals and eat and everything. Well, one day Molly was, er, dancing around, you know, as kids do, and a teapot full of boiling water fell on her. 1 So what did ou do?"
+        }
+       ],
+       "speakers": [
+        "Interviewer",
+        "Monica",
+        "Kaz"
+       ]
+      },
+      {
+       "id": "R4.10",
+       "cd": 1,
+       "track": 41,
+       "unit": 4,
+       "lesson": 4,
+       "page": 31,
+       "activity": "conversation",
+       "part": "4B",
+       "instruction": "4B Adventurers",
+       "audio": "audio/R4_10.ogg",
+       "durationMs": 64090,
+       "turns": [
+        {
+         "speaker": "Interviewer",
+         "text": "... So what did you do?"
+        },
+        {
+         "speaker": "Monica",
+         "text": "I immediately took off all her clothes, of course. And then within seconds, people from the longhouse were bringing banana flowers and they started putting the sap from the flowers on Molly's burns. 1 So how bad were the burns?"
+        },
+        {
+         "speaker": "Monica",
+         "text": "They covered about one-sixth of her body. It was very serious."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "And how far away were you from a doctor?"
+        },
+        {
+         "speaker": "Kaz",
+         "text": "The nearest one was in a village called Bario, about 20 miles away. Fortunately she was a flying doctor — she visited villages in a helicopter. Normally it's a 12-hour walk to Bario, but the helicopter came to pick us up, so it only took us IO minutes to get there. The doctor wanted us to take Molly to hospital in Marudi, the nearest town. Did you take her there?"
+        },
+        {
+         "speaker": "Kaz",
+         "text": "No, we didn't, actually. The Pa'Dalih people had told us that the doctors would put p ple medicine on the burns and it was no good, it would leave scars on her body."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "So what happened next?"
+        }
+       ],
+       "speakers": [
+        "Interviewer",
+        "Monica",
+        "Kaz"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "topic": "Home truths",
+   "lessons": [
+    {
+     "lesson": 5,
+     "title": "Unit 5: Home truths",
+     "tracks": [
+      {
+       "id": "R5.1",
+       "cd": 2,
+       "track": 2,
+       "unit": 5,
+       "lesson": 5,
+       "page": 37,
+       "activity": "conversation",
+       "part": "5A",
+       "instruction": "5A Moving house",
+       "audio": "audio/R5_1.ogg",
+       "durationMs": 166640,
+       "turns": [
+        {
+         "speaker": "Ian",
+         "text": "So, what do you think?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Well, I think they were much better than the ones we saw yesterday. (Yeah, me too.) did you think of the terraced house in Eccles?"
+        },
+        {
+         "speaker": "Ian",
+         "text": "Well, I thought it was OK — and it's the least expensive place we've seen."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes, that's true."
+        },
+        {
+         "speaker": "Ian",
+         "text": "The wooden floors were lovely, and it had a new kitchen."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes, the floors were nice, I agree. Also, it seemed slightly bigger than our house."
+        },
+        {
+         "speaker": "T",
+         "text": "No, I think it was the same size as ours. It just seemed bigger because it had less furniture. 1 Yeah, maybe."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Anyway, I preferred the detached house, to be honest — you know, the on i Mon It's one of the oldest houses we've seen so far, anyway. And I like old houses, they've got character."
+        },
+        {
+         "speaker": "Ian",
+         "text": "Yeah, I see what you mean. But its on a very busy road; I'm not sure I want that. It was much noisier than the other two."
+        },
+        {
+         "speaker": "T",
+         "text": "Yes, that's true. I noticed that too. That might be a problem, especially at night."
+        },
+        {
+         "speaker": "Ian",
+         "text": "Also the garden was far smaller than I expected. And itS very similar to this house. We might as well stay here."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Right. So you didn't like any of them?"
+        },
+        {
+         "speaker": "T",
+         "text": "No, I was quite keen on the flat in Salford. Its not as big as the others but it felt a lot more spacious."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes, it did, didnt it? I thought it was very different from anything else we've seen."
+        },
+        {
+         "speaker": "Ian",
+         "text": "And it had the most amazing view. You know, down the river. Yes, that was wonderful, wasn't it?"
+        },
+        {
+         "speaker": "Ian",
+         "text": "But you prefer the house in Monton, don't you?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Wellt I did like the Monton house, yes, mainly because it had a garden and you know how much I enjoy gardening. But its a little further away from the city centre, isn't it? Yes, it is a bit, but its within walking distance of a station, that's the important thing. Yeah, you're right. Oh, I dont want to live in that house in Eccles, though — it's got the worst bathroom I've ever seen. 1 Oh, I didn't really notice the bathroom. Anyway, the Salford flats got that big balcony. We can get some plants and sit out there in the evenings. It'll be as good as having a garden, but a lot less work. And its a bit less expensive than the Monton house."
+        },
+        {
+         "speaker": "T",
+         "text": "Yes, maybe. It was nice, wasn't it? Maybe we can look at it again tomorrow."
+        },
+        {
+         "speaker": "Ian",
+         "text": "Sure. I'll call the estate agent now, and ..."
+        }
+       ],
+       "speakers": [
+        "Ian",
+        "Liz",
+        "T"
+       ]
+      },
+      {
+       "id": "R5.3",
+       "cd": 2,
+       "track": 4,
+       "unit": 5,
+       "lesson": 5,
+       "page": 39,
+       "activity": "conversation",
+       "part": "5B",
+       "instruction": "5B A load of old junk",
+       "audio": "audio/R5_3.ogg",
+       "durationMs": 115160,
+       "turns": [
+        {
+         "speaker": "Ian",
+         "text": "What about this box of toys? The kids are much too old for them now. Actually, I'm going to give those to my sister. Her kids will probably like them. Shes picking them up tomorrow evening after work. OK, so those go in. the pile with the books. 1 Right. And what about all these old letters?"
+        },
+        {
+         "speaker": "Om",
+         "text": "You'll never read them again."
+        },
+        {
+         "speaker": "Liz",
+         "text": "OK, I'll throw those away. So, which pile?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Put them next to those old magazines. Right. And what shall we do with all these old photos?"
+        },
+        {
+         "speaker": "Ian",
+         "text": "Oh, I'm in the middle of going through those."
+        },
+        {
+         "speaker": "Liz",
+         "text": "But we never look at them."
+        },
+        {
+         "speaker": "Ian",
+         "text": "I know, but that's because they're not in order or anything. I'm going to sort out the rest of them at the weekend. Then we can get rid of the ones we don't want."
+        },
+        {
+         "speaker": "Liz",
+         "text": "OK, so we're keeping these for now."
+        },
+        {
+         "speaker": "Ian",
+         "text": "Yes. So ... that pile."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes, the one with the TV and the pillows. And can we throw out these old records?"
+        },
+        {
+         "speaker": "Ian",
+         "text": "Sorry, you're not getting rid of those. I've had them since I was a teenager. But you'll never listen to them again."
+        },
+        {
+         "speaker": "Ian",
+         "text": "That's not the point. They're probably quite valuable now. Fine, put them in the 'keep' pile. And that old tennis jacket? You've got to throw that out."
+        },
+        {
+         "speaker": "Ian",
+         "text": "Actually, I'm going to give that to Risky, next door. His mum asked if I had one. Hes going to start taking tennis lessons."
+        },
+        {
+         "speaker": "Liz",
+         "text": "You're joking! That old thing? It's going to break the first time he uses it!"
+        },
+        {
+         "speaker": "Ian",
+         "text": "Oh, fine for a IO-year-old."
+        },
+        {
+         "speaker": "Liz",
+         "text": "You dont like throwing things out, do you? Right, what's next?"
+        }
+       ],
+       "speakers": [
+        "Ian",
+        "Om",
+        "Liz"
+       ]
+      },
+      {
+       "id": "R5.8",
+       "cd": 2,
+       "track": 9,
+       "unit": 5,
+       "lesson": 5,
+       "page": 39,
+       "activity": "conversation",
+       "part": "5B",
+       "instruction": "5B A load of old junk",
+       "audio": "audio/R5_8.ogg",
+       "durationMs": 136260,
+       "turns": [
+        {
+         "speaker": "Shop Assistant",
+         "text": "Are you looking for something?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Yes. I'm sorry, I've forgotten what its called, but, um, its a thing for opening bottles of wine."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Do you mean one of these?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Yes, thats it. Whats it called?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "A corkscrew."
+        },
+        {
+         "speaker": "Lars",
+         "text": "Corkscrew. Thanks. 2"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Could you help me?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Sure. What do you need? I'm sorry, I don't know the word for it. Its stuff for getting marks off your clothes."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Washing powder?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "No, it's a type of liquid. You use it when you get coffee on your shirt."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Oh, you mean stain remover. Its er ... over there, by the soap."
+        },
+        {
+         "speaker": "Lars",
+         "text": "WhatS it called again?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Stain remover."
+        },
+        {
+         "speaker": "Lars",
+         "text": "Thanks very much. 3"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Can I help you?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Yes, I hope so."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "What are you looking for? Er ... I can't remember what they're called. You use them to put posters up on the wall. They're made of metal and, um, they ve got a round top."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Oh, you mean drawing pins? Er, just a minute — these things?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Yes, that's right. What are they called again?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Drawing pins."
+        },
+        {
+         "speaker": "Lars",
+         "text": "Yes, can I have a box of those, please?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Sure. Anything else?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "No, thang all, thanks. 4"
+        },
+        {
+         "speaker": "Lars",
+         "text": "Excuse me?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Yes?"
+        },
+        {
+         "speaker": "Lars",
+         "text": "I'm looking for something for my mobile. I'm sorry, I don't know what it's called in English. It looks like a black box. You use it when the batteries are dead."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Is this what you're looking for?"
+        },
+        {
+         "speaker": "T",
+         "text": "Yes, thatS right. What's it called in English?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "A charger."
+        },
+        {
+         "speaker": "Lars",
+         "text": "Right, a charger. Thanks a lot."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "No problem."
+        }
+       ],
+       "speakers": [
+        "Shop Assistant",
+        "Lars",
+        "T"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "topic": "Decisions and choices",
+   "lessons": [
+    {
+     "lesson": 6,
+     "title": "Unit 6: Decisions and choices",
+     "tracks": [
+      {
+       "id": "R6.1",
+       "cd": 2,
+       "track": 12,
+       "unit": 6,
+       "lesson": 6,
+       "page": 149,
+       "activity": "conversation",
+       "audio": "audio/R6_1.ogg",
+       "durationMs": 145990,
+       "turns": [
+        {
+         "speaker": "Steve",
+         "text": "Hello?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Hi, Steve."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Hi, Kate. How are things?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Oh, OK, I suppose. But being at home all the time is driving me crazy. Now the kids are all at school, I've been thinking about what to do with the rest of my life."
+        },
+        {
+         "speaker": "Steve",
+         "text": "So, what choices do you have?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Well, I could just go back to work — you know, teaching French — but I'm thinking of going back to university instead."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Really? wow!"
+        },
+        {
+         "speaker": "Kate",
+         "text": "The trouble is, if I start teaching again, I'll be exhausted after a year. And then what?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "What will you study if you go back to university?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "I'd like to do Business Studies. I've talked to a few universities and I don't think it'll be a problem getting in."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Well, thatS good. But you might have to wait until next year if you don't apply soon. It's already June."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Yes, I know."
+        },
+        {
+         "speaker": "Steve",
+         "text": "What does Colin think?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Well, he thinks it's a good idea, but hes worried about how much it'll cost. We haven't got much spare money, you see. But unless I do it now, I'll be too old."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Well, have you asked Mum and Dad? I'm RÉ: 016"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Yest that's a good idea. Ill give them a ring before they go on holiday."
+        },
+        {
+         "speaker": "Steve",
+         "text": "I think you should do what will make you happiest."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Yes, you're probably right. As soon as I make up my mind, I'll let you know. Anyway, how are things with you?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Well, I'm trying to decide if I should leave my job and become a writer."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Are you serious?! You want to stop being a doctor?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yest I think so. I might leave after I finish this contract."
+        },
+        {
+         "speaker": "Kate",
+         "text": "But what about money?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, thatS a bit of a problem. I've got some savings, enough to last me two or three months."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Well, why don't you work part-time? Then you can earn some money and write on your days off."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, maybe. That might work."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Have you told Mum and Dad about this?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Er, no, not yet."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Right ..."
+        },
+        {
+         "speaker": "Steve",
+         "text": "I won't tell them until I decide what to do. You know what they're like. But I think thats what I want to do."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Well, I'll believe it when I see it!"
+        },
+        {
+         "speaker": "Steve",
+         "text": "You laugh all you want. Just wait till I'm famous!"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Anyway, how's it going with your new girlfriend?"
+        },
+        {
+         "speaker": "I",
+         "text": "Ro.2 I'll be exhausted after a yar If I start teaching again, I'll be exhausted after a year. if you go back to university What will you study if you g; back to university? I'll be tooo bld But unl&ss I do it now, I'll be tooo bld. j I'll lot you know As soon as I make up my mind, I'll let you know I after I finish this contract I might leave after I finish this contract. / until I decide what to dB -i won't tell them until I decide what to do."
+        }
+       ],
+       "speakers": [
+        "Steve",
+        "Kate",
+        "I"
+       ]
+      },
+      {
+       "id": "R6.5",
+       "cd": 2,
+       "track": 16,
+       "unit": 6,
+       "lesson": 6,
+       "page": 149,
+       "activity": "pronunciation",
+       "audio": "audio/R6_5.ogg",
+       "durationMs": 97910,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "If I don't know where my children are, I worry a lot.",
+          "If they don't do more exercise, they'll get fat.",
+          "If they can't sleep, I'll read them a story.",
+          "They play computer games all day if they can."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "If I don't know where my children are, I worry a lot.",
+         "item": 1
+        },
+        {
+         "text": "If they don't do more exercise, they'll get fat.",
+         "item": 2
+        },
+        {
+         "text": "If they can't sleep, I'll read them a story.",
+         "item": 3
+        },
+        {
+         "text": "They play computer games all day if they can.",
+         "item": 4
+        }
+       ]
+      },
+      {
+       "id": "R6.6",
+       "cd": 2,
+       "track": 17,
+       "unit": 6,
+       "lesson": 6,
+       "page": 49,
+       "activity": "conversation",
+       "part": "6C",
+       "instruction": "6C Touch wood",
+       "audio": "audio/R6_6.ogg",
+       "durationMs": 154420,
+       "turns": [
+        {
+         "speaker": "Edward",
+         "text": "Charlotte, are you very superstitious?"
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "No, not really. Why do you ask?"
+        },
+        {
+         "speaker": "Edward",
+         "text": "I'm reading this absolutely fascin ting book about the history of superstitions. Disl you knav that in the UK, people think that seeing a black cat is good lack, but in nearly Every other country it's bad Ifick? Don't you think thats strange?"
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "Um, yes, suppose so."
+        },
+        {
+         "speaker": "Edward",
+         "text": "And do you know why breaking a mirror is seven years' bad luck?"
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "No, wh}? WEIL, um, the RÖmans believed that life started again every seven years. If a mirror broke, then people thought the last person who looked at it was very ill and would continue to be ill for the next s&ven years of their life — that is, until thcy got a \"new life\"."
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "OK then my uncle always carries a rabbits foot around with him. Wh\"s that lucky? Hang Bn — lucky charms are here somewhere yes, here it is — er, rabbits were believed to help Gmilies grow their crbps because they lived in the fields and had lots ofbabies. So they became a sign of fertility, and th&before good lack."
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "Hmm. Not so lucky for the rabbit, though — you know, having its foot cut off. Yeah, trae. So, what superstitions do you believe in?"
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "WBII, IEt me think ... Oh, I touch wood — but everyone does that, don't they?"
+        },
+        {
+         "speaker": "Edward",
+         "text": "Ah, that's an interesting one. According to this boa, thousands of years ago, p&ople believed that good spirits lived in the trees an9 that touching wood called on th&se spirits and prot&cted people from danger."
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "That's interesting. J also da that thing with salt, you know, throw it over my shoulder. I've no idea why, though."
+        },
+        {
+         "speaker": "Edward",
+         "text": "Ah, thats in here too ... yes, here it is. Apparently hdndreds of ye rs agb salt used to be v&ry expensive and valuable, and was mainly used as a medicine, so spelling it was a really bad thing to do. You throw it over your left shoulder — or the right one if you live in Argentina and Italy — into the faces of the Evil spirits behind you, to stop them hurting you."
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "Hmm, sounds like an interesting book. YES, it is. You can borrow it when I've finished, if you like."
+        },
+        {
+         "speaker": "Charlotte",
+         "text": "YES, please. Thanks a lot."
+        }
+       ],
+       "speakers": [
+        "Edward",
+        "Charlotte"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "topic": "Technology",
+   "lessons": [
+    {
+     "lesson": 7,
+     "title": "Unit 7: Technology",
+     "tracks": [
+      {
+       "id": "R7.11",
+       "cd": 2,
+       "track": 32,
+       "unit": 7,
+       "lesson": 7,
+       "page": 59,
+       "activity": "conversation",
+       "part": "7D",
+       "instruction": "7D What's the password?",
+       "audio": "audio/R7_11.ogg",
+       "durationMs": 190990,
+       "turns": [
+        {
+         "speaker": "Carol",
+         "text": "Come on, you stupid machine. What's wrong with you?"
+        },
+        {
+         "speaker": "Simon",
+         "text": "Hello, Carol. How was (he trip?"
+        },
+        {
+         "speaker": "Carol",
+         "text": "Ohi hello, Simon. Erv it went very well, thank you. Some new contracts, I think."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Good. Er, dot-ft forget we've got a meeting with our new German clients tomorrow afternoon."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Yes, don't worry, 1 hadn't forgotten."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Do you know if we asked Alex Ross to come? He knows a lot about the German market and should be there, I think."
+        },
+        {
+         "speaker": "Carol",
+         "text": "I'll call him and check."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Fine. Oh, by the way, we've got a new computer expert. His name's Ken Baxter."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Right."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Yes, he put in a new email system while you were away."
+        },
+        {
+         "speaker": "Carol",
+         "text": "So that's why I can't log on. Do you think he's changed the password?"
+        },
+        {
+         "speaker": "Simon",
+         "text": "No, your old one should still work."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Well, it doesn't seem to."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Well, I'd give Ken a ring. I'm sure he can fix it."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Right. Can you tell me what his number"
+        },
+        {
+         "speaker": "Simon",
+         "text": "Um, it's on the side of the computer."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Oh yes, thanks."
+        },
+        {
+         "speaker": "Woman",
+         "text": "Hello, IT, can I help you?"
+        },
+        {
+         "speaker": "Carol",
+         "text": "Oh, hello. Can I speak to Ken Baxter, please?"
+        },
+        {
+         "speaker": "Woman",
+         "text": "Hes not here, I'm afraid. He went out about an hour ago."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Have you any idea where he's gone?"
+        },
+        {
+         "speaker": "Woman",
+         "text": "Yes, he went to meet an estate agent. He's trying to buy a house."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Oh, dear. Could you tell me whether he'll be back soon?"
+        },
+        {
+         "speaker": "Woman",
+         "text": "Um, he said he'd be back around 3."
+        },
+        {
+         "speaker": "Carol",
+         "text": "OK, thanks. I'll call again then. Bye. What was wrong with the old system anyway? 2"
+        },
+        {
+         "speaker": "Carol",
+         "text": "Hi darling, sorry I'm so late. Had a few problems at the office."
+        },
+        {
+         "speaker": "Ben",
+         "text": "Don't worry. I'm glad you're back. I need your help."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Where's Tim?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "He's gone out."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Where's he gone?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "To the cinema with some friends. He said you knew about it."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Oh yes, I remember. Will he be back soon?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "He said he'd be home by 9."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Right. What are you doing?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "I wanted to finish sending out those party invitations, but I can't get into Tim's laptop. Has he changed the password?"
+        },
+        {
+         "speaker": "Carol",
+         "text": "Yes, now it's \"keep out\". All one word."
+        },
+        {
+         "speaker": "Ben",
+         "text": "Very funny. OK, that works. Right, about this party. I thought we could go through the address book and see who we haven't invited yet."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Good idea. Who's first?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "Right. Did we ask Alex Ross to come? You know, your friend from work."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Yes, I think so ... Oh no, I forgot to call him about a meeting tomorrow. What's his number?"
+        },
+        {
+         "speaker": "Ben",
+         "text": "Hang on ... it's 020 8244 5690."
+        },
+        {
+         "speaker": "Carol",
+         "text": "Right, I'll be back in a minute ... Sorry."
+        },
+        {
+         "speaker": "Ben",
+         "text": "Oh well, at least we made a start"
+        }
+       ],
+       "speakers": [
+        "Carol",
+        "Simon",
+        "Woman",
+        "Ben"
+       ]
+      },
+      {
+       "id": "R7.12",
+       "cd": 2,
+       "track": 33,
+       "unit": 7,
+       "lesson": 7,
+       "page": 59,
+       "activity": "pronunciation",
+       "part": "7D",
+       "instruction": "7D What's the password?",
+       "audio": "audio/R7_12.ogg",
+       "durationMs": 59140,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Could you tell me whether he'll be back san? a)",
+          "Do you know if we asked Alex R6ss to come? a)",
+          "Have you any idea wh&re he's gone? a)",
+          "Can you tell me what his number is? b)",
+          "Do you think he's changed the password? b)"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Could you tell me whether he'll be back san? a)",
+         "item": 1
+        },
+        {
+         "text": "Do you know if we asked Alex R6ss to come? a)",
+         "item": 2
+        },
+        {
+         "text": "Have you any idea wh&re he's gone? a)",
+         "item": 3
+        },
+        {
+         "text": "Can you tell me what his number is? b)",
+         "item": 4
+        },
+        {
+         "text": "Do you think he's changed the password? b)",
+         "item": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "topic": "One world",
+   "lessons": [
+    {
+     "lesson": 8,
+     "title": "Unit 8: One world",
+     "tracks": [
+      {
+       "id": "R8.3",
+       "cd": 2,
+       "track": 37,
+       "unit": 8,
+       "lesson": 8,
+       "page": 63,
+       "activity": "conversation",
+       "part": "8B",
+       "instruction": "8B Recycle your rubbish",
+       "audio": "audio/R8_3.ogg",
+       "durationMs": 179610,
+       "turns": [
+        {
+         "speaker": "Val",
+         "text": "Hi, James."
+        },
+        {
+         "speaker": "James",
+         "text": "Hello, Val. Hi, Pete. Come in."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Hi."
+        },
+        {
+         "speaker": "Val",
+         "text": "Ready to go?"
+        },
+        {
+         "speaker": "James",
+         "text": "Not quite. Do you want a coffee? IWe just put the settle on."
+        },
+        {
+         "speaker": "Val",
+         "text": "Yes, sure. You get ready, we'll make it."
+        },
+        {
+         "speaker": "James",
+         "text": "OK. Oh, there's a bit of pasta there too if you're hungry."
+        },
+        {
+         "speaker": "Val",
+         "text": "Er, no thanks, we've just eaten ... Well, I've found some coffee, but thereS no sugar."
+        },
+        {
+         "speaker": "Pete",
+         "text": "There's some in that jar by the toaster."
+        },
+        {
+         "speaker": "Val",
+         "text": "Oh yes."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Hm. There's enough milk for two cups, but not enough for three, I don't think."
+        },
+        {
+         "speaker": "Val",
+         "text": "It's OK, I'll have it black."
+        },
+        {
+         "speaker": "James",
+         "text": "Can someone feed the cat? There are plenty of tins of cat food in the cupboard."
+        },
+        {
+         "speaker": "Val",
+         "text": "Sure. Here you go, kitty. James, where's your recycling box?"
+        },
+        {
+         "speaker": "James",
+         "text": "Haven't got one. Why?"
+        },
+        {
+         "speaker": "Val",
+         "text": "Oh, everyone should have a recycling box. Too much rubbish is just thrown away when a lot of it could be recycled."
+        },
+        {
+         "speaker": "James",
+         "text": "Oh, dear, you're probably right. I never recycle anything, I'm sorry to say."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Well, you're not the only one. Hardly any stuff is recycled in this country. Did you know that Germany recycles over 50% of its rubbish, but in the UK it's only about 15%."
+        },
+        {
+         "speaker": "James",
+         "text": "Hm, that's not much, is it?"
+        },
+        {
+         "speaker": "Val",
+         "text": "No, and there arent enough recycling bins in this country. With stuff like ... er, glass, for example, we only recycle 25%, but in Switzerland they recycle about 90%!"
+        },
+        {
+         "speaker": "James",
+         "text": "Yes, I see what you mean. I hadn't really thought about it."
+        },
+        {
+         "speaker": "Val",
+         "text": "Well, it's never too late to start. And there's a lot of stuff in your bin that could be recycled. Look, thereS loads of paper and several plastic bottles. The bottles can be made into supermarket bags and the paper can be made into toilet paper — and, oh, these empty cat food tins can be recycled and the metal could be used for making fridge parts."
+        },
+        {
+         "speaker": "James",
+         "text": "Wow, you know a lot about all this."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Yes, well, there's plenty of information on it these days, isn't there? But its hard changing people's habits in this country. People are naturally lazy, I think."
+        },
+        {
+         "speaker": "Val",
+         "text": "Yes, too many people just don't bother. But the government should do more too. In Germany people have to recycle their rubbish — it's the law. They should do that here too, I think."
+        },
+        {
+         "speaker": "James",
+         "text": "Yes, I suppose you're right. I've only got a few friends who recycle things. But in the future I'll try to recycle what I can."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Come on, we're late."
+        },
+        {
+         "speaker": "James",
+         "text": "Let me get my coat. be a second."
+        },
+        {
+         "speaker": "Val",
+         "text": "We made a little progress there."
+        }
+       ],
+       "speakers": [
+        "Val",
+        "James",
+        "Pete"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "topic": "Look after yourself",
+   "lessons": [
+    {
+     "lesson": 9,
+     "title": "Unit 9: Look after yourself",
+     "tracks": [
+      {
+       "id": "R9.7",
+       "cd": 3,
+       "track": 7,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "conversation",
+       "part": "9C",
+       "instruction": "9C Faking",
+       "audio": "audio/R9_7.ogg",
+       "durationMs": 162750,
+       "turns": [
+        {
+         "speaker": "Interviewer",
+         "text": "With me in the studio is Dr Miriam Richards, who's a lecturer in psychology at the University of Washington."
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Hello."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Now, Dr Richards, I've heard that body language is responsible for 80% of communication. Is that true?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Well, yes, it can be, in certain situations. For example, when you're meeting new people, at, um, at a party or somewhere, body language is usually more important than what you say. 1 And most body language is instinctive, isn't it?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Of course. And it's much harder to change your body language than it is to control what you say. For example, when someone is lying, they'll often avoid eye contact. However, very good liars might, er, might make more eye contact than usual to try and make you think they're telling the truth. 1 Really?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Yes, and they often smile a lot too — but they won't be real smiles, of course. 1 So how can you tell if a smile is real?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Well, a real smile uses the muscles around the eyes, but a fake smile doesnt. So if you can't tell if someone's really smiling, then look at their eyes, not their mouth."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Are there any other ways you can tell if someone is lying?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Oh yes. When we tell thc truth, our eyes tend to move to the right, because the left side of the brain, which stores facts, controls the right side of the body. 1 1 see."
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Yes, and when we're lying, the right side of the brain, which controls imagination, makes the eyes go left."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Hmm, thatS interesting."
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Yes, and people tend to look up when they're telling the truth, because they're getting information from their brain. If they start lying, they'll look down or straight ahead. When they go back to telling the truth, their eyes will go up again. 1 1've also been told that people put their hands over their mouths when they're lying. Is that true?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Yes, it is. People also touch their noses a lot when they're lying, because that covers the mouth too. 1 Fascinating. And what about white lies?"
+        },
+        {
+         "speaker": "Miriam",
+         "text": "Well, of course most people tell white lies when they don't want to hurt peoples feelings, for example, ert saying a meal was delicious when it was awful. But some people can also train themselves to become expert liars, like, er, politicians, for example."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Thanks for coming in to talk to us today."
+        },
+        {
+         "speaker": "Miriam",
+         "text": "My pleasure. And I really mean that."
+        }
+       ],
+       "speakers": [
+        "Interviewer",
+        "Miriam"
+       ]
+      },
+      {
+       "id": "R9.9",
+       "cd": 3,
+       "track": 9,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "pronunciation",
+       "part": "9C",
+       "instruction": "9C Faking",
+       "audio": "audio/R9_9.ogg",
+       "durationMs": 69980,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "My aunt is 40 today. a) Br b) Am",
+          "1 saw a girl walking across the park. a) Am b) Br",
+          "Why can't you ask your mother? a) Am",
+          "My brother's got a lot of cars. a) Br b) Am",
+          "The water isn't very hot. a) Br b) Am",
+          "This partys better than I thought. a) Am"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "My aunt is 40 today. a) Br b) Am",
+         "item": 1
+        },
+        {
+         "text": "1 saw a girl walking across the park. a) Am b) Br",
+         "item": 2
+        },
+        {
+         "text": "Why can't you ask your mother? a) Am",
+         "item": 3
+        },
+        {
+         "text": "My brother's got a lot of cars. a) Br b) Am",
+         "item": 4
+        },
+        {
+         "text": "The water isn't very hot. a) Br b) Am",
+         "item": 5
+        },
+        {
+         "text": "This partys better than I thought. a) Am",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R9.11",
+       "cd": 3,
+       "track": 11,
+       "unit": 9,
+       "lesson": 9,
+       "page": 75,
+       "activity": "conversation",
+       "part": "9D",
+       "instruction": "9D At the doctor's",
+       "audio": "audio/R9_11.ogg",
+       "durationMs": 215350,
+       "turns": [
+        {
+         "speaker": "Doctor",
+         "text": "Hello, Mr Philips. Take a seat."
+        },
+        {
+         "speaker": "Mr Philips",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Now what seems to be the problem? Well, I'm not feeling very well. I've got a terrible stomach ache and I keep throwing up."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Have you had any diarrhoea? Yes, I have, actually."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "How long have you been feeling like this? Since, um, late last night."
+        },
+        {
+         "speaker": "Or",
+         "text": "Do you know if you're allergic to anything?"
+        },
+        {
+         "speaker": "Mr Philips",
+         "text": "p No, not that I know of. What have you eaten recently? Well, let me think ... my children cooked dinner for my wife and me last night. It was our wedding anniversary, you see, and they wanted to surprise us."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "What did you have? Well, I'm not sure what it was, actually. Some sort of, er, seafood and pasta dish. They spent a long time cooking it, so, you know, I felt I had to eat it. It wasn't very nice, to be honest. My wife hardly ate any."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "OK, I think you've got food poisoning. The best thing to do is to rest and don't eat anything for the next 24 hours. After that you can eat things like bread or rice, but no milk or cheese. Right. And drink lots of water or black tea with a little sugar in. OK. Do I need to make another appointment?"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "No, I'm sure you'll be fine, but come back if you're not feeling better in two days."
+        },
+        {
+         "speaker": "Mr Philips",
+         "text": "p Thanks a lot."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "And maybe tell your kids that you want to go to a restaurant next year. Yes, I will. Goodbye."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Goodbye. 2"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Hello. ltS Mr Taylor, isn't it?"
+        },
+        {
+         "speaker": "Mr Taylor",
+         "text": "Yes, that's right. Please sit down."
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Thanks. Achooo! What seems to be the problem?"
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Well, I haven't been feeling very well recently. My chest hurts and I keep getting really bad headaches."
+        },
+        {
+         "speaker": "Or",
+         "text": "Have you been taking anything for them?"
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Yes, paracetamol, but, er, they dotfi really help much."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Have you got any other symptoms?"
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Yes, I cant stop sneezing. Achoooo!"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Yes, I can see that. And how long have you been feeling like this?"
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Oh, let me see, it's 3 days now. Right, let me have a look at you. Say \"aaaah\". Aaaah That's fine, thanks. I'm just going to take your temperature ...Yes, you've got a bit of a temperature, but nothing serious. I think you've got a virus. You need to stay in bed and rest for 2 or 3 days. Do I need a ... a ... a ..."
+        },
+        {
+         "speaker": "Or",
+         "text": "A what?"
+        },
+        {
+         "speaker": "Mrt",
+         "text": "ACHOOO!"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Bless you."
+        },
+        {
+         "speaker": "Om",
+         "text": "Thanks. Do I need some antibiotics? I'm allergic to penicillin, by the way."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "No, antibiotics don't work with viruses, but I'm going to give you something stronger for the headaches. Oh, right."
+        },
+        {
+         "speaker": "Om",
+         "text": "Here's a prescription for some painkillers."
+        },
+        {
+         "speaker": "Mrt",
+         "text": "How often should I take them?"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Every 4 hours. If you're not better in 3 days then come back and we'll do some blood tests."
+        },
+        {
+         "speaker": "Mrt",
+         "text": "Thank you, doctor. Not at all. Goodbye. Bye."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Right, whos the next patient ... AchOOO ... oh no ..."
+        }
+       ],
+       "speakers": [
+        "Doctor",
+        "Mr Philips",
+        "Or",
+        "Mr Taylor",
+        "Mrt",
+        "Om"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "topic": "Happy ever after?",
+   "lessons": [
+    {
+     "lesson": 10,
+     "title": "Unit 10: Happy ever after?",
+     "tracks": [
+      {
+       "id": "R10.1",
+       "cd": 3,
+       "track": 14,
+       "unit": 10,
+       "lesson": 10,
+       "page": 154,
+       "activity": "conversation",
+       "audio": "audio/R10_1.ogg",
+       "durationMs": 132950,
+       "turns": [
+        {
+         "speaker": "Peggy",
+         "text": "Hello?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Hi, Mum."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Oh, hello darling. How are you?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "I'm OK, thanks. Did you get the message I left yesterday?"
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Ohi dear, yes I did. I was supposed to call you back, wasn't I? Sorry, Leo, I was out all day. Hope it wasn't important."
+        },
+        {
+         "speaker": "Leo",
+         "text": "No, it's OK. It's just that, well, Karen and I wondered if you had any special plans for your wedding anniversary this year. You know, as its your 25th and all that."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Er, well, we were going to spend our anniversary in the cottage in Wales where we had our honeymoon, but it was already booked. Tom was supposed to book it months ago, but he forgot. So the short answer is no, no plans."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Right. Karen and I want to organise a party for you. It was going to be a surprise party, but we can't organise it without you."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "What a lovely idea."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Actually, we want to invite all the people who came to your wedding so we borrowed some of your old wedding photos. But we haven't got a clue who most of them are."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Well, we've lost touch with most of them. Twenty-five years is a long time. What about the best man?"
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Oh, Derek Bradley. Yes, he and his wife, Brenda, were our closest friends back then. She was my bridesmaid. They moved to New York just after our wedding. We were going to visit them later that year, but we didnt go for some from them in, Oht C) I WE 15 years or so. I've no idea how to get in touch with them."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Well, if you let me have all the information you've got, I'll try to get hold of as many people as I can."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Well, let's see. I'm still in touch with Trevor Jones and his wife, Sheila — they met at our wedding, you know. And then there's Jane Lowis. We used to share a flat together. I think I still have a phone number for her somewhere."
+        }
+       ],
+       "speakers": [
+        "Peggy",
+        "Leo"
+       ]
+      },
+      {
+       "id": "R10.7",
+       "cd": 3,
+       "track": 20,
+       "unit": 10,
+       "lesson": 10,
+       "page": 83,
+       "activity": "conversation",
+       "part": "10D",
+       "instruction": "10D Do you mind?",
+       "audio": "audio/R10_7.ogg",
+       "durationMs": 106070,
+       "turns": [
+        {
+         "speaker": "Brenda",
+         "text": "Peggy, do you think I could send a few emails? Er, I just want to let people at home know how the party went."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Sorry, I'm afraid Tom's using the computer at the moment. Hes got to do some stuff for work tomorrow. He probably won't be too long, though."
+        },
+        {
+         "speaker": "Brenda",
+         "text": "No problem, I can do it later. Oh, and is it OK if I borrow a couple of books? I've already read the ones that I brought with me."
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Yes, of course it is. There are some over there you can choose from."
+        },
+        {
+         "speaker": "Brenda",
+         "text": "Thanks. 2"
+        },
+        {
+         "speaker": "Nick",
+         "text": "Ert excuse me."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Hi, Nick. What can I do for you?"
+        },
+        {
+         "speaker": "Nick",
+         "text": "May I download some photos onto your computer? When you're not using it, of course. I'd like to send some photos of the party to people back home."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Sorry, I dom think we have the software for that. Our computer's rather old, you see."
+        },
+        {
+         "speaker": "Nick",
+         "text": "OK, no problem. Would you mind if I gave my girlfriend a call?"
+        },
+        {
+         "speaker": "Tom",
+         "text": "No, not at all. Go ahead. The code for America is 001, think."
+        },
+        {
+         "speaker": "Nick",
+         "text": "Thanks a lot. I won't be too long."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Oh, doru worry."
+        },
+        {
+         "speaker": "Nick",
+         "text": "Thanks. 3"
+        },
+        {
+         "speaker": "Derek",
+         "text": "Peggy, Can make myself a sandwich?"
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Yes, of course you can. Help yourself. You know where everything is."
+        },
+        {
+         "speaker": "Derek",
+         "text": "Thanks. Do you want one?"
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Er, no, thanks, I've just had something to eat."
+        },
+        {
+         "speaker": "Derek",
+         "text": "Oh, um, do you mind if I do some washing?"
+        },
+        {
+         "speaker": "Peggy",
+         "text": "Actually, I'd rather you didn't, if you mind. I was just going to do some myself, and I've got rather a lot."
+        },
+        {
+         "speaker": "Derek",
+         "text": "Sure, no problem. Theres no hurry. Oh, by the way, what did you think of"
+        }
+       ],
+       "speakers": [
+        "Brenda",
+        "Peggy",
+        "Nick",
+        "Tom",
+        "Derek"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "topic": "All part of the job",
+   "lessons": [
+    {
+     "lesson": 11,
+     "title": "Unit 11: All part of the job",
+     "tracks": [
+      {
+       "id": "R11.10",
+       "cd": 3,
+       "track": 33,
+       "unit": 11,
+       "lesson": 11,
+       "page": 89,
+       "activity": "conversation",
+       "part": "11C",
+       "instruction": "11C Undercover",
+       "audio": "audio/R11_10.ogg",
+       "durationMs": 217060,
+       "turns": [
+        {
+         "speaker": "Nicola",
+         "text": "Hello, On The Box. How can I help you?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "Hello, My names Stan Cramer, from CBN TV in Florida. Can I speak to Max Faster, please?"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "['m sorry, hes out of the office all day. Would you like to leave a message?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c Er ... yes, if you don't mind."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Sorry, what did was again."
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c Stan Cramer, from CDN TV in Florida."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Is that Kramer with a K?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c No, with a C."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Right, thanks. And what was the message?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c He sent our company a DVD of your new cop show, Undercover. M/ell, I really liked it a lot, and I'd like to meet with him and discuss a contract."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "OK. Shall I ask him to call you?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c Actually, I'm flying to London on Thursday on other business. Maybe Max could meet me at a hotel near Heathrow for lunch. I'm on ... er, let's see ... Virgin flight VA329 from Miami, which arrives at Heathrow at 12.15."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Sorry, I didn't get all of that. Could you say it again, please?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c Yes, thatS Virgin flight VA329 from Miami, which gets into Heathrow at 12.15."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Flight VA329 from Miami .."
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "c That's right."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "and it arrives at 12.50."
+        },
+        {
+         "speaker": "Mrc",
+         "text": "No, not 12.50, 12.15."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "OK, Mr Cramer, I'll let him know as soon as he gets in tomorrow."
+        },
+        {
+         "speaker": "Mrc",
+         "text": "c Thank you very much. Bye."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Goodbye. 2"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Hello, On The Box. Can I help you?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "Hi, it's Gabi. How are things?"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Oh, hi. Ert fine, I think. Aren't you supposed to be on holiday?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "Yes. I am, but there are a couple of things I didlft have time to do."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Well, can I help?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "Yes, could you call Harry Groener at the BBC? Tell him that the meeting on Wednesday has been cancelled."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Do you mean this Wednesday — like, the 9th?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No, next Wednesday, the ... er ... 16th."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "And could you tell me his surname again?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "Groener."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Is that spelt G-R-O-N-E-R? No, it's G-R-O-E-N-E-R."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Right. Got it. And could you make sure that all the invitations for the Undercover party are sent out by the end of the week. There's a list of addresses on my desk."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Er ... hang on ... are you talking about the London party?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No, the Paris one. It's next month."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "OK. Is there anything else?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No, that's all I think. But if you have any problems, give me a call on my mobile. Er, I haven't got your mobile number."
+        },
+        {
+         "speaker": "Gabi",
+         "text": "Oh, hang on. It's ... 07866 554390."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Sorry, I didnt quite catch that. C.an you give it to me again, please? sure, it's 07866 554390."
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Thanks. I won't call unless I have to."
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No problem. Bye. O Sorry, what did you say your name was again? Is that Kramer with a K? Sorry, I didn't get all of that. Could you shy it again, please? - Do you mean this Wednesday? And auld you tell me his surname again? Is that spat G-R-O-N-E-R? Are you talking about the London party? Sorry, I didn't quite catch that. Can you give it to me again, pl&ase?"
+        }
+       ],
+       "speakers": [
+        "Nicola",
+        "Mr Cramer",
+        "Mrc",
+        "Gabi"
+       ]
+      },
+      {
+       "id": "R11.13",
+       "cd": 3,
+       "track": 36,
+       "unit": 11,
+       "lesson": 11,
+       "page": 89,
+       "activity": "conversation",
+       "part": "11C",
+       "instruction": "11C Undercover",
+       "audio": "audio/R11_13.ogg",
+       "durationMs": 43260,
+       "turns": [
+        {
+         "speaker": "Nicola",
+         "text": "Is that Kramer with a K?"
+        },
+        {
+         "speaker": "Mr Cramer",
+         "text": "No, with a C. 2"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Do you mean this Wednesday — like, the ninth?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No, next Wednesday, the ... er ... sixteenth. 3"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Is that spelt G.R-O-N-E-R? No, it's G-R-O-t-N-E-R. 4"
+        },
+        {
+         "speaker": "Nicola",
+         "text": "Er ... hang on ... are you talking about the London party?"
+        },
+        {
+         "speaker": "Gabi",
+         "text": "No, the Paris one. Its next month."
+        }
+       ],
+       "speakers": [
+        "Nicola",
+        "Mr Cramer",
+        "Gabi"
+       ]
+      },
+      {
+       "id": "R11.14",
+       "cd": 3,
+       "track": 37,
+       "unit": 11,
+       "lesson": 11,
+       "page": 89,
+       "activity": "conversation",
+       "part": "11C",
+       "instruction": "11C Undercover",
+       "audio": "audio/R11_14.ogg",
+       "durationMs": 54550,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "Do you mean Ron Smith? No, Éd Smith."
+        },
+        {
+         "speaker": "A",
+         "text": "Can you call Gary on extension 223 about the conference? Sorry, I didn't 3get all of that. Did you 4say extension 2?3?"
+        },
+        {
+         "speaker": "A",
+         "text": "No, extension 223. And are you 5talking about the UK conference?"
+        },
+        {
+         "speaker": "A",
+         "text": "No, the European conference. Sorry, could you 6give me your address again?"
+        },
+        {
+         "speaker": "B",
+         "text": "23, Jerrard Street, SE19."
+        },
+        {
+         "speaker": "A",
+         "text": "Is nthat Gerrard nwith a G?"
+        },
+        {
+         "speaker": "B",
+         "text": "No, it's nwith a J."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "topic": "Real or imaginary",
+   "lessons": [
+    {
+     "lesson": 12,
+     "title": "Unit 12: Real or imaginary",
+     "tracks": [
+      {
+       "id": "R12.1",
+       "cd": 3,
+       "track": 38,
+       "unit": 12,
+       "lesson": 12,
+       "page": 158,
+       "activity": "conversation",
+       "audio": "audio/R12_1.ogg",
+       "durationMs": 110580,
+       "turns": [
+        {
+         "speaker": "Fran",
+         "text": "I believe how much washing-up this family produces. I wish we had a dishwasher."
+        },
+        {
+         "speaker": "Josh",
+         "text": "Well, you know we can't afford one at the moment, love."
+        },
+        {
+         "speaker": "Fran",
+         "text": "Yes, I know. I'm just saying, if we had one, I wouldn't spend my life washing up."
+        },
+        {
+         "speaker": "Josh",
+         "text": "Well, I reckon we might be able to get one next year."
+        },
+        {
+         "speaker": "Fran",
+         "text": "Hm, I'll believe that when I see it. 2"
+        },
+        {
+         "speaker": "Justin",
+         "text": "Hi, Carrie. Henrietta and I are just off for lunch."
+        },
+        {
+         "speaker": "Carrie",
+         "text": "Oh, wish I could come with you, but I have to finish this. C) 64ar2B,gu1V39ater? WE"
+        },
+        {
+         "speaker": "Carrie",
+         "text": "Not really. The boss told me he wants it by 3 o'clock."
+        },
+        {
+         "speaker": "Justin",
+         "text": "Right. See you later, then."
+        },
+        {
+         "speaker": "Carrie",
+         "text": "OK, bye. 3"
+        },
+        {
+         "speaker": "Zoe",
+         "text": "This is so boring."
+        },
+        {
+         "speaker": "Charue",
+         "text": "Yes, it is a bit, isnt it?"
+        },
+        {
+         "speaker": "Zoe",
+         "text": "I wish we weren't so broke. I could really do with a good night out."
+        },
+        {
+         "speaker": "Charue",
+         "text": "Well, maybe next month, after we get paid. I know, why dont we go for a walk?"
+        },
+        {
+         "speaker": "Zoe",
+         "text": "Oh, I can't be bothered to go out, I'm too tired. Let's see what else is on. 4"
+        },
+        {
+         "speaker": "Wayne",
+         "text": "I wish we didnt have to go to this party. I really donl feel up to it."
+        },
+        {
+         "speaker": "Jeanette",
+         "text": "You can't miss your mother's birthday. Come on, you'll be fine when you get there. W Yes, I suppose so. But let's not hang around for too long after dinner."
+        },
+        {
+         "speaker": "Jeanette",
+         "text": "No, of course not. Now, do you want to drive or shall l? 5"
+        },
+        {
+         "speaker": "Lyn",
+         "text": "Are you off now? ASHtEY Yep. Theyre picking me up in a few minutes."
+        },
+        {
+         "speaker": "Lyn",
+         "text": "Well, have a good time."
+        },
+        {
+         "speaker": "A",
+         "text": "I wish you were coming to the match with me. You'd really enjoy it, I think."
+        },
+        {
+         "speaker": "Lyn",
+         "text": "I'm supposed to be at work in an hour. Anyv,'ay, you know I'm not really into football."
+        },
+        {
+         "speaker": "A",
+         "text": "OK, I'll see you later. Bye."
+        }
+       ],
+       "speakers": [
+        "Fran",
+        "Josh",
+        "Justin",
+        "Carrie",
+        "Zoe",
+        "Charue",
+        "Wayne",
+        "Jeanette",
+        "Lyn",
+        "A"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

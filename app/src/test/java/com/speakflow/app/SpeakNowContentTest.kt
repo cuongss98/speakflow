@@ -26,7 +26,8 @@ class SpeakNowContentTest {
     /** Number of audio tracks in each course (CD intro tracks excluded). */
     private val expectedTracks = mapOf(
         SnBook.SPEAK_NOW_2 to 84, SnBook.SPEAK_NOW_3 to 88, SnBook.SPEAKING_NATURALLY to 47,
-        SnBook.WORKPLACE_1 to 64, SnBook.WORKPLACE_2 to 85
+        SnBook.WORKPLACE_1 to 64, SnBook.WORKPLACE_2 to 85,
+        SnBook.FACE2FACE_ELEMENTARY to 54, SnBook.FACE2FACE_INTERMEDIATE to 29, SnBook.FACE2FACE_UPPER to 27
     )
 
     /** The Speak Now books: 8 units of 4 lessons, a video per unit, conversation variants. */
@@ -153,6 +154,28 @@ class SpeakNowContentTest {
             val video = course.units.flatMap { it.lessons }.flatMap { it.tracks }.filter { it.id.startsWith("V") }
             assertEquals("$book video conversations", 12, video.size)
             video.forEach { assertEquals("$book ${it.id}", SnActivity.CONVERSATION, it.activityType) }
+        }
+    }
+
+    @Test
+    fun face2faceHasOneLessonPerUnitOfConversationsAndDrills() {
+        listOf(SnBook.FACE2FACE_ELEMENTARY, SnBook.FACE2FACE_INTERMEDIATE, SnBook.FACE2FACE_UPPER).forEach { book ->
+            val course = courses.getValue(book)
+            assertTrue("$book units", course.units.size >= 10)
+            course.units.forEach { unit ->
+                assertTrue("$book unit ${unit.unit}", unit.unit in 1..12)
+                assertEquals("$book unit ${unit.unit} lessons", listOf(unit.unit), unit.lessons.map { it.lesson })
+                assertFalse("$book unit ${unit.unit} topic", unit.topic.isNullOrBlank())
+                assertFalse("$book unit ${unit.unit} title", unit.lessons.single().title.isNullOrBlank())
+                unit.lessons.single().tracks.forEach { t ->
+                    // only conversations and pronunciation drills are kept (listening texts are left out)
+                    assertTrue("$book ${t.id} ${t.activity}", t.activityType in setOf(SnActivity.CONVERSATION, SnActivity.PRONUNCIATION))
+                    assertEquals("$book ${t.id} unit", unit.unit, t.unit)
+                    assertEquals("$book ${t.id} audio name", "audio/R${t.unit}_${t.id.substringAfter('.')}.ogg", t.audio)
+                    t.turns.forEach { assertTrue("$book ${t.id} empty turn", it.text.isNotBlank()) }
+                    if (t.activityType == SnActivity.CONVERSATION) assertTrue("$book ${t.id} speakers", t.speakers.size >= 2)
+                }
+            }
         }
     }
 
