@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "3.2.0",
+  "versionCode": 5,
+  "versionName": "3.3.0",
   "apkUrl": "https://media.githubusercontent.com/media/cuongss98/speakflow/master/app/build/outputs/apk/debug/app-debug.apk",
-  "releaseNotesVi": "Hoàn thiện dữ liệu Collins Workplace English 1 & 2 (sửa lỗi OCR & thời lượng), tối ưu dung lượng APK (bỏ video dư/32-bit ABI, nén native libs) và khắc phục nhiều lỗi treo/bộ nhớ nền."
+  "releaseNotesVi": "Bổ sung 3 giáo trình hội thoại & phát âm Cambridge face2face (Elementary, Intermediate, Upper-Intermediate — 110 bài nghe + kịch bản chạy 100% offline)."
 }

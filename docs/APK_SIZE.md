@@ -62,3 +62,7 @@ Chưa sửa (nhỏ): `MediaPlayer.prepare()` đồng bộ (file trong assets nê
 - Khi có trình phát video: đưa video thành gói tải thêm (như gói model) thay vì đóng gói trong APK.
 - Android App Bundle / Play Asset Delivery nếu phát hành qua Google Play.
 - Đổi icon launcher PNG (~0,5 MB) sang WebP.
+
+## 7. Thêm face2face (2026-12-14)
+
+Ba cấp face2face (Elementary, Intermediate, Upper-Intermediate; chỉ hội thoại và phát âm) thêm **~30 MB** audio Opus vào `assets/f2felem|f2fint|f2fupper`. Bản debug khoảng 155 MB sẽ lên khoảng 185 MB. Chi tiết ở `docs/SPEAKNOW2_PLAN.md` §12. Nếu cần giảm dung lượng, nên chuyển các sách này thành gói tải thêm (mục 6).

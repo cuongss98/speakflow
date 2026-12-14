@@ -280,3 +280,35 @@ Sau khi build xong, thư mục `Speaking Naturally/` đã được chuyển vào
 | `SpeakNowContentTest.kt` | Số track 64 / 85; 24 unit × 1 bài, tài liệu có tiêu đề, 12 hội thoại video (`V..`) mỗi quyển |
 
 Video DVD **không** đưa vào app (240p, app chưa cần); chỉ dùng phần âm thanh.
+
+## 12. face2face Elementary, Intermediate, Upper-Intermediate (2026-12-14, chưa build/chạy thử app)
+
+**Nguồn**: `C:\Dev\FacetoFace` (Cambridge University Press, 1st edition; có bản quyền, chỉ dùng cá nhân, repo riêng tư), nằm ngoài project. Mỗi cấp có Student's Book PDF dạng ảnh quét (lớp chữ sẵn có lỗi, lộn thứ tự) và 3 CD; mỗi CD là **một file mp3 dài 60–78 phút**. Bỏ cấp Starter, chỉ lấy **hội thoại và phát âm** theo lựa chọn của người dùng.
+
+**Các bước** (chạy lại được):
+
+1. OCR: `powershell -ExecutionPolicy Bypass -File tools/workplace/ocr-pdf.ps1 -Pdf "C:/Dev/FacetoFace/<cấp>/<Student's Book>.pdf" -OutDir tools/face2face/ocr-<elem|int|upper>`. Phải dùng đường dẫn dạng `C:/...`; dạng `/c/...` của Git Bash làm script không tìm thấy file.
+2. Mốc track: mỗi CD đọc câu "Recording 2 point 3" trước mỗi track; nhãn đánh số **theo unit**, không theo CD. Chuyển CD sang wav 16 kHz mono rồi chạy `tools/face2face/find-marks.ps1`, dùng bộ nhận dạng Windows có sẵn với ngữ pháp chỉ gồm các câu mốc, ghi ra `marks/<cấp><cd>.tsv`. `build-content.mjs` chỉ giữ mốc ngắn (≤2,6 s), chọn chuỗi n tăng liên tiếp bằng quy hoạch động và suy số unit từ chỗ n quay về 1. Kết quả: Elementary 182 mốc, Intermediate 131 (thiếu R1.7), Upper 100.
+3. `FFMPEG=ffmpeg node tools/face2face/build-content.mjs . [elem|int|upper]` → `assets/f2f<cấp>/f2f<cấp>.json`, `audio/R<unit>_<n>.ogg` (Opus 24 kbps mono, −18 LUFS, cắt từ cuối câu mốc tới mốc kế tiếp) và báo cáo `tools/face2face/review-<cấp>.md`.
+4. Tùy chọn: `node tools/face2face/verify-audio.mjs . <cấp>`. Script nhận dạng 8 giây đầu mỗi track để so với kịch bản. Kết quả chỉ để tham khảo, vì bộ nhận dạng Windows rất yếu.
+
+**Cách tách nội dung** (`scripts.mjs`, `fix.mjs`):
+- Trang Recording Scripts cuối sách có 3 cột. Một recording bắt đầu ở nhãn `R2.3`; lượt thoại bắt đầu bằng tên viết hoa hoặc chữ cái đầu tên ở mép cột. Chữ cái đầu được quy về tên đầy đủ gần nhất phía trước, kể cả tên ở recording trước của cùng unit. `[end of R1.7]` tách đôi hai recording dùng chung một kịch bản.
+- Sửa OCR: sách in dấu trọng âm và dấu nối âm, nên OCR đọc ra `18t` (lot), `c6me` (come), `UjC`, `[w`, `rft` (n't). Mỗi từ lạ được thử thay ký tự rồi chọn bản có trong `vocab.txt`; đây là danh sách từ lấy từ JSON của các sách khác, lớp chữ PDF Starter/Upper và các từ đọc được ≥3 lần trong OCR.
+- Phân loại: từ 2 người nói trở lên, trung bình ≤30 từ/lượt → hội thoại; danh sách câu ngắn không có người nói → bài phát âm. Còn lại là bài nghe dài nên bị bỏ.
+- Track bị bỏ khi: kịch bản dài hơn audio (>260 từ/phút, tức hai kịch bản dính nhau do mất nhãn), hội thoại có >8% từ lạ, hoặc dòng phát âm có >15% từ lạ.
+- Mỗi unit là **một bài**: `lesson` = số unit, tiêu đề lấy từ bảng `topics`, chép tay từ trang mở đầu unit vì OCR mục lục quá lỗi. Mã bài 1A–12D chỉ biết được ở những track có nhãn in trên trang bài học, nên được ghi vào `part`/`instruction` thay vì chia unit thành 4 bài có thể sai. Tên unit 1 của Intermediate bị cắt trong ảnh quét; "How do you feel?" là suy đoán.
+
+**Kết quả**
+
+| Cấp | Track | Hội thoại | Phát âm | Audio | Bỏ (bài nghe, OCR kém) |
+|---|---|---|---|---|---|
+| Elementary | 54 (12 unit) | 37 | 17 | 66,9 phút, 11 MB | 30 |
+| Intermediate | 29 (12 unit) | 23 | 6 | 59,0 phút, 11 MB | 48 |
+| Upper-Intermediate | 27 (10 unit) | 19 | 8 | 53,5 phút, 9,0 MB | 14 |
+
+APK tăng thêm khoảng **30 MB**.
+
+**App**: `SnBook.FACE2FACE_ELEMENTARY` ("f2fe"), `FACE2FACE_INTERMEDIATE` ("f2fi"), `FACE2FACE_UPPER` ("f2fu"); test `face2faceHasOneLessonPerUnitOfConversationsAndDrills` và số track 54/29/27. Chưa chạy được Gradle test vì môi trường Android SDK đã gỡ; các điều kiện của test đã được kiểm tra lại bằng Node.
+
+**Còn lại / rủi ro**: chưa nghe thử. Lỗi OCR lẻ vẫn còn (ví dụ "gat", "yo party"). Một số hội thoại có người nói nói hai lượt liền nhau, do OCR mất chữ cái tên; danh sách nằm trong `review-<cấp>.md`. Bài phát âm của Intermediate/Upper phần lớn bị bỏ vì ký hiệu nối âm làm hỏng chữ.

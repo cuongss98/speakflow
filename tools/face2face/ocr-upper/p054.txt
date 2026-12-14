@@ -1,0 +1,100 @@
+Listening
+a) Work in pairs. Look at pictures A—C. How do you
+think they are connected to codes?
+b)
+Listen to the beginning of a radio programme
+R6.4
+about breaking codes. Put pictures A—C in order. Were
+your ideas correct?
+C) Work in pairs. Try to match these names to facts 1—7.
+From • The Adventure of the Dancing Men
+c
+.1
+2
+3
+4
+5
+6
+7
+Joe Allen al-Kindi Sally Evans Arthur Conan Doyle
+. is a professor of mathematics.
+worked for the British Secret Service for over 20 years.
+was one of the earliest code breakers.
+wrote 290 books.
+broke codes by working out the frequency of letters
+in a language.
+used stick figures in a coded message.
+wrote The Adventure of the Dancing Men.
+The distribution ofletters in English
+Help with Listening
+Arab mathematician
+al-Kindi
+d) Listen again. Check your answers to 5c).
+CRYPTOLOGY
+In cryptology a code is agreed between the sender and the
+receiver so that the meaning of the message is hidden.
+Then if the message is intercepted, it is difficult or
+impossible to decipher.
+5
+6M SNAR
+AER
+GMINOC
+One way of making a coded
+message is to rearrange the
+letters. In Ancient Greece,
+soldiers from Sparta used a
+system called scytale, in which
+the person sending the
+message would wind a piece
+of leather around a small piece
+of wood. The secret message
+was written across the leather
+so that when the leather was
+removed from the wood it was
+impossible to make out what
+the message said. To reveal the
+message, the receiver of the
+strip of leather would simply
+wind it around a stick of the same size and shape that the
+sender had used. Alternatively, rather than rearranging the
+letters of the whole message, a more straightforward way
+of achieving a similar effect was by rearranging the letters
+of each word (for example OMSNAR = ROMANS).
+Another way to send hidden messages is to replace letters
+by other letters or symbols. A code invented during the
+reign of Julius Caesar was based on this principle and was
+used for centuries. Since then more and more sophisticated
+codes have been developed, which have led to today's
+computer-generated digital codes.
+Lin ing (2): /w/,/J and [r/ sounds
+o When a word ends in a vowel sound and the next word
+also starts with a vowel sound, we often link these words
+with a /w/, /j/ or /r/ sound.
+Listen to these sentences from the radio
+R6.5
+progamme. Notice the linking sounds.
+Well, one ofthe/j/_earliest people tc ever break coded
+messages was an Arab mathematician called al-Kindi.
+Yes, foqr/vexample, let's take the Jinglish language.
+/j
+So you look for the most common letterw/rænd
+you_/wpssume that letter represents the letterw [S.
+b) Work in pairs. Look at the beginning of the radio
+programme. Which linking sounds do we hear
+between the words in bold?
+welcome to the programme. With us
+todayw/ /jn the studiQ_/ As Joe / /*llen, who's a
+professot/ pof mathematics, and Sally / /ßvans,
+who h.actually worked for the British Secret Service
+foc over twenty years.
+C) Look at R6.4, p150. Check your answers.
+Listen to and read the radio programme
+R6,4
+again. Notice the extra linking sounds.
+a) Look at part of the code that Julius Caesar used.
+Work in pairs. Use this code to write a secret message
+to another pair of students. Use at least ten words.
+a = d, b = e, c = f, etc.
+b) Swap papers with another pair. Who can decipher
+their message the fastest?
+Mua TOEIC, IELTS photo giå ré: 0164 283 1275

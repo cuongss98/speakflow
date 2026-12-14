@@ -98,7 +98,7 @@ private fun BookSelector(selected: SnBook, onSelect: (SnBook) -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .horizontalScroll(rememberScrollState()) // five books do not fit a narrow phone
+            .horizontalScroll(rememberScrollState()) // eight books do not fit a narrow phone
             .padding(start = 16.dp, end = 16.dp, top = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {

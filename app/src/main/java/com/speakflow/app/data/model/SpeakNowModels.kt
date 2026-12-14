@@ -8,7 +8,10 @@ enum class SnBook(val id: String, val title: String, val assetDir: String, val c
     SPEAK_NOW_3("sn3", "Speak Now 3", "speaknow3", "speaknow3.json"),
     SPEAKING_NATURALLY("snat", "Speaking Naturally", "speakingnaturally", "speakingnaturally.json"),
     WORKPLACE_1("cwe1", "Workplace English 1", "workplace1", "workplace1.json"),
-    WORKPLACE_2("cwe2", "Workplace English 2", "workplace2", "workplace2.json");
+    WORKPLACE_2("cwe2", "Workplace English 2", "workplace2", "workplace2.json"),
+    FACE2FACE_ELEMENTARY("f2fe", "face2face Elementary", "f2felem", "f2felem.json"),
+    FACE2FACE_INTERMEDIATE("f2fi", "face2face Intermediate", "f2fint", "f2fint.json"),
+    FACE2FACE_UPPER("f2fu", "face2face Upper-Intermediate", "f2fupper", "f2fupper.json");
 
     companion object {
         val DEFAULT = SPEAK_NOW_2
@@ -22,6 +25,8 @@ enum class SnBook(val id: String, val title: String, val assetDir: String, val c
  * lesson per unit, no video, and "phrases" tracks (tables of phrases with their answers) in place of
  * pronunciation drills. Workplace English 1 and 2 are laid out the same way (24 units of one lesson);
  * the conversation of their video units is audio cut from the DVD, and their email units have texts only.
+ * The face2face books (tools/face2face) keep only conversations and pronunciation drills: units of up to
+ * four lessons A–D, lessons numbered (unit − 1) × 4 + 1..4, with lessons that have neither left out.
  */
 @Serializable
 data class SnCourse(

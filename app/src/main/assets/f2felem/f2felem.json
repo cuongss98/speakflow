@@ -1,0 +1,3956 @@
+{
+ "schema": 1,
+ "title": "face2face Elementary",
+ "units": [
+  {
+   "unit": 1,
+   "topic": "Meeting people",
+   "lessons": [
+    {
+     "lesson": 1,
+     "title": "Unit 1: Meeting people",
+     "tracks": [
+      {
+       "id": "R1.11",
+       "cd": 1,
+       "track": 23,
+       "unit": 1,
+       "lesson": 1,
+       "page": 151,
+       "activity": "conversation",
+       "audio": "audio/R1_11.ogg",
+       "durationMs": 73350,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "What's the number of their hotel? It's 01622 654331. and Tina's in London. Her mobile number is 07931 516087. c"
+        },
+        {
+         "speaker": "A",
+         "text": "What's our new phone number?"
+        },
+        {
+         "speaker": "B",
+         "text": "Er ... wait a minute ... ' its 01902 785664."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh yes, thatS right. D"
+        },
+        {
+         "speaker": "A",
+         "text": "Hi, Tim! Whats your number in Spain?"
+        },
+        {
+         "speaker": "B",
+         "text": "It's. er ... 0034 96 3922 959."
+        },
+        {
+         "speaker": "A",
+         "text": "So that's 0034 ... 96."
+        },
+        {
+         "speaker": "B",
+         "text": "3922 959."
+        },
+        {
+         "speaker": "A",
+         "text": "OK. Thanks."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "R1.14",
+       "cd": 1,
+       "track": 26,
+       "unit": 1,
+       "lesson": 1,
+       "page": 151,
+       "activity": "pronunciation",
+       "audio": "audio/R1_14.ogg",
+       "durationMs": 58300,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I'm not a teacher. t We aren't from Australia] He isn't famous. Are you from Spam?",
+          "hes, I am.",
+          "No, I'm ndo.",
+          "Is he a musician?",
+          "yes, he is.",
+          "Nd, he isn't. Are you from $dney? yes, we are.",
+          "Nd, we aren't."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I'm not a teacher. t We aren't from Australia] He isn't famous. Are you from Spam?",
+         "item": 1
+        },
+        {
+         "text": "hes, I am.",
+         "item": 2
+        },
+        {
+         "text": "No, I'm ndo.",
+         "item": 3
+        },
+        {
+         "text": "Is he a musician?",
+         "item": 4
+        },
+        {
+         "text": "yes, he is.",
+         "item": 5
+        },
+        {
+         "text": "Nd, he isn't. Are you from $dney? yes, we are.",
+         "item": 6
+        },
+        {
+         "text": "Nd, we aren't.",
+         "item": 7
+        }
+       ]
+      },
+      {
+       "id": "R1.18",
+       "cd": 1,
+       "track": 30,
+       "unit": 1,
+       "lesson": 1,
+       "page": 151,
+       "activity": "conversation",
+       "audio": "audio/R1_18.ogg",
+       "durationMs": 132840,
+       "turns": [
+        {
+         "speaker": "Clerk",
+         "text": "Right, I need some personal details."
+        },
+        {
+         "speaker": "David",
+         "text": "OK."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "What's your surname, please?"
+        },
+        {
+         "speaker": "David",
+         "text": "It's Holmes."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "And how do you spell that? H-O-L-M-E-S."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "OK. What's your first name?"
+        },
+        {
+         "speaker": "David",
+         "text": "David."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "And what's your nationality?"
+        },
+        {
+         "speaker": "David",
+         "text": "I'm British."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "OK. WhatS your address?"
+        },
+        {
+         "speaker": "David",
+         "text": "It's 57 Green Road, Birmingham, B22 4LJ."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "Could you say that again, ple se?"
+        },
+        {
+         "speaker": "David",
+         "text": "Yes, it's 57 Green Road Birmingham."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "That's E—N, like the colour?"
+        },
+        {
+         "speaker": "David",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "And the postcode again, please? Yes, it's B22 4LJ."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "OK. What's your home phone number? It's 0121 787 6544."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "I'm sorry?"
+        },
+        {
+         "speaker": "David",
+         "text": "0121 787 6544."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "And what's your mobile number? It's 07810 056678."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "07816 05."
+        },
+        {
+         "speaker": "David",
+         "text": "6678."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "Right. And the last question ... what's your email address?"
+        },
+        {
+         "speaker": "David",
+         "text": "It's d holmes at webmail dot com."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "Sorry, could you repeat that, please?"
+        },
+        {
+         "speaker": "David",
+         "text": "Yes, its d holmes at webmail dot com."
+        },
+        {
+         "speaker": "Clerk",
+         "text": "OK, thanks a lot. Now, what do you"
+        }
+       ],
+       "speakers": [
+        "Clerk",
+        "David"
+       ]
+      },
+      {
+       "id": "R1.22",
+       "cd": 1,
+       "track": 34,
+       "unit": 1,
+       "lesson": 1,
+       "page": 15,
+       "activity": "pronunciation",
+       "part": "1D",
+       "instruction": "1D Lost property",
+       "audio": "audio/R1_22.ogg",
+       "durationMs": 48600,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "this What's this? What's this in English?",
+          "these What are these? What are these in English?",
+          "that What's that? What's that in English?",
+          "those What are those?"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "this What's this? What's this in English?",
+         "item": 1
+        },
+        {
+         "text": "these What are these? What are these in English?",
+         "item": 2
+        },
+        {
+         "text": "that What's that? What's that in English?",
+         "item": 3
+        },
+        {
+         "text": "those What are those?",
+         "item": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "topic": "People and possessions",
+   "lessons": [
+    {
+     "lesson": 2,
+     "title": "Unit 2: People and possessions",
+     "tracks": [
+      {
+       "id": "R2.2",
+       "cd": 1,
+       "track": 36,
+       "unit": 2,
+       "lesson": 2,
+       "page": 17,
+       "activity": "pronunciation",
+       "part": "2A",
+       "instruction": "2A What's important to you?",
+       "audio": "audio/R2_2.ogg",
+       "durationMs": 40360,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I've got an old car.",
+          "You've got a great CD player. He's got a lot of CDs.",
+          "She's gat a red dress. We've got a new DVD player.",
+          "They've got a dog.",
+          "I haven't gtt a lot of CDs.",
+          "She hasn't got a car."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I've got an old car.",
+         "item": 1
+        },
+        {
+         "text": "You've got a great CD player. He's got a lot of CDs.",
+         "item": 2
+        },
+        {
+         "text": "She's gat a red dress. We've got a new DVD player.",
+         "item": 3
+        },
+        {
+         "text": "They've got a dog.",
+         "item": 4
+        },
+        {
+         "text": "I haven't gtt a lot of CDs.",
+         "item": 5
+        },
+        {
+         "text": "She hasn't got a car.",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R2.3",
+       "cd": 1,
+       "track": 37,
+       "unit": 2,
+       "lesson": 2,
+       "page": 17,
+       "activity": "conversation",
+       "part": "2A",
+       "instruction": "2A What's important to you?",
+       "audio": "audio/R2_3.ogg",
+       "durationMs": 89410,
+       "turns": [
+        {
+         "speaker": "Interviewer",
+         "text": "Hello."
+        },
+        {
+         "speaker": "Bill",
+         "text": "Hello?"
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Have you got time to answer some questions? It's a product survey about cameras, computers, that sort of thing."
+        },
+        {
+         "speaker": "Bill",
+         "text": "Yes, OK."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Sure. Thanks. Right, first question — have you got a computer?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Yes, I have. I've got an old laptop. And what about you? Have you got a laptop, too?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "No, I haven't got a computer."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "OK. And have you got a mobile phone?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "Yes, of course! Everyone's got a mobile phone!"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Well, I haven't. They're expensive. And have you got a digital camera?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "Er, no, I haven't. I've got a normal camera, but not a digital one."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "And you, sir?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Yes, I've got a new digital camera. And have you got a personal stereo?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Yes, I have."
+        },
+        {
+         "speaker": "Sally",
+         "text": "No, I haven't. I've got a CD player at home, but not a personal stereo."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "OK. And have you got a DVD player?"
+        },
+        {
+         "speaker": "Sally",
+         "text": "No, I haven't. What about you, sir?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Yes, I've got a very good DVD player."
+        },
+        {
+         "speaker": "Sally",
+         "text": "Yes, but his TV isn't very good!"
+        },
+        {
+         "speaker": "Bill",
+         "text": "No, I'm here to buy a new one."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "Well, we've got some beautiful new TVs and they're very cheap at the moment."
+        }
+       ],
+       "speakers": [
+        "Interviewer",
+        "Bill",
+        "Sally"
+       ]
+      },
+      {
+       "id": "R2.8",
+       "cd": 1,
+       "track": 42,
+       "unit": 2,
+       "lesson": 2,
+       "page": 17,
+       "activity": "pronunciation",
+       "part": "2A",
+       "instruction": "2A What's important to you?",
+       "audio": "audio/R2_8.ogg",
+       "durationMs": 49550,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Sallyps Lisa is Sally's aunt.",
+          "Anna's -Y Max is Anna's husband.",
+          "Bill's Pat is BillS wife.",
+          "Pat's Chris is Bill and Pat's grandson.",
+          "Chris's -i Emma is Chris's sister.",
+          "Max's Sally is Anna and Max's daughter."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Sallyps Lisa is Sally's aunt.",
+         "item": 1
+        },
+        {
+         "text": "Anna's -Y Max is Anna's husband.",
+         "item": 2
+        },
+        {
+         "text": "Bill's Pat is BillS wife.",
+         "item": 3
+        },
+        {
+         "text": "Pat's Chris is Bill and Pat's grandson.",
+         "item": 4
+        },
+        {
+         "text": "Chris's -i Emma is Chris's sister.",
+         "item": 5
+        },
+        {
+         "text": "Max's Sally is Anna and Max's daughter.",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R2.9",
+       "cd": 1,
+       "track": 43,
+       "unit": 2,
+       "lesson": 2,
+       "page": 17,
+       "activity": "conversation",
+       "part": "2A",
+       "instruction": "2A What's important to you?",
+       "audio": "audio/R2_9.ogg",
+       "durationMs": 97630,
+       "turns": [
+        {
+         "speaker": "Kate",
+         "text": "Tim, come and look at lot these photos of my family."
+        },
+        {
+         "speaker": "Tim",
+         "text": "OK."
+        },
+        {
+         "speaker": "Kate",
+         "text": "Right ... This is my sister, Lisa, and her hfisband, Tom."
+        },
+        {
+         "speaker": "Tim",
+         "text": "Lisa's a Io doctor, Isn't she?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "yes, that's right."
+        },
+        {
+         "speaker": "Tim",
+         "text": "What about 18m? He's a Io jazz musician. He's very goeod."
+        },
+        {
+         "speaker": "Tim",
+         "text": "Oh, right. Hdw many children have they got? Two. A g?rl and Ion a Io boy. Look, here's a photo of lev them /oom/."
+        },
+        {
+         "speaker": "Tim",
+         "text": "Hmm. Hdw old are the?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Er, Emma is seven, I think and Ion Chris is about ten months bld."
+        },
+        {
+         "speaker": "Tim",
+         "text": "They're beautiful. yes, they are. And lend this is my brother, Max. He's a Io lawyer."
+        },
+        {
+         "speaker": "Tim",
+         "text": "And who's that?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "That's Max's wife, Anna. She's from italy, but bet her her English is very good."
+        },
+        {
+         "speaker": "Tim",
+         "text": "WOW! She's ruce."
+        },
+        {
+         "speaker": "Kate",
+         "text": "yes, she IS. She's an actress, actually. And that's their daughter, Sally. She's sixteen."
+        },
+        {
+         "speaker": "Tim",
+         "text": "Right."
+        },
+        {
+         "speaker": "Kate",
+         "text": "And th&se are Io my parents. Mam's a Io teacher — she teaches French — and Dad's retired."
+        },
+        {
+         "speaker": "Tim",
+         "text": "How old are they?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "Mam's sixty-three and Dad's seventy- three. ok."
+        },
+        {
+         "speaker": "Kate",
+         "text": "And that's Fred, my favourite member of the /oo family."
+        },
+        {
+         "speaker": "Tim",
+         "text": "Sorry, where?"
+        },
+        {
+         "speaker": "Kate",
+         "text": "There."
+        },
+        {
+         "speaker": "Tim",
+         "text": "bh, the /oo dog! he's great!"
+        }
+       ],
+       "speakers": [
+        "Kate",
+        "Tim"
+       ]
+      },
+      {
+       "id": "R2.14",
+       "cd": 1,
+       "track": 48,
+       "unit": 2,
+       "lesson": 2,
+       "page": 21,
+       "activity": "conversation",
+       "part": "2C",
+       "instruction": "2C Time and money",
+       "audio": "audio/R2_14.ogg",
+       "durationMs": 139380,
+       "turns": [
+        {
+         "speaker": "Ticket Seller",
+         "text": "... OK, so that's 2 tickets for the Mary Colgan concert at the Camden Apollo on Friday the 5th of April at 7.30 p.m."
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes. That's right. How much are the tickets? end of R2.121"
+        },
+        {
+         "speaker": "Ticket Seller",
+         "text": "They're L19.50 and L17.50."
+        },
+        {
+         "speaker": "Customer",
+         "text": "L19.50 and L17.50?"
+        },
+        {
+         "speaker": "Ticket Seller",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "Customer",
+         "text": "OK, 2 tickets at L19.50 please. c Welcome to the Ritz Cinema information and booking line. Here are the films showing at this cinema from Friday April the 5th to Thursday April the 11th. Sons and Daughters, certificate 12, showing at 3.25, 5.40 and 8.50 p.m. Good Times, Bad Times, certificate 15, showing at 2.50, 5.10 and 8.30 p.m. To hear these times again, say \"yes please\" after the tone. end of R2.121 Ticket prices for all performances are Lo.50 for adults and L4 for children under 16. To book tickets, say \"yes please\" after the tone."
+        }
+       ],
+       "speakers": [
+        "Ticket Seller",
+        "Customer"
+       ]
+      },
+      {
+       "id": "R2.16",
+       "cd": 1,
+       "track": 50,
+       "unit": 2,
+       "lesson": 2,
+       "page": 21,
+       "activity": "conversation",
+       "part": "2C",
+       "instruction": "2C Time and money",
+       "audio": "audio/R2_16.ogg",
+       "durationMs": 84100,
+       "turns": [
+        {
+         "speaker": "Tom",
+         "text": "Lisa, where's my suitcase?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Here it is, behind the sofa."
+        },
+        {
+         "speaker": "Tom",
+         "text": "And have you got my keys?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "No, Tom, of course I haven't. They're on the desk. By the computer."
+        },
+        {
+         "speaker": "Tom",
+         "text": "OK, thanks. And where's my mobile phone?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Oh, I don't know. Look, there it is, under my coat. There, on the sofa!"
+        },
+        {
+         "speaker": "Tom",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "Emma",
+         "text": "Mum, where are my new shoes?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "They're under the chair by the window."
+        },
+        {
+         "speaker": "Emma",
+         "text": "And where's my bag?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Oh, Emma. Its by the door. Where it always is."
+        },
+        {
+         "speaker": "Emma",
+         "text": "Thanks, Mum."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Right. Are you ready, Emma? Yes."
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Have you got your school books?"
+        },
+        {
+         "speaker": "Emma",
+         "text": "Yes, they're in my bag. Look."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Oh no! Where's my passport?"
+        },
+        {
+         "speaker": "Lisa",
+         "text": "It's on the table by the window. In front of the plant."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Oh yes, thanks."
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Bye, darling. See you on Sunday."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Bye, sweetheart."
+        },
+        {
+         "speaker": "Lisa",
+         "text": "Right ... hmm ... where's the baby?"
+        }
+       ],
+       "speakers": [
+        "Tom",
+        "Lisa",
+        "Emma"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "topic": "Daily life",
+   "lessons": [
+    {
+     "lesson": 3,
+     "title": "Unit 3: Daily life",
+     "tracks": [
+      {
+       "id": "R3.2",
+       "cd": 1,
+       "track": 52,
+       "unit": 3,
+       "lesson": 3,
+       "page": 25,
+       "activity": "conversation",
+       "part": "3A",
+       "instruction": "3A A glamorous life?",
+       "audio": "audio/R3_2.ogg",
+       "durationMs": 47270,
+       "turns": [
+        {
+         "speaker": "Interviewer",
+         "text": "When do you finish work?"
+        },
+        {
+         "speaker": "Sam",
+         "text": "Most days we finish at about 9 o'clock. You start at 5.45 and you finish at 9!"
+        },
+        {
+         "speaker": "Sam",
+         "text": "Yes, it's a long day. But some days I sleep for an hour or two in the afternoon."
+        },
+        {
+         "speaker": "Interviewer",
+         "text": "And when do you have dinner?"
+        },
+        {
+         "speaker": "Sam",
+         "text": "At about half past 9, after we finish work. We have dinner together and we talk about the day. What time do you get back to the hotel?"
+        },
+        {
+         "speaker": "Sam",
+         "text": "At about half past 10. And what time do you go to bed?"
+        },
+        {
+         "speaker": "Sam",
+         "text": "At 11 o'clock. And then I sleep for 6 hours. So, do you have a glamorous life?"
+        },
+        {
+         "speaker": "Sam",
+         "text": "Not when I'm at work, no— definitely not."
+        }
+       ],
+       "speakers": [
+        "Interviewer",
+        "Sam"
+       ]
+      },
+      {
+       "id": "R3.5",
+       "cd": 1,
+       "track": 55,
+       "unit": 3,
+       "lesson": 3,
+       "page": 27,
+       "activity": "conversation",
+       "part": "3B",
+       "instruction": "3B Evenings and weekends",
+       "audio": "audio/R3_5.ogg",
+       "durationMs": 83660,
+       "turns": [
+        {
+         "speaker": "Robert",
+         "text": "Hello, Tania!"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Oh, hello. Its Robert, isn't it? You work in ... er. In our King Street office. I'm the manager there."
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Oh, thatS right, yes."
+        },
+        {
+         "speaker": "Robert",
+         "text": "Good party, isn't it?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Yes, very nice."
+        },
+        {
+         "speaker": "Robert",
+         "text": "Er, Tania. Do you go for a drink after work? On Fridays, maybe?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "No, I don't."
+        },
+        {
+         "speaker": "Robert",
+         "text": "What do you do in the evenings?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Well, I dont go out very much in the week."
+        },
+        {
+         "speaker": "Robert",
+         "text": "OK. Do you eat out?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "No, I don't. Restaurants are very expensive round here."
+        },
+        {
+         "speaker": "Robert",
+         "text": "Right. And what do you do at the weekends?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Well, on Saturday afternoons I go shopping. But I don't go out on Saturday evenings. I stay in and watch TV."
+        },
+        {
+         "speaker": "Robert",
+         "text": "Right. Er ... do you go to concerts?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Er, yes, I do. Well, um ... there's a good concert on Friday. Do you want to come with me?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Er ... thanks, but there's a problem well 3 problems, actually!"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "I'm married! And I've got 2 children! Oh ..."
+        }
+       ],
+       "speakers": [
+        "Robert",
+        "Tanya"
+       ]
+      },
+      {
+       "id": "R3.7",
+       "cd": 1,
+       "track": 57,
+       "unit": 3,
+       "lesson": 3,
+       "page": 29,
+       "activity": "conversation",
+       "part": "3C",
+       "instruction": "3C Special days",
+       "audio": "audio/R3_7.ogg",
+       "durationMs": 120820,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "It's nearly midnight. Come on, everybody!"
+        },
+        {
+         "speaker": "People",
+         "text": "10, 9, 8, 7, 6, 5, 4, 3, 2, 1"
+        },
+        {
+         "speaker": "A",
+         "text": "Happy New Year, Chris!"
+        },
+        {
+         "speaker": "B",
+         "text": "You too! 2"
+        },
+        {
+         "speaker": "A",
+         "text": "Is it a boy or a girl?"
+        },
+        {
+         "speaker": "B",
+         "text": "It's a girl!"
+        },
+        {
+         "speaker": "C",
+         "text": "Congratulations! 3"
+        },
+        {
+         "speaker": "A",
+         "text": "Happy anniversary, darling."
+        },
+        {
+         "speaker": "B",
+         "text": "Happy anniversary, dear. Oh, what nice flowers!"
+        },
+        {
+         "speaker": "A",
+         "text": "So, 50 years ... a long time."
+        },
+        {
+         "speaker": "B",
+         "text": "Yes, a very long time! 4"
+        },
+        {
+         "speaker": "A",
+         "text": "Happy birthday, Sheena."
+        },
+        {
+         "speaker": "B",
+         "text": "Ohs thank you."
+        },
+        {
+         "speaker": "A",
+         "text": "How old are you now? 22 ... again! 5 Hello."
+        },
+        {
+         "speaker": "B",
+         "text": "Hello, Uncle John. Guess what — we're getting married! Congratulations! That's wonderful news."
+        }
+       ],
+       "speakers": [
+        "A",
+        "People",
+        "B",
+        "C"
+       ]
+      },
+      {
+       "id": "R3.9",
+       "cd": 1,
+       "track": 59,
+       "unit": 3,
+       "lesson": 3,
+       "page": 29,
+       "activity": "pronunciation",
+       "part": "3C",
+       "instruction": "3C Special days",
+       "audio": "audio/R3_9.ogg",
+       "durationMs": 50440,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "1'm 30 today.",
+          "We've got a new baby boy.",
+          "Today is our 40th wedding anniversary.",
+          "We're getting married!"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "1'm 30 today.",
+         "item": 1
+        },
+        {
+         "text": "We've got a new baby boy.",
+         "item": 2
+        },
+        {
+         "text": "Today is our 40th wedding anniversary.",
+         "item": 3
+        },
+        {
+         "text": "We're getting married!",
+         "item": 4
+        }
+       ]
+      },
+      {
+       "id": "R3.13",
+       "cd": 1,
+       "track": 63,
+       "unit": 3,
+       "lesson": 3,
+       "page": 29,
+       "activity": "conversation",
+       "part": "3C",
+       "instruction": "3C Special days",
+       "audio": "audio/R3_13.ogg",
+       "durationMs": 66110,
+       "turns": [
+        {
+         "speaker": "B",
+         "text": "September the fifth. 2"
+        },
+        {
+         "speaker": "A",
+         "text": "When's your birthday?"
+        },
+        {
+         "speaker": "B",
+         "text": "The thirteenth of December."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh, that's on Tuesday! 3"
+        },
+        {
+         "speaker": "A",
+         "text": "When's Mother's Day? This year it's on March the fourteenth."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh, that's next week. 4 When do your courses finish? They all finish on the second of July. 5"
+        },
+        {
+         "speaker": "A",
+         "text": "Excuse me. What's the date today?"
+        },
+        {
+         "speaker": "B",
+         "text": "Its, er, October the twentieth."
+        },
+        {
+         "speaker": "A",
+         "text": "Thanks a lot. 6"
+        },
+        {
+         "speaker": "A",
+         "text": "When's Jim and Mary's wedding day?"
+        },
+        {
+         "speaker": "B",
+         "text": "I think it's the first of February."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh no! That's today!"
+        }
+       ],
+       "speakers": [
+        "B",
+        "A"
+       ]
+      },
+      {
+       "id": "R3.16",
+       "cd": 1,
+       "track": 66,
+       "unit": 3,
+       "lesson": 3,
+       "page": 29,
+       "activity": "pronunciation",
+       "part": "3C",
+       "instruction": "3C Special days",
+       "audio": "audio/R3_16.ogg",
+       "durationMs": 39360,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "What shall we get him for his birthday?",
+          "Let's get him a book. t I'm not sure.",
+          "What about a Star Tr&k DVB?",
+          "No, I don't think so."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "What shall we get him for his birthday?",
+         "item": 1
+        },
+        {
+         "text": "Let's get him a book. t I'm not sure.",
+         "item": 2
+        },
+        {
+         "text": "What about a Star Tr&k DVB?",
+         "item": 3
+        },
+        {
+         "text": "No, I don't think so.",
+         "item": 4
+        }
+       ]
+      },
+      {
+       "id": "R3.17",
+       "cd": 1,
+       "track": 67,
+       "unit": 3,
+       "lesson": 3,
+       "page": 29,
+       "activity": "conversation",
+       "part": "3C",
+       "instruction": "3C Special days",
+       "audio": "audio/R3_17.ogg",
+       "durationMs": 86650,
+       "turns": [
+        {
+         "speaker": "Tanya",
+         "text": "Do you think I'm a happy person in the morning?"
+        },
+        {
+         "speaker": "Simon",
+         "text": "Sometimes. Why? Its a questionnaire. \"Are you an early bird or a night owl?\" But I don't have a lot of energy ... so thatS b)."
+        },
+        {
+         "speaker": "Simon",
+         "text": "What are the other questions?"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Here, look. Question 2, well, thats easy. I hardly eyer get up before 9 at the weekend."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Yes, that's true."
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Right, question 3. Yes, I often watch films late at night."
+        },
+        {
+         "speaker": "Simon",
+         "text": "But you never see the end!"
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Yes, that's true! So that's c). Next question — parties."
+        },
+        {
+         "speaker": "Simon",
+         "text": "Oh that's easy. You never stay to the end."
+        },
+        {
+         "speaker": "Tanya",
+         "text": "True, I never stay to the end, so its c). Question 5 ... well, I usually see friends in the afternoon, I think. Right, the last one. Yes, I'm always happy to talk to friends when they phone before 8."
+        },
+        {
+         "speaker": "Simon",
+         "text": "What! I always answer the phone."
+        },
+        {
+         "speaker": "Tanya",
+         "text": "Yes, you answer the phone, then I talk to my friends. So, it's a). Right, what's my score then?"
+        }
+       ],
+       "speakers": [
+        "Tanya",
+        "Simon"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "topic": "Time off",
+   "lessons": [
+    {
+     "lesson": 4,
+     "title": "Unit 4: Time off",
+     "tracks": [
+      {
+       "id": "R4.1",
+       "cd": 2,
+       "track": 2,
+       "unit": 4,
+       "lesson": 4,
+       "page": 33,
+       "activity": "conversation",
+       "part": "4A",
+       "instruction": "4A Away from home",
+       "audio": "audio/R4_1.ogg",
+       "durationMs": 45690,
+       "turns": [
+        {
+         "speaker": "Vicky",
+         "text": "Hi, Alison. How are you?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Hello, Vicky. I'm fine, and you?"
+        },
+        {
+         "speaker": "Vicky",
+         "text": "Fine, thanks. Is Paul here?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Paul? Oh no, he's got a new job. He works in Antarctica now."
+        },
+        {
+         "speaker": "Alison",
+         "text": "Yes, he works at a weather station there. He's got a job as an engineer."
+        },
+        {
+         "speaker": "Vicky",
+         "text": "Wow! Does he like it?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Yes and no. He doesn't like the job very much. The people on the weather station all work 6 days a week, but then they have 3 months off a year and the money's good."
+        }
+       ],
+       "speakers": [
+        "Vicky",
+        "Alison"
+       ]
+      },
+      {
+       "id": "R4.2",
+       "cd": 2,
+       "track": 3,
+       "unit": 4,
+       "lesson": 4,
+       "page": 33,
+       "activity": "conversation",
+       "part": "4A",
+       "instruction": "4A Away from home",
+       "audio": "audio/R4_2.ogg",
+       "durationMs": 66360,
+       "turns": [
+        {
+         "speaker": "Alison",
+         "text": "The people at the weather station all work 6 days a week, but then they have 3 months off a yeacand the moneys good."
+        },
+        {
+         "speaker": "Vicky",
+         "text": "Hmm, that's good. What about his free time?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Well, you know Paul. He's usually quite active. He doesn't reacUa lot and he doesn't listen to the radio. So it's a bit difficult for him."
+        },
+        {
+         "speaker": "Vicky",
+         "text": "So what does he do?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Well, they have a TV there, so he watches a lot of sport. And he goes skiinend running. Oh, and he takes a lot of photos. They're very good!"
+        },
+        {
+         "speaker": "Vicky",
+         "text": "Right."
+        },
+        {
+         "speaker": "Alison",
+         "text": "And he goes swimming."
+        },
+        {
+         "speaker": "Vicky",
+         "text": "In Antarctica?!"
+        },
+        {
+         "speaker": "Alison",
+         "text": "Wellonly on New Year's Day. Everyone goes swimming then — but only for about a minute!"
+        },
+        {
+         "speaker": "Vicky",
+         "text": "Hmm. Do you talk to him a lot?"
+        },
+        {
+         "speaker": "Alison",
+         "text": "No, he doesn't phone much, it's expensive. But he emails a lot."
+        },
+        {
+         "speaker": "Vicky",
+         "text": "And what do you think about his job?"
+        }
+       ],
+       "speakers": [
+        "Alison",
+        "Vicky"
+       ]
+      },
+      {
+       "id": "R4.4",
+       "cd": 2,
+       "track": 5,
+       "unit": 4,
+       "lesson": 4,
+       "page": 33,
+       "activity": "pronunciation",
+       "part": "4A",
+       "instruction": "4A Away from home",
+       "audio": "audio/R4_4.ogg",
+       "durationMs": 46510,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "live in They live in Toronto.",
+          "works at She works at the airport.",
+          "She's always She's always very happy.",
+          "a lot of He buys her a lot of presents.",
+          "watch it She doesn't watch it."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "live in They live in Toronto.",
+         "item": 1
+        },
+        {
+         "text": "works at She works at the airport.",
+         "item": 2
+        },
+        {
+         "text": "She's always She's always very happy.",
+         "item": 3
+        },
+        {
+         "text": "a lot of He buys her a lot of presents.",
+         "item": 4
+        },
+        {
+         "text": "watch it She doesn't watch it.",
+         "item": 5
+        }
+       ]
+      },
+      {
+       "id": "R4.7",
+       "cd": 2,
+       "track": 8,
+       "unit": 4,
+       "lesson": 4,
+       "page": 33,
+       "activity": "pronunciation",
+       "part": "4A",
+       "instruction": "4A Away from home",
+       "audio": "audio/R4_7.ogg",
+       "durationMs": 30600,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "What does she do? J Does she like rock music? What food does she like?",
+          "Does she like sport?",
+          "Does she have any animals? What does she do on Saturday evenings?"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "What does she do? J Does she like rock music? What food does she like?",
+         "item": 1
+        },
+        {
+         "text": "Does she like sport?",
+         "item": 2
+        },
+        {
+         "text": "Does she have any animals? What does she do on Saturday evenings?",
+         "item": 3
+        }
+       ]
+      },
+      {
+       "id": "R4.9",
+       "cd": 2,
+       "track": 10,
+       "unit": 4,
+       "lesson": 4,
+       "page": 37,
+       "activity": "conversation",
+       "part": "4C",
+       "instruction": "4C Eating out",
+       "audio": "audio/R4_9.ogg",
+       "durationMs": 53360,
+       "turns": [
+        {
+         "speaker": "Jack",
+         "text": "Hello?"
+        },
+        {
+         "speaker": "Emma",
+         "text": "Hi, Jack. It's Emma. I got your message. Where are you now?"
+        },
+        {
+         "speaker": "Jack",
+         "text": "I'm in a taxi, about 20 minutes from your flat."
+        },
+        {
+         "speaker": "Emma",
+         "text": "Oh, good."
+        },
+        {
+         "speaker": "Jack",
+         "text": "Where do you want to eat?"
+        },
+        {
+         "speaker": "Emma",
+         "text": "Shall we go to the Chinese restaurant again?"
+        },
+        {
+         "speaker": "Jack",
+         "text": "No. Lets go somewhere different this time."
+        },
+        {
+         "speaker": "Emma",
+         "text": "OK. There's a new restaurant on Queen Street."
+        },
+        {
+         "speaker": "Jack",
+         "text": "You mean The Jazz Cafe?"
+        },
+        {
+         "speaker": "Emma",
+         "text": "Yes. It's very nice, I think."
+        },
+        {
+         "speaker": "Jack",
+         "text": "Is it expensive?"
+        },
+        {
+         "speaker": "Emma",
+         "text": "No, I don't think so. It's quite cheap and the food's very good."
+        },
+        {
+         "speaker": "Jack",
+         "text": "OK. Let's go there."
+        },
+        {
+         "speaker": "Emma",
+         "text": "OK. See you there at 8 o'clock then."
+        },
+        {
+         "speaker": "Jack",
+         "text": "Bye. Bye."
+        }
+       ],
+       "speakers": [
+        "Jack",
+        "Emma"
+       ]
+      },
+      {
+       "id": "R4.12",
+       "cd": 2,
+       "track": 13,
+       "unit": 4,
+       "lesson": 4,
+       "page": 37,
+       "activity": "pronunciation",
+       "part": "4C",
+       "instruction": "4C Eating out",
+       "audio": "audio/R4_12.ogg",
+       "durationMs": 37320,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Would you like to order now? Would you like anything Else?",
+          "We'd like a bottle of mineral water, ple se.",
+          "Can we have the bill, ple se?"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Would you like to order now? Would you like anything Else?",
+         "item": 1
+        },
+        {
+         "text": "We'd like a bottle of mineral water, ple se.",
+         "item": 2
+        },
+        {
+         "text": "Can we have the bill, ple se?",
+         "item": 3
+        }
+       ]
+      },
+      {
+       "id": "R4.13",
+       "cd": 2,
+       "track": 14,
+       "unit": 4,
+       "lesson": 4,
+       "page": 37,
+       "activity": "pronunciation",
+       "part": "4C",
+       "instruction": "4C Eating out",
+       "audio": "audio/R4_13.ogg",
+       "durationMs": 80890,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Would you like to order now? a)",
+          "Can I have a chicken salad, please? b)",
+          "What would you like to drink? b)",
+          "Can we have a bottle of red wine? a)",
+          "Would you like anything else? b)",
+          "I'd like a Neapolitan pizza, please. a)"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Would you like to order now? a)",
+         "item": 1
+        },
+        {
+         "text": "Can I have a chicken salad, please? b)",
+         "item": 2
+        },
+        {
+         "text": "What would you like to drink? b)",
+         "item": 3
+        },
+        {
+         "text": "Can we have a bottle of red wine? a)",
+         "item": 4
+        },
+        {
+         "text": "Would you like anything else? b)",
+         "item": 5
+        },
+        {
+         "text": "I'd like a Neapolitan pizza, please. a)",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R4.15",
+       "cd": 2,
+       "track": 16,
+       "unit": 4,
+       "lesson": 4,
+       "page": 37,
+       "activity": "conversation",
+       "part": "4C",
+       "instruction": "4C Eating out",
+       "audio": "audio/R4_15.ogg",
+       "durationMs": 115400,
+       "turns": [
+        {
+         "speaker": "Andy",
+         "text": "Morning, Kevin!"
+        },
+        {
+         "speaker": "Kevin",
+         "text": "Hi, Andy."
+        },
+        {
+         "speaker": "Andy",
+         "text": "Ah, have we got a new breakfast menu?"
+        },
+        {
+         "speaker": "Kevin",
+         "text": "Yes. The students say they want lots of different breakfasts — you know, from different countries."
+        },
+        {
+         "speaker": "Andy",
+         "text": "OK. Tell me what they want and I can write it on the board."
+        },
+        {
+         "speaker": "Kevin",
+         "text": "Right the Japanese usually have rice and fish and soup, and they drink green tea."
+        },
+        {
+         "speaker": "Andy",
+         "text": "And green tea. OK. What about a Brazilian breakfast?"
+        },
+        {
+         "speaker": "Kevin",
+         "text": "Well, Carlos says he has bread and cheese, orange juice and coffee. He says that's a typical breakfast in Brazil."
+        },
+        {
+         "speaker": "Andy",
+         "text": "Orange juice and coffee. Well, that's easy. And what do the Spanish have?"
+        },
+        {
+         "speaker": "Kevin",
+         "text": "Well, that's another easy one. In Spain they have biscuits or toast, or a sandwich. But they always have coffee."
+        },
+        {
+         "speaker": "Andy",
+         "text": "OK. Biscuits, toast, sandwich, coffee — got that."
+        },
+        {
+         "speaker": "Kevin",
+         "text": "And some students say they want a full English breakfast. You know — eggs, sausages, toast, jam and tea."
+        },
+        {
+         "speaker": "Andy",
+         "text": "So chat's eggs, sausages, toast, jam and tea. Right."
+        },
+        {
+         "speaker": "Kevin",
+         "text": "OK, let's start cooking. Actually, its time for my break!"
+        }
+       ],
+       "speakers": [
+        "Andy",
+        "Kevin"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "topic": "Homes and shops",
+   "lessons": [
+    {
+     "lesson": 5,
+     "title": "Unit 5: Homes and shops",
+     "tracks": [
+      {
+       "id": "R5.2",
+       "cd": 2,
+       "track": 18,
+       "unit": 5,
+       "lesson": 5,
+       "page": 41,
+       "activity": "conversation",
+       "part": "5A",
+       "instruction": "5A My kind of place",
+       "audio": "audio/R5_2.ogg",
+       "durationMs": 127540,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "Do you know any good places to go on holiday in England?"
+        },
+        {
+         "speaker": "B",
+         "text": "Well, we always go to Keswick, in the Lake District. It's lovely."
+        },
+        {
+         "speaker": "A",
+         "text": "Really?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yes. There's a beautiful lake near the town and it's a good place for walking. There are lots of mountains."
+        },
+        {
+         "speaker": "A",
+         "text": "It sounds great. Are there any cheap places to stay?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yes, there are. B-and-Bs are quite cheap. B-and-Bs?"
+        },
+        {
+         "speaker": "B",
+         "text": "Bed-and-breakfasts."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh, right. What was the name of the town again?"
+        },
+        {
+         "speaker": "A",
+         "text": "Where are you from, Vanessa?"
+        },
+        {
+         "speaker": "B",
+         "text": "I'm from a small village in Ireland called Eyeries. My family still lives there."
+        },
+        {
+         "speaker": "A",
+         "text": "Is it nice? Yes, it's beautiful. It's by the sea and there's only one road. And all the houses are different colours!"
+        },
+        {
+         "speaker": "A",
+         "text": "It sounds nice. Is there a hotel?"
+        },
+        {
+         "speaker": "B",
+         "text": "No, there isn't. And there aren't any restaurants! But there are 3 or 4 little shops."
+        },
+        {
+         "speaker": "A",
+         "text": "And where in Ireland is it? c"
+        },
+        {
+         "speaker": "Tony",
+         "text": "Hi, Aunt Rosie!"
+        },
+        {
+         "speaker": "Rosie",
+         "text": "Hello, Tony! How are you?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "I'm fine, thanks."
+        },
+        {
+         "speaker": "Rosie",
+         "text": "And how's life in New Zealand? Do you like living in Auckland?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "Yes, I love it here. There are lots of things to do in the evening and lots of great restaurants."
+        },
+        {
+         "speaker": "Rosie",
+         "text": "And where's your new flat?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "It's in a place called Mission Bay. There's a nice beach here and the people are very friendly. I play football with a group Of New Zealanders every weekend. Oh, great. And do you still go running?"
+        },
+        {
+         "speaker": "Tony",
+         "text": "Yes, Of course. There isn't a park near our flat, but I run on the beach every morning. And how are things with you and Uncle Frank?"
+        }
+       ],
+       "speakers": [
+        "A",
+        "B",
+        "Tony",
+        "Rosie"
+       ]
+      },
+      {
+       "id": "R5.5",
+       "cd": 2,
+       "track": 21,
+       "unit": 5,
+       "lesson": 5,
+       "page": 43,
+       "activity": "conversation",
+       "part": "5B",
+       "instruction": "5B Renting a flat",
+       "audio": "audio/R5_5.ogg",
+       "durationMs": 92340,
+       "turns": [
+        {
+         "speaker": "John",
+         "text": "Hello. Rent-A-Home. My name's John. How can I help you?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Hi. I'd like some information about the flat in Park Street, please."
+        },
+        {
+         "speaker": "John",
+         "text": "Of course. What would you like to know?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Er, firstly, is there any furniture?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, there are some chairs, a sofa, beds — it's fully f nished. But, er, there isn't a TV."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Oh, that's OK. And the bedrooms — are they big?"
+        },
+        {
+         "speaker": "John",
+         "text": "Er, well, one bedroom's very big, but the other is, er, quite small. It's OK for a child."
+        },
+        {
+         "speaker": "Alex",
+         "text": "That's OK. The flat's for me and my wife. We haven't got any children."
+        },
+        {
+         "speaker": "John",
+         "text": "Right. And the bathroom. Has it got a shower?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, there's a shower and a bath. It's very nice."
+        },
+        {
+         "speaker": "Alex",
+         "text": "OK. Now, what else ... Oh yes, what's in the kitchen?"
+        },
+        {
+         "speaker": "John",
+         "text": "There's a cooker, a fridge and a washing machine. And I think there are some chairs and a table."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Right. And are there any shops near the flat?"
+        },
+        {
+         "speaker": "John",
+         "text": "Yes, there are some shops only 5 minutes away. And it's near the station."
+        },
+        {
+         "speaker": "Alex",
+         "text": "T hats very good for L700 a month."
+        },
+        {
+         "speaker": "John",
+         "text": "Actually, It's, er, L800 a month."
+        },
+        {
+         "speaker": "Alex",
+         "text": "But your advert says 700."
+        },
+        {
+         "speaker": "John",
+         "text": "I'm sorry, that's a mistake, it's 800. But it is a beautiful flat. Would you like to see it? Er, yes ... OK."
+        },
+        {
+         "speaker": "John",
+         "text": "Great! What about this afternoon at 3?"
+        }
+       ],
+       "speakers": [
+        "John",
+        "Alex"
+       ]
+      },
+      {
+       "id": "R5.9",
+       "cd": 2,
+       "track": 25,
+       "unit": 5,
+       "lesson": 5,
+       "page": 43,
+       "activity": "conversation",
+       "part": "5B",
+       "instruction": "5B Renting a flat",
+       "audio": "audio/R5_9.ogg",
+       "durationMs": 60960,
+       "turns": [
+        {
+         "speaker": "Shop Assistant",
+         "text": "Hello, can I help you?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Hi. Have you got any batteries?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Yes, they're there."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Oh, yes. I'll have these ones, please. And have you got any big bottles of water?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "No, sorry, we haven't."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Oh, OK. How much are the phone cards?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "They're LIO and L20."
+        },
+        {
+         "speaker": "Alex",
+         "text": "OK, I'll have a LIO one. Oh, and, um, these postcards, please."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Do you need any stamps?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Yes, can I have 4 stamps for Europe, please?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Sure. Here you are. Anything else?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "No, that's all, thanks. How much is that?"
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "That's L22.70, please."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Thanks."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Here's your change and your receipt."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Thanks very much. Bye."
+        },
+        {
+         "speaker": "Shop Assistant",
+         "text": "Bye."
+        }
+       ],
+       "speakers": [
+        "Shop Assistant",
+        "Alex"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "topic": "Good times, bad times",
+   "lessons": [
+    {
+     "lesson": 6,
+     "title": "Unit 6: Good times, bad times",
+     "tracks": [
+      {
+       "id": "R6.2",
+       "cd": 2,
+       "track": 28,
+       "unit": 6,
+       "lesson": 6,
+       "page": 49,
+       "activity": "conversation",
+       "part": "6A",
+       "instruction": "6A Three generations",
+       "audio": "audio/R6_2.ogg",
+       "durationMs": 81080,
+       "turns": [
+        {
+         "speaker": "Rebecca",
+         "text": "Grandma, when were you born?"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "Oh, I was born in 1940. And where were you on your 13th birthday?"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "I was in London. I remember that birthday party very well."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "Why? Was it good?"
+        },
+        {
+         "speaker": "C",
+         "text": "Yes, it was."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "Where was the party?"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "It was in the street."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "In the street!"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "Well, it was June 2nd 1953, the same day as Queen Elizabeth's coronation. The weather wasn't very good, but there were parties in every street in the country."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "Wow! Were they big parties?"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "Yes, they were."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "And was there any food?"
+        },
+        {
+         "speaker": "Grandma",
+         "text": "Oh yes, there was. There were lots of chicken sandwiches and tea and beer. My family was very poor, but that year my birthday party was wonderful."
+        },
+        {
+         "speaker": "Rebecca",
+         "text": "Were your friends with you? No, they weren't. They were at other street parties with their families. But I was very happy because there were about 300 people at my party."
+        }
+       ],
+       "speakers": [
+        "Rebecca",
+        "Grandma",
+        "C"
+       ]
+      },
+      {
+       "id": "R6.4",
+       "cd": 2,
+       "track": 30,
+       "unit": 6,
+       "lesson": 6,
+       "page": 49,
+       "activity": "pronunciation",
+       "part": "6A",
+       "instruction": "6A Three generations",
+       "audio": "audio/R6_4.ogg",
+       "durationMs": 57880,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I was in London.",
+          "There were parties in every street.",
+          "The weather wasn't very gdod. My friends weren't /w3:nt With me. Was it good? it was /woz/.",
+          "Were they big parties? Yes, they were /w3',/.",
+          "No, they weren't /wg:nt/.",
+          "Where was the party? When were you born?"
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I was in London.",
+         "item": 1
+        },
+        {
+         "text": "There were parties in every street.",
+         "item": 2
+        },
+        {
+         "text": "The weather wasn't very gdod. My friends weren't /w3:nt With me. Was it good? it was /woz/.",
+         "item": 3
+        },
+        {
+         "text": "Were they big parties? Yes, they were /w3',/.",
+         "item": 4
+        },
+        {
+         "text": "No, they weren't /wg:nt/.",
+         "item": 5
+        },
+        {
+         "text": "Where was the party? When were you born?",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R6.9",
+       "cd": 2,
+       "track": 35,
+       "unit": 6,
+       "lesson": 6,
+       "page": 49,
+       "activity": "conversation",
+       "part": "6A",
+       "instruction": "6A Three generations",
+       "audio": "audio/R6_9.ogg",
+       "durationMs": 103990,
+       "turns": [
+        {
+         "speaker": "Jane",
+         "text": "Hi. How was your weekend?"
+        },
+        {
+         "speaker": "Henry",
+         "text": "Terrible. I was really ill on Saturday."
+        },
+        {
+         "speaker": "Jane",
+         "text": "Oht dear. What was wrong? I had a really bad cold."
+        },
+        {
+         "speaker": "Jane",
+         "text": "What a shame. Are you OK now?"
+        },
+        {
+         "speaker": "Henry",
+         "text": "Yes, much better, thanks. And how was your weekend?"
+        },
+        {
+         "speaker": "Jane",
+         "text": "Oh, very quiet. I stayed at home."
+        },
+        {
+         "speaker": "Henry",
+         "text": "Oh, right. What did you do?"
+        },
+        {
+         "speaker": "Jane",
+         "text": "Not much. I slept a lot, did the washing and watched TV, you know, the usual. But I went to the cinema yesterday afternoon."
+        },
+        {
+         "speaker": "Henry",
+         "text": "What did you see?"
+        },
+        {
+         "speaker": "Jane",
+         "text": "Night and Day."
+        },
+        {
+         "speaker": "Henry",
+         "text": "Oh yes. What was it like?"
+        },
+        {
+         "speaker": "Jane",
+         "text": "It was good. I really liked it."
+        },
+        {
+         "speaker": "Henry",
+         "text": "I want to see that. It sounds good. 2"
+        },
+        {
+         "speaker": "Mick",
+         "text": "Hi. How are you?"
+        },
+        {
+         "speaker": "Sarah",
+         "text": "I'm very well, thanks. I went away for the weekend. To Italy!"
+        },
+        {
+         "speaker": "Mick",
+         "text": "Wow! Where did you go?"
+        },
+        {
+         "speaker": "Sarah",
+         "text": "We went to Rome — it was wonderful!"
+        },
+        {
+         "speaker": "Mick",
+         "text": "Oh, great! Who did you go with?"
+        },
+        {
+         "speaker": "Sarah",
+         "text": "My friend, Ingrid."
+        },
+        {
+         "speaker": "Mick",
+         "text": "And where did you stay?"
+        },
+        {
+         "speaker": "Sarah",
+         "text": "We stayed with some old friends from university."
+        },
+        {
+         "speaker": "Mick",
+         "text": "Oh, nice."
+        },
+        {
+         "speaker": "Sarah",
+         "text": "What about you? How was your weekend? Oht busy. I worked all weekend."
+        },
+        {
+         "speaker": "Sarah",
+         "text": "Really? What did you do?"
+        },
+        {
+         "speaker": "Mick",
+         "text": "I wrote the report you wanted. It took me 10 hours."
+        },
+        {
+         "speaker": "Sarah",
+         "text": "You're joking! Did you finish it?"
+        },
+        {
+         "speaker": "Mick",
+         "text": "Yes, here it is."
+        },
+        {
+         "speaker": "Sarah",
+         "text": "That's great! Thanks, Mick."
+        }
+       ],
+       "speakers": [
+        "Jane",
+        "Henry",
+        "Mick",
+        "Sarah"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "topic": "Films, music, news",
+   "lessons": [
+    {
+     "lesson": 7,
+     "title": "Unit 7: Films, music, news",
+     "tracks": [
+      {
+       "id": "R7.1",
+       "cd": 2,
+       "track": 40,
+       "unit": 7,
+       "lesson": 7,
+       "page": 155,
+       "activity": "pronunciation",
+       "audio": "audio/R7_1.ogg",
+       "durationMs": 38270,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "He didn't have any brothers or sisters.",
+          "He didn't like it there.",
+          "He wasn't married for long."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "He didn't have any brothers or sisters.",
+         "item": 1
+        },
+        {
+         "text": "He didn't like it there.",
+         "item": 2
+        },
+        {
+         "text": "He wasn't married for long.",
+         "item": 3
+        }
+       ]
+      },
+      {
+       "id": "R7.2",
+       "cd": 2,
+       "track": 41,
+       "unit": 7,
+       "lesson": 7,
+       "page": 57,
+       "activity": "conversation",
+       "part": "7A",
+       "instruction": "7A Licence to kill",
+       "audio": "audio/R7_2.ogg",
+       "durationMs": 34450,
+       "turns": [
+        {
+         "speaker": "Presenter",
+         "text": "Good afternoon and welcome to \"On the Page\". Today's first guest is the writer, Will Forbes."
+        },
+        {
+         "speaker": "Will",
+         "text": "Hello."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Now, Will, you're the author of a new book about Ian Fleming, the man who wrote the James Bond books."
+        },
+        {
+         "speaker": "Will",
+         "text": "Yes, that's right."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "We all know about James Bond, of course, but what can you tell us about Ian Fleming? w Well, what's interesting is that Ian Fleming's life was quite similar to James Bonus. Really?"
+        }
+       ],
+       "speakers": [
+        "Presenter",
+        "Will"
+       ]
+      },
+      {
+       "id": "R7.4",
+       "cd": 2,
+       "track": 43,
+       "unit": 7,
+       "lesson": 7,
+       "page": 57,
+       "activity": "conversation",
+       "part": "7A",
+       "instruction": "7A Licence to kill",
+       "audio": "audio/R7_4.ogg",
+       "durationMs": 116490,
+       "turns": [
+        {
+         "speaker": "Will",
+         "text": "Yes, he did. He joined the navy as an Intelligence Officer in 1939. Bond was also in the navy, of course."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Did Fleming have a 'licence to kill'? Double oh six, maybe?"
+        },
+        {
+         "speaker": "Will",
+         "text": "No, he didn't. But his job was very important."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Did he work for the Secret Service after the war?"
+        },
+        {
+         "speaker": "Will",
+         "text": "No, he worked for a newspaper as a journalist and then he became a writer."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "And what about his early life? Did Fleming and Bond go to the same school?"
+        },
+        {
+         "speaker": "Will",
+         "text": "Yes, they did, actually. They both went to Eton and were both very good at sports."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Hmm ... so Ian Fleming was James Bond."
+        },
+        {
+         "speaker": "Will",
+         "text": "Yes, in a way."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "When did Ian Fleming write the first Bond book?"
+        },
+        {
+         "speaker": "Will",
+         "text": "He wrote Casino Royale, the first Bond book, in 1952."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Did he make a lot of money?"
+        },
+        {
+         "speaker": "Will",
+         "text": "No, he didn't. He died in 1964 only 2 years after the first Bond film. Well, thank you for coming to talk to us, Will. That was Will Forbes, whose new book, The Man behind Bond, is ..."
+        }
+       ],
+       "speakers": [
+        "Will",
+        "Presenter"
+       ]
+      },
+      {
+       "id": "R7.5",
+       "cd": 2,
+       "track": 44,
+       "unit": 7,
+       "lesson": 7,
+       "page": 57,
+       "activity": "pronunciation",
+       "part": "7A",
+       "instruction": "7A Licence to kill",
+       "audio": "audio/R7_5.ogg",
+       "durationMs": 40370,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Did you go to the cinema last week?",
+          "Did you see a Bond film last year? Did you watch a film on TV last weekend? i Did you want to be an actor when you were a child?",
+          "Yes, I did.",
+          "No, 1 didn't."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Did you go to the cinema last week?",
+         "item": 1
+        },
+        {
+         "text": "Did you see a Bond film last year? Did you watch a film on TV last weekend? i Did you want to be an actor when you were a child?",
+         "item": 2
+        },
+        {
+         "text": "Yes, I did.",
+         "item": 3
+        },
+        {
+         "text": "No, 1 didn't.",
+         "item": 4
+        }
+       ]
+      },
+      {
+       "id": "R7.10",
+       "cd": 2,
+       "track": 49,
+       "unit": 7,
+       "lesson": 7,
+       "page": 61,
+       "activity": "conversation",
+       "part": "7C",
+       "instruction": "7C What's in the news?",
+       "audio": "audio/R7_10.ogg",
+       "durationMs": 93300,
+       "turns": [
+        {
+         "speaker": "Announcer",
+         "text": "Did you read about the man who won this week's lottery?"
+        },
+        {
+         "speaker": "B",
+         "text": "No. How much did he win?"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Over 13 million pounds."
+        },
+        {
+         "speaker": "B",
+         "text": "Really?"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Yeah, but that's not the best bit. His dog chose the numbers for him! You're joking! Yes, apparently he wrote the numbers on envelopes and 2"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Have you got family in India?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yes, why? Did you hear about the floods?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yes, isn't it awful? I saw it on the news last night."
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Is your family alright? Yes, they're fine. They don't live in that part of India. 3 Did you hear about that plane crash?"
+        },
+        {
+         "speaker": "B",
+         "text": "No, where was it?"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Somewhere in China. Over a hundred people died."
+        },
+        {
+         "speaker": "B",
+         "text": "Oh no, that's terrible. Yes, I know. I've got a friend who works in China and she says. 4"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Did you read about the couple on Everest?"
+        },
+        {
+         "speaker": "B",
+         "text": "No, what happened?"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "One of them fell and they lost their radio."
+        },
+        {
+         "speaker": "B",
+         "text": "Oh dear. Are they OK?"
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Yes, a helicopter found them yesterday."
+        },
+        {
+         "speaker": "B",
+         "text": "Oh, that's good."
+        },
+        {
+         "speaker": "Announcer",
+         "text": "Yes, the husband broke his leg, but. Rill Did you he'ar about that plane crash? Nd, where was it? I Did you read about the couple on Everest? I No, what happened? Oh; that's good. I YES, fsn't it awful? I Oh, dear. Are they ok? I Oh nb, that's terrible. Rally? I You're joking!"
+        }
+       ],
+       "speakers": [
+        "Announcer",
+        "B"
+       ]
+      },
+      {
+       "id": "R7.12",
+       "cd": 2,
+       "track": 51,
+       "unit": 7,
+       "lesson": 7,
+       "page": 63,
+       "activity": "conversation",
+       "part": "7D",
+       "instruction": "7D Do you know any jokes?",
+       "audio": "audio/R7_12.ogg",
+       "durationMs": 81750,
+       "turns": [
+        {
+         "speaker": "Woman",
+         "text": "Do you know any good jokes?"
+        },
+        {
+         "speaker": "Man",
+         "text": "No, but Tom's good at telling jokes."
+        },
+        {
+         "speaker": "Woman",
+         "text": "OK, Tom, Tell us a joke."
+        },
+        {
+         "speaker": "Tom",
+         "text": "OK, let me think .. right, here's one. One day Mike. see p60] ... Yes, it was amazing. He hated the book."
+        }
+       ],
+       "speakers": [
+        "Woman",
+        "Man",
+        "Tom"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "topic": "Holiday",
+   "lessons": [
+    {
+     "lesson": 8,
+     "title": "Unit 8: Holiday",
+     "tracks": [
+      {
+       "id": "R8.1",
+       "cd": 2,
+       "track": 52,
+       "unit": 8,
+       "lesson": 8,
+       "page": 156,
+       "activity": "conversation",
+       "audio": "audio/R8_1.ogg",
+       "durationMs": 101920,
+       "turns": [
+        {
+         "speaker": "James",
+         "text": "Rachel?"
+        },
+        {
+         "speaker": "Rachel",
+         "text": "Yes?"
+        },
+        {
+         "speaker": "James",
+         "text": "Can you help me?"
+        },
+        {
+         "speaker": "Rachel",
+         "text": "Sure, what's the problem?"
+        },
+        {
+         "speaker": "James",
+         "text": "I want to go to the USA on holiday, but I can't /ka:nt decide where to go — any ideas?"
+        },
+        {
+         "speaker": "Rachel",
+         "text": "Well, how about San Francisco? We went there last year and had a great time. That's an idea. What can you do there?"
+        },
+        {
+         "speaker": "Rachel",
+         "text": "Well, there's Golden Gate Bridge of course, and Golden Gate Park. Its a really big park — you can go for long walks or just relax in the Japanese Tea Garden. It's beautiful there."
+        },
+        {
+         "speaker": "James",
+         "text": "Uh-huh."
+        },
+        {
+         "speaker": "Rachel",
+         "text": "And there are the cable cars — they're really good. You can go by cable car to a place called Nob Hill, where you can see the whole city. Then you can walk to Chinatown, which has lots of good places to eat."
+        },
+        {
+         "speaker": "James",
+         "text": "Hmm, that sounds good."
+        },
+        {
+         "speaker": "Rachel",
+         "text": "And there's also a place called Fisherman's Wharf. That's really popular with tourists. There are lots of shops, cafes and street musicians, and some wonderful seafood restaurants. We went there for dinner every night."
+        },
+        {
+         "speaker": "James",
+         "text": "Right."
+        },
+        {
+         "speaker": "Rachel",
+         "text": "And from there you can go on a boat trip to Alcatraz. You know, the island where the prison is."
+        },
+        {
+         "speaker": "James",
+         "text": "Oh, I'd like to go there. What a great place to stay! No, you can't /ka:nt stay on the island, there aren't any hotels. You can Ikon only go for the day. I think I've still got a book and a brochure about San Francisco at home."
+        },
+        {
+         "speaker": "James",
+         "text": "Can I borrow them?"
+        },
+        {
+         "speaker": "Rachel",
+         "text": "Of course you can /kaon/. I'll give them to you tomorrow."
+        },
+        {
+         "speaker": "James",
+         "text": "Thanks a lot. San Francisco, here I come!"
+        }
+       ],
+       "speakers": [
+        "James",
+        "Rachel"
+       ]
+      },
+      {
+       "id": "R8.4",
+       "cd": 2,
+       "track": 55,
+       "unit": 8,
+       "lesson": 8,
+       "page": 157,
+       "activity": "pronunciation",
+       "audio": "audio/R8_4.ogg",
+       "durationMs": 55770,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "Can you go swimming there? hds, you can.",
+          "No, you can't.",
+          "Can you stay there? you can.",
+          "Can you rent a car? I you can't. What can you do there? You can go for walks.! You can go on boat trips.",
+          "You can't stay on the island.",
+          "You can't camp there."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "Can you go swimming there? hds, you can.",
+         "item": 1
+        },
+        {
+         "text": "No, you can't.",
+         "item": 2
+        },
+        {
+         "text": "Can you stay there? you can.",
+         "item": 3
+        },
+        {
+         "text": "Can you rent a car? I you can't. What can you do there? You can go for walks.! You can go on boat trips.",
+         "item": 4
+        },
+        {
+         "text": "You can't stay on the island.",
+         "item": 5
+        },
+        {
+         "text": "You can't camp there.",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R8.5",
+       "cd": 2,
+       "track": 56,
+       "unit": 8,
+       "lesson": 8,
+       "page": 157,
+       "activity": "conversation",
+       "audio": "audio/R8_5.ogg",
+       "durationMs": 79550,
+       "turns": [
+        {
+         "speaker": "Luke",
+         "text": "Well, its a week in Phuket or a week in Bangkok. Where do you want to go, Monica?"
+        },
+        {
+         "speaker": "Monica",
+         "text": "Hmm, it's difficult. Phuket's more beautiful than Bangkok."
+        },
+        {
+         "speaker": "Luke",
+         "text": "But maybe Bangkok's more interesting."
+        },
+        {
+         "speaker": "Monica",
+         "text": "Yes, maybe. But Phuket looks better than Bangkok — look at the photos. Its beautiful!"
+        },
+        {
+         "speaker": "Luke",
+         "text": "Yes, but Bangkok's a fantastic city. There's lots to do there. We can go sightseeing, visit Buddhist temples, go to markets, er, go shopping."
+        },
+        {
+         "speaker": "Monica",
+         "text": "Maybe. But Bangkok's more crowded."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Well, all capital cities are crowded."
+        },
+        {
+         "speaker": "Monica",
+         "text": "And the people in Phuket are probably friendlier. They usually are in smaller places."
+        },
+        {
+         "speaker": "Luke",
+         "text": "But Phuket's more expensive. Yes, but I love the beach. I'm happy to spend every day there."
+        },
+        {
+         "speaker": "Luke",
+         "text": "Yes, but you know I'm not really a beach person. Its boring after a couple of days."
+        },
+        {
+         "speaker": "Monica",
+         "text": "But you can go for walks, or you can rent a motorbike and go round the island."
+        },
+        {
+         "speaker": "Luke",
+         "text": "I still think Bangkok's more interesting than Phuket."
+        },
+        {
+         "speaker": "Monica",
+         "text": "Phuket's probably safer too. Especially at night. And it's quieter. I want to relax, Luke. Its a holiday!"
+        },
+        {
+         "speaker": "Luke",
+         "text": "But we can go to a beach near Bangkok, you know, just for a day or two. And next year we can ..."
+        }
+       ],
+       "speakers": [
+        "Luke",
+        "Monica"
+       ]
+      },
+      {
+       "id": "R8.7",
+       "cd": 2,
+       "track": 58,
+       "unit": 8,
+       "lesson": 8,
+       "page": 157,
+       "activity": "conversation",
+       "audio": "audio/R8_7.ogg",
+       "durationMs": 36310,
+       "turns": [
+        {
+         "speaker": "Terry",
+         "text": "Hi Luke, how are you?"
+        },
+        {
+         "speaker": "Luke",
+         "text": "Hi, Kerry. I'm fine, thanks. Just back from holiday, actually."
+        },
+        {
+         "speaker": "Terry",
+         "text": "Where did you go?"
+        },
+        {
+         "speaker": "Luke",
+         "text": "Er, we went to Thailand, a place called Phuket. Its an island. Yes, I know. but I thought you didn't like beach holidays. Me? Oh yes, I love the beach. It was my choice, actually. Monica wanted to go to Bangkok!"
+        },
+        {
+         "speaker": "Terry",
+         "text": "Really?"
+        }
+       ],
+       "speakers": [
+        "Terry",
+        "Luke"
+       ]
+      },
+      {
+       "id": "R8.8",
+       "cd": 2,
+       "track": 59,
+       "unit": 8,
+       "lesson": 8,
+       "page": 157,
+       "activity": "conversation",
+       "audio": "audio/R8_8.ogg",
+       "durationMs": 86240,
+       "turns": [
+        {
+         "speaker": "Father",
+         "text": "W'hat do you want to do tomorrow? /d30/ Ito"
+        },
+        {
+         "speaker": "Mother",
+         "text": "Well, I'd like to go to the beach. lard Ito Ito do"
+        },
+        {
+         "speaker": "Son",
+         "text": "Oh no. Not the beach again. I'd rather go somewhere different. laid"
+        },
+        {
+         "speaker": "Father",
+         "text": "He's right. We went to the beach last weekend."
+        },
+        {
+         "speaker": "Mother",
+         "text": "Would you like to go to London, then? /wud30/ Ito /to/"
+        },
+        {
+         "speaker": "Father",
+         "text": "Yeah, that's a good idea."
+        },
+        {
+         "speaker": "Mother",
+         "text": "We can spend the day at Recent's Park. It's really beautiful in summer and there's lots to do there."
+        },
+        {
+         "speaker": "Father",
+         "text": "Do you want to do that? /d30/ Ito"
+        },
+        {
+         "speaker": "Son",
+         "text": "Do what, Dad?"
+        },
+        {
+         "speaker": "Father",
+         "text": "Do you want to go to Park? /d30/ Ito Ito"
+        },
+        {
+         "speaker": "Son",
+         "text": "Sounds boring. I'd rather stay at home. lard 110/ lot"
+        },
+        {
+         "speaker": "Mother",
+         "text": "It isn't boring. You can go on bike rides, go to concerts and there's a really good open air theatre there."
+        },
+        {
+         "speaker": "Son",
+         "text": "Mmm."
+        },
+        {
+         "speaker": "Father",
+         "text": "So where would you like to go? /wud30/ Ito"
+        },
+        {
+         "speaker": "Son",
+         "text": "I want to go to Chessington."
+        },
+        {
+         "speaker": "Father",
+         "text": "Oh, I don't think so. Its a long way."
+        },
+        {
+         "speaker": "Son",
+         "text": "But my friends went there last week. There are lots of animals and some great rides. It sounds fun."
+        },
+        {
+         "speaker": "Father",
+         "text": "But you can see animals in Regents Park — that's where London Zoo is! Look, your Mum's right, the park sounds good. Let's go there. You can bring a friend with you."
+        },
+        {
+         "speaker": "Son",
+         "text": "Yeah, OK. Can I ask Jason?"
+        },
+        {
+         "speaker": "Mother",
+         "text": "Fine. Tell him to be at the station tomorrow at 9."
+        }
+       ],
+       "speakers": [
+        "Father",
+        "Mother",
+        "Son"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "topic": "All in a day's work",
+   "lessons": [
+    {
+     "lesson": 9,
+     "title": "Unit 9: All in a day's work",
+     "tracks": [
+      {
+       "id": "R9.1",
+       "cd": 3,
+       "track": 2,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "conversation",
+       "part": "9A",
+       "instruction": "9A The meeting",
+       "audio": "audio/R9_1.ogg",
+       "durationMs": 72050,
+       "turns": [
+        {
+         "speaker": "Frank",
+         "text": "Janet? Its Frank."
+        },
+        {
+         "speaker": "Janet",
+         "text": "Frank! Where are you?"
+        },
+        {
+         "speaker": "Frank",
+         "text": "I'm at the station. The train was late. I'm waiting for a taxi."
+        },
+        {
+         "speaker": "Janet",
+         "text": "But we've got that meeting with the Tamada brothers at 10 o'clock!"
+        },
+        {
+         "speaker": "Frank",
+         "text": "Yes, I know. Are they there yet?"
+        },
+        {
+         "speaker": "Janet",
+         "text": "Yes, they're sitting in your office."
+        },
+        {
+         "speaker": "Frank",
+         "text": "Oh no!"
+        },
+        {
+         "speaker": "Janet",
+         "text": "And they aren't looking very happy."
+        },
+        {
+         "speaker": "Frank",
+         "text": "Hold on ... here's a taxi. Start the meeting without me, but take notes. Oh and Janet?"
+        },
+        {
+         "speaker": "Janet",
+         "text": "Yes?"
+        },
+        {
+         "speaker": "Frank",
+         "text": "Remember — this is my contract!"
+        },
+        {
+         "speaker": "Janet",
+         "text": "Of course it is, Frank ... bye! Liz?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes?"
+        },
+        {
+         "speaker": "Janet",
+         "text": "Where's Adriana?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Adriana? Oh, she's working at home today."
+        },
+        {
+         "speaker": "Janet",
+         "text": "Oh, dear. I need someone to take notes at the Tamada meeting."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Well, I'm not doing anything important at the moment. Do you want me to do it?"
+        },
+        {
+         "speaker": "Janet",
+         "text": "Actually, I want you to finish those reports."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Well, Danny isn't doing anything. I can ask him."
+        },
+        {
+         "speaker": "Janet",
+         "text": "OK, thanks."
+        }
+       ],
+       "speakers": [
+        "Frank",
+        "Janet",
+        "Liz"
+       ]
+      },
+      {
+       "id": "R9.2",
+       "cd": 3,
+       "track": 3,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "pronunciation",
+       "part": "9A",
+       "instruction": "9A The meeting",
+       "audio": "audio/R9_2.ogg",
+       "durationMs": 45400,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I'm waiting for a taxi.",
+          "They're sitting in your office. They aren't lo king very happy.",
+          "She's working at home today.",
+          "I'm not doing anything important.",
+          "Danny isn't doing anything."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I'm waiting for a taxi.",
+         "item": 1
+        },
+        {
+         "text": "They're sitting in your office. They aren't lo king very happy.",
+         "item": 2
+        },
+        {
+         "text": "She's working at home today.",
+         "item": 3
+        },
+        {
+         "text": "I'm not doing anything important.",
+         "item": 4
+        },
+        {
+         "text": "Danny isn't doing anything.",
+         "item": 5
+        }
+       ]
+      },
+      {
+       "id": "R9.4",
+       "cd": 3,
+       "track": 5,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "conversation",
+       "part": "9A",
+       "instruction": "9A The meeting",
+       "audio": "audio/R9_4.ogg",
+       "durationMs": 53620,
+       "turns": [
+        {
+         "speaker": "Frank",
+         "text": "Hello, Liz, it's Frank."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Hi, Frank. Where are you calling from?"
+        },
+        {
+         "speaker": "Frank",
+         "text": "I'm in a taxi. There was an accident or something. We're not moving."
+        },
+        {
+         "speaker": "Liz",
+         "text": "Oh, dear."
+        },
+        {
+         "speaker": "Frank",
+         "text": "Look, Janet isn't answering her phone. WhatS she doing?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "She's talking to the Tamada brothers. And Danny's taking notes. Oh, right. Where are they having the meeting?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Er ... in Janet's office."
+        },
+        {
+         "speaker": "Frank",
+         "text": "In Janet's office? Oh no! Liz, please go and tell Janet not to sign that contract."
+        },
+        {
+         "speaker": "Liz",
+         "text": "OK, Frank. See you soon. And hurry up!"
+        }
+       ],
+       "speakers": [
+        "Frank",
+        "Liz"
+       ]
+      },
+      {
+       "id": "R9.5",
+       "cd": 3,
+       "track": 6,
+       "unit": 9,
+       "lesson": 9,
+       "page": 73,
+       "activity": "conversation",
+       "part": "9A",
+       "instruction": "9A The meeting",
+       "audio": "audio/R9_5.ogg",
+       "durationMs": 43530,
+       "turns": [
+        {
+         "speaker": "Frank",
+         "text": "Hi, Liz. Are they still in Janet's office?"
+        },
+        {
+         "speaker": "Liz",
+         "text": "Yes, they are. Good luck!"
+        },
+        {
+         "speaker": "Frank",
+         "text": "Right ... Hello, everybody. Sorry I'm late."
+        },
+        {
+         "speaker": "Janet",
+         "text": "Er, hello, Frank. Mr Tamada and I are just signing the contract."
+        },
+        {
+         "speaker": "Frank",
+         "text": "No, you're not, Janet. I'm signing the contract."
+        },
+        {
+         "speaker": "Janet",
+         "text": "OK, Frank. It's all yours."
+        },
+        {
+         "speaker": "Frank",
+         "text": "I'm so sorry I wasn't here when you arrived. You see, there was an accident and"
+        }
+       ],
+       "speakers": [
+        "Frank",
+        "Liz",
+        "Janet"
+       ]
+      },
+      {
+       "id": "R9.8",
+       "cd": 3,
+       "track": 9,
+       "unit": 9,
+       "lesson": 9,
+       "page": 75,
+       "activity": "conversation",
+       "part": "9B",
+       "instruction": "9B Strike!",
+       "audio": "audio/R9_8.ogg",
+       "durationMs": 94960,
+       "turns": [
+        {
+         "speaker": "Presenter",
+         "text": "are meeting later this afternoon. And now for more on today's transport strike, let's go to our reporterAmy Peters."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Hi, Michael. I'm in the centre of the city and the traffic isn't movincat all. Excuse me, sir. What do you think of the strike?"
+        },
+        {
+         "speaker": "First Man",
+         "text": "WellJ'm not very happy about it. I usually go to work by train, but I'm driving today. And its taking a very long time."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Right. When did you leave home?"
+        },
+        {
+         "speaker": "First Man",
+         "text": "About wa quarter past 6 — that's 3 hours ago."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Wow! How lonæs your journey, usually?"
+        },
+        {
+         "speaker": "First Man",
+         "text": "Er, it's about 40 minutes, that's all."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Well, good luck! And here's someone on a bike. Hello, madam, are you going to work?"
+        },
+        {
+         "speaker": "Woman",
+         "text": "Yes I am."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Do you cycle to worlcevery day? w Yes I do. It's cheaper than the tube."
+        },
+        {
+         "speaker": "Amy",
+         "text": "And how long is your journey, usually?"
+        },
+        {
+         "speaker": "Woman",
+         "text": "It's about half an hour, but it's taking longer today, of course, because Ofwall the traffic."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Thanks. Excuse me, sir. Are you walking to work today?"
+        },
+        {
+         "speaker": "Second Man",
+         "text": "Yes I am. It's quicker than drivingJ think. Bucl'm getting very tired!"
+        },
+        {
+         "speaker": "Amy",
+         "text": "And how do you normally get to work?"
+        },
+        {
+         "speaker": "Second Man",
+         "text": "I take the tube or sometimes the bus."
+        },
+        {
+         "speaker": "Amy",
+         "text": "Do you have a message for the people on strike?"
+        },
+        {
+         "speaker": "Second Man",
+         "text": "Yes I do. Go back to work!"
+        },
+        {
+         "speaker": "Amy",
+         "text": "WelLas you can hear, Michael, many people on their way to worlcaren'cenjoying their journey."
+        },
+        {
+         "speaker": "Presenter",
+         "text": "Thanks Amy. That was Amy Peters, reportincon today's transport strike."
+        }
+       ],
+       "speakers": [
+        "Presenter",
+        "Amy",
+        "First Man",
+        "Woman",
+        "Second Man"
+       ]
+      },
+      {
+       "id": "R9.10",
+       "cd": 3,
+       "track": 11,
+       "unit": 9,
+       "lesson": 9,
+       "page": 75,
+       "activity": "pronunciation",
+       "part": "9B",
+       "instruction": "9B Strike!",
+       "audio": "audio/R9_10.ogg",
+       "durationMs": 77800,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "think of -i think of the strike? What do you think of the strike?",
+          "It's about -i It's about forty minutes It's about forty minutes, that's all.",
+          "And it's And it's taking a And it's taking a very long time.",
+          "someone on a someone on a bike -i Here's someone on a bike.",
+          "I'm in -i I'm in the centre of -i I'm in the centre of the city.",
+          "The traffic isn't -i moving at all -i The traffic isn't moving at all."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "think of -i think of the strike? What do you think of the strike?",
+         "item": 1
+        },
+        {
+         "text": "It's about -i It's about forty minutes It's about forty minutes, that's all.",
+         "item": 2
+        },
+        {
+         "text": "And it's And it's taking a And it's taking a very long time.",
+         "item": 3
+        },
+        {
+         "text": "someone on a someone on a bike -i Here's someone on a bike.",
+         "item": 4
+        },
+        {
+         "text": "I'm in -i I'm in the centre of -i I'm in the centre of the city.",
+         "item": 5
+        },
+        {
+         "text": "The traffic isn't -i moving at all -i The traffic isn't moving at all.",
+         "item": 6
+        }
+       ]
+      },
+      {
+       "id": "R9.14",
+       "cd": 3,
+       "track": 15,
+       "unit": 9,
+       "lesson": 9,
+       "page": 77,
+       "activity": "conversation",
+       "part": "9C",
+       "instruction": "9C On the phone",
+       "audio": "audio/R9_14.ogg",
+       "durationMs": 134510,
+       "turns": [
+        {
+         "speaker": "Emily",
+         "text": "Hello, it's Emily Wise here, from the contracts office at 3DUK. Can we meet tomorrow morning, at about IO? I need to talk to you about the new contract with Morris Computers. Can you call me back? Thanks. Bye. 2"
+        },
+        {
+         "speaker": "Message",
+         "text": "Welcome to the NRL voicemail service. I'm sorry, but the person you called is not available. Please leave your message after the tone. end of R9.13]"
+        },
+        {
+         "speaker": "Emily",
+         "text": "Hi, Katrina, it's Emily. Would you like to meet for coffee after work? Call me later — I'm at the office. Bye! 3"
+        },
+        {
+         "speaker": "Message",
+         "text": "Thank you for calling the King's Theatre. Please choose one of the following 3 options. For ticket information, press 1. To book tickets by credit card, press 2. For any other enquiries, press 3. end of R9.13] You are in a queue. Please hold. Your call will be answered as soon as possible."
+        },
+        {
+         "speaker": "Ticket Seller",
+         "text": "Hello, King's Theatre."
+        },
+        {
+         "speaker": "Emily",
+         "text": "Oh, hi. Are there any tickets available for Say Cheese! on Saturday?"
+        },
+        {
+         "speaker": "Ticket Seller",
+         "text": "Yes, there are."
+        },
+        {
+         "speaker": "Emily",
+         "text": "How much are they? They're L27.50 and L22."
+        },
+        {
+         "speaker": "Emily",
+         "text": "L27.50 and L22. OK, thanks a lot. Bye."
+        },
+        {
+         "speaker": "Ticket Seller",
+         "text": "Goodbye. 4 R9.13 only] I'm sorry. there's no one available to take your call. Please try later."
+        }
+       ],
+       "speakers": [
+        "Emily",
+        "Message",
+        "Ticket Seller"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "topic": "Mind and body",
+   "lessons": [
+    {
+     "lesson": 10,
+     "title": "Unit 10: Mind and body",
+     "tracks": [
+      {
+       "id": "R10.1",
+       "cd": 3,
+       "track": 20,
+       "unit": 10,
+       "lesson": 10,
+       "page": 81,
+       "activity": "conversation",
+       "part": "10A",
+       "instruction": "10A A healthy heart",
+       "audio": "audio/R10_1.ogg",
+       "durationMs": 105620,
+       "turns": [
+        {
+         "speaker": "Doctor",
+         "text": "Hello, Mr Taylor."
+        },
+        {
+         "speaker": "Mr Taylor",
+         "text": "Hello, doctor."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Right, is everything OK?"
+        },
+        {
+         "speaker": "T",
+         "text": "Er, I think so."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Good. First let's check your weight. Over here, please. Mmm."
+        },
+        {
+         "speaker": "T",
+         "text": "How much do I weigh?"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "93 kilos."
+        },
+        {
+         "speaker": "T",
+         "text": "Really?"
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Yes. Do you do much exercise?"
+        },
+        {
+         "speaker": "T",
+         "text": "Er, no, not really. I go swimming about once a month, that's all. And what do you usually eat?"
+        },
+        {
+         "speaker": "T",
+         "text": "I eat a lot of meat and vegetables. You know, business lunches — but I sometimes have salad. And, er, we eat a lot of pizzas at home. And do you usually eat red meat, or chicken or fish?"
+        },
+        {
+         "speaker": "T",
+         "text": "Oh, I suppose I eat red meat about 4 times a week. And we usually have chicken on Sunday."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Do you smoke?"
+        },
+        {
+         "speaker": "T",
+         "text": "No, I don't. I gave up 2 years ago."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "That's good. And what about alcohol? Do you drink a lot?"
+        },
+        {
+         "speaker": "T",
+         "text": "No, not much."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Do you drink every day?"
+        },
+        {
+         "speaker": "T",
+         "text": "Er, yes, but only I or 2 beers. And maybe a glass of wine with a meal."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Hmm. Well, your diet's not too bad, but you shouldn't eat so much red meat. Have chicken or fish instead, its better for you. And I'm not sure about all those pizzas! OK."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "And you should do more exercise, maybe 3 times a week. But you probably know that."
+        },
+        {
+         "speaker": "T",
+         "text": "Er, yes. I'll try."
+        },
+        {
+         "speaker": "Doctor",
+         "text": "Right, let's listen to your heart."
+        }
+       ],
+       "speakers": [
+        "Doctor",
+        "Mr Taylor",
+        "T"
+       ]
+      },
+      {
+       "id": "R10.3",
+       "cd": 3,
+       "track": 22,
+       "unit": 10,
+       "lesson": 10,
+       "page": 81,
+       "activity": "conversation",
+       "part": "10A",
+       "instruction": "10A A healthy heart",
+       "audio": "audio/R10_3.ogg",
+       "durationMs": 103080,
+       "turns": [
+        {
+         "speaker": "Tina",
+         "text": "OK, Leo. I've got four people for the Brik pogter. See' what you think."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Right. Where's the first one? Hmm, not bad."
+        },
+        {
+         "speaker": "Tina",
+         "text": "yes, I quote like him. He Idoks friendly, the type of person who buys a lot of chocolate."
+        },
+        {
+         "speaker": "Leo",
+         "text": "I can see that! yes, hes a bit overwetght, isn't he? Is that a problem? Er, I'm not sfire. Who Else have you got?"
+        },
+        {
+         "speaker": "Tina",
+         "text": "well, there's him. Hts better, maybe. He's tall and good- Idoking. He's very good-looking but I don't know about the hatr."
+        },
+        {
+         "speaker": "Leo",
+         "text": "yes, you've got a point there. Who's next?"
+        },
+        {
+         "speaker": "Tina",
+         "text": "What about her?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Shos nice. Tall, slim, nice hatr and very attractive. yes, she's beautiful — but do we want a beautiful person on this poster? Do beautiful ptople eat chocolate?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Not very often, probably. But everyone wants to be beautiful and at chocolate! Is that all of them?"
+        },
+        {
+         "speaker": "Tina",
+         "text": "No, there's one more. Shos — well, she's a bfit older, isn't she? hds, but maybe that's good. Pe ple her age bfiy a lot of chocolate. And she's attractive — she looks very fnøendly and happy, I think."
+        },
+        {
+         "speaker": "Leo",
+         "text": "yes, she does."
+        },
+        {
+         "speaker": "Tina",
+         "text": "And people eat chocolate because they want to be happy. hds, you're right. well, l&tS choose."
+        },
+        {
+         "speaker": "Tina",
+         "text": "OK. Do we want a man or a woman?"
+        },
+        {
+         "speaker": "Ri",
+         "text": "0.4"
+        },
+        {
+         "speaker": "Tina",
+         "text": "OK. Do we want a man or a woman?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "I think that we want a woman, not a man."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Why's that?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Well, women buy more chocolate than men. So they want to see a woman on the poster."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Yes, good point. And people know that chocolate makes you fat — but everyone wants to be thin."
+        },
+        {
+         "speaker": "Tina",
+         "text": "So we want someone slim."
+        },
+        {
+         "speaker": "Leo",
+         "text": "And people always think they're young so they want to see young people on posters."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Which means ..."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Zoe."
+        },
+        {
+         "speaker": "Tina",
+         "text": "OK. Zoe. Fine. Shall I ask her to come for a meeting?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Yes, good idea. Right, what else do we need to talk about?"
+        },
+        {
+         "speaker": "Tina",
+         "text": "Hi, Leo. I hear you've got a new girlfriend."
+        },
+        {
+         "speaker": "Leo",
+         "text": "Er, yes, I have."
+        },
+        {
+         "speaker": "Tina",
+         "text": "What's she like?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Well, she's really friendly and outgoing. And she's very beautiful."
+        },
+        {
+         "speaker": "Tina",
+         "text": "I see. What does she like doing?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Well, she likes dancing and going to restaurants. The same things as me, really."
+        },
+        {
+         "speaker": "Tina",
+         "text": "OK. What does she look like?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Well, she's tall and slim, and sheg got long dark hair."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Leo?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "Yes?"
+        },
+        {
+         "speaker": "Tina",
+         "text": "What's your new girlfriend's name?"
+        },
+        {
+         "speaker": "Leo",
+         "text": "It's, er, Zoe. You know, from the poster."
+        },
+        {
+         "speaker": "Tina",
+         "text": "Oh, really?"
+        }
+       ],
+       "speakers": [
+        "Tina",
+        "Leo",
+        "Ri"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "topic": "Future plans",
+   "lessons": [
+    {
+     "lesson": 11,
+     "title": "Unit 11: Future plans",
+     "tracks": [
+      {
+       "id": "R11.2",
+       "cd": 3,
+       "track": 32,
+       "unit": 11,
+       "lesson": 11,
+       "page": 89,
+       "activity": "pronunciation",
+       "part": "11A",
+       "instruction": "11A New Year's resolutions",
+       "audio": "audio/R11_2.ogg",
+       "durationMs": 47410,
+       "groups": [
+        {
+         "heading": null,
+         "items": [
+          "I'm going to work less and have more fun.",
+          "I'm going to have a holiday this Far.",
+          "She's going to move to Australia.",
+          "He's going to dB a computer course. We're g6in; to get fit.",
+          "I'm not going to work every night."
+         ]
+        }
+       ],
+       "turns": [
+        {
+         "text": "I'm going to work less and have more fun.",
+         "item": 1
+        },
+        {
+         "text": "I'm going to have a holiday this Far.",
+         "item": 2
+        },
+        {
+         "text": "She's going to move to Australia.",
+         "item": 3
+        },
+        {
+         "text": "He's going to dB a computer course. We're g6in; to get fit.",
+         "item": 4
+        },
+        {
+         "text": "I'm not going to work every night.",
+         "item": 5
+        }
+       ]
+      },
+      {
+       "id": "R11.9",
+       "cd": 3,
+       "track": 39,
+       "unit": 11,
+       "lesson": 11,
+       "page": 93,
+       "activity": "conversation",
+       "part": "11C",
+       "instruction": "11C Finding your way",
+       "audio": "audio/R11_9.ogg",
+       "durationMs": 84100,
+       "turns": [
+        {
+         "speaker": "Angela",
+         "text": "Hello, Craven Holiday Homes, can I help you?"
+        },
+        {
+         "speaker": "Sue",
+         "text": "Oh, hello, I'm phoning about your advert for Benton House. Is it available in September?"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Yes, it is. When would you like to stay there?"
+        },
+        {
+         "speaker": "Sue",
+         "text": "From September 12th for 2 weeks. Er, yes, it's available then. Would you like to book it?"
+        },
+        {
+         "speaker": "Sue",
+         "text": "Er, how much is it?"
+        },
+        {
+         "speaker": "Angela",
+         "text": "2 weeks in September, ert that's L650."
+        },
+        {
+         "speaker": "Sue",
+         "text": "011, that's a bit expensive. Is Hill Place cheaper? Yes, that's L570."
+        },
+        {
+         "speaker": "Sue",
+         "text": "And is it available for those 2 weeks?"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Let me check ... Oh, it's available the first week, but not the second. Sorry."
+        },
+        {
+         "speaker": "Sue",
+         "text": "Right ... OK, can I book Benton House, please?"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Certainly. Can I have your name, please?"
+        },
+        {
+         "speaker": "Sue",
+         "text": "Yes, my name's Sue Daniels."
+        },
+        {
+         "speaker": "Angela",
+         "text": "And do you have an email address, Mrs Daniels?"
+        },
+        {
+         "speaker": "Sue",
+         "text": "Yes, its s daniels at freemail dot com."
+        },
+        {
+         "speaker": "Angela",
+         "text": "Right. I'll email you directions. It's very easy to find."
+        },
+        {
+         "speaker": "Sue",
+         "text": "Thank you very much."
+        }
+       ],
+       "speakers": [
+        "Angela",
+        "Sue"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "topic": "Life experiences",
+   "lessons": [
+    {
+     "lesson": 12,
+     "title": "Unit 12: Life experiences",
+     "tracks": [
+      {
+       "id": "R12.6",
+       "cd": 3,
+       "track": 49,
+       "unit": 12,
+       "lesson": 12,
+       "page": 99,
+       "activity": "conversation",
+       "part": "12B",
+       "instruction": "12B Have you ever ... ?",
+       "audio": "audio/R12_6.ogg",
+       "durationMs": 77640,
+       "turns": [
+        {
+         "speaker": "Lucy",
+         "text": "Are you enjoying the food?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, it's wonderful. Guy's a great cook. How's business?"
+        },
+        {
+         "speaker": "Lucy",
+         "text": "Oh, it's fine. Busy, you know. I really need a holiday."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, me too."
+        },
+        {
+         "speaker": "Lucy",
+         "text": "But you're always on holiday!"
+        },
+        {
+         "speaker": "Steve",
+         "text": "No, I'm not. People always say that. I work very hard when I'm travelling."
+        },
+        {
+         "speaker": "Lucy",
+         "text": "Yeah, right. Have you ever been to Rio de Janeiro?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, I have."
+        },
+        {
+         "speaker": "Lucy",
+         "text": "When did you go there?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "4 or 5 years ago."
+        },
+        {
+         "speaker": "Lucy",
+         "text": "And did you enjoy it?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Oh, yes, I had a great time. The people are really friendly and the beaches are beautiful."
+        },
+        {
+         "speaker": "Lucy",
+         "text": "I'd like to go there on holiday It sounds fun."
+        },
+        {
+         "speaker": "Steve",
+         "text": "I'd like to go to Australia. Have you ever been there?"
+        },
+        {
+         "speaker": "Lucy",
+         "text": "Yes, I have, actually I went there about 8 years ago, with a boyfriend."
+        },
+        {
+         "speaker": "Steve",
+         "text": "And did you have a good time?"
+        },
+        {
+         "speaker": "Lucy",
+         "text": "Yes, we travelled around in an old car and camped on the beaches. It was fantastic."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Mmm, it sounds great."
+        },
+        {
+         "speaker": "Guy",
+         "text": "Is the food OK, Steve?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "Yes, very good, as usual. Guy, have you ever been to Australia?"
+        },
+        {
+         "speaker": "Guy",
+         "text": "No, I haven't. I never leave this restaurant!"
+        }
+       ],
+       "speakers": [
+        "Lucy",
+        "Steve",
+        "Guy"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
