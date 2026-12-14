@@ -38,6 +38,14 @@ class AppUpdateManagerTest {
 
         assertEquals("3.2.0", normalizeVersionName("3.2.0-debug"))
         assertFalse(isUpdateAvailable(localVersionCode = 3, localVersionName = "3.2.0-debug", remote = remote))
+        // an older build on the server would fail to install (downgrade) after a long download
+        assertFalse(isUpdateAvailable(localVersionCode = 4, localVersionName = "3.3.0", remote = remote))
+    }
+
+    @Test
+    fun updateStampIgnoresBuildSuffix() {
+        val remote = RemoteAppVersion(versionCode = 3, versionName = "3.2.0-debug")
+        assertEquals("3|3.2.0", com.speakflow.app.engine.updateStamp(remote))
     }
 
     @Test

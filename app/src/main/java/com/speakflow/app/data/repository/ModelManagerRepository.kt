@@ -18,6 +18,7 @@ import java.io.FileInputStream
 import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
+import java.util.concurrent.ConcurrentHashMap
 
 data class DeviceHardwareInfo(
     val totalRamGb: Double,
@@ -34,8 +35,27 @@ class ModelManagerRepository(private val context: Context) {
     private val _packs = MutableStateFlow(initialCatalog())
     val packs: StateFlow<List<OfflineModelPack>> = _packs.asStateFlow()
 
+    /** Packs being downloaded / imported: a second tap would write the same .part file. */
+    private val busyPacks: MutableSet<String> = ConcurrentHashMap.newKeySet()
+
     init {
+        deleteLeftovers()
         refreshDownloadStates()
+    }
+
+    /**
+     * Removes what an interrupted download or extraction left behind (the process was killed):
+     * "*.part" files (up to 1.5 GB each) and ".extract_*" staging folders. The engines search
+     * models/stt and models/tts recursively, so a half-extracted staging folder could otherwise
+     * be loaded as a model.
+     */
+    private fun deleteLeftovers() {
+        val root = File(context.filesDir, "models")
+        root.listFiles()?.filter { it.isDirectory }?.forEach { dir ->
+            dir.listFiles()?.forEach { f ->
+                if (f.name.endsWith(".part") || (f.isDirectory && f.name.startsWith(".extract_"))) f.deleteRecursively()
+            }
+        }
     }
 
     fun getDeviceHardwareInfo(): DeviceHardwareInfo {
@@ -74,7 +94,16 @@ class ModelManagerRepository(private val context: Context) {
     }
 
     suspend fun downloadPack(packId: String) = withContext(Dispatchers.IO) {
-        val pack = _packs.value.find { it.id == packId } ?: return@withContext
+        if (!busyPacks.add(packId)) return@withContext
+        try {
+            downloadPackLocked(packId)
+        } finally {
+            busyPacks.remove(packId)
+        }
+    }
+
+    private fun downloadPackLocked(packId: String) {
+        val pack = _packs.value.find { it.id == packId } ?: return
         val targetFile = resolvePackFile(pack)
         targetFile.parentFile?.mkdirs()
 
@@ -84,6 +113,12 @@ class ModelManagerRepository(private val context: Context) {
 
         val tempFile = File(targetFile.parentFile, "${pack.fileName}.part")
         try {
+            // A .tar.bz2 needs room for the archive and its extracted files at the same time.
+            val neededMb = pack.sizeMb * (if (pack.fileName.endsWith(".tar.bz2")) 3L else 1L) + 50L
+            val freeMb = (targetFile.parentFile ?: context.filesDir).usableSpace / (1024L * 1024L)
+            if (freeMb < neededMb) {
+                throw IllegalStateException("Không đủ bộ nhớ trống: cần khoảng $neededMb MB, máy còn $freeMb MB")
+            }
             val connection = (URL(pack.downloadUrl).openConnection() as HttpURLConnection).apply {
                 connectTimeout = 15_000
                 readTimeout = 30_000
@@ -99,8 +134,10 @@ class ModelManagerRepository(private val context: Context) {
             }
 
             val reportedBytes = connection.contentLengthLong
-            val totalBytes = reportedBytes.coerceAtLeast(1L)
+            // the catalog size stands in when the server sends no Content-Length
+            val totalBytes = if (reportedBytes > 0) reportedBytes else (pack.sizeMb * 1024L * 1024L).coerceAtLeast(1L)
             var downloadedTotal = 0L
+            var shownPercent = -1
             connection.inputStream.use { input ->
                 FileOutputStream(tempFile).use { output ->
                     val buffer = ByteArray(16 * 1024)
@@ -111,6 +148,10 @@ class ModelManagerRepository(private val context: Context) {
                         downloaded += read
                         downloadedTotal = downloaded
                         val pct = (downloaded.toFloat() / totalBytes.toFloat()).coerceIn(0f, 0.99f)
+                        // one state update per percent instead of per 16 KB chunk (~100k for 1.5 GB)
+                        val percent = (pct * 100).toInt()
+                        if (percent == shownPercent) continue
+                        shownPercent = percent
                         updatePack(packId) {
                             it.copy(
                                 isDownloading = true,
@@ -217,6 +258,11 @@ class ModelManagerRepository(private val context: Context) {
                             if (!outCanonical.startsWith(destCanonical + File.separator) && outCanonical != destCanonical) {
                                 throw SecurityException("Unsafe archive entry: ${entry.name}")
                             }
+                            if (entry.isSymbolicLink || entry.isLink) {
+                                // model packs need no links; writing one as an empty file would break a model
+                                entry = tarIn.nextEntry
+                                continue
+                            }
                             if (entry.isDirectory) {
                                 outFile.mkdirs()
                             } else {
@@ -309,7 +355,16 @@ class ModelManagerRepository(private val context: Context) {
 
     /** Copies a user-picked file into the pack's folder (for gated models). */
     suspend fun importPack(packId: String, source: android.net.Uri) = withContext(Dispatchers.IO) {
-        val pack = _packs.value.find { it.id == packId } ?: return@withContext
+        if (!busyPacks.add(packId)) return@withContext
+        try {
+            importPackLocked(packId, source)
+        } finally {
+            busyPacks.remove(packId)
+        }
+    }
+
+    private fun importPackLocked(packId: String, source: android.net.Uri) {
+        val pack = _packs.value.find { it.id == packId } ?: return
         val targetFile = resolvePackFile(pack)
         targetFile.parentFile?.mkdirs()
         val tempFile = File(targetFile.parentFile, "${pack.fileName}.part")

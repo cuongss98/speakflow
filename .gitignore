@@ -16,6 +16,9 @@
 !/app/build/outputs/apk/debug/*.apk
 /app/build/outputs/apk/release/*
 !/app/build/outputs/apk/release/*.apk
+!/app/build/outputs/apk/dist/
+/app/build/outputs/apk/dist/*
+!/app/build/outputs/apk/dist/*.apk
 /captures
 .externalNativeBuild
 .cxx
@@ -35,3 +38,7 @@
 # Speaking Naturally (Cambridge University Press) source: scanned PDF + mp3, not tracked.
 # OCR output is in tools/speakingnaturally/ocr/, built lesson data in app/src/main/assets/speakingnaturally/.
 /Speaking Naturally/
+
+# Collins Workplace English 1-2 (HarperCollins) source: scanned PDFs, CD mp3, DVD video, not tracked.
+# OCR output is in tools/workplace/ocr1|ocr2/, built lesson data in app/src/main/assets/workplace1|2/.
+/Collins Workplace English/

@@ -240,3 +240,43 @@ Sau khi build xong, thư mục `Speaking Naturally/` đã được chuyển vào
 | `SpeakNowModels.kt` | `SnBook.SPEAKING_NATURALLY` ("snat"); `SnActivity.PHRASES` ("Cụm câu"); `SnTextDoc.title` |
 | `SpeakNowScreens.kt` | Chip chọn sách cuộn ngang (3 sách); track cụm câu hiện bảng như phát âm; tài liệu dùng `title` nếu có |
 | `SpeakNowContentTest.kt` | Kiểm tra 8×4/video/biến thể chỉ cho Speak Now; Speaking Naturally: 11 unit × 1 bài, ≥ 2 hội thoại + cụm câu mỗi unit, người nói, tài liệu có tiêu đề |
+
+## 11. Collins Workplace English 1 và 2 (2026-12-14, chưa build/chạy thử app)
+
+**Nguồn**: `C:\Dev\Collin Workplace English.zip` (HarperCollins – có bản quyền, chỉ dùng cá nhân, repo riêng tư). Đã chép vào `Collins Workplace English/` (git-ignore), mỗi quyển một thư mục `1/`, `2/`: `book.pdf` (scan 161 / 153 trang, lớp text sẵn có nhiều lỗi), `audio/NN.mp3` (52 / 73 track CD, thu studio, 2 kênh như nhau) và `video.flv` (DVD gộp một file, 240p).
+
+> 2026-12-14: đã xóa `Collins Workplace English/` khỏi máy để tiết kiệm dung lượng (app chỉ đọc `assets/workplace1|2`). Bước 3 vẫn chạy được (dùng `ocr1/`, `ocr2/` và file .ogg trong assets); bước 1–2 cần giải nén lại từ zip nguồn ở trên.
+
+**Các bước** (chạy lại được từ đầu):
+
+1. `powershell -ExecutionPolicy Bypass -File tools/workplace/ocr-pdf.ps1 -Pdf "Collins Workplace English/1/book.pdf" -OutDir tools/workplace/ocr1` (quyển 2 vào `ocr2`) – OCR lại bằng Windows OCR như Speaking Naturally; `ocr1/`, `ocr2/` (3,7 MB) **được commit**.
+2. `FFMPEG=<ffmpeg> bash tools/workplace/encode-audio.sh .` → `assets/workplace<N>/audio/T<NN>.ogg`; `FFMPEG=<ffmpeg> bash tools/workplace/cut-video-audio.sh .` cắt **âm thanh** hội thoại mở đầu của 12 unit có video mỗi quyển → `V<UU>.ogg`, theo điểm cắt trong `video-cuts.tsv` (dò khung đen bằng blackdetect). Thông số SN2: Opus 24 kbps mono, −18 LUFS, 48 kHz.
+3. `FFPROBE=<ffprobe> node tools/workplace/build-content.mjs . [1|2]` → `assets/workplace<N>/workplace<N>.json` + `tools/workplace/review<N>.md`. Thiếu `FFPROBE` thì `durationMs` bị null và test hỏng.
+
+**Cách tách nội dung** (`build-content.mjs` + `layout.mjs` dựng trang từ tọa độ từ):
+- Mỗi track CD được tìm trên trang theo chữ "Track NN" hoặc theo biểu tượng CD ở lề (bảng `BOOKS[n].tracks`: trang PDF, thứ tự biểu tượng, loại).
+- Lời lấy từ bài tập trên trang (hội thoại, gợi ý "Đến lượt bạn", câu nhắc lại) hoặc từ cùng bài trong Answer key / Audio script cuối sách (hội thoại mẫu, bài sắp xếp câu).
+- Hộp Did you know? / Business tip / Key phrases / Language tip / mục tiêu unit → tài liệu đọc (`grammar`, có `title`).
+- Bài viết email/điền form bị bỏ, nên 5 unit email mỗi quyển chỉ có tài liệu, không có track.
+- Lớp sửa: `FIXES` (lỗi OCR: 0K, 1'm, IVs, "don •t"…), `groups` (danh sách nhắc lại đọc theo ảnh trang: Q1 T24, Q2 T50), `turnPatches` (Q2 T01 mất "weekend?"). Bản sửa không còn dùng tới bị báo trong `review<N>.md`.
+
+**Khôi phục script (2026-12-14)**: `build-content.mjs` và `layout.mjs` bị mất khi quay lại hội thoại. Đã dựng lại bằng cách phát lại các lệnh sửa trong log phiên cũ, rồi kiểm tra: build lại cho ra JSON trùng từng byte với bản dựng lại, và khớp nội dung với JSON cũ (khác ở các lỗi OCR đã sửa và thời lượng quyển 2, vốn bị null).
+
+**Kết quả**
+
+| Hạng mục | Quyển 1 | Quyển 2 |
+|---|---|---|
+| Track | 64 (52 CD + 12 hội thoại video), 69,6 phút | 85 (73 CD + 12 hội thoại video), 83,1 phút |
+| Audio | 11 MB | 13 MB |
+| JSON | 166 KB: 692 lượt thoại, 76 cụm câu, 100 tài liệu | 196 KB: 722 lượt thoại, 92 cụm câu, 100 tài liệu |
+| Cảnh báo còn lại | 9 (chủ yếu bản sửa không dùng; T19 chỉ có một phía cuộc gọi nên tốc độ nói thấp là đúng) | 29 (track tìm theo biểu tượng, đáp án chọn theo từ; T71 là bài nhắc lại có quãng nghỉ) |
+
+**App**
+
+| File | Thay đổi |
+|---|---|
+| `SpeakNowModels.kt` | `SnBook.WORKPLACE_1` ("cwe1"), `SnBook.WORKPLACE_2` ("cwe2") |
+| `SpeakNowScreens.kt` | Chỉ sửa chú thích (chip chọn sách cuộn ngang, 5 sách) |
+| `SpeakNowContentTest.kt` | Số track 64 / 85; 24 unit × 1 bài, tài liệu có tiêu đề, 12 hội thoại video (`V..`) mỗi quyển |
+
+Video DVD **không** đưa vào app (240p, app chưa cần); chỉ dùng phần âm thanh.

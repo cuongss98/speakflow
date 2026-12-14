@@ -11,11 +11,11 @@
    "phrases": 19
   },
   "videoConversations": 12,
-  "turns": 706,
-  "phraseItems": 88,
+  "turns": 722,
+  "phraseItems": 92,
   "textDocs": 100,
-  "audioMinutes": 0,
-  "warnings": 28
+  "audioMinutes": 83.1,
+  "warnings": 29
  },
  "units": [
   {
@@ -58,9 +58,9 @@
        "page": 8,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nTom Field comes to work on Monday morning. Read the conversations and watch the video. What does his manager, Diane Kennedy, want him to do? DVD",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nwatch the video. What does his manager, Diane Kennedy, want him to do? DVD",
        "audio": "audio/V01.ogg",
-       "durationMs": null,
+       "durationMs": 88707,
        "turns": [
         {
          "speaker": "Tom",
@@ -136,7 +136,7 @@
        "track": 1,
        "page": 10,
        "audio": "audio/T01.ogg",
-       "durationMs": null,
+       "durationMs": 36107,
        "unit": 1,
        "lesson": 1,
        "activity": "listening",
@@ -157,7 +157,7 @@
         },
         {
          "speaker": "Roberta",
-         "text": "Great, thanks. I played golf on Sunday. How was your"
+         "text": "Great, thanks. I played golf on Sunday. How was your weekend?"
         },
         {
          "speaker": "Tom",
@@ -175,7 +175,7 @@
        "track": 2,
        "page": 11,
        "audio": "audio/T02.ogg",
-       "durationMs": null,
+       "durationMs": 39707,
        "unit": 1,
        "lesson": 1,
        "activity": "phrases",
@@ -201,12 +201,12 @@
        "track": 3,
        "page": 11,
        "audio": "audio/T03.ogg",
-       "durationMs": null,
+       "durationMs": 51507,
        "unit": 1,
        "lesson": 1,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 7",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nIt's Monday morning in the office and Colin, a colleague of yours, is just back from vacation. Read through the prompts and responses before you press play. Play Track 03 and speak after the beep. Then listen to Track 04 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nback from vacation. Read through the prompts and responses before you press play. Play Track 03 and speak after the beep. Then listen to Track 04 to compare your conversation.",
        "turns": [
         {
          "speaker": "Colin",
@@ -264,12 +264,12 @@
        "track": 4,
        "page": 11,
        "audio": "audio/T04.ogg",
-       "durationMs": null,
+       "durationMs": 33407,
        "unit": 1,
        "lesson": 1,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 7",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nIt's Monday morning in the office and Colin, a colleague of yours, is just back from vacation. Read through the prompts and responses before you press play. Play Track 03 and speak after the beep. Then listen to Track 04 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nback from vacation. Read through the prompts and responses before you press play. Play Track 03 and speak after the beep. Then listen to Track 04 to compare your conversation.",
        "turns": [
         {
          "speaker": "Colin",
@@ -367,9 +367,9 @@
        "page": 12,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nDiane Kennedy and Tom Field from Lowis Engineering meet John Carter and Karen Taylor from APU. Read their conversation and watch the video. Who has Diane never met?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nCarter and Karen Taylor from APU. Read their conversation and watch the video. Who has Diane never met?",
        "audio": "audio/V02.ogg",
-       "durationMs": null,
+       "durationMs": 66625,
        "turns": [
         {
          "speaker": "Diane",
@@ -437,7 +437,7 @@
        "track": 5,
        "page": 14,
        "audio": "audio/T05.ogg",
-       "durationMs": null,
+       "durationMs": 29507,
        "unit": 2,
        "lesson": 2,
        "activity": "listening",
@@ -485,7 +485,7 @@
        "track": 6,
        "page": 15,
        "audio": "audio/T06.ogg",
-       "durationMs": null,
+       "durationMs": 42307,
        "unit": 2,
        "lesson": 2,
        "activity": "phrases",
@@ -508,12 +508,12 @@
        "track": 7,
        "page": 15,
        "audio": "audio/T07.ogg",
-       "durationMs": null,
+       "durationMs": 64406,
        "unit": 2,
        "lesson": 2,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 7",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nWith a colleague, Tom, you are visiting Jenny, a supplier to your company who you already know. Read through the prompts and responses before you press play. Play Track 07 and speak after the beep. Then listen to Track 08 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\ncompany who you already know. Read through the prompts and responses before you press play. Play Track 07 and speak after the beep. Then listen to Track 08 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -572,12 +572,12 @@
        "track": 8,
        "page": 15,
        "audio": "audio/T08.ogg",
-       "durationMs": null,
+       "durationMs": 47107,
        "unit": 2,
        "lesson": 2,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 7",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nWith a colleague, Tom, you are visiting Jenny, a supplier to your company who you already know. Read through the prompts and responses before you press play. Play Track 07 and speak after the beep. Then listen to Track 08 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\ncompany who you already know. Read through the prompts and responses before you press play. Play Track 07 and speak after the beep. Then listen to Track 08 to compare your conversation.",
        "turns": [
         {
          "speaker": "You",
@@ -682,9 +682,9 @@
        "page": 16,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nDiane Kennedy and Tom Field from Lowis Engineering are meeting John Carter and Karen Taylor from APU to discuss the takeover of Lowis by APU. Read their conversation and watch the video. Who is Tom going to help?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nCarter and Karen Taylor from APU to discuss the takeover of Lowis by APU. Read their conversation and watch the video. Who is Tom going to help?",
        "audio": "audio/V03.ogg",
-       "durationMs": null,
+       "durationMs": 70007,
        "turns": [
         {
          "speaker": "Diane",
@@ -744,17 +744,17 @@
        "track": 9,
        "page": 19,
        "audio": "audio/T09.ogg",
-       "durationMs": null,
+       "durationMs": 38407,
        "unit": 3,
        "lesson": 3,
        "activity": "phrases",
        "part": "Nghe và nhắc lại – bài 5",
-       "instruction": "Nghe và nhắc lại từng câu.\nThe two words going to are often run together when spoken quickly so that it sounds like gonna. Listen to Track 09 and repeat the sentences. 1 1'm going to phone him. 2 He's going to send an email. 3 What are you going to do? 4 It isn't going to work. 5 Are you going to see him tomorrow?",
+       "instruction": "Nghe và nhắc lại từng câu.\nThe two words going to are often run together when spoken quickly so that it sounds like gonna. Listen to Track 09 and repeat the sentences. 1 I'm going to phone him. 2 He's going to send an email. 3 What are you going to do? 4 It isn't going to work. 5 Are you going to see him tomorrow?",
        "groups": [
         {
          "heading": "Nghe và nhắc lại",
          "items": [
-          "1'm going to phone him.",
+          "I'm going to phone him.",
           "He's going to send an email.",
           "What are you going to do?",
           "It isn't going to work.",
@@ -769,7 +769,7 @@
        "track": 10,
        "page": 19,
        "audio": "audio/T10.ogg",
-       "durationMs": null,
+       "durationMs": 75407,
        "unit": 3,
        "lesson": 3,
        "activity": "conversation",
@@ -846,7 +846,7 @@
        "track": 11,
        "page": 19,
        "audio": "audio/T11.ogg",
-       "durationMs": null,
+       "durationMs": 53707,
        "unit": 3,
        "lesson": 3,
        "activity": "conversation",
@@ -963,9 +963,9 @@
        "page": 20,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nDiane and Tom are giving a presentation to John and Karen about Lowis. Read their conversation and watch the video. In which countries does Lowis have offices? OK. So Tom and I would like to tell you something about the two biggest projects at Lowis over the last three years: first, there's the accounting software u- xRoot - that we use for all of our bookkeeping, and second, the Jupiter project for the government.",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nLowis. Read their conversation and watch the video. In which countries does Lowis have offices? OK. So Tom and I would like to tell you something about the two biggest projects at Lowis over the last three years: first, there's the accounting software u- xRoot - that we use for all of our bookkeeping, and second, the Jupiter project for the government.",
        "audio": "audio/V04.ogg",
-       "durationMs": null,
+       "durationMs": 70606,
        "turns": [
         {
          "speaker": "Diane",
@@ -1004,7 +1004,7 @@
        "track": 12,
        "page": 23,
        "audio": "audio/T12.ogg",
-       "durationMs": null,
+       "durationMs": 59107,
        "unit": 4,
        "lesson": 4,
        "activity": "phrases",
@@ -1029,7 +1029,7 @@
        "track": 13,
        "page": 23,
        "audio": "audio/T13.ogg",
-       "durationMs": null,
+       "durationMs": 36807,
        "unit": 4,
        "lesson": 4,
        "activity": "listening",
@@ -1090,7 +1090,7 @@
        "part": "Hội thoại (video)",
        "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nAt the end of Diane and Tom's presentation John and Karen have some questions about Lowis. Read their conversation and watch the video. What was Diane responsible for in Seoul?",
        "audio": "audio/V05.ogg",
-       "durationMs": null,
+       "durationMs": 89307,
        "turns": [
         {
          "speaker": "Tom",
@@ -1162,7 +1162,7 @@
        "track": 14,
        "page": 26,
        "audio": "audio/T14.ogg",
-       "durationMs": null,
+       "durationMs": 37707,
        "unit": 5,
        "lesson": 5,
        "activity": "phrases",
@@ -1187,7 +1187,7 @@
        "track": 15,
        "page": 27,
        "audio": "audio/T15.ogg",
-       "durationMs": null,
+       "durationMs": 61107,
        "unit": 5,
        "lesson": 5,
        "activity": "conversation",
@@ -1243,7 +1243,7 @@
        "track": 16,
        "page": 27,
        "audio": "audio/T16.ogg",
-       "durationMs": null,
+       "durationMs": 45607,
        "unit": 5,
        "lesson": 5,
        "activity": "conversation",
@@ -1256,7 +1256,7 @@
         },
         {
          "speaker": "You",
-         "text": "Sorry, I don •t understand your question. I mean, how long did it take from start to finish?"
+         "text": "Sorry, I don't understand your question. I mean, how long did it take from start to finish?"
         },
         {
          "speaker": "You",
@@ -1272,7 +1272,7 @@
         },
         {
          "speaker": "You",
-         "text": "I'm glad you asked that question. It wasn •t many, only six engineers."
+         "text": "I'm glad you asked that question. It wasn't many, only six engineers."
         }
        ],
        "speakers": [
@@ -1286,7 +1286,7 @@
        "track": 17,
        "page": 27,
        "audio": "audio/T17.ogg",
-       "durationMs": null,
+       "durationMs": 43207,
        "unit": 5,
        "lesson": 5,
        "activity": "conversation",
@@ -1337,7 +1337,7 @@
        "track": 18,
        "page": 27,
        "audio": "audio/T18.ogg",
-       "durationMs": null,
+       "durationMs": 30807,
        "unit": 5,
        "lesson": 5,
        "activity": "conversation",
@@ -1428,9 +1428,9 @@
        "page": 28,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nAt the end of the meeting Diane makes a summary of the discussion. Read their conversation and watch the video. What does Tom promise Karen?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\ntheir conversation and watch the video. What does Tom promise Karen?",
        "audio": "audio/V06.ogg",
-       "durationMs": null,
+       "durationMs": 83617,
        "turns": [
         {
          "speaker": "Diane",
@@ -1526,7 +1526,7 @@
        "track": 19,
        "page": 31,
        "audio": "audio/T19.ogg",
-       "durationMs": null,
+       "durationMs": 44407,
        "unit": 6,
        "lesson": 6,
        "activity": "phrases",
@@ -1551,12 +1551,12 @@
        "track": 20,
        "page": 31,
        "audio": "audio/T20.ogg",
-       "durationMs": null,
+       "durationMs": 65607,
        "unit": 6,
        "lesson": 6,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 6",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nThey'll fly back tomorrow. At the end of your meeting, you offer your American colleague, Cindy, some refreshments. Use the information to help you have a conversation with her. Read through the prompts and responses before you press play. Play Track 20 and speak after the beep. Then listen to Track 21 to compare your presentation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nAt the end of your meeting, you offer your American colleague, Cindy, some refreshments. Use the information to help you have a conversation with her. Read through the prompts and responses before you press play. Play Track 20 and speak after the beep. Then listen to Track 21 to compare your presentation.",
        "turns": [
         {
          "speaker": "You",
@@ -1614,12 +1614,12 @@
        "track": 21,
        "page": 31,
        "audio": "audio/T21.ogg",
-       "durationMs": null,
+       "durationMs": 40307,
        "unit": 6,
        "lesson": 6,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 6",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nThey'll fly back tomorrow. At the end of your meeting, you offer your American colleague, Cindy, some refreshments. Use the information to help you have a conversation with her. Read through the prompts and responses before you press play. Play Track 20 and speak after the beep. Then listen to Track 21 to compare your presentation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nAt the end of your meeting, you offer your American colleague, Cindy, some refreshments. Use the information to help you have a conversation with her. Read through the prompts and responses before you press play. Play Track 20 and speak after the beep. Then listen to Track 21 to compare your presentation.",
        "turns": [
         {
          "speaker": "You",
@@ -1714,12 +1714,12 @@
        "track": 22,
        "page": 32,
        "audio": "audio/T22.ogg",
-       "durationMs": null,
+       "durationMs": 70107,
        "unit": 7,
        "lesson": 7,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nTom wants to speak to Karen in Australia. Listen to the telephone conversation. Why can't Tom speak to Karen in Sydney? CD",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nconversation. Why can't Tom speak to Karen in Sydney? CD",
        "turns": [
         {
          "speaker": "Kim",
@@ -1787,7 +1787,7 @@
        "track": 23,
        "page": 35,
        "audio": "audio/T23.ogg",
-       "durationMs": null,
+       "durationMs": 34407,
        "unit": 7,
        "lesson": 7,
        "activity": "phrases",
@@ -1811,7 +1811,7 @@
        "track": 24,
        "page": 35,
        "audio": "audio/T24.ogg",
-       "durationMs": null,
+       "durationMs": 42607,
        "unit": 7,
        "lesson": 7,
        "activity": "conversation",
@@ -1858,7 +1858,7 @@
        "track": 25,
        "page": 35,
        "audio": "audio/T25.ogg",
-       "durationMs": null,
+       "durationMs": 38207,
        "unit": 7,
        "lesson": 7,
        "activity": "conversation",
@@ -1983,16 +1983,68 @@
        "track": 26,
        "page": 40,
        "audio": "audio/T26.ogg",
-       "durationMs": null,
+       "durationMs": 163507,
        "unit": 9,
        "lesson": 9,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nconversation. Where is Tom? Welcome to the Maxtime telephone conference service.",
        "turns": [
         {
-         "speaker": "I",
-         "text": "Tom, Diane, John, Karen and Robert take part in a telco. Listen to the conversation. Where is Tom? Welcome to the Maxtime telephone conference service. Recorded voice Please enter your conference call PIN followed by the pound sign. Please give your name. Tom Tom Field. Until the other participants arrive, you will hear some Recorded voice music. Recorded voice Another participant is entering the call. John Hi, John Carter here. Hello, Tom? Tom Hi there. John I'm sitting here with Karen. Karen Morning, Tom. Hello, Karen, hi John. I'm not calling from the office because I'm working at home today. But Diane will call in in a minute, Tom together with Robert Holden. You want to ask him about the xRoot systems for the accounting department. Recorded voice Another participant is entering the call. Diane Hello. Diane and Robert here. Robert Hi, everybody. Sorry we're late. No problem. Well, let's start. Karen, you have some Tom questions for Robert and me, I think. Yes, thanks Tom. Robert, can you tell me how many different Karen IT systems you need for the financial accounts for Lowis?"
+         "speaker": "Recorded voice",
+         "text": "Please enter your conference call PIN followed by the pound sign. Please give your name."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Tom Field."
+        },
+        {
+         "speaker": "Recorded voice",
+         "text": "Until the other participants arrive, you will hear some music."
+        },
+        {
+         "speaker": "Recorded voice",
+         "text": "Another participant is entering the call."
+        },
+        {
+         "speaker": "John",
+         "text": "Hi, John Carter here. Hello, Tom?"
+        },
+        {
+         "speaker": "Tom",
+         "text": "Hi there."
+        },
+        {
+         "speaker": "John",
+         "text": "I'm sitting here with Karen."
+        },
+        {
+         "speaker": "Karen",
+         "text": "Morning, Tom."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Hello, Karen, hi John. I'm not calling from the office because I'm working at home today. But Diane will call in in a minute, together with Robert Holden. You want to ask him about the"
+        },
+        {
+         "speaker": "Recorded voice",
+         "text": "xRoot systems for the accounting department. Another participant is entering the call."
+        },
+        {
+         "speaker": "Diane",
+         "text": "Hello. Diane and Robert here."
+        },
+        {
+         "speaker": "Robert",
+         "text": "Hi, everybody. Sorry we're late."
+        },
+        {
+         "speaker": "Tom",
+         "text": "No problem. Well, let's start. Karen, you have some questions for Robert and me, I think."
+        },
+        {
+         "speaker": "Karen",
+         "text": "Yes, thanks Tom. Robert, can you tell me how many different IT systems you need for the financial accounts for Lowis?"
         },
         {
          "speaker": "Robert",
@@ -2036,11 +2088,12 @@
         }
        ],
        "speakers": [
-        "I",
-        "Robert",
-        "Karen",
+        "Recorded voice",
+        "Tom",
         "John",
-        "Tom"
+        "Karen",
+        "Diane",
+        "Robert"
        ]
       },
       {
@@ -2049,7 +2102,7 @@
        "track": 27,
        "page": 42,
        "audio": "audio/T27.ogg",
-       "durationMs": null,
+       "durationMs": 42207,
        "unit": 9,
        "lesson": 9,
        "activity": "listening",
@@ -2101,7 +2154,7 @@
        "track": 28,
        "page": 43,
        "audio": "audio/T28.ogg",
-       "durationMs": null,
+       "durationMs": 29807,
        "unit": 9,
        "lesson": 9,
        "activity": "phrases",
@@ -2125,13 +2178,17 @@
        "track": 29,
        "page": 43,
        "audio": "audio/T29.ogg",
-       "durationMs": null,
+       "durationMs": 65207,
        "unit": 9,
        "lesson": 9,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 4",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are taking part in a telephone conference call with Jun Watanabe in Tokyo and Pascale Benoit in Paris to discuss a project you are working on together. Read through the prompts and responses before you press play. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation. Recorded voice Another caller is entering the conference.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYou are taking part in a telephone conference call with Jun Watanabe in Tokyo and Pascale Benoit in Paris to discuss a project you are working on together. Read through the prompts and responses before you press play. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
        "turns": [
+        {
+         "speaker": "Recorded voice",
+         "text": "Another caller is entering the conference."
+        },
         {
          "speaker": "You",
          "text": "(Say hello and give your name.)"
@@ -2174,6 +2231,7 @@
         }
        ],
        "speakers": [
+        "Recorded voice",
         "You",
         "Jun + Pascale",
         "Pascale",
@@ -2186,12 +2244,12 @@
        "track": 30,
        "page": 43,
        "audio": "audio/T30.ogg",
-       "durationMs": null,
+       "durationMs": 51407,
        "unit": 9,
        "lesson": 9,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 4",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are taking part in a telephone conference call with Jun Watanabe in Tokyo and Pascale Benoit in Paris to discuss a project you are working on together. Read through the prompts and responses before you press play. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation. Recorded voice Another caller is entering the conference.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYou are taking part in a telephone conference call with Jun Watanabe in Tokyo and Pascale Benoit in Paris to discuss a project you are working on together. Read through the prompts and responses before you press play. Play Track 29 and speak after the beep. Then listen to Track 30 to compare your conversation.",
        "turns": [
         {
          "speaker": "Recorded",
@@ -2223,7 +2281,7 @@
         },
         {
          "speaker": "Jun",
-         "text": "As much time as you want. Well, let•s start. Can you tell us how many people you have for this project in your office?"
+         "text": "As much time as you want. Well, let's start. Can you tell us how many people you have for this project in your office?"
         },
         {
          "speaker": "You",
@@ -2293,12 +2351,12 @@
        "track": 31,
        "page": 44,
        "audio": "audio/T31.ogg",
-       "durationMs": null,
+       "durationMs": 114607,
        "unit": 10,
        "lesson": 10,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nTom, Diane, John, Karen and Robert are taking part in a telephone conference call. Listen to the conversation. How many nights is Tom staying in Portsmouth?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nconference call. Listen to the conversation. How many nights is Tom staying in Portsmouth?",
        "turns": [
         {
          "speaker": "Diane",
@@ -2379,12 +2437,12 @@
        "track": 32,
        "page": 47,
        "audio": "audio/T32.ogg",
-       "durationMs": null,
+       "durationMs": 41207,
        "unit": 10,
        "lesson": 10,
        "activity": "phrases",
        "part": "Nghe và nhắc lại – bài 6",
-       "instruction": "Nghe và nhắc lại từng câu.\nWhen you say goodbye to somebody on the phone it's important to sound enthusiastic and friendly. If possible use the person's name. Listen and repeat the sentences. 1 Good to speak to you, Linda! Bye! 2 Speak to you soon, Kim! 3 Nice speaking to you, Ms Carter. Goodbye! 4 1'm looking forward to it, Pascale. Bye! 5 Well, goodbye then, Alex!",
+       "instruction": "Nghe và nhắc lại từng câu.\nWhen you say goodbye to somebody on the phone it's important to sound enthusiastic and friendly. If possible use the person's name. Listen and repeat the sentences. 1 Good to speak to you, Linda! Bye! 2 Speak to you soon, Kim! 3 Nice speaking to you, Ms Carter. Goodbye! 4 I'm looking forward to it, Pascale. Bye! 5 Well, goodbye then, Alex!",
        "groups": [
         {
          "heading": "Nghe và nhắc lại",
@@ -2392,7 +2450,7 @@
           "Good to speak to you, Linda! Bye!",
           "Speak to you soon, Kim!",
           "Nice speaking to you, Ms Carter. Goodbye!",
-          "1'm looking forward to it, Pascale. Bye!",
+          "I'm looking forward to it, Pascale. Bye!",
           "Well, goodbye then, Alex!"
          ]
         }
@@ -2404,7 +2462,7 @@
        "track": 33,
        "page": 47,
        "audio": "audio/T33.ogg",
-       "durationMs": null,
+       "durationMs": 81307,
        "unit": 10,
        "lesson": 10,
        "activity": "conversation",
@@ -2475,7 +2533,7 @@
        "track": 34,
        "page": 47,
        "audio": "audio/T34.ogg",
-       "durationMs": null,
+       "durationMs": 60007,
        "unit": 10,
        "lesson": 10,
        "activity": "conversation",
@@ -2624,12 +2682,12 @@
        "track": 35,
        "page": 52,
        "audio": "audio/T35.ogg",
-       "durationMs": null,
+       "durationMs": 112507,
        "unit": 12,
        "lesson": 12,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nJohn Carter calls Tom Field in London. Listen to their conversation. What is John's suggestion?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nWhat is John's suggestion?",
        "turns": [
         {
          "speaker": "Tom",
@@ -2707,7 +2765,7 @@
        "track": 36,
        "page": 54,
        "audio": "audio/T36.ogg",
-       "durationMs": null,
+       "durationMs": 38107,
        "unit": 12,
        "lesson": 12,
        "activity": "listening",
@@ -2720,7 +2778,7 @@
         },
         {
          "speaker": "Peter",
-         "text": "IVs raining here."
+         "text": "It's raining here."
         },
         {
          "speaker": "Karen",
@@ -2754,7 +2812,7 @@
        "track": 37,
        "page": 55,
        "audio": "audio/T37.ogg",
-       "durationMs": null,
+       "durationMs": 39007,
        "unit": 12,
        "lesson": 12,
        "activity": "phrases",
@@ -2778,7 +2836,7 @@
        "track": 38,
        "page": 55,
        "audio": "audio/T38.ogg",
-       "durationMs": null,
+       "durationMs": 63507,
        "unit": 12,
        "lesson": 12,
        "activity": "conversation",
@@ -2845,7 +2903,7 @@
        "track": 39,
        "page": 55,
        "audio": "audio/T39.ogg",
-       "durationMs": null,
+       "durationMs": 47707,
        "unit": 12,
        "lesson": 12,
        "activity": "conversation",
@@ -2990,13 +3048,17 @@
        "track": 40,
        "page": 60,
        "audio": "audio/T40.ogg",
-       "durationMs": null,
+       "durationMs": 99707,
        "unit": 14,
        "lesson": 14,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nTom, Diane, John and Karen take part in a telephone conference. Listen to the conversation. Who is the first person on the conference call? Recorded voice A new participant is entering the call.",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nto the conversation. Who is the first person on the conference call?",
        "turns": [
+        {
+         "speaker": "Recorded voice",
+         "text": "A new participant is entering the call."
+        },
         {
          "speaker": "Tom",
          "text": "Tom Field here."
@@ -3014,8 +3076,12 @@
          "text": "Great, thanks. I'm looking forward to"
         },
         {
+         "speaker": "Recorded voice",
+         "text": "Two new participants are entering the call."
+        },
+        {
          "speaker": "John",
-         "text": "Recorded voice Two new participants are entering the call. Hi Karen, hello Tom and Diane. John here."
+         "text": "Hi Karen, hello Tom and Diane. John here."
         },
         {
          "speaker": "Diane",
@@ -3055,6 +3121,7 @@
         }
        ],
        "speakers": [
+        "Recorded voice",
         "Tom",
         "Karen",
         "John",
@@ -3067,7 +3134,7 @@
        "track": 41,
        "page": 62,
        "audio": "audio/T41.ogg",
-       "durationMs": null,
+       "durationMs": 50207,
        "unit": 14,
        "lesson": 14,
        "activity": "phrases",
@@ -3095,7 +3162,7 @@
        "track": 42,
        "page": 63,
        "audio": "audio/T42.ogg",
-       "durationMs": null,
+       "durationMs": 52707,
        "unit": 14,
        "lesson": 14,
        "activity": "conversation",
@@ -3150,7 +3217,7 @@
        "track": 43,
        "page": 63,
        "audio": "audio/T43.ogg",
-       "durationMs": null,
+       "durationMs": 44407,
        "unit": 14,
        "lesson": 14,
        "activity": "conversation",
@@ -3242,12 +3309,12 @@
        "track": 44,
        "page": 64,
        "audio": "audio/T44.ogg",
-       "durationMs": null,
+       "durationMs": 129107,
        "unit": 15,
        "lesson": 15,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nTom, Diane, John and Karen are still on a conference call. Listen to the conversation. What does Diane suggest and what does John think about her suggestion?",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nconversation. What does Diane suggest and what does John think about her suggestion?",
        "turns": [
         {
          "speaker": "Diane",
@@ -3315,7 +3382,7 @@
        "track": 45,
        "page": 67,
        "audio": "audio/T45.ogg",
-       "durationMs": null,
+       "durationMs": 34907,
        "unit": 15,
        "lesson": 15,
        "activity": "phrases",
@@ -3339,7 +3406,7 @@
        "track": 46,
        "page": 67,
        "audio": "audio/T46.ogg",
-       "durationMs": null,
+       "durationMs": 62607,
        "unit": 15,
        "lesson": 15,
        "activity": "conversation",
@@ -3402,7 +3469,7 @@
        "track": 47,
        "page": 67,
        "audio": "audio/T47.ogg",
-       "durationMs": null,
+       "durationMs": 51107,
        "unit": 15,
        "lesson": 15,
        "activity": "conversation",
@@ -3579,12 +3646,12 @@
        "track": 48,
        "page": 76,
        "audio": "audio/T48.ogg",
-       "durationMs": null,
+       "durationMs": 84807,
        "unit": 18,
        "lesson": 18,
        "activity": "conversation",
        "part": "Hội thoại – bài 1",
-       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\nListen to Tom Field call Pia Levene in Sydney. How many days will Tom 48",
+       "instruction": "Nghe hội thoại mở đầu unit, rồi đọc to từng lượt theo bản ghi.\n48",
        "turns": [
         {
          "speaker": "CD",
@@ -3671,7 +3738,7 @@
        "track": 49,
        "page": 78,
        "audio": "audio/T49.ogg",
-       "durationMs": null,
+       "durationMs": 53707,
        "unit": 18,
        "lesson": 18,
        "activity": "listening",
@@ -3726,7 +3793,7 @@
        "track": 50,
        "page": 79,
        "audio": "audio/T50.ogg",
-       "durationMs": null,
+       "durationMs": 53007,
        "unit": 18,
        "lesson": 18,
        "activity": "phrases",
@@ -3734,8 +3801,13 @@
        "instruction": "Nghe và nhắc lại từng câu.\nWhen you ask people to do things for you and when you respond, it is important to sound polite. Listen and repeat these requests and responses. I wonder if I can ask you for a favour?",
        "groups": [
         {
-         "heading": "Nghe và nhắc lại",
-         "items": []
+         "heading": "Requests and responses",
+         "items": [
+          "A: I wonder if I can ask you for a favour? B: Of course. How can I help?",
+          "A: Please could I change my reservation? B: No problem. I'll do that now.",
+          "A: I wanted to ask if you could send me a brochure. B: No worries. I'll do that today.",
+          "A: Would you mind sending me an email? B: Of course not."
+         ]
         }
        ]
       },
@@ -3745,7 +3817,7 @@
        "track": 51,
        "page": 79,
        "audio": "audio/T51.ogg",
-       "durationMs": null,
+       "durationMs": 52807,
        "unit": 18,
        "lesson": 18,
        "activity": "conversation",
@@ -3800,7 +3872,7 @@
        "track": 52,
        "page": 79,
        "audio": "audio/T52.ogg",
-       "durationMs": null,
+       "durationMs": 44707,
        "unit": 18,
        "lesson": 18,
        "activity": "conversation",
@@ -3895,9 +3967,9 @@
        "page": 80,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nAfter Tom's trip to Australia, he meets his manager, Diane. Read the conversation and watch the video. What didn't Tom like about his flight? DVD",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nconversation and watch the video. What didn't Tom like about his flight? DVD",
        "audio": "audio/V19.ogg",
-       "durationMs": null,
+       "durationMs": 77828,
        "turns": [
         {
          "speaker": "Diane",
@@ -3971,7 +4043,7 @@
        "track": 53,
        "page": 82,
        "audio": "audio/T53.ogg",
-       "durationMs": null,
+       "durationMs": 43407,
        "unit": 19,
        "lesson": 19,
        "activity": "listening",
@@ -4026,7 +4098,7 @@
        "track": 54,
        "page": 83,
        "audio": "audio/T54.ogg",
-       "durationMs": null,
+       "durationMs": 39407,
        "unit": 19,
        "lesson": 19,
        "activity": "phrases",
@@ -4052,12 +4124,12 @@
        "track": 55,
        "page": 83,
        "audio": "audio/T55.ogg",
-       "durationMs": null,
+       "durationMs": 67007,
        "unit": 19,
        "lesson": 19,
        "activity": "conversation",
        "part": "Đến lượt bạn (nói sau tiếng bíp) – bài 7",
-       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nYour friend Cathy has just come back from a business trip to New York. Talk to her. Read through the prompts and responses before you press play. Play Track 55 and speak after the beep. Then listen to Track 56 to compare your conversation.",
+       "instruction": "Đến lượt bạn: phát track, nói sau tiếng bíp theo gợi ý trong ngoặc. Bạn là \"You\".\nTalk to her. Read through the prompts and responses before you press play. Play Track 55 and speak after the beep. Then listen to Track 56 to compare your conversation.",
        "turns": [
         {
          "speaker": "Cathy",
@@ -4123,12 +4195,12 @@
        "track": 56,
        "page": 83,
        "audio": "audio/T56.ogg",
-       "durationMs": null,
+       "durationMs": 46607,
        "unit": 19,
        "lesson": 19,
        "activity": "conversation",
        "part": "Hội thoại mẫu – bài 7",
-       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nYour friend Cathy has just come back from a business trip to New York. Talk to her. Read through the prompts and responses before you press play. Play Track 55 and speak after the beep. Then listen to Track 56 to compare your conversation.",
+       "instruction": "Hội thoại mẫu để so sánh với lượt nói của bạn ở track trước.\nTalk to her. Read through the prompts and responses before you press play. Play Track 55 and speak after the beep. Then listen to Track 56 to compare your conversation.",
        "turns": [
         {
          "speaker": "Cathy",
@@ -4234,9 +4306,9 @@
        "page": 84,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nTom has to tell his manager, Diane, about the status of the IT integration 08 project. Read the conversation and watch the video. Which task is behind DVD schedule?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\n08 project. Read the conversation and watch the video. Which task is behind DVD schedule?",
        "audio": "audio/V20.ogg",
-       "durationMs": null,
+       "durationMs": 102712,
        "turns": [
         {
          "speaker": "Diane",
@@ -4326,7 +4398,7 @@
        "track": 57,
        "page": 87,
        "audio": "audio/T57.ogg",
-       "durationMs": null,
+       "durationMs": 52707,
        "unit": 20,
        "lesson": 20,
        "activity": "phrases",
@@ -4350,7 +4422,7 @@
        "track": 58,
        "page": 87,
        "audio": "audio/T58.ogg",
-       "durationMs": null,
+       "durationMs": 66907,
        "unit": 20,
        "lesson": 20,
        "activity": "listening",
@@ -4388,7 +4460,7 @@
        "track": 59,
        "page": 87,
        "audio": "audio/T59.ogg",
-       "durationMs": null,
+       "durationMs": 49407,
        "unit": 20,
        "lesson": 20,
        "activity": "conversation",
@@ -4417,7 +4489,7 @@
         },
         {
          "speaker": "You",
-         "text": "I don •t understand why not."
+         "text": "I don't understand why not."
         },
         {
          "speaker": "Team",
@@ -4491,9 +4563,9 @@
        "page": 88,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nTom and Diane in London start a video conference with John and Karen in Sydney. Read the conversation and watch the video. Can they solve DVD the technical problem?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nin Sydney. Read the conversation and watch the video. Can they solve DVD the technical problem?",
        "audio": "audio/V21.ogg",
-       "durationMs": null,
+       "durationMs": 92424,
        "turns": [
         {
          "speaker": "Diane",
@@ -4553,7 +4625,7 @@
        "track": 60,
        "page": 91,
        "audio": "audio/T60.ogg",
-       "durationMs": null,
+       "durationMs": 40407,
        "unit": 21,
        "lesson": 21,
        "activity": "phrases",
@@ -4578,7 +4650,7 @@
        "track": 61,
        "page": 91,
        "audio": "audio/T61.ogg",
-       "durationMs": null,
+       "durationMs": 62907,
        "unit": 21,
        "lesson": 21,
        "activity": "listening",
@@ -4620,7 +4692,7 @@
        "track": 62,
        "page": 91,
        "audio": "audio/T62.ogg",
-       "durationMs": null,
+       "durationMs": 42407,
        "unit": 21,
        "lesson": 21,
        "activity": "listening",
@@ -4702,9 +4774,9 @@
        "page": 92,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nAfter the technical difficulties are sorted out, Tom, Diane, John and 10 Karen continue their video conference to discuss problems with the DVD integration of Lowis into APU. Read the conversation and watch the video. What doesn't Diane want to do?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\n10 Karen continue their video conference to discuss problems with the DVD integration of Lowis into APU. Read the conversation and watch the video. What doesn't Diane want to do?",
        "audio": "audio/V22.ogg",
-       "durationMs": null,
+       "durationMs": 97311,
        "turns": [
         {
          "speaker": "John",
@@ -4768,7 +4840,7 @@
        "track": 63,
        "page": 94,
        "audio": "audio/T63.ogg",
-       "durationMs": null,
+       "durationMs": 58507,
        "unit": 22,
        "lesson": 22,
        "activity": "listening",
@@ -4820,7 +4892,7 @@
        "track": 64,
        "page": 94,
        "audio": "audio/T64.ogg",
-       "durationMs": null,
+       "durationMs": 42807,
        "unit": 22,
        "lesson": 22,
        "activity": "phrases",
@@ -4845,7 +4917,7 @@
        "track": 65,
        "page": 95,
        "audio": "audio/T65.ogg",
-       "durationMs": null,
+       "durationMs": 62907,
        "unit": 22,
        "lesson": 22,
        "activity": "conversation",
@@ -4900,7 +4972,7 @@
        "track": 66,
        "page": 95,
        "audio": "audio/T66.ogg",
-       "durationMs": null,
+       "durationMs": 49907,
        "unit": 22,
        "lesson": 22,
        "activity": "conversation",
@@ -4917,7 +4989,7 @@
         },
         {
          "speaker": "You",
-         "text": "But the new system is really easy to use! Well, / don •t agree. I think the new system has problems."
+         "text": "But the new system is really easy to use! Well, I don't agree. I think the new system has problems."
         },
         {
          "speaker": "Dale",
@@ -4987,9 +5059,9 @@
        "page": 96,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nTom, Diane, John and Karen continue their video conference to discuss problems with the integration of Lowis into APU. Read the conversation and watch the video. What does Diane suggest? So, this is the situation: you want the Accounting department here at Lowis to integrate our IT systems into APU's. But we don't have",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nproblems with the integration of Lowis into APU. Read the conversation and watch the video. What does Diane suggest? So, this is the situation: you want the Accounting department here at Lowis to integrate our IT systems into APU's. But we don't have",
        "audio": "audio/V23.ogg",
-       "durationMs": null,
+       "durationMs": 81614,
        "turns": [
         {
          "speaker": "Diane",
@@ -5053,12 +5125,12 @@
        "track": 67,
        "page": 98,
        "audio": "audio/T67.ogg",
-       "durationMs": null,
+       "durationMs": 45507,
        "unit": 23,
        "lesson": 23,
        "activity": "listening",
        "part": "Nghe và kiểm tra – bài 4",
-       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nPut the conversation between Tom and his colleague Robert Holden into the correct order. Then check your answer with the Track 67.",
+       "instruction": "Nghe để kiểm tra bài sắp xếp / điền câu, rồi đọc to cả hội thoại.\nPut the conversation between Tom and his colleague Robert Holden into the correct order. Then check your answer with the Track 67. I Tom So, Robert, what can we do about the IT integration problem?",
        "turns": [
         {
          "speaker": "Tom",
@@ -5104,7 +5176,7 @@
        "track": 68,
        "page": 99,
        "audio": "audio/T68.ogg",
-       "durationMs": null,
+       "durationMs": 45907,
        "unit": 23,
        "lesson": 23,
        "activity": "phrases",
@@ -5130,7 +5202,7 @@
        "track": 69,
        "page": 99,
        "audio": "audio/T69.ogg",
-       "durationMs": null,
+       "durationMs": 55207,
        "unit": 23,
        "lesson": 23,
        "activity": "conversation",
@@ -5185,7 +5257,7 @@
        "track": 70,
        "page": 99,
        "audio": "audio/T70.ogg",
-       "durationMs": null,
+       "durationMs": 42307,
        "unit": 23,
        "lesson": 23,
        "activity": "conversation",
@@ -5206,7 +5278,7 @@
         },
         {
          "speaker": "You",
-         "text": "Well, why don •t we hire an English teacher?"
+         "text": "Well, why don't we hire an English teacher?"
         },
         {
          "speaker": "Angie",
@@ -5280,9 +5352,9 @@
        "page": 100,
        "activity": "conversation",
        "part": "Hội thoại (video)",
-       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nTom, Diane, John and Karen have nearly finished their video conference. Read the conversation and watch the video. When is their next video conference?",
+       "instruction": "Hội thoại mở đầu unit (âm thanh lấy từ video DVD). Nghe, rồi đọc to từng lượt.\nRead the conversation and watch the video. When is their next video conference?",
        "audio": "audio/V24.ogg",
-       "durationMs": null,
+       "durationMs": 88921,
        "turns": [
         {
          "speaker": "John",
@@ -5370,7 +5442,7 @@
        "track": 71,
        "page": 103,
        "audio": "audio/T71.ogg",
-       "durationMs": null,
+       "durationMs": 30807,
        "unit": 24,
        "lesson": 24,
        "activity": "phrases",
@@ -5394,7 +5466,7 @@
        "track": 72,
        "page": 103,
        "audio": "audio/T72.ogg",
-       "durationMs": null,
+       "durationMs": 59907,
        "unit": 24,
        "lesson": 24,
        "activity": "conversation",
@@ -5449,7 +5521,7 @@
        "track": 73,
        "page": 103,
        "audio": "audio/T73.ogg",
-       "durationMs": null,
+       "durationMs": 46807,
        "unit": 24,
        "lesson": 24,
        "activity": "conversation",

@@ -98,7 +98,7 @@ private fun BookSelector(selected: SnBook, onSelect: (SnBook) -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .horizontalScroll(rememberScrollState()) // three books do not fit a narrow phone
+            .horizontalScroll(rememberScrollState()) // five books do not fit a narrow phone
             .padding(start = 16.dp, end = 16.dp, top = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
@@ -180,6 +180,7 @@ private fun lessonSummary(lesson: SnLesson): String =
         .sortedBy { it.key.ordinal }
         .joinToString(" · ") { "${it.value} ${it.key.labelVi.lowercase()}" }
         .let { base -> lesson.vocabulary?.drills?.size?.takeIf { it > 0 }?.let { "$base · $it câu ngắn" } ?: base }
+        .ifBlank { "Tài liệu đọc & mẫu câu (không có audio)" }
 
 // ---------------------------------------------------------------------------------------------
 // Lesson detail: tracks with audio, transcript, pronunciation items, vocabulary drills

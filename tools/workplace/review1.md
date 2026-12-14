@@ -15,7 +15,7 @@
   "phraseItems": 76,
   "textDocs": 100,
   "audioMinutes": 69.6,
-  "warnings": 7
+  "warnings": 9
 }
 ```
 
@@ -88,10 +88,12 @@
 | V23 | video | 123 | 72.815 | 1.69 |
 | V24 | video | 153 | 55.832 | 2.74 |
 
-## Warnings (7)
+## Warnings (9)
 
 - **T24**: found by icon on pdf p63 (row "frequently cause problems. Listen to the pairs.")
 - **T12**: check: answer-key exercise 5 chosen by its words (page exercise 4)
+- **FIXES**: fix /\bIVs\b/g was not used
+- **FIXES**: fix /\s?•\s?(?=(t|s|m|ll|re|ve|d)\b)/g was not used
 - **FIXES**: fix /(^|[\s(])[\/|l](?='(?:m|ll|d|ve)\b)/g was not used
 - **FIXES**: fix /(^|\s)l(?=\s|$)/g was not used
 - **FIXES**: fix /\btvl(?=[rs]s?\b)/g was not used

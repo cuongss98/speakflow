@@ -117,6 +117,8 @@ class LocalLlmRoleplayEngine(private val context: Context) {
 
     private val inferenceScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val inferenceLock = Mutex()
+    /** True while a generation that timed out is still running natively (it cannot be interrupted). */
+    @Volatile private var staleGenerationRunning = false
 
     /**
      * Checks installed LLM packs without eagerly allocating gigabytes of native KV-cache at
@@ -250,6 +252,9 @@ class LocalLlmRoleplayEngine(private val context: Context) {
         userPrompt: String,
         fallbackShortUserPrompt: String? = null
     ): String? {
+        // A generation that timed out keeps running natively and holds the lock: answer with the
+        // fallback now instead of queueing behind it (each queued turn would time out as well).
+        if (staleGenerationRunning) return null
         val job = inferenceScope.async {
             inferenceLock.withLock {
                 val modelFile = findDownloadedLlmFile() ?: return@withLock null
@@ -293,7 +298,14 @@ class LocalLlmRoleplayEngine(private val context: Context) {
                 }
             }
         }
-        return withTimeoutOrNull(LLM_TIMEOUT_MS) { job.await() }
+        val result = withTimeoutOrNull(LLM_TIMEOUT_MS) { job.await() }
+        // stops the job if it is still waiting for the lock; a native call already running finishes on its own
+        if (result == null && !job.isCompleted) {
+            staleGenerationRunning = true
+            job.invokeOnCompletion { staleGenerationRunning = false }
+            job.cancel()
+        }
+        return result
     }
 
     private fun buildRoleplayPromptParts(

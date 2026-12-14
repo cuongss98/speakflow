@@ -18,6 +18,8 @@ import java.io.File
 import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
+import java.util.concurrent.atomic.AtomicBoolean
+import kotlin.concurrent.thread
 
 enum class UpdatePhase {
     IDLE,
@@ -51,9 +53,14 @@ internal fun isUpdateAvailable(
     localVersionName: String,
     remote: RemoteAppVersion
 ): Boolean {
-    return remote.versionCode != localVersionCode ||
+    // An older build on the server is never offered: Android refuses the downgrade after a ~300 MB download.
+    if (remote.versionCode < localVersionCode) return false
+    return remote.versionCode > localVersionCode ||
         normalizeVersionName(remote.versionName) != normalizeVersionName(localVersionName)
 }
+
+/** Identifies the APK a finished download belongs to, so it can be reused instead of downloaded again. */
+internal fun updateStamp(remote: RemoteAppVersion): String = "${remote.versionCode}|${normalizeVersionName(remote.versionName)}"
 
 internal fun isValidApkHeader(firstBytes: ByteArray): Boolean =
     firstBytes.size >= 2 && firstBytes[0] == 0x50.toByte() && firstBytes[1] == 0x4B.toByte()
@@ -71,6 +78,37 @@ class AppUpdateManager(private val context: Context) {
     val state: StateFlow<AppUpdateUiState> = _state.asStateFlow()
 
     private fun updateFile(): File = File(File(context.cacheDir, "updates"), "speakflow-update.apk")
+    private fun stampFile(): File = File(updateFile().parentFile, "speakflow-update.version")
+
+    init {
+        // At start-up no download is running. Once the update is installed the downloaded APK (~300 MB) is
+        // useless: delete it now instead of waiting for the user to check for updates again. Off the main thread (Application.onCreate).
+        thread(name = "update-cleanup", isDaemon = true) {
+            val stamp = runCatching { stampFile().readText() }.getOrNull()
+            val stampCode = stamp?.substringBefore("|")?.toIntOrNull()
+            val installed = "${BuildConfig.VERSION_CODE}|${normalizeVersionName(BuildConfig.VERSION_NAME)}"
+            // keep only a finished download of another (not older) build than the one running;
+            // this also drops a .part left by a killed download
+            val keep = updateFile().isFile && stampCode != null && stampCode >= BuildConfig.VERSION_CODE && stamp != installed
+            if (!keep) deleteDownloadedUpdate()
+        }
+    }
+
+    /** One download at a time: a second tap in the same frame would write the same .part file. */
+    private val downloading = AtomicBoolean(false)
+
+    /** Removes the downloaded APK (~300 MB) and its leftovers once they are no longer needed. */
+    private fun deleteDownloadedUpdate() {
+        val dir = updateFile().parentFile ?: return
+        dir.listFiles()?.forEach { it.delete() }
+    }
+
+    /** The APK already downloaded for [remote], if the download finished (survives process death). */
+    private fun readyApkFor(remote: RemoteAppVersion): File? {
+        val apk = updateFile()
+        val stamp = stampFile()
+        return apk.takeIf { it.isFile && stamp.isFile && stamp.readText() == updateStamp(remote) }
+    }
 
     suspend fun checkForUpdate() = withContext(Dispatchers.IO) {
         if (_state.value.phase == UpdatePhase.DOWNLOADING) return@withContext
@@ -106,7 +144,19 @@ class AppUpdateManager(private val context: Context) {
             val localName = _state.value.localVersionName
             val available = isUpdateAvailable(localCode, localName, remote)
 
-            if (available) {
+            val ready = if (available) readyApkFor(remote) else null
+            if (!available) deleteDownloadedUpdate() // installed (or older): the APK is dead weight
+            if (ready != null) {
+                _state.update {
+                    it.copy(
+                        phase = UpdatePhase.READY_TO_INSTALL,
+                        remoteVersion = remote,
+                        downloadProgress = 1f,
+                        downloadedApkPath = ready.absolutePath,
+                        statusMessage = "Đã có sẵn APK v${normalizeVersionName(remote.versionName)} đã tải. Bấm 'Cài đặt APK ngay' để nâng cấp."
+                    )
+                }
+            } else if (available) {
                 _state.update {
                     it.copy(
                         phase = UpdatePhase.UPDATE_AVAILABLE,
@@ -137,10 +187,20 @@ class AppUpdateManager(private val context: Context) {
     }
 
     suspend fun downloadUpdate() = withContext(Dispatchers.IO) {
-        if (_state.value.phase == UpdatePhase.DOWNLOADING) return@withContext
+        if (!downloading.compareAndSet(false, true)) return@withContext
+        try {
+            downloadUpdateLocked()
+        } finally {
+            downloading.set(false)
+        }
+    }
+
+    private fun downloadUpdateLocked() {
         val remote = _state.value.remoteVersion
         val downloadUrl = remote?.apkUrl?.takeIf { it.isNotBlank() } ?: RemoteAppVersion.DEFAULT_MASTER_APK_URL
         val targetFile = updateFile()
+        // drop an older finished download first: the device may not have room for two APKs
+        deleteDownloadedUpdate()
         targetFile.parentFile?.mkdirs()
         val tempFile = File(targetFile.parentFile, "${targetFile.name}.part")
 
@@ -166,21 +226,26 @@ class AppUpdateManager(private val context: Context) {
             val totalMb = if (totalBytes > 0L) (totalBytes / (1024L * 1024L)).coerceAtLeast(1L) else 0L
             var downloaded = 0L
             var firstHeader = ByteArray(0)
+            var shownMb = -1L
 
             conn.inputStream.use { input ->
                 FileOutputStream(tempFile).use { output ->
                     val buffer = ByteArray(32 * 1024)
                     var read: Int
                     while (input.read(buffer).also { read = it } != -1) {
-                        if (firstHeader.isEmpty() && read > 0) {
-                            firstHeader = buffer.copyOf(minOf(4, read))
-                            if (!isValidApkHeader(firstHeader)) {
+                        // collect the first bytes across reads: a read may return a single byte
+                        if (firstHeader.size < 4 && read > 0) {
+                            firstHeader += buffer.copyOf(minOf(4 - firstHeader.size, read))
+                            if (firstHeader.size >= 2 && !isValidApkHeader(firstHeader)) {
                                 throw IllegalStateException("File tải về không phải APK hợp lệ (kiểm tra link Git LFS)")
                             }
                         }
                         output.write(buffer, 0, read)
                         downloaded += read
                         val dlMb = downloaded / (1024L * 1024L)
+                        // one state update per MB instead of per 32 KB chunk (~10k fewer recompositions)
+                        if (dlMb == shownMb) continue
+                        shownMb = dlMb
                         val pct = if (totalBytes > 0L) {
                             (downloaded.toFloat() / totalBytes.toFloat()).coerceIn(0f, 0.99f)
                         } else {
@@ -215,6 +280,7 @@ class AppUpdateManager(private val context: Context) {
             if (!tempFile.renameTo(targetFile)) {
                 throw IllegalStateException("Không thể lưu file APK cập nhật vào bộ nhớ tạm")
             }
+            if (remote != null) stampFile().writeText(updateStamp(remote))
 
             _state.update {
                 it.copy(
@@ -226,6 +292,7 @@ class AppUpdateManager(private val context: Context) {
             }
         } catch (e: Exception) {
             tempFile.delete()
+            stampFile().delete()
             _state.update {
                 it.copy(
                     phase = UpdatePhase.ERROR,

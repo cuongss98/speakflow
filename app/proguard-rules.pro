@@ -32,3 +32,12 @@
     *** Companion;
     kotlinx.serialization.KSerializer serializer(...);
 }
+
+# commons-compress (tar.bz2 model packs) references optional codecs that are not bundled;
+# only BZip2 + tar are used, so the missing classes are never loaded.
+-dontwarn org.tukaani.xz.**
+-dontwarn com.github.luben.zstd.**
+-dontwarn org.brotli.dec.**
+-dontwarn org.objectweb.asm.**
+-dontwarn org.apache.commons.compress.harmony.**
+-dontwarn java.beans.**
