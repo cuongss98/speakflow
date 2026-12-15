@@ -44,7 +44,10 @@ class CustomScenarioRepository(private val context: Context) {
         if (raw.isNullOrBlank()) {
             emptyList()
         } else {
-            runCatching { json.decodeFromString<List<SpeakingScenario>>(raw) }.getOrDefault(emptyList())
+            // Also cleans lists stored before import validation existed (empty or duplicate scenarios).
+            runCatching { json.decodeFromString<List<SpeakingScenario>>(raw) }
+                .map { sanitizeScenarios(it, CurriculumRepository.scenarios.map { s -> s.id }.toSet()) }
+                .getOrDefault(emptyList())
         }
     }
 
@@ -179,16 +182,34 @@ class CustomScenarioRepository(private val context: Context) {
             bundle
         }
 
-    /** Adds scenarios from a backup, skipping ids that already exist. Returns how many were added. */
+    /**
+     * Adds scenarios from a backup. Skips scenarios with no phrases or no dialogue turns,
+     * duplicate ids inside the backup, and ids already used by stored or built-in scenarios.
+     * Returns how many were added.
+     */
     suspend fun mergeCustomScenarios(imported: List<SpeakingScenario>): Int {
         var added = 0
         context.customScenarioDataStore.edit { prefs ->
             val current = readScenariosForUpdate(prefs)
-            val existingIds = current.map { it.id }.toSet()
-            val fresh = imported.filter { it.id !in existingIds }
+            val takenIds = current.map { it.id }.toSet() + CurriculumRepository.scenarios.map { it.id }
+            val fresh = sanitizeScenarios(imported, takenIds)
             added = fresh.size
             prefs[scenariosKey] = json.encodeToString(fresh + current)
         }
         return added
     }
 }
+
+/**
+ * Keeps only scenarios that the practice screens can open: at least one shadowing phrase and
+ * one dialogue turn, a non-blank id that is unique in the list and not in [takenIds].
+ * Unique ids matter because the scenario lists use the id as a Compose list key.
+ */
+internal fun sanitizeScenarios(
+    scenarios: List<SpeakingScenario>,
+    takenIds: Set<String> = emptySet()
+): List<SpeakingScenario> =
+    scenarios
+        .filter { it.id.isNotBlank() && it.shadowingPhrases.isNotEmpty() && it.dialogueTurns.isNotEmpty() }
+        .filter { it.id !in takenIds }
+        .distinctBy { it.id }

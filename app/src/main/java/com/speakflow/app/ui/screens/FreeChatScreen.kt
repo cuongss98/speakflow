@@ -1,10 +1,10 @@
 package com.speakflow.app.ui.screens
 
+import com.speakflow.app.ui.theme.FlatSurface
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -48,7 +48,6 @@ import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import com.speakflow.app.data.model.RoleplayMessage
 import com.speakflow.app.ui.components.MicControlPanel
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.ScoreRed
 import com.speakflow.app.ui.theme.ScoreRedBg
 import com.speakflow.app.ui.theme.TealPrimary
@@ -78,7 +77,7 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
     }
 
     Column(modifier = Modifier.fillMaxSize()) {
-        Surface(color = Color.White, shadowElevation = 2.dp) {
+        Surface(color = FlatSurface) {
             Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -117,7 +116,7 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
         if (speechError != null) {
             Surface(
                 color = ScoreRedBg,
-                shape = RoundedCornerShape(10.dp),
+                shape = RoundedCornerShape(12.dp),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp, vertical = 6.dp)
@@ -150,7 +149,7 @@ fun FreeChatScreen(viewModel: SpeakFlowViewModel) {
             }
         }
 
-        Surface(shadowElevation = 8.dp, color = Color.White) {
+        Surface(color = FlatSurface) {
             MicControlPanel(
                 isListening = isListening,
                 isProcessing = isProcessing,
@@ -183,8 +182,7 @@ private fun FreeChatBubble(
                 bottomStart = if (message.isUser) 16.dp else 4.dp,
                 bottomEnd = if (message.isUser) 4.dp else 16.dp
             ),
-            color = if (message.isUser) TealPrimary else Color.White,
-            border = if (message.isUser) null else BorderStroke(1.dp, BorderSubtle),
+            color = if (message.isUser) TealPrimary else FlatSurface,
             modifier = Modifier.fillMaxWidth(0.9f)
         ) {
             Column(modifier = Modifier.padding(12.dp)) {
@@ -217,8 +215,7 @@ private fun FreeChatBubble(
             Card(
                 modifier = Modifier.fillMaxWidth(0.92f),
                 shape = RoundedCornerShape(12.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (message.pronunciationScore != null) {

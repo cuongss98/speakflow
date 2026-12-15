@@ -14,11 +14,11 @@ Báo cáo tổng hợp đầy đủ **14 hạng mục bàn giao (Deliverables)**
 
 - **Kiến trúc tổng thể (`Existing`):** Jetpack Compose + Kotlin Coroutines/StateFlow + Material 3 + Navigation Compose (`MainActivity.kt`), `Application` singleton (`SpeakFlowApp.kt`) tự quản lý DI cho engine và repository.
 - **5 module giao diện gốc (`Existing`):**
-  1. `HomeScreen.kt` (Tab 1 `Luyện nói`): Hero banner tiến độ, thanh tìm kiếm, bộ lọc danh mục (Đời thường, Công sở, Công nghệ thông tin, Thu mua, Giao tiếp nâng cao, Tình huống cá nhân), tạo tình huống tùy chỉnh (`CustomScenarioRepository`), sao lưu/khôi phục JSON qua SAF (`PersonalBackupBundle`), danh sách 22+ kịch bản nhanh.
-  2. `SpeakNowScreens.kt` + `SpeakNowViewModel.kt` (Tab 2 `Speak Now`): Kho giáo trình audio + video đóng gói local (`speaknow2`, `speaknow3`, `speakingnaturally`, `workplace1`, `workplace2`).
-  3. `FreeChatScreen.kt` (Tab 3 `Chat tự do`): Hội thoại tự do AI Offline (hỗ trợ model LLM local nếu người dùng đã import, kèm rule fallback khi chưa cài LLM).
-  4. `PronunciationBankScreen.kt` (Tab 4 `Sổ lỗi IPA`): Ngân hàng từ vựng hay phát âm sai kèm tra cứu IPA và thống kê điểm yếu.
-  5. `ModelManagerScreen.kt` (Tab 5 `Mô hình AI`): Tải/quản lý gói STT (`Sherpa-ONNX Whisper`), TTS (`Piper`), và import thủ công GGUF/MediaPipe (`Gemma 2B`).
+  1. `HomeScreen.kt` (tab `Học` + `Nói nhanh`; xem §10b): Hero banner tiến độ, thanh tìm kiếm, bộ lọc danh mục (Đời thường, Công sở, Công nghệ thông tin, Thu mua, Giao tiếp nâng cao, Tình huống cá nhân), tạo tình huống tùy chỉnh (`CustomScenarioRepository`), sao lưu/khôi phục JSON qua SAF (`PersonalBackupBundle`), danh sách 22+ kịch bản nhanh.
+  2. `SpeakNowScreens.kt` + `SpeakNowViewModel.kt` (trong tab `Nói nhanh`): Kho giáo trình audio + video đóng gói local (`speaknow2`, `speaknow3`, `speakingnaturally`, `workplace1`, `workplace2`).
+  3. `FreeChatScreen.kt` (tab `Trò chuyện`): Hội thoại tự do AI Offline (hỗ trợ model LLM local nếu người dùng đã import, kèm rule fallback khi chưa cài LLM).
+  4. `PronunciationBankScreen.kt` (trang con của tab `Tôi`): Ngân hàng từ vựng hay phát âm sai kèm tra cứu IPA và thống kê điểm yếu.
+  5. `ModelManagerScreen.kt` (trang con của tab `Tôi`): Tải/quản lý gói STT (`Sherpa-ONNX Whisper`), TTS (`Piper`), và import thủ công GGUF/MediaPipe (`Gemma 2B`).
 - **Engines có thể tái sử dụng (`Existing`):**
   - `OfflineSpeechEngine.kt`: Android SpeechRecognizer + Sherpa-ONNX Whisper offline, trả về `Transcript + Duration + Hesitation%`.
   - `OfflineTtsEngine.kt`: Android TTS + Sherpa-ONNX Piper TTS (có điều chỉnh tốc độ `speechRate` theo level).
@@ -167,7 +167,7 @@ Phân bổ thực tế trong 186 bài tập đã kiểm chứng qua `AcademyCont
 
 - `AcademyModels.kt` (**New**): Toàn bộ domain model `@Serializable`.
 - `AcademyAssessmentEngine.kt` (**New**): `AcademyAssessmentEngine` (17 dạng bài + Final Challenge + Vietlish detector) & `AcademyRecommendationEngine` (gợi ý học dở, ôn đến hạn, luyện chiều yếu, nâng cấp level).
-- `AcademyRepository.kt` (**New**): Nạp chỉ mục & bundle theo nhu cầu, kiểm tra điều kiện mở khóa bài (`isLessonUnlocked`), hỗ trợ chế độ `unlockAllLessons` cho mục đích cá nhân.
+- `AcademyRepository.kt` (**New**): Nạp chỉ mục & bundle theo nhu cầu, (từ 2026-12-15 không còn kiểm tra mở khóa: `isLessonUnlocked` đã bỏ, trường `unlockAllLessons` chỉ giữ để tương thích dữ liệu cũ).
 - `ProgressRepository.kt` (**Enhanced**): Bổ sung `academyStateFlow`, pure reducers (`recordLessonSectionVisit`, `recordAcademyExerciseAttempt`, `completeAcademyLesson`, `markReviewItemPracticed`, `evaluateAcademyAchievements`), tracking chuỗi ngày & thời gian luyện hàng tuần.
 - `AcademyViewModel.kt` (**New**): Điều phối trạng thái lộ trình 350–990, học 9 bước, phát audio hội thoại đa nhân vật bằng TTS hoặc `AssetAudioPlayer`, thu âm/STT & nghe lại giọng mình (`AudioRecorderPlayer`), đồng hồ đếm ngược cho Free Speaking / Final Challenge, và hàng đợi Review.
 
@@ -175,10 +175,9 @@ Phân bổ thực tế trong 186 bài tập đã kiểm chứng qua `AcademyCont
 
 ## 10. UI/UX Integration (Tích hợp Giao diện Tự nhiên)
 
-- **Giữ nguyên 5 tab điều hướng chính** trong `MainActivity.kt` (`Luyện nói`, `Speak Now`, `Chat tự do`, `Sổ lỗi IPA`, `Mô hình AI`).
-- **`HomeScreen.kt` (`Enhanced`):** Thêm `TabRow` 2 chế độ ngay dưới `HeroBanner`:
-  - Tab **Lộ trình 350–990** (`AcademyRoadmapSection.kt`): Thẻ chọn 7 tầng TOEIC, dải gợi ý thích ứng (`AcademyRecommendationEngine`), thẻ tiếp tục bài học dở hoặc mở `ReviewCenterScreen` / `LearningProgressScreen`, thanh lọc 5 trụ cột, danh sách bài học có trạng thái khóa/đang học/hoàn thành & công tắc mở khóa toàn bộ bài (`unlockAllLessons`).
-  - Tab **Tình huống nhanh**: Giữ nguyên 100% tính năng tìm kiếm, bộ lọc ngành IT/Thu mua/Đời thường/Công sở, tạo tình huống tùy chỉnh và 22+ kịch bản cũ.
+- **4 tab điều hướng chính** trong `MainActivity.kt` (từ 2026-12-15): `Học`, `Nói nhanh`, `Trò chuyện`, `Tôi`. `Sổ lỗi phát âm` và `Mô hình AI và sao lưu` là trang con mở từ tab `Tôi` (có nút quay lại).
+- **`HomeScreen.kt` (tab `Học`):** dải thống kê gọn, rồi lộ trình học (`AcademyRoadmapSection.kt`): thẻ "Tiếp tục học", bộ chọn 3 nhóm **Cơ bản / Trung cấp / Nâng cao** (`LevelGroup`, gộp 7 mức bên trong), danh sách bài của nhóm. **Mọi bài đều mở sẵn**, không còn khóa và không còn công tắc mở khóa.
+- **`MainTabScreens.kt`:** `QuickSpeakScreen` (tab `Nói nhanh`: `Tình huống` + `Khóa Speak Now`, tình huống nằm ở `ScenarioLibraryScreen` trong `HomeScreen.kt`) và `MeScreen` (tab `Tôi`: Tiến độ học, Ôn tập, Sổ lỗi phát âm, Mô hình AI và sao lưu; chấm báo trên tab khi có mục ôn đến hạn).
 - **3 màn hình Academy chuyên sâu mới trong `NavHost`:**
   1. `academy/lesson/{lessonId}` → `AcademyLessonScreen.kt`: Thanh bước 1→9, audio nghe chậm/chuẩn, thẻ tương tác 17 loại bài tập (`AcademyExerciseComponents.kt`), nút mic ghi âm + nghe lại giọng mình, bảng điểm 7 chiều.
   2. `academy/review` → `AcademyReviewAndProgressScreens.kt` (`ReviewCenterScreen`): Ôn tập mẫu câu, từ vựng, lỗi người Việt và câu từng dưới 70 điểm theo lịch lặp lại ngắt quãng.
@@ -239,3 +238,21 @@ Kiểm thử chạy sau lần chỉnh sửa cuối cùng bằng Gradle 8.5 (`tes
 1. **Ngắn hạn (1–2 tuần):** Chạy kiểm thử thủ công/UI trực tiếp trên thiết bị Android thật (`app-debug.apk`) để tinh chỉnh UX mic + Piper TTS tốc độ chậm/vừa cho từng level.
 2. **Trung hạn (1 tháng):** Hoàn thiện bộ 11 topic `Planned` bằng bộ script `tools/academy/*.mjs` để nâng tổng lên 25–35 bài học đầy đủ trên cả 7 tầng TOEIC 350–990.
 3. **Dài hạn:** Thu âm đóng gói cặp audio bản xứ cho các hội thoại cốt lõi ở level Foundation–Intermediate và kết nối model chấm phát âm từng âm vị offline khi thiết bị đủ cấu hình.
+
+---
+
+## 15. Cập nhật giao diện phẳng và điều hướng (2026-12-15, chưa build/chạy thử)
+
+**Giao diện phẳng.** Nền trắng, thẻ nền xám nhạt `FlatSurface` (`#F1F5F9`), bỏ viền 1dp và bóng đổ. Chỉ giữ viền cho trạng thái đang chọn. `Theme.kt` thêm `Shapes` (8/12/16dp), `flatTextFieldColors()` và `FlatFieldShape`; `OutlinedButton` đổi thành `FilledTonalButton`, `OutlinedTextField` đổi thành `TextField` nền xám.
+
+**Điều hướng.** 4 tab (`Học`, `Nói nhanh`, `Trò chuyện`, `Tôi`), xem §10. Thanh trên chỉ ghi "SpeakFlow" (bỏ dòng phiên bản; phiên bản vẫn xem được trong menu cài đặt, mục "Cập nhật ứng dụng").
+
+**Trình độ.** 7 mức (`SpeakingLevelId`) giữ nguyên trong dữ liệu, hiển thị theo 3 nhóm `LevelGroup`: Cơ bản (Foundation, Elementary), Trung cấp (Pre-Intermediate, Intermediate), Nâng cao (Upper-Intermediate, Advanced, Proficient). `SpeakingLevelId.shortTitle` giờ là tên nhóm tiếng Việt. Giao diện không còn nhắc TOEIC, CEFR hay B1/B2/C1. Chọn một nhóm sẽ đặt `currentLevel` về mức đầu của nhóm.
+
+**Gợi ý học.** `AcademyRecommendationEngine` tính "bài tiếp theo" trên cả nhóm; gợi ý lên cấp (`LEVEL_UP_READY`) chỉ xuất hiện khi xong cả nhóm và trỏ tới mức đầu của nhóm kế tiếp. `AcademyContentAndEngineTest` đã sửa theo hành vi này (chưa chạy).
+
+**Trong bài học.** Hàng 9 chip được thay bằng thanh 9 đoạn mảnh (`LessonStepBar`) kèm dòng "Bước n/9 · tên bước"; chạm một đoạn để nhảy bước.
+
+**Sửa lỗi cùng đợt (đã mô tả ở các mục trên):** kịch bản backup rỗng hoặc trùng ID bị lọc khi nhập và khi đọc (`sanitizeScenarios`, test `BackupImportTest`); `startRecording()` thất bại thì báo lỗi thay vì báo đang ghi; audio lỗi tự chuyển sang TTS.
+
+**Chưa làm:** build và chạy thử trên máy thật (môi trường này không có Android SDK); nâng `version.json`.

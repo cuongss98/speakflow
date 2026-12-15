@@ -1,6 +1,6 @@
 package com.speakflow.app.ui.screens
 
-import androidx.compose.foundation.BorderStroke
+import com.speakflow.app.ui.theme.FlatSurface
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -126,8 +126,7 @@ private fun CourseList(course: SnCourse, onOpenLesson: (Int) -> Unit) {
         }
         items(course.units, key = { it.unit }) { unit ->
             Card(
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                border = BorderStroke(1.dp, BorderSubtle),
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
                 shape = RoundedCornerShape(16.dp)
             ) {
                 Column(Modifier.padding(16.dp)) {
@@ -268,8 +267,7 @@ private fun TrackCard(track: SnTrack, isPlaying: Boolean, onToggle: () -> Unit) 
         else -> ScoreAmberBg
     }
     Card(
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(1.dp, BorderSubtle),
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
         shape = RoundedCornerShape(16.dp)
     ) {
         Column(Modifier.padding(16.dp)) {
@@ -350,8 +348,7 @@ private fun LineText(line: SnLine) {
 private fun DrillsCard(drills: List<SnLine>) {
     var expanded by rememberSaveable { mutableStateOf(false) }
     Card(
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(1.dp, BorderSubtle),
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
         shape = RoundedCornerShape(16.dp)
     ) {
         Column(Modifier.padding(16.dp)) {
@@ -401,8 +398,7 @@ private fun LazyListScope.unitMaterials(unit: SnUnit, monospace: Boolean) {
 private fun TranscriptCard(title: String, lines: List<SnLine>) {
     var expanded by rememberSaveable(title) { mutableStateOf(false) }
     Card(
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(1.dp, BorderSubtle),
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
         shape = RoundedCornerShape(16.dp)
     ) {
         Column(Modifier.padding(16.dp)) {
@@ -423,8 +419,7 @@ private fun ExpandableTextCard(title: String, text: String, answers: String?, mo
     var expanded by rememberSaveable(title) { mutableStateOf(false) }
     var showAnswers by rememberSaveable(title + "_ans") { mutableStateOf(false) }
     Card(
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(1.dp, BorderSubtle),
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
         shape = RoundedCornerShape(16.dp)
     ) {
         Column(Modifier.padding(16.dp)) {

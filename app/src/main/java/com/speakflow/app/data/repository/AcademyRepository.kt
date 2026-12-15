@@ -56,14 +56,6 @@ class AcademyRepository(private val context: Context) {
     suspend fun getLessonsForLevel(level: SpeakingLevelId): List<AcademyLessonSummary> =
         getIndex().lessons.filter { it.levelId == level }.sortedBy { it.orderInLevel }
 
-    fun isLessonUnlocked(summary: AcademyLessonSummary, state: AcademyProgressState): Boolean {
-        if (state.unlockAllLessons) return true
-        if (summary.prerequisiteIds.isEmpty() || summary.orderInLevel <= 1) return true
-        return summary.prerequisiteIds.all { prereqId ->
-            state.lessonRecords[prereqId]?.status == LessonProgressStatus.COMPLETED
-        }
-    }
-
     companion object {
         const val SUPPORTED_INDEX_SCHEMA = 1
         const val SUPPORTED_BUNDLE_SCHEMA = 1

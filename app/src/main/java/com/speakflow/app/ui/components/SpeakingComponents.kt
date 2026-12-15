@@ -1,8 +1,8 @@
 package com.speakflow.app.ui.components
 
+import com.speakflow.app.ui.theme.FlatSurface
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -45,7 +45,6 @@ import androidx.compose.ui.unit.sp
 import com.speakflow.app.data.model.PronunciationReport
 import com.speakflow.app.data.model.WordAssessmentStatus
 import com.speakflow.app.data.model.WordFeedback
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.ScoreAmber
 import com.speakflow.app.ui.theme.ScoreAmberBg
 import com.speakflow.app.ui.theme.ScoreGreen
@@ -196,7 +195,7 @@ fun WordPronunciationHeatmap(
                 WordAssessmentStatus.EXTRA -> Color(0xFFE2E8F0) to Color(0xFF475569)
             }
             Surface(
-                shape = RoundedCornerShape(10.dp),
+                shape = RoundedCornerShape(12.dp),
                 color = bg,
                 modifier = Modifier.clickable { onWordTap(fb) }
             ) {
@@ -248,8 +247,7 @@ fun ScoreSummaryCard(
     Card(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.padding(14.dp)) {
             Row(
@@ -276,7 +274,7 @@ fun ScoreSummaryCard(
             if (report.naturalnessTipVi != null) {
                 Spacer(Modifier.height(10.dp))
                 Surface(
-                    shape = RoundedCornerShape(10.dp),
+                    shape = RoundedCornerShape(12.dp),
                     color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.55f)
                 ) {
                     Text(

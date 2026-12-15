@@ -1,10 +1,10 @@
 package com.speakflow.app.ui.screens
 
+import com.speakflow.app.ui.theme.FlatSurface
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -34,7 +34,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
@@ -60,7 +59,6 @@ import com.speakflow.app.data.model.LessonProgressStatus
 import com.speakflow.app.data.model.ReviewItem
 import com.speakflow.app.data.model.ReviewItemKind
 import com.speakflow.app.ui.components.SevenDimensionScoreCard
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.IndigoContainer
 import com.speakflow.app.ui.theme.IndigoSecondary
 import com.speakflow.app.ui.theme.ScoreAmber
@@ -137,7 +135,7 @@ fun ReviewCenterScreen(
             ) {
                 if (filtered.isEmpty()) {
                     item {
-                        Surface(shape = RoundedCornerShape(14.dp), color = TealContainer.copy(alpha = 0.5f)) {
+                        Surface(shape = RoundedCornerShape(16.dp), color = TealContainer.copy(alpha = 0.5f)) {
                             Text(
                                 text = "Chưa có mục nào cần ôn ở nhóm này. Khi bạn hoàn thành bài học hoặc làm bài thực hành nói, mẫu câu & lỗi hay gặp sẽ tự động lưu tại đây để ôn tập ngắt quãng!",
                                 style = MaterialTheme.typography.bodyMedium,
@@ -181,8 +179,7 @@ private fun ReviewItemCard(
 ) {
     Card(
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(
@@ -215,8 +212,8 @@ private fun ReviewItemCard(
                     Spacer(Modifier.width(4.dp))
                     Text(if (isListeningThis) "Dừng" else "Nói kiểm tra", fontSize = 12.sp)
                 }
-                OutlinedButton(onClick = onSelfPassed) { Text("Đã nhớ", fontSize = 12.sp) }
-                OutlinedButton(onClick = onSelfNeedMore) { Text("Ôn lại", fontSize = 12.sp) }
+                FilledTonalButton(onClick = onSelfPassed) { Text("Đã nhớ", fontSize = 12.sp) }
+                FilledTonalButton(onClick = onSelfNeedMore) { Text("Ôn lại", fontSize = 12.sp) }
             }
 
             if (evalScore != null && evalFeedback != null) {
@@ -271,18 +268,17 @@ fun LearningProgressScreen(
         ) {
             item {
                 Card(
-                    shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                    border = BorderStroke(1.dp, BorderSubtle)
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = FlatSurface),
                 ) {
                     Column(modifier = Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            text = "Trình độ hiện tại: ${state.currentLevel.shortTitle} (${state.currentLevel.cefrHint})",
+                            text = "Trình độ hiện tại: ${state.currentLevel.shortTitle}",
                             style = MaterialTheme.typography.titleMedium,
                             color = TealPrimary
                         )
                         Text(
-                            text = "Tham chiếu đầu vào: TOEIC ${state.currentLevel.toeicRange} · ${state.currentLevel.titleVi}",
+                            text = "${state.currentLevel.titleVi}",
                             fontSize = 13.sp,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -315,7 +311,7 @@ fun LearningProgressScreen(
                 }
             } else {
                 item {
-                    Surface(shape = RoundedCornerShape(14.dp), color = TealContainer.copy(alpha = 0.5f)) {
+                    Surface(shape = RoundedCornerShape(16.dp), color = TealContainer.copy(alpha = 0.5f)) {
                         Text(
                             text = "Hoàn thành ít nhất 1 bài thực hành nói để mở khóa biểu đồ 7 tiêu chí Speaking (Fluency, Pronunciation, Vocabulary, Grammar, Coherence, Task Achievement, Naturalness).",
                             fontSize = 13.sp,
@@ -328,8 +324,7 @@ fun LearningProgressScreen(
             item {
                 Card(
                     shape = RoundedCornerShape(16.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                    border = BorderStroke(1.dp, BorderSubtle)
+                    colors = CardDefaults.cardColors(containerColor = FlatSurface),
                 ) {
                     Column(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Text("Lịch sử luyện 7 ngày gần nhất", style = MaterialTheme.typography.titleMedium)
@@ -366,9 +361,8 @@ fun LearningProgressScreen(
             } else {
                 items(state.unlockedAchievements, key = { it.id }) { ach ->
                     Card(
-                        shape = RoundedCornerShape(14.dp),
-                        colors = CardDefaults.cardColors(containerColor = Color.White),
-                        border = BorderStroke(1.dp, BorderSubtle)
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = FlatSurface),
                     ) {
                         Row(modifier = Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                             Icon(Icons.Rounded.EmojiEvents, contentDescription = null, tint = ScoreAmber, modifier = Modifier.size(28.dp))

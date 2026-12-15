@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "3.3.0",
+  "versionCode": 6,
+  "versionName": "3.4.0",
   "apkUrl": "https://media.githubusercontent.com/media/cuongss98/speakflow/master/app/build/outputs/apk/debug/app-debug.apk",
-  "releaseNotesVi": "Bổ sung 3 giáo trình hội thoại & phát âm Cambridge face2face (Elementary, Intermediate, Upper-Intermediate — 110 bài nghe + kịch bản chạy 100% offline)."
+  "releaseNotesVi": "Làm mới giao diện phẳng gọn gàng với 4 tab (Học, Nói nhanh, Trò chuyện, Tôi), gom lộ trình 3 nhóm trình độ mở khóa trực tiếp, tự động dùng TTS khi lỗi phát audio, báo lỗi mic rõ ràng và lọc dữ liệu kịch bản khi khôi phục sao lưu."
 }

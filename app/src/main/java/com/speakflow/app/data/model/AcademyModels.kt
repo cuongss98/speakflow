@@ -10,18 +10,40 @@ enum class SpeakingLevelId(
     val titleVi: String,
     val cefrHint: String
 ) {
-    FOUNDATION(1, "350–450", "Foundation", "Nền tảng phản xạ", "A1–A2"),
-    ELEMENTARY(2, "451–550", "Elementary", "Giao tiếp quen thuộc", "A2"),
-    PRE_INTERMEDIATE(3, "551–650", "Pre-Intermediate", "Hội thoại hằng ngày", "A2–B1"),
-    INTERMEDIATE(4, "651–750", "Intermediate", "Giao tiếp công việc", "B1"),
-    UPPER_INTERMEDIATE(5, "751–850", "Upper-Intermediate", "Hội thoại linh hoạt", "B2"),
-    ADVANCED(6, "851–920", "Advanced", "Giao tiếp chuyên nghiệp", "B2–C1"),
-    PROFICIENT(7, "921–990", "Proficient", "Diễn đạt tự nhiên & chuyên sâu", "C1–C2");
+    // shortTitle là tên nhóm hiển thị cho người học (Cơ bản / Trung cấp / Nâng cao).
+    FOUNDATION(1, "350–450", "Cơ bản", "Nền tảng phản xạ", "A1–A2"),
+    ELEMENTARY(2, "451–550", "Cơ bản", "Giao tiếp quen thuộc", "A2"),
+    PRE_INTERMEDIATE(3, "551–650", "Trung cấp", "Hội thoại hằng ngày", "A2–B1"),
+    INTERMEDIATE(4, "651–750", "Trung cấp", "Giao tiếp công việc", "B1"),
+    UPPER_INTERMEDIATE(5, "751–850", "Nâng cao", "Hội thoại linh hoạt", "B2"),
+    ADVANCED(6, "851–920", "Nâng cao", "Giao tiếp chuyên nghiệp", "B2–C1"),
+    PROFICIENT(7, "921–990", "Nâng cao", "Diễn đạt tự nhiên & chuyên sâu", "C1–C2");
+
+    val group: LevelGroup
+        get() = when (this) {
+            FOUNDATION, ELEMENTARY -> LevelGroup.BASIC
+            PRE_INTERMEDIATE, INTERMEDIATE -> LevelGroup.MID
+            UPPER_INTERMEDIATE, ADVANCED, PROFICIENT -> LevelGroup.ADVANCED
+        }
 
     companion object {
         fun fromOrder(order: Int): SpeakingLevelId =
             entries.firstOrNull { it.order == order } ?: PRE_INTERMEDIATE
     }
+}
+
+/** Ba nhóm trình độ hiển thị cho người học; 7 mức chi tiết được gộp bên trong. */
+enum class LevelGroup(val titleVi: String, val descriptionVi: String) {
+    BASIC("Cơ bản", "Câu ngắn, tình huống quen thuộc"),
+    MID("Trung cấp", "Hội thoại hằng ngày và công việc"),
+    ADVANCED("Nâng cao", "Trao đổi linh hoạt, chuyên nghiệp");
+
+    /** Các mức chi tiết thuộc nhóm, theo thứ tự tăng dần. */
+    val levels: List<SpeakingLevelId>
+        get() = SpeakingLevelId.entries.filter { it.group == this }
+
+    val next: LevelGroup?
+        get() = entries.getOrNull(ordinal + 1)
 }
 
 @Serializable

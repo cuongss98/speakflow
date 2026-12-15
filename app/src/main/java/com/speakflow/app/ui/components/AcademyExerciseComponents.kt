@@ -1,5 +1,8 @@
 package com.speakflow.app.ui.components
 
+import com.speakflow.app.ui.theme.FlatFieldShape
+import com.speakflow.app.ui.theme.flatTextFieldColors
+import com.speakflow.app.ui.theme.FlatSurface
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -32,8 +35,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -53,7 +55,6 @@ import com.speakflow.app.data.model.AcademyExercise
 import com.speakflow.app.data.model.AcademyExerciseType
 import com.speakflow.app.data.model.SevenDimensionScore
 import com.speakflow.app.engine.ExerciseEvaluationResult
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.IndigoContainer
 import com.speakflow.app.ui.theme.IndigoSecondary
 import com.speakflow.app.ui.theme.ScoreAmber
@@ -86,8 +87,7 @@ fun AcademyExerciseCard(
     Card(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             // Header badges
@@ -171,7 +171,7 @@ fun AcademyExerciseCard(
                             fontSize = 12.sp
                         )
                     }
-                    OutlinedButton(
+                    FilledTonalButton(
                         onClick = { onPlayAudio(audioPrompt, exercise.audioAssetPath, true) },
                         contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 10.dp, vertical = 6.dp)
                     ) {
@@ -200,7 +200,7 @@ fun AcademyExerciseCard(
                                 else -> MaterialTheme.colorScheme.surfaceVariant
                             }
                             Surface(
-                                shape = RoundedCornerShape(10.dp),
+                                shape = RoundedCornerShape(12.dp),
                                 color = bgColor,
                                 border = if (isSelected) BorderStroke(1.5.dp, TealPrimary) else null,
                                 modifier = Modifier
@@ -228,7 +228,9 @@ fun AcademyExerciseCard(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        OutlinedTextField(
+                        TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                             value = input,
                             onValueChange = { input = it },
                             placeholder = { Text("Nhập từ / cụm từ...", fontSize = 13.sp) },
@@ -252,7 +254,7 @@ fun AcademyExerciseCard(
                     val picked = remember(exercise.id) { mutableStateListOf<String>() }
 
                     Surface(
-                        shape = RoundedCornerShape(10.dp),
+                        shape = RoundedCornerShape(12.dp),
                         color = MaterialTheme.colorScheme.surfaceVariant,
                         modifier = Modifier.fillMaxWidth()
                     ) {
@@ -293,8 +295,7 @@ fun AcademyExerciseCard(
                         shuffled.filter { it !in picked }.forEach { item ->
                             Surface(
                                 shape = RoundedCornerShape(8.dp),
-                                color = Color.White,
-                                border = BorderStroke(1.dp, BorderSubtle),
+                                color = FlatSurface,
                                 modifier = Modifier.clickable { picked.add(item) }
                             ) {
                                 Text(
@@ -366,7 +367,7 @@ fun AcademyExerciseCard(
 
                     if (exercise.suggestedStructureVi.isNotEmpty()) {
                         Surface(
-                            shape = RoundedCornerShape(10.dp),
+                            shape = RoundedCornerShape(12.dp),
                             color = ScoreAmberBg.copy(alpha = 0.5f),
                             modifier = Modifier.fillMaxWidth()
                         ) {
@@ -444,7 +445,9 @@ fun AcademyExerciseCard(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            OutlinedTextField(
+                            TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                                 value = typedFallback,
                                 onValueChange = { typedFallback = it },
                                 placeholder = { Text("Nhập câu tiếng Anh của bạn...", fontSize = 12.sp) },
@@ -563,8 +566,7 @@ fun SevenDimensionScoreCard(
     Card(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(

@@ -1,5 +1,10 @@
 package com.speakflow.app.ui.screens
 
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.background
+import com.speakflow.app.ui.theme.FlatFieldShape
+import com.speakflow.app.ui.theme.flatTextFieldColors
+import com.speakflow.app.ui.theme.FlatSurface
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -49,8 +54,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -134,7 +138,7 @@ fun AcademyLessonScreen(
                         Text(lesson?.title ?: "Đang tải bài học...", maxLines = 1, style = MaterialTheme.typography.titleMedium)
                         if (lesson != null) {
                             Text(
-                                text = "${lesson.levelId.shortTitle} (TOEIC ${lesson.levelId.toeicRange}) · ${lesson.estimatedMinutes}p",
+                                text = "${lesson.levelId.shortTitle} · ${lesson.estimatedMinutes} phút",
                                 fontSize = 11.sp,
                                 color = TealPrimary
                             )
@@ -164,7 +168,7 @@ fun AcademyLessonScreen(
         },
         bottomBar = {
             if (lesson != null) {
-                Surface(shadowElevation = 8.dp, color = Color.White) {
+                Surface(color = FlatSurface) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -172,19 +176,13 @@ fun AcademyLessonScreen(
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        OutlinedButton(
+                        FilledTonalButton(
                             onClick = { viewModel.goToStep(ui.currentStep - 1) },
                             enabled = ui.currentStep > 1
                         ) {
                             Icon(Icons.AutoMirrored.Rounded.NavigateBefore, contentDescription = null, modifier = Modifier.size(18.dp))
                             Text("Trước", fontSize = 13.sp)
                         }
-                        Text(
-                            text = "Bước ${ui.currentStep}/9",
-                            fontWeight = FontWeight.Bold,
-                            color = TealPrimary,
-                            fontSize = 13.sp
-                        )
                         Button(
                             onClick = {
                                 if (ui.currentStep < 9) viewModel.goToStep(ui.currentStep + 1)
@@ -207,27 +205,15 @@ fun AcademyLessonScreen(
         }
 
         Column(modifier = Modifier.fillMaxSize().padding(innerPadding)) {
-            // 9-stage horizontal stepper
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState())
-                    .padding(horizontal = 12.dp, vertical = 6.dp),
-                horizontalArrangement = Arrangement.spacedBy(6.dp)
-            ) {
-                LessonSectionType.entries.forEach { sec ->
-                    FilterChip(
-                        selected = ui.currentStep == sec.stepNumber,
-                        onClick = { viewModel.goToStep(sec.stepNumber) },
-                        label = { Text("${sec.stepNumber}. ${sec.titleVi}", fontSize = 12.sp) }
-                    )
-                }
-            }
+            LessonStepBar(
+                currentStep = ui.currentStep,
+                onSelectStep = { viewModel.goToStep(it) }
+            )
 
             if (speechError != null) {
                 Surface(
                     color = ScoreRedBg,
-                    shape = RoundedCornerShape(10.dp),
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)
                 ) {
                     Text(speechError.orEmpty(), color = ScoreRed, fontSize = 12.sp, modifier = Modifier.padding(10.dp))
@@ -264,8 +250,7 @@ fun AcademyLessonScreen(
                         items(lesson.expressions, key = { it.id }) { expr ->
                             Card(
                                 shape = RoundedCornerShape(16.dp),
-                                colors = CardDefaults.cardColors(containerColor = Color.White),
-                                border = BorderStroke(1.dp, BorderSubtle)
+                                colors = CardDefaults.cardColors(containerColor = FlatSurface),
                             ) {
                                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                     Row(
@@ -312,8 +297,7 @@ fun AcademyLessonScreen(
                         items(lesson.vocabulary, key = { it.id }) { voc ->
                             Card(
                                 shape = RoundedCornerShape(16.dp),
-                                colors = CardDefaults.cardColors(containerColor = Color.White),
-                                border = BorderStroke(1.dp, BorderSubtle)
+                                colors = CardDefaults.cardColors(containerColor = FlatSurface),
                             ) {
                                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                     Row(
@@ -383,7 +367,7 @@ fun AcademyLessonScreen(
                                 Text("Thực hành nói A–F (Trọng tâm)", style = MaterialTheme.typography.titleLarge)
                                 Text("Từ nhại câu ngắn -> Tự diễn đạt Việt-Anh -> Nhập vai -> Nói tự do.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    OutlinedButton(onClick = { requireMic { viewModel.toggleSelfCompareRecord() } }) {
+                                    FilledTonalButton(onClick = { requireMic { viewModel.toggleSelfCompareRecord() } }) {
                                         Icon(if (ui.isRecordingSelfCompare) Icons.Rounded.Stop else Icons.Rounded.Mic, null, tint = if (ui.isRecordingSelfCompare) ScoreRed else TealPrimary, modifier = Modifier.size(16.dp))
                                         Spacer(Modifier.width(4.dp))
                                         Text(if (ui.isRecordingSelfCompare) "Dừng thu so sánh" else "Thu giọng so sánh", fontSize = 12.sp)
@@ -425,8 +409,7 @@ fun AcademyLessonScreen(
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Card(
                                     shape = RoundedCornerShape(16.dp),
-                                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                                    border = BorderStroke(1.dp, BorderSubtle)
+                                    colors = CardDefaults.cardColors(containerColor = FlatSurface),
                                 ) {
                                     Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                         Text(mistake.categoryVi, fontWeight = FontWeight.Bold, color = TealPrimary, fontSize = 14.sp)
@@ -549,7 +532,7 @@ private fun WarmUpStage(
 ) {
     val w = lesson.warmUp
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Surface(shape = RoundedCornerShape(14.dp), color = TealContainer.copy(alpha = 0.7f)) {
+        Surface(shape = RoundedCornerShape(16.dp), color = TealContainer.copy(alpha = 0.7f)) {
             Column(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text("⚡ Thực hành ngay — Không cần học lý thuyết trước!", fontWeight = FontWeight.Bold, color = TealPrimary, fontSize = 13.sp)
                 Text(w.situationVi, fontSize = 13.sp)
@@ -558,8 +541,7 @@ private fun WarmUpStage(
 
         Card(
             shape = RoundedCornerShape(16.dp),
-            colors = CardDefaults.cardColors(containerColor = Color.White),
-            border = BorderStroke(1.dp, BorderSubtle)
+            colors = CardDefaults.cardColors(containerColor = FlatSurface),
         ) {
             Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -597,13 +579,13 @@ private fun WarmUpStage(
                             fontSize = 13.sp
                         )
                     }
-                    OutlinedButton(onClick = onStartSpeakingPractice) {
+                    FilledTonalButton(onClick = onStartSpeakingPractice) {
                         Text("Tới Thực hành A–F", fontSize = 12.sp)
                     }
                 }
 
                 if (evalScore != null) {
-                    Surface(shape = RoundedCornerShape(10.dp), color = ScoreGreenBg) {
+                    Surface(shape = RoundedCornerShape(12.dp), color = ScoreGreenBg) {
                         Column(modifier = Modifier.fillMaxWidth().padding(10.dp)) {
                             Text("Bạn nói: \"$spokenText\" (Điểm phản xạ: $evalScore/100)", fontWeight = FontWeight.SemiBold, fontSize = 12.sp, color = ScoreGreen)
                             if (!feedbackVi.isNullOrBlank()) Text(feedbackVi, fontSize = 12.sp)
@@ -614,14 +596,13 @@ private fun WarmUpStage(
         }
 
         var showSample by remember(lesson.id) { mutableStateOf(false) }
-        OutlinedButton(onClick = { showSample = !showSample }) {
+        FilledTonalButton(onClick = { showSample = !showSample }) {
             Text(if (showSample) "Ẩn câu trả lời mẫu" else "Xem câu trả lời mẫu & hội thoại ngắn", fontSize = 12.sp)
         }
         if (showSample) {
             Card(
-                shape = RoundedCornerShape(14.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -663,7 +644,7 @@ private fun ModelDialogueStage(
                 Spacer(Modifier.width(6.dp))
                 Text(if (isPlayingSequence) "Dừng nghe" else "Nghe toàn bộ hội thoại", fontSize = 13.sp)
             }
-            OutlinedButton(onClick = { showVietnamese = !showVietnamese }) {
+            FilledTonalButton(onClick = { showVietnamese = !showVietnamese }) {
                 Text(if (showVietnamese) "Ẩn dịch Việt" else "Hiện dịch Việt", fontSize = 12.sp)
             }
         }
@@ -672,9 +653,9 @@ private fun ModelDialogueStage(
         d.lines.forEachIndexed { idx, line ->
             val isActive = idx == activeLineIndex
             Surface(
-                shape = RoundedCornerShape(14.dp),
-                color = if (isActive) TealContainer else Color.White,
-                border = BorderStroke(if (isActive) 1.5.dp else 1.dp, if (isActive) TealPrimary else BorderSubtle),
+                shape = RoundedCornerShape(16.dp),
+                color = if (isActive) TealContainer else FlatSurface,
+                border = if (isActive) BorderStroke(1.5.dp, TealPrimary) else null,
                 modifier = Modifier.fillMaxWidth().clickable { onPlayLine(line) }
             ) {
                 Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
@@ -691,9 +672,8 @@ private fun ModelDialogueStage(
         }
 
         Card(
-            shape = RoundedCornerShape(14.dp),
-            colors = CardDefaults.cardColors(containerColor = Color.White),
-            border = BorderStroke(1.dp, BorderSubtle)
+            shape = RoundedCornerShape(16.dp),
+            colors = CardDefaults.cardColors(containerColor = FlatSurface),
         ) {
             Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text("✨ Cụm quan trọng & Cách nói tự nhiên:", fontWeight = FontWeight.Bold, fontSize = 13.sp, color = TealPrimary)
@@ -727,9 +707,8 @@ private fun FinalChallengeStage(
 
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Card(
-            shape = RoundedCornerShape(18.dp),
-            colors = CardDefaults.cardColors(containerColor = Color.White),
-            border = BorderStroke(1.5.dp, TealPrimary)
+            shape = RoundedCornerShape(16.dp),
+            colors = CardDefaults.cardColors(containerColor = TealContainer.copy(alpha = 0.6f))
         ) {
             Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -785,7 +764,9 @@ private fun FinalChallengeStage(
                 }
 
                 if (showTyped) {
-                    OutlinedTextField(
+                    TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                         value = typed,
                         onValueChange = { typed = it },
                         label = { Text("Gõ bài nói tiếng Anh của bạn") },
@@ -811,7 +792,7 @@ private fun FinalChallengeStage(
                     Text("Đã lưu mẫu câu, từ vựng & lỗi hay gặp của bài này vào Trung tâm Ôn tập!", fontSize = 12.sp)
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Button(onClick = onOpenReviewCenter) { Text("Ôn tập ngay", fontSize = 12.sp) }
-                        OutlinedButton(onClick = onFinish) { Text("Về Lộ trình", fontSize = 12.sp) }
+                        FilledTonalButton(onClick = onFinish) { Text("Về Lộ trình", fontSize = 12.sp) }
                     }
                 }
             }
@@ -819,14 +800,13 @@ private fun FinalChallengeStage(
         }
 
         var showSample by remember(lesson.id) { mutableStateOf(false) }
-        OutlinedButton(onClick = { showSample = !showSample }) {
+        FilledTonalButton(onClick = { showSample = !showSample }) {
             Text(if (showSample) "Ẩn bài mẫu tham khảo" else "Xem bài mẫu tham khảo", fontSize = 12.sp)
         }
         if (showSample) {
             Card(
-                shape = RoundedCornerShape(14.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -840,5 +820,44 @@ private fun FinalChallengeStage(
                 }
             }
         }
+    }
+}
+
+/** Thanh tiến độ 9 bước: các đoạn mảnh liền nhau, chạm một đoạn để nhảy tới bước đó. */
+@Composable
+private fun LessonStepBar(currentStep: Int, onSelectStep: (Int) -> Unit) {
+    val section = LessonSectionType.fromStep(currentStep)
+    Column(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            LessonSectionType.entries.forEach { sec ->
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(20.dp)
+                        .clickable { onSelectStep(sec.stepNumber) },
+                    contentAlignment = Alignment.Center
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(5.dp)
+                            .clip(RoundedCornerShape(3.dp))
+                            .background(if (sec.stepNumber <= currentStep) TealPrimary else FlatSurface)
+                    )
+                }
+            }
+        }
+        Text(
+            text = "Bước $currentStep/9 · ${section.titleVi}",
+            fontSize = 13.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = TealPrimary
+        )
     }
 }
