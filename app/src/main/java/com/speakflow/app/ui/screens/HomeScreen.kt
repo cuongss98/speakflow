@@ -1,6 +1,8 @@
 package com.speakflow.app.ui.screens
 
-import androidx.compose.foundation.BorderStroke
+import com.speakflow.app.ui.theme.FlatFieldShape
+import com.speakflow.app.ui.theme.flatTextFieldColors
+import com.speakflow.app.ui.theme.FlatSurface
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -40,8 +42,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -65,28 +66,56 @@ import androidx.compose.ui.unit.sp
 import com.speakflow.app.data.model.PracticeMode
 import com.speakflow.app.data.model.ScenarioCategory
 import com.speakflow.app.data.model.SpeakingScenario
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.IndigoSecondary
 import com.speakflow.app.ui.theme.ScoreRed
 import com.speakflow.app.ui.theme.TealPrimary
 import com.speakflow.app.ui.viewmodel.SpeakFlowViewModel
 
+/** Tab "Học": thống kê gọn + lộ trình theo 3 nhóm trình độ. */
 @Composable
 fun HomeScreen(
     viewModel: SpeakFlowViewModel,
     academyViewModel: AcademyViewModel,
-    onOpenScenario: (String, PracticeMode) -> Unit,
     onOpenAcademyLesson: (String, Int?) -> Unit,
-    onOpenAcademyReview: () -> Unit,
-    onOpenAcademyProgress: () -> Unit
+    onOpenAcademyReview: () -> Unit
 ) {
-    val uiState by viewModel.uiState.collectAsState()
     val progress by viewModel.userProgress.collectAsState()
-    val allScenarios by viewModel.allScenarios.collectAsState()
-    val activeRoleplayMode by viewModel.roleplayEngine.activeModeLabel.collectAsState()
     val academyDash by academyViewModel.dashboardState.collectAsState()
 
-    var homeModeTab by remember { mutableIntStateOf(0) }
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(16.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item {
+            StatsRow(
+                streakDays = progress.streakDays,
+                avgScore = progress.averageScore,
+                speakingMinutes = (progress.totalSpeakingSeconds / 60L).toInt(),
+                troubleWordCount = progress.troubleWords.size
+            )
+        }
+
+        academyRoadmapItems(
+            dash = academyDash,
+            onSelectLevel = academyViewModel::selectLevel,
+            onOpenLesson = onOpenAcademyLesson,
+            onOpenReviewCenter = onOpenAcademyReview
+        )
+
+        item { Spacer(Modifier.height(12.dp)) }
+    }
+}
+
+/** Thư viện tình huống nhanh (dùng trong tab "Nói nhanh"). */
+@Composable
+fun ScenarioLibraryScreen(
+    viewModel: SpeakFlowViewModel,
+    onOpenScenario: (String, PracticeMode) -> Unit
+) {
+    val uiState by viewModel.uiState.collectAsState()
+    val allScenarios by viewModel.allScenarios.collectAsState()
+
     var showCreateDialog by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
 
@@ -111,43 +140,6 @@ fun HomeScreen(
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         item {
-            HeroBanner(
-                streakDays = progress.streakDays,
-                avgScore = progress.averageScore,
-                speakingMinutes = (progress.totalSpeakingSeconds / 60L).toInt(),
-                troubleWordCount = progress.troubleWords.size,
-                activeModeLabel = activeRoleplayMode
-            )
-        }
-
-        item {
-            TabRow(selectedTabIndex = homeModeTab) {
-                Tab(
-                    selected = homeModeTab == 0,
-                    onClick = { homeModeTab = 0 },
-                    text = { Text("Lộ trình 350–990", fontSize = 13.sp, fontWeight = FontWeight.SemiBold) }
-                )
-                Tab(
-                    selected = homeModeTab == 1,
-                    onClick = { homeModeTab = 1 },
-                    text = { Text("Tình huống nhanh (${allScenarios.size})", fontSize = 13.sp, fontWeight = FontWeight.SemiBold) }
-                )
-            }
-        }
-
-        if (homeModeTab == 0) {
-            academyRoadmapItems(
-                dash = academyDash,
-                isLessonUnlocked = academyViewModel::isLessonUnlocked,
-                onSelectLevel = academyViewModel::selectLevel,
-                onToggleUnlockAll = academyViewModel::toggleUnlockAll,
-                onSelectPillar = academyViewModel::setPillarFilter,
-                onOpenLesson = onOpenAcademyLesson,
-                onOpenReviewCenter = onOpenAcademyReview,
-                onOpenProgress = onOpenAcademyProgress
-            )
-        } else {
-        item {
             Column {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -155,7 +147,7 @@ fun HomeScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = "Thư viện tình huống",
+                        text = "Tình huống (${allScenarios.size})",
                         style = MaterialTheme.typography.titleLarge
                     )
                     FilledTonalButton(
@@ -168,13 +160,14 @@ fun HomeScreen(
                     }
                 }
                 Spacer(Modifier.height(8.dp))
-                OutlinedTextField(
+                TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                     value = searchQuery,
                     onValueChange = { searchQuery = it },
-                    placeholder = { Text("Tìm bài theo chủ đề, ngữ cảnh (VD: sân bay, PR, RFQ...)", fontSize = 13.sp) },
+                    placeholder = { Text("Tìm theo chủ đề, ngữ cảnh (VD: sân bay, họp...)", fontSize = 13.sp) },
                     leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null, modifier = Modifier.size(18.dp)) },
                     singleLine = true,
-                    shape = RoundedCornerShape(14.dp),
                     modifier = Modifier.fillMaxWidth()
                 )
                 Spacer(Modifier.height(8.dp))
@@ -183,7 +176,7 @@ fun HomeScreen(
                         FilterChip(
                             selected = uiState.selectedCategoryFilter == null,
                             onClick = { viewModel.setCategoryFilter(null) },
-                            label = { Text("Tất cả (${allScenarios.size})") }
+                            label = { Text("Tất cả") }
                         )
                     }
                     item {
@@ -206,7 +199,7 @@ fun HomeScreen(
                         FilterChip(
                             selected = uiState.selectedCategoryFilter == ScenarioCategory.TECH_IT,
                             onClick = { viewModel.setCategoryFilter(ScenarioCategory.TECH_IT) },
-                            label = { Text("Công nghệ IT") },
+                            label = { Text("Công nghệ") },
                             leadingIcon = { Icon(Icons.Rounded.Code, null, modifier = Modifier.size(16.dp)) }
                         )
                     }
@@ -240,7 +233,7 @@ fun HomeScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = "${category.labelVi} · ${category.labelEn}",
+                        text = category.labelVi,
                         style = MaterialTheme.typography.titleMedium,
                         color = TealPrimary
                     )
@@ -262,7 +255,6 @@ fun HomeScreen(
                     } else null
                 )
             }
-        }
         }
 
         item { Spacer(Modifier.height(12.dp)) }
@@ -297,7 +289,9 @@ private fun CreateCustomScenarioDialog(
         title = { Text("Tạo kịch bản cá nhân (Không giới hạn)", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(
+                TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                     value = title,
                     onValueChange = { title = it },
                     label = { Text("Tên tình huống (VD: Đàm phán hợp đồng Q4)") },
@@ -313,14 +307,18 @@ private fun CreateCustomScenarioDialog(
                         )
                     }
                 }
-                OutlinedTextField(
+                TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                     value = partnerRole,
                     onValueChange = { partnerRole = it },
                     label = { Text("Vai đối thoại (VD: Supplier / CTO)") },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth()
                 )
-                OutlinedTextField(
+                TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                     value = sentences,
                     onValueChange = { sentences = it },
                     label = { Text("Các câu tiếng Anh muốn luyện (mỗi dòng 1 câu)") },
@@ -329,7 +327,9 @@ private fun CreateCustomScenarioDialog(
                     maxLines = 6,
                     modifier = Modifier.fillMaxWidth()
                 )
-                OutlinedTextField(
+                TextField(
+                    colors = flatTextFieldColors(),
+                    shape = FlatFieldShape,
                     value = contextVi,
                     onValueChange = { contextVi = it },
                     label = { Text("Ghi chú ngắn (tùy chọn)") },
@@ -353,80 +353,31 @@ private fun CreateCustomScenarioDialog(
 }
 
 @Composable
-private fun HeroBanner(
+private fun StatsRow(
     streakDays: Int,
     avgScore: Int,
     speakingMinutes: Int,
-    troubleWordCount: Int,
-    activeModeLabel: String
+    troubleWordCount: Int
 ) {
-    Box(
+    Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(
-                brush = Brush.linearGradient(listOf(TealPrimary, Color(0xFF115E59), IndigoSecondary)),
-                shape = RoundedCornerShape(20.dp)
-            )
-            .padding(18.dp)
+            .background(FlatSurface, RoundedCornerShape(16.dp))
+            .padding(vertical = 14.dp, horizontal = 12.dp),
+        horizontalArrangement = Arrangement.SpaceEvenly
     ) {
-        Column {
-            Surface(
-                shape = RoundedCornerShape(50),
-                color = Color.White.copy(alpha = 0.18f)
-            ) {
-                Row(
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.OfflineBolt,
-                        contentDescription = null,
-                        tint = Color(0xFF99F6E4),
-                        modifier = Modifier.size(15.dp)
-                    )
-                    Spacer(Modifier.width(4.dp))
-                    Text(
-                        text = "Personal Full Edition · $activeModeLabel",
-                        color = Color.White,
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Medium
-                    )
-                }
-            }
-
-            Spacer(Modifier.height(10.dp))
-            Text(
-                text = "SpeakFlow AI Coach",
-                color = Color.White,
-                fontSize = 23.sp,
-                fontWeight = FontWeight.ExtraBold
-            )
-            Text(
-                text = "Full offline không giới hạn · Đời thường, Công sở, IT & Thu mua.",
-                color = Color.White.copy(alpha = 0.88f),
-                fontSize = 13.sp,
-                lineHeight = 18.sp
-            )
-
-            Spacer(Modifier.height(14.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                HeroStat("Chuỗi ngày", "${streakDays}d")
-                HeroStat("Điểm TB", if (avgScore > 0) "$avgScore" else "--")
-                HeroStat("Đã nói", "${speakingMinutes}p")
-                HeroStat("Từ cần sửa", "$troubleWordCount")
-            }
-        }
+        StatItem("Chuỗi ngày", "${streakDays}")
+        StatItem("Điểm TB", if (avgScore > 0) "$avgScore" else "--")
+        StatItem("Phút nói", "$speakingMinutes")
+        StatItem("Từ cần sửa", "$troubleWordCount")
     }
 }
 
 @Composable
-private fun HeroStat(label: String, value: String) {
+private fun StatItem(label: String, value: String) {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
-        Text(label, color = Color.White.copy(alpha = 0.78f), fontSize = 11.sp)
+        Text(value, color = TealPrimary, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+        Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 11.sp)
     }
 }
 
@@ -447,9 +398,8 @@ private fun ScenarioCard(
 
     Card(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(18.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(
@@ -460,7 +410,7 @@ private fun ScenarioCard(
                 Surface(shape = RoundedCornerShape(8.dp), color = badgeBg) {
                     val contextPart = if (scenario.contextTagVi.isNotBlank()) " · ${scenario.contextTagVi}" else ""
                     Text(
-                        text = "${scenario.category.labelVi}$contextPart · ${scenario.level.label.substringBefore(" ")}",
+                        text = "${scenario.category.labelVi}$contextPart",
                         color = badgeFg,
                         fontSize = 11.sp,
                         fontWeight = FontWeight.SemiBold,
@@ -514,7 +464,7 @@ private fun ScenarioCard(
                     Spacer(Modifier.width(4.dp))
                     Text("Sửa phát âm", fontSize = 13.sp)
                 }
-                OutlinedButton(
+                FilledTonalButton(
                     onClick = onStartRoleplay,
                     modifier = Modifier.weight(1f),
                     shape = RoundedCornerShape(12.dp)

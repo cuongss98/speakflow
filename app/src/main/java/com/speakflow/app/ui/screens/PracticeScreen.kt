@@ -1,10 +1,10 @@
 package com.speakflow.app.ui.screens
 
+import com.speakflow.app.ui.theme.FlatSurface
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -42,7 +42,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
@@ -69,7 +68,6 @@ import com.speakflow.app.data.model.WordFeedback
 import com.speakflow.app.ui.components.MicControlPanel
 import com.speakflow.app.ui.components.ScoreSummaryCard
 import com.speakflow.app.ui.components.WordPronunciationHeatmap
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.ScoreAmberBg
 import com.speakflow.app.ui.theme.ScoreRed
 import com.speakflow.app.ui.theme.ScoreRedBg
@@ -178,7 +176,7 @@ fun PracticeScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 16.dp, vertical = 6.dp),
-                    shape = RoundedCornerShape(10.dp)
+                    shape = RoundedCornerShape(12.dp)
                 ) {
                     Text(
                         text = speechError.orEmpty(),
@@ -223,6 +221,17 @@ fun PracticeScreen(
 }
 
 @Composable
+private fun EmptyPracticeNotice(message: String) {
+    Box(modifier = Modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
+        Text(
+            text = message,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+@Composable
 private fun ShadowingModeContent(
     viewModel: SpeakFlowViewModel,
     isListening: Boolean,
@@ -236,7 +245,11 @@ private fun ShadowingModeContent(
     val hasSelfRecording by viewModel.speechEngine.audioRecorder.hasLastRecording.collectAsState()
     val isPlayingSelf by viewModel.speechEngine.audioRecorder.isPlayingBack.collectAsState()
     val phrases = uiState.scenario.shadowingPhrases
-    val phrase = phrases[uiState.phraseIndex]
+    val phrase = phrases.getOrNull(uiState.phraseIndex) ?: phrases.firstOrNull()
+    if (phrase == null) {
+        EmptyPracticeNotice("Kịch bản này chưa có câu luyện shadowing.")
+        return
+    }
     var selectedWordTip by remember(uiState.phraseIndex, uiState.lastReport) {
         mutableStateOf<WordFeedback?>(null)
     }
@@ -258,7 +271,7 @@ private fun ShadowingModeContent(
                         style = MaterialTheme.typography.labelMedium,
                         color = TealPrimary
                     )
-                    OutlinedButton(
+                    FilledTonalButton(
                         onClick = { viewModel.nextPhrase() },
                         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp)
                     ) {
@@ -270,9 +283,8 @@ private fun ShadowingModeContent(
 
             item {
                 Card(
-                    shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                    border = BorderStroke(1.dp, BorderSubtle)
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = FlatSurface),
                 ) {
                     Column(modifier = Modifier.padding(16.dp)) {
                         Text(
@@ -301,7 +313,7 @@ private fun ShadowingModeContent(
                                 Spacer(Modifier.width(6.dp))
                                 Text("Nghe mẫu", fontSize = 13.sp)
                             }
-                            OutlinedButton(onClick = { viewModel.speakText(phrase.english, slow = true) }) {
+                            FilledTonalButton(onClick = { viewModel.speakText(phrase.english, slow = true) }) {
                                 Icon(Icons.Rounded.SlowMotionVideo, contentDescription = null, modifier = Modifier.size(18.dp))
                                 Spacer(Modifier.width(6.dp))
                                 Text("Nghe chậm", fontSize = 13.sp)
@@ -310,7 +322,7 @@ private fun ShadowingModeContent(
 
                         Spacer(Modifier.height(8.dp))
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            OutlinedButton(onClick = onSelfRecordClick) {
+                            FilledTonalButton(onClick = onSelfRecordClick) {
                                 Icon(
                                     imageVector = if (uiState.isRecordingSelfCompare) Icons.Rounded.Stop else Icons.Rounded.Mic,
                                     contentDescription = null,
@@ -334,7 +346,7 @@ private fun ShadowingModeContent(
 
                         Spacer(Modifier.height(12.dp))
                         Surface(
-                            shape = RoundedCornerShape(10.dp),
+                            shape = RoundedCornerShape(12.dp),
                             color = ScoreAmberBg.copy(alpha = 0.6f)
                         ) {
                             Column(modifier = Modifier.padding(10.dp)) {
@@ -355,8 +367,7 @@ private fun ShadowingModeContent(
                 item {
                     Card(
                         shape = RoundedCornerShape(16.dp),
-                        colors = CardDefaults.cardColors(containerColor = Color.White),
-                        border = BorderStroke(1.dp, BorderSubtle)
+                        colors = CardDefaults.cardColors(containerColor = FlatSurface),
                     ) {
                         Column(modifier = Modifier.padding(14.dp)) {
                             Text(
@@ -383,7 +394,7 @@ private fun ShadowingModeContent(
                                 if (tapped.coachingTipVi != null) {
                                     Spacer(Modifier.height(10.dp))
                                     Surface(
-                                        shape = RoundedCornerShape(10.dp),
+                                        shape = RoundedCornerShape(12.dp),
                                         color = ScoreRedBg.copy(alpha = 0.65f)
                                     ) {
                                         Text(
@@ -402,8 +413,7 @@ private fun ShadowingModeContent(
                     item {
                         Card(
                             shape = RoundedCornerShape(16.dp),
-                            colors = CardDefaults.cardColors(containerColor = Color.White),
-                            border = BorderStroke(1.dp, BorderSubtle)
+                            colors = CardDefaults.cardColors(containerColor = FlatSurface),
                         ) {
                             Column(
                                 modifier = Modifier.padding(14.dp),
@@ -412,7 +422,7 @@ private fun ShadowingModeContent(
                                 Text("Lỗi phát âm cần sửa ngay", style = MaterialTheme.typography.titleMedium, fontSize = 14.sp)
                                 report.topIssues.forEach { issue ->
                                     Surface(
-                                        shape = RoundedCornerShape(10.dp),
+                                        shape = RoundedCornerShape(12.dp),
                                         color = MaterialTheme.colorScheme.surfaceVariant
                                     ) {
                                         Column(modifier = Modifier.fillMaxWidth().padding(10.dp)) {
@@ -446,7 +456,7 @@ private fun ShadowingModeContent(
             }
         }
 
-        Surface(shadowElevation = 8.dp, color = Color.White) {
+        Surface(color = FlatSurface) {
             MicControlPanel(
                 isListening = isListening,
                 isProcessing = isProcessing,
@@ -471,7 +481,11 @@ private fun RoleplayModeContent(
 ) {
     val uiState by viewModel.uiState.collectAsState()
     val turns = uiState.scenario.dialogueTurns
-    val currentTurn = turns.getOrElse(uiState.roleplayTurnIndex) { turns.last() }
+    val currentTurn = turns.getOrNull(uiState.roleplayTurnIndex) ?: turns.lastOrNull()
+    if (currentTurn == null) {
+        EmptyPracticeNotice("Kịch bản này chưa có lượt hội thoại.")
+        return
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         Row(
@@ -532,7 +546,7 @@ private fun RoleplayModeContent(
             if (uiState.showRoleplayHint && !uiState.isAiThinking && !uiState.roleplayFinished) {
                 item {
                     Card(
-                        shape = RoundedCornerShape(14.dp),
+                        shape = RoundedCornerShape(16.dp),
                         colors = CardDefaults.cardColors(containerColor = ScoreAmberBg.copy(alpha = 0.55f))
                     ) {
                         Column(modifier = Modifier.padding(12.dp)) {
@@ -547,7 +561,7 @@ private fun RoleplayModeContent(
             }
         }
 
-        Surface(shadowElevation = 8.dp, color = Color.White) {
+        Surface(color = FlatSurface) {
             MicControlPanel(
                 isListening = isListening,
                 isProcessing = isProcessing,
@@ -577,8 +591,7 @@ private fun RoleplayBubble(
                 bottomStart = if (message.isUser) 16.dp else 4.dp,
                 bottomEnd = if (message.isUser) 4.dp else 16.dp
             ),
-            color = if (message.isUser) TealPrimary else Color.White,
-            border = if (message.isUser) null else BorderStroke(1.dp, BorderSubtle),
+            color = if (message.isUser) TealPrimary else FlatSurface,
             modifier = Modifier.fillMaxWidth(0.9f)
         ) {
             Column(modifier = Modifier.padding(12.dp)) {
@@ -615,8 +628,7 @@ private fun RoleplayBubble(
             Card(
                 modifier = Modifier.fillMaxWidth(0.92f),
                 shape = RoundedCornerShape(12.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     if (message.pronunciationScore != null) {
@@ -675,9 +687,8 @@ private fun FreeTalkModeContent(
         ) {
             item {
                 Card(
-                    shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                    border = BorderStroke(1.dp, BorderSubtle)
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = FlatSurface),
                 ) {
                     Column(modifier = Modifier.padding(16.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -713,8 +724,7 @@ private fun FreeTalkModeContent(
                 item {
                     Card(
                         shape = RoundedCornerShape(16.dp),
-                        colors = CardDefaults.cardColors(containerColor = Color.White),
-                        border = BorderStroke(1.dp, BorderSubtle)
+                        colors = CardDefaults.cardColors(containerColor = FlatSurface),
                     ) {
                         Column(modifier = Modifier.padding(14.dp)) {
                             Text("Nội dung bạn đã nói:", fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
@@ -735,7 +745,7 @@ private fun FreeTalkModeContent(
             }
         }
 
-        Surface(shadowElevation = 8.dp, color = Color.White) {
+        Surface(color = FlatSurface) {
             MicControlPanel(
                 isListening = isListening,
                 isProcessing = isProcessing,

@@ -93,7 +93,7 @@ fun AppUpdateDialog(
                     }
 
                     UpdatePhase.UP_TO_DATE -> {
-                        Surface(shape = RoundedCornerShape(10.dp), color = ScoreGreenBg) {
+                        Surface(shape = RoundedCornerShape(12.dp), color = ScoreGreenBg) {
                             Row(
                                 modifier = Modifier.fillMaxWidth().padding(10.dp),
                                 verticalAlignment = Alignment.CenterVertically
@@ -111,7 +111,7 @@ fun AppUpdateDialog(
 
                     UpdatePhase.UPDATE_AVAILABLE -> {
                         val remote = state.remoteVersion
-                        Surface(shape = RoundedCornerShape(10.dp), color = ScoreAmberBg) {
+                        Surface(shape = RoundedCornerShape(12.dp), color = ScoreAmberBg) {
                             Column(
                                 modifier = Modifier.fillMaxWidth().padding(10.dp),
                                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -151,7 +151,7 @@ fun AppUpdateDialog(
                     }
 
                     UpdatePhase.READY_TO_INSTALL -> {
-                        Surface(shape = RoundedCornerShape(10.dp), color = ScoreGreenBg) {
+                        Surface(shape = RoundedCornerShape(12.dp), color = ScoreGreenBg) {
                             Column(
                                 modifier = Modifier.fillMaxWidth().padding(10.dp),
                                 verticalArrangement = Arrangement.spacedBy(4.dp)
@@ -172,7 +172,7 @@ fun AppUpdateDialog(
                     }
 
                     UpdatePhase.ERROR -> {
-                        Surface(shape = RoundedCornerShape(10.dp), color = ScoreRedBg) {
+                        Surface(shape = RoundedCornerShape(12.dp), color = ScoreRedBg) {
                             Row(
                                 modifier = Modifier.fillMaxWidth().padding(10.dp),
                                 verticalAlignment = Alignment.CenterVertically

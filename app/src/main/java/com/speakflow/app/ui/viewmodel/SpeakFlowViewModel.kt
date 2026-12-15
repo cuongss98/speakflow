@@ -16,6 +16,7 @@ import com.speakflow.app.data.model.WordAssessmentStatus
 import com.speakflow.app.data.repository.CurriculumRepository
 import com.speakflow.app.data.repository.DeviceHardwareInfo
 import com.speakflow.app.engine.EnglishAccent
+import com.speakflow.app.engine.MIC_START_FAILED_MESSAGE
 import com.speakflow.app.engine.PhonemeDictionary
 import com.speakflow.app.engine.PronunciationAnalyzer
 import kotlinx.coroutines.Job
@@ -206,7 +207,9 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
 
     fun nextPhrase() {
         val state = _uiState.value
-        val nextIdx = (state.phraseIndex + 1) % state.scenario.shadowingPhrases.size
+        val count = state.scenario.shadowingPhrases.size
+        if (count == 0) return
+        val nextIdx = (state.phraseIndex + 1) % count
         selectPhrase(nextIdx)
     }
 
@@ -217,7 +220,7 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
             return
         }
         ttsEngine.stop()
-        val phrase = _uiState.value.scenario.shadowingPhrases[_uiState.value.phraseIndex]
+        val phrase = _uiState.value.scenario.shadowingPhrases.getOrNull(_uiState.value.phraseIndex) ?: return
         speechEngine.startListening(locale = ttsEngine.accent.value.locale) { result ->
             val report = PronunciationAnalyzer.analyzeShadowing(
                 targetText = phrase.english,
@@ -242,9 +245,10 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
         if (_uiState.value.isRecordingSelfCompare) {
             speechEngine.audioRecorder.stopRecording()
             _uiState.update { it.copy(isRecordingSelfCompare = false) }
-        } else {
-            speechEngine.audioRecorder.startRecording()
+        } else if (speechEngine.audioRecorder.startRecording()) {
             _uiState.update { it.copy(isRecordingSelfCompare = true) }
+        } else {
+            speechEngine.reportError(MIC_START_FAILED_MESSAGE)
         }
     }
 
@@ -285,7 +289,7 @@ class SpeakFlowViewModel(application: Application) : AndroidViewModel(applicatio
     ) {
         val state = _uiState.value
         val turns = state.scenario.dialogueTurns
-        val currentTurn = turns.getOrElse(state.roleplayTurnIndex) { turns.last() }
+        val currentTurn = turns.getOrNull(state.roleplayTurnIndex) ?: turns.lastOrNull() ?: return
         val nextTurn = turns.getOrNull(state.roleplayTurnIndex + 1)
 
         val report = PronunciationAnalyzer.analyzeShadowing(

@@ -22,6 +22,7 @@ import com.speakflow.app.engine.AssetAudioPlayer
 import com.speakflow.app.engine.EnglishAccent
 import com.speakflow.app.engine.ExerciseEvaluationResult
 import com.speakflow.app.engine.LearningRecommendation
+import com.speakflow.app.engine.MIC_START_FAILED_MESSAGE
 import com.speakflow.app.engine.PronunciationAnalyzer
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -144,18 +145,9 @@ class AcademyViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
-    fun toggleUnlockAll() {
-        viewModelScope.launch {
-            progressRepo.setUnlockAllLessons(!academyProgress.value.unlockAllLessons)
-        }
-    }
-
     fun setPillarFilter(pillar: AcademyPillarId?) {
         _pillarFilter.value = pillar
     }
-
-    fun isLessonUnlocked(summary: AcademyLessonSummary): Boolean =
-        academyRepo.isLessonUnlocked(summary, academyProgress.value)
 
     fun openLesson(lessonId: String, requestedStep: Int? = null) {
         stopAllMediaAndTimers()
@@ -200,15 +192,19 @@ class AcademyViewModel(application: Application) : AndroidViewModel(application)
         dialogueSequenceJob?.cancel()
         _lessonUi.update { it.copy(isPlayingDialogueSequence = false, activeDialogueLineIndex = -1) }
         if (!audioAssetPath.isNullOrBlank()) {
-            try {
-                val fd = app.assets.openFd(audioAssetPath)
-                assetAudioPlayer.play(audioAssetPath) { fd }
-                return
-            } catch (_: Exception) {
-                // Fall back to offline TTS if asset path not bundled
-            }
+            // Falls back to offline TTS when the file is missing, cannot be opened, or fails mid-playback.
+            val started = assetAudioPlayer.play(
+                id = audioAssetPath,
+                open = { app.assets.openFd(audioAssetPath) },
+                onPlaybackError = { speakWithTts(text, slow) }
+            )
+            if (started) return
         }
         assetAudioPlayer.stop()
+        speakWithTts(text, slow)
+    }
+
+    private fun speakWithTts(text: String, slow: Boolean) {
         if (slow) ttsEngine.speakWordSlowly(text) else ttsEngine.speak(text)
     }
 
@@ -261,9 +257,10 @@ class AcademyViewModel(application: Application) : AndroidViewModel(application)
         if (_lessonUi.value.isRecordingSelfCompare) {
             speechEngine.audioRecorder.stopRecording()
             _lessonUi.update { it.copy(isRecordingSelfCompare = false) }
-        } else {
-            speechEngine.audioRecorder.startRecording()
+        } else if (speechEngine.audioRecorder.startRecording()) {
             _lessonUi.update { it.copy(isRecordingSelfCompare = true) }
+        } else {
+            speechEngine.reportError(MIC_START_FAILED_MESSAGE)
         }
     }
 

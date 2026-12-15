@@ -701,9 +701,10 @@ object AcademyRecommendationEngine {
         }
 
         // 5. Next lesson in current level or Level-Up readiness
+        val currentGroup = state.currentLevel.group
         val currentLevelLessons = index.lessons
-            .filter { it.levelId == state.currentLevel }
-            .sortedBy { it.orderInLevel }
+            .filter { it.levelId.group == currentGroup }
+            .sortedBy { it.levelId.order * 1000 + it.orderInLevel }
         val nextUnfinished = currentLevelLessons.firstOrNull { summary ->
             state.lessonRecords[summary.id]?.status != LessonProgressStatus.COMPLETED &&
                 summary.id != activeId
@@ -718,13 +719,14 @@ object AcademyRecommendationEngine {
                 lessonId = nextUnfinished.id,
                 startStep = LessonSectionType.WARM_UP.stepNumber
             )
-        } else if (currentLevelLessons.isNotEmpty() && state.currentLevel.order < SpeakingLevelId.PROFICIENT.order) {
-            val nextLevel = SpeakingLevelId.fromOrder(state.currentLevel.order + 1)
+        } else if (currentLevelLessons.isNotEmpty() && currentGroup.next != null) {
+            val nextGroup = currentGroup.next!!
+            val nextLevel = nextGroup.levels.first()
             recs += LearningRecommendation(
                 id = "rec_level_up_${nextLevel.name}",
                 kind = RecommendationKind.LEVEL_UP_READY,
-                titleVi = "Sẵn sàng lên tầng ${nextLevel.shortTitle} (TOEIC ${nextLevel.toeicRange})",
-                reasonVi = "Bạn đã hoàn thành toàn bộ bài ở mức ${state.currentLevel.shortTitle}!",
+                titleVi = "Sẵn sàng lên nhóm ${nextGroup.titleVi}",
+                reasonVi = "Bạn đã hoàn thành toàn bộ bài ở nhóm ${currentGroup.titleVi}!",
                 actionLabelVi = "Nâng cấp",
                 targetLevel = nextLevel
             )

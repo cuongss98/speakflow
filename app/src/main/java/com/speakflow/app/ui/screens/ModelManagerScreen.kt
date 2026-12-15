@@ -1,8 +1,8 @@
 package com.speakflow.app.ui.screens
 
+import com.speakflow.app.ui.theme.FlatSurface
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -28,7 +28,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -41,7 +41,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.speakflow.app.data.model.OfflineModelPack
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.ScoreAmber
 import com.speakflow.app.ui.theme.ScoreAmberBg
 import com.speakflow.app.ui.theme.ScoreGreen
@@ -72,7 +71,7 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Text("Quản lý AI Offline", style = MaterialTheme.typography.headlineSmall)
+            Text("Quản lý AI không cần mạng", style = MaterialTheme.typography.headlineSmall)
             Spacer(Modifier.height(4.dp))
             Text(
                 text = "Gói lõi đã sẵn sàng dùng offline ngay lập tức. Bạn có thể tải thêm các mô hình nâng cao (1 lần duy nhất qua Wi-Fi) để tăng độ chính xác và mở khóa AI chat tự do.",
@@ -84,8 +83,7 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
         item {
             Card(
                 shape = RoundedCornerShape(16.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -105,13 +103,13 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                     )
                     Text("• STT hiện tại: $sttLabel", fontSize = 13.sp)
                     Text("• TTS hiện tại: $ttsLabel", fontSize = 13.sp)
-                    OutlinedButton(
+                    FilledTonalButton(
                         onClick = { viewModel.speakText("Hello! SpeakFlow offline voice is ready to practice with you.") },
                         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)
                     ) {
                         Text("Nghe thử giọng TTS", fontSize = 12.sp)
                     }
-                    Text("• Roleplay AI: $roleplayLabel", fontSize = 13.sp)
+                    Text("• Nhập vai AI: $roleplayLabel", fontSize = 13.sp)
 
                     Surface(
                         shape = RoundedCornerShape(8.dp),
@@ -121,7 +119,7 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
                             text = if (hw.supportsLocalLlm) {
                                 "Thiết bị đủ RAM (>= 6GB) để chạy Local LLM Gemma 2B offline mượt mà."
                             } else {
-                                "Thiết bị RAM < 6GB: khuyên dùng chế độ Hybrid Nhẹ (Whisper + Smart Roleplay) để chạy nhanh & tiết kiệm pin."
+                                "Thiết bị RAM < 6GB: khuyên dùng chế độ Hybrid Nhẹ (Whisper + Nhập vai thông minh) để chạy nhanh & tiết kiệm pin."
                             },
                             fontSize = 12.sp,
                             color = if (hw.supportsLocalLlm) ScoreGreen else ScoreAmber,
@@ -145,21 +143,20 @@ fun ModelManagerScreen(viewModel: SpeakFlowViewModel) {
         item {
             Card(
                 shape = RoundedCornerShape(16.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BorderSubtle)
+                colors = CardDefaults.cardColors(containerColor = FlatSurface),
             ) {
                 Column(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Sao lưu dữ liệu cá nhân (Offline JSON)", style = MaterialTheme.typography.titleMedium)
+                    Text("Sao lưu dữ liệu cá nhân (tệp JSON)", style = MaterialTheme.typography.titleMedium)
                     Text(
                         text = "Xuất toàn bộ tiến độ học, sổ lỗi phát âm và các kịch bản bạn tự tạo ra file JSON ở vị trí bạn chọn, hoặc khôi phục từ file đã xuất trước đó.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton(onClick = { exportLauncher.launch("speakflow_personal_backup.json") }) {
+                        FilledTonalButton(onClick = { exportLauncher.launch("speakflow_personal_backup.json") }) {
                             Text("Xuất sao lưu", fontSize = 13.sp)
                         }
-                        OutlinedButton(onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) }) {
+                        FilledTonalButton(onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) }) {
                             Text("Khôi phục", fontSize = 13.sp)
                         }
                     }
@@ -186,8 +183,7 @@ private fun ModelPackCard(
 
     Card(
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(14.dp)) {
             Row(
@@ -230,7 +226,7 @@ private fun ModelPackCard(
                             Text("Đã cài offline", color = ScoreGreen, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
                         }
                     }
-                    OutlinedButton(onClick = onDelete) {
+                    FilledTonalButton(onClick = onDelete) {
                         Icon(Icons.Rounded.Delete, contentDescription = null, modifier = Modifier.size(16.dp))
                         Spacer(Modifier.width(4.dp))
                         Text("Xóa gói", fontSize = 12.sp)
@@ -250,7 +246,7 @@ private fun ModelPackCard(
                         Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(16.dp))
                         Spacer(Modifier.width(6.dp))
                         Text(
-                            text = if (pack.isDownloading) "Đang tải..." else "Tải về dùng Offline",
+                            text = if (pack.isDownloading) "Đang tải..." else "Tải về dùng không cần mạng",
                             fontSize = 13.sp
                         )
                     }

@@ -205,11 +205,20 @@ class AcademyContentAndEngineTest {
         assertEquals(1, updatedReview.masteryLevel)
         assertTrue(updatedReview.nextReviewEpochDay > day + 1)
 
-        // Completing all level 1 lessons recommends leveling up to Elementary
+        // Nhóm "Cơ bản" gộp Foundation + Elementary: hoàn thành mức 1 thì gợi ý bài kế tiếp trong cùng nhóm
         state = completeAcademyLesson(state, lesson2, finalScore = 88, dimensionScore = dims, durationSec = 390L, todayEpochDay = day)
         state = completeAcademyLesson(state, lesson3, finalScore = 90, dimensionScore = dims, durationSec = 410L, todayEpochDay = day)
+        val recsSameGroup = AcademyRecommendationEngine.buildRecommendations(state, index, day)
+        assertTrue(recsSameGroup.none { it.kind == RecommendationKind.LEVEL_UP_READY })
+        assertTrue(recsSameGroup.any { it.kind == RecommendationKind.NEXT_LESSON })
+
+        // Hoàn thành toàn bộ nhóm Cơ bản thì gợi ý lên nhóm Trung cấp
+        for (id in listOf("L2_U1_COLLEAGUES", "L2_U2_PLANS_FOOD", "L2_U3_TRAVEL_HOTELS")) {
+            val lesson = allLessons.first { it.id == id }
+            state = completeAcademyLesson(state, lesson, finalScore = 88, dimensionScore = dims, durationSec = 400L, todayEpochDay = day)
+        }
         val recsLevelUp = AcademyRecommendationEngine.buildRecommendations(state, index, day)
-        assertTrue(recsLevelUp.any { it.kind == RecommendationKind.LEVEL_UP_READY && it.targetLevel == SpeakingLevelId.ELEMENTARY })
+        assertTrue(recsLevelUp.any { it.kind == RecommendationKind.LEVEL_UP_READY && it.targetLevel == SpeakingLevelId.PRE_INTERMEDIATE })
 
         // Backward compatibility: older v1 JSON (with schemaVersion = 1 or omitted) without academyProgress decodes cleanly
         val v1Json = """

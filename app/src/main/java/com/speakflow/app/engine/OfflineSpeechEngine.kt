@@ -57,6 +57,11 @@ class OfflineSpeechEngine(
     private val _errorMessage = MutableStateFlow<String?>(null)
     val errorMessage: StateFlow<String?> = _errorMessage.asStateFlow()
 
+    /** Shows a microphone/audio problem from outside the recognizer (e.g. the self-compare recorder). */
+    fun reportError(message: String) {
+        _errorMessage.value = message
+    }
+
     private val _activeEngineLabel = MutableStateFlow("Android Offline STT")
     val activeEngineLabel: StateFlow<String> = _activeEngineLabel.asStateFlow()
 
@@ -409,6 +414,9 @@ class OfflineSpeechEngine(
 }
 
 private const val OFFLINE_RETRY_COOLDOWN_MS = 10 * 60 * 1000L
+
+internal const val MIC_START_FAILED_MESSAGE =
+    "Không bật được micro để ghi âm. Hãy kiểm tra quyền Micro hoặc đóng ứng dụng khác đang dùng micro."
 
 internal const val SHERPA_DECODER_IMPLEMENTED = true
 private const val WHISPER_MAX_CHUNK_SEC = 28

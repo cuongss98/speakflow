@@ -21,10 +21,19 @@ class AssetAudioPlayer {
     private val _state = MutableStateFlow(State())
     val state: StateFlow<State> = _state.asStateFlow()
 
-    fun play(id: String, open: () -> AssetFileDescriptor) {
+    /**
+     * Starts playback. Returns false if the file could not be opened or started.
+     * [onPlaybackError] runs only for errors after playback started (e.g. a corrupt stream),
+     * so a caller can fall back to TTS in both cases without speaking twice.
+     */
+    fun play(
+        id: String,
+        open: () -> AssetFileDescriptor,
+        onPlaybackError: (() -> Unit)? = null
+    ): Boolean {
         stop()
         val mp = MediaPlayer()
-        try {
+        return try {
             mp.setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
@@ -33,10 +42,12 @@ class AssetAudioPlayer {
             )
             open().use { fd -> mp.setDataSource(fd.fileDescriptor, fd.startOffset, fd.length) }
             mp.setOnCompletionListener { if (player === it) stop() }
-            mp.setOnErrorListener { _, what, extra ->
+            mp.setOnErrorListener { failed, what, extra ->
                 Log.w(TAG, "playback error $what/$extra for $id")
+                val wasCurrent = player === failed
                 stop()
                 _state.value = _state.value.copy(error = "Không phát được audio ($what)")
+                if (wasCurrent) onPlaybackError?.invoke()
                 true
             }
             mp.prepare()
@@ -44,10 +55,12 @@ class AssetAudioPlayer {
             mp.start()
             player = mp
             _state.value = _state.value.copy(playingId = id, error = null)
+            true
         } catch (e: Exception) {
             Log.w(TAG, "cannot play $id", e)
             mp.release()
             _state.value = _state.value.copy(playingId = null, error = "Không mở được audio: ${e.message}")
+            false
         }
     }
 

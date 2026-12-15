@@ -1,10 +1,10 @@
 package com.speakflow.app.ui.screens
 
+import com.speakflow.app.ui.theme.FlatSurface
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -31,7 +31,7 @@ import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -49,7 +49,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import com.speakflow.app.data.model.TroubleWord
-import com.speakflow.app.ui.theme.BorderSubtle
 import com.speakflow.app.ui.theme.ScoreGreen
 import com.speakflow.app.ui.theme.ScoreGreenBg
 import com.speakflow.app.ui.theme.ScoreRed
@@ -122,7 +121,7 @@ fun PronunciationBankScreen(viewModel: SpeakFlowViewModel) {
             item {
                 val passed = drillReport.overallScore >= 80
                 Surface(
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     color = if (passed) ScoreGreenBg else ScoreRedBg,
                     modifier = Modifier.fillMaxWidth()
                 ) {
@@ -168,12 +167,12 @@ fun PronunciationBankScreen(viewModel: SpeakFlowViewModel) {
         } else {
             item {
                 Surface(
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = "Bạn chưa có từ lỗi nào được ghi nhận. Hãy luyện 1 bài Shadowing hoặc thử nhấn \"Luyện từ này\" ở danh sách chuyên ngành bên dưới!",
+                        text = "Bạn chưa có từ lỗi nào được ghi nhận. Hãy luyện 1 bài nhại theo mẫu hoặc thử nhấn \"Luyện từ này\" ở danh sách chuyên ngành bên dưới!",
                         style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.padding(14.dp)
                     )
@@ -216,8 +215,7 @@ private fun TroubleWordCard(
 ) {
     Card(
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BorderSubtle)
+        colors = CardDefaults.cardColors(containerColor = FlatSurface),
     ) {
         Column(modifier = Modifier.fillMaxWidth().padding(14.dp)) {
             Row(
@@ -260,7 +258,7 @@ private fun TroubleWordCard(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
             Spacer(Modifier.height(8.dp))
-            OutlinedButton(
+            FilledTonalButton(
                 onClick = onDrillWord,
                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp)
             ) {
