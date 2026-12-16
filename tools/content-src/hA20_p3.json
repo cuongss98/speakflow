@@ -1,0 +1,866 @@
+[
+ {
+  "id": "PK_A20",
+  "topic": "BUSINESS",
+  "titleEn": "Giving a Ballpark Estimate",
+  "subtitleVi": "Đưa ước tính sơ bộ kèm giả định, tránh bị 'đóng đinh'",
+  "minutes": 11,
+  "objectivesVi": [
+   "Nói ước tính sơ bộ mà không bị hiểu thành cam kết",
+   "Nêu giả định và yếu tố làm thay đổi con số",
+   "Hẹn thời điểm có báo giá chính thức"
+  ],
+  "realLifeVi": "Khách nước ngoài hỏi 'làm app này khoảng bao nhiêu tiền, bao lâu?' khi bạn mới nghe yêu cầu 10 phút.",
+  "outcomeVi": "Bạn đưa một khoảng giá/thời gian có kèm giả định và hẹn báo giá chi tiết, không hứa chắc.",
+  "warm": {
+   "situationVi": "Bạn là giám đốc dự án của công ty outsource. Khách vừa nêu ý tưởng ứng dụng đặt lịch.",
+   "qEn": "Why is it risky to give a price too early in a project?",
+   "qVi": "Vì sao đưa giá quá sớm trong dự án là rủi ro?",
+   "aEn": "Because the client may treat it as a fixed quote, even when we still don't know the full scope.",
+   "aVi": "Vì khách có thể coi đó là báo giá cố định, dù ta chưa rõ phạm vi.",
+   "prompts": [
+    "It's a rough figure.",
+    "That assumes...",
+    "I'll send a detailed quote."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Just to give you a ballpark figure...",
+    "vi": "Chỉ để anh có con số sơ bộ...",
+    "ctxVi": "Báo con số ước tính khi chưa đủ thông tin.",
+    "exEn": "Just to give you a ballpark figure, we're looking at 40 to 60 thousand dollars.",
+    "exVi": "Chỉ để có con số sơ bộ, khoảng 40 đến 60 nghìn đô.",
+    "alt": [
+     "As a rough estimate,",
+     "Off the top of my head,"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'ballpark' /ˈbɔːl.pɑːrk/, nhấn âm đầu."
+   },
+   {
+    "en": "That's based on the assumption that...",
+    "vi": "Con số đó dựa trên giả định rằng...",
+    "ctxVi": "Gắn giả định để không bị hiểu là cam kết.",
+    "exEn": "That's based on the assumption that we reuse your existing login system.",
+    "exVi": "Con số dựa trên giả định ta dùng lại hệ thống đăng nhập hiện có.",
+    "alt": [
+     "This assumes that...",
+     "Provided that..."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'assumption' nhấn âm hai /əˈsʌmp.ʃən/."
+   },
+   {
+    "en": "The number could move depending on...",
+    "vi": "Con số có thể thay đổi tùy theo...",
+    "ctxVi": "Nêu yếu tố khiến ước tính dao động.",
+    "exEn": "The number could move depending on how many integrations you need.",
+    "exVi": "Con số có thể thay đổi tùy số tích hợp anh cần.",
+    "alt": [
+     "It really depends on...",
+     "The range reflects..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'move' và 'depending'."
+   },
+   {
+    "en": "I'd rather not commit to a number until we've scoped it properly.",
+    "vi": "Tôi chưa muốn cam kết con số khi chưa xác định phạm vi đầy đủ.",
+    "ctxVi": "Từ chối khéo khi bị ép chốt giá.",
+    "exEn": "I'd rather not commit to a number until we've scoped it properly. Can we do a workshop first?",
+    "exVi": "Tôi chưa muốn chốt số khi chưa xác định phạm vi. Mình làm một buổi workshop trước nhé?",
+    "alt": [
+     "I don't want to give you a figure I can't stand behind.",
+     "Let me firm that up before I commit."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'scoped' /skoʊpt/, âm cuối /t/."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "ballpark figure",
+    "vi": "con số ước chừng",
+    "exEn": "Can you give me a ballpark figure for the whole project?",
+    "exVi": "Bạn cho tôi con số ước chừng cho cả dự án được không?",
+    "coll": [
+     "a ballpark estimate",
+     "in the ballpark of",
+     "ballpark number"
+    ],
+    "mistakeVi": "Không nói 'approximately price'; 'ballpark figure' tự nhiên hơn và là biệt ngữ kinh doanh."
+   },
+   {
+    "w": "scope",
+    "vi": "phạm vi công việc",
+    "exEn": "We need to define the scope before giving a firm price.",
+    "exVi": "Cần xác định phạm vi trước khi báo giá chắc chắn.",
+    "coll": [
+     "define the scope",
+     "out of scope",
+     "scope of work"
+    ],
+    "mistakeVi": "Không nói 'range of work' hay 'working area'."
+   },
+   {
+    "w": "assumption",
+    "vi": "giả định",
+    "exEn": "Our estimate rests on three key assumptions.",
+    "exVi": "Ước tính của chúng tôi dựa trên ba giả định chính.",
+    "coll": [
+     "based on the assumption",
+     "a key assumption",
+     "challenge an assumption"
+    ],
+    "mistakeVi": "Đọc /əˈsʌmp.ʃən/ có âm /p/, không đọc 'a-sum-shần'."
+   },
+   {
+    "w": "firm quote",
+    "vi": "báo giá chính thức, cố định",
+    "exEn": "I'll send you a firm quote by the end of next week.",
+    "exVi": "Tôi sẽ gửi báo giá chính thức trước cuối tuần sau.",
+    "coll": [
+     "a firm quote",
+     "give a quote",
+     "a fixed-price quote"
+    ],
+    "mistakeVi": "Phân biệt 'quote' (báo giá) và 'quota' (hạn ngạch)."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Khách Mr. Cole hỏi giám đốc dự án Vy về chi phí làm ứng dụng đặt lịch.",
+   "chars": [
+    "Vy",
+    "Cole"
+   ],
+   "lines": [
+    [
+     "Cole",
+     "We have a booking app idea. What would it cost, roughly? I need a number for my board.",
+     "Chúng tôi có ý tưởng ứng dụng đặt lịch. Chi phí khoảng bao nhiêu? Tôi cần con số cho hội đồng."
+    ],
+    [
+     "Vy",
+     "Just to give you a ballpark figure, we're looking at 40 to 60 thousand dollars and about four months.",
+     "Chỉ để có con số sơ bộ, khoảng 40 đến 60 nghìn đô và bốn tháng."
+    ],
+    [
+     "Cole",
+     "That's quite a range. Can't you narrow it down?",
+     "Khoảng này khá rộng. Chị không thu hẹp được sao?"
+    ],
+    [
+     "Vy",
+     "That's based on the assumption that we reuse your existing login system. The number could move depending on how many integrations you need.",
+     "Dựa trên giả định dùng lại hệ thống đăng nhập hiện có. Con số có thể thay đổi tùy số tích hợp anh cần."
+    ],
+    [
+     "Cole",
+     "Okay, but my board will hold me to the lower number.",
+     "Được, nhưng hội đồng sẽ lấy con số thấp bắt tôi."
+    ],
+    [
+     "Vy",
+     "I'd rather not commit to a number until we've scoped it properly. Could we run a two-day workshop first?",
+     "Tôi chưa muốn chốt số khi chưa xác định phạm vi. Mình làm workshop hai ngày trước nhé?"
+    ],
+    [
+     "Cole",
+     "How soon after that can you give me a firm quote?",
+     "Sau đó bao lâu chị có báo giá chính thức?"
+    ],
+    [
+     "Vy",
+     "Within one week. I'll also put the assumptions in writing so we're aligned.",
+     "Trong một tuần. Tôi cũng sẽ ghi các giả định bằng văn bản để thống nhất."
+    ]
+   ],
+   "impt": [
+    "Just to give you a ballpark figure...",
+    "That's based on the assumption that...",
+    "I'd rather not commit to a number until..."
+   ],
+   "alts": [
+    "It costs 50k -> We're looking at 40 to 60 thousand",
+    "I can't tell you -> I'd rather not commit until we've scoped it"
+   ],
+   "notes": [
+    "Luôn nói một khoảng, không một con số; khách thường nhớ con số thấp.",
+    "Ghi giả định bằng văn bản ngay để tránh tranh cãi khi phạm vi thay đổi."
+   ]
+  },
+  "listen": {
+   "audio": "It's only a ballpark figure, based on reusing your current system. Once we've scoped the integrations, I'll send a firm quote.",
+   "options": [
+    "The price is a rough estimate that may change; a firm quote will follow after scoping.",
+    "The price is final and fixed.",
+    "The system will be replaced completely.",
+    "No quote will be provided."
+   ],
+   "why": "'ballpark' = ước chừng; báo giá chính thức sau khi xác định phạm vi."
+  },
+  "fill": {
+   "promptEn": "That's based on the _____ that we reuse your existing system.",
+   "audio": "That's based on the assumption that we reuse your existing system.",
+   "answer": "assumption",
+   "alt": [],
+   "why": "'based on the assumption that...' = dựa trên giả định rằng..."
+  },
+  "tr": {
+   "vi": "Nói với khách rằng con số sơ bộ khoảng 30–45 nghìn đô, dựa trên giả định dùng lại hệ thống hiện có, và bạn sẽ gửi báo giá chính thức sau khi xác định phạm vi.",
+   "answer": "Just to give you a ballpark figure, we're looking at 30 to 45 thousand dollars, based on the assumption that we reuse your existing system. I'll send a firm quote once we've scoped it.",
+   "alts": [
+    "As a rough estimate, it's 30 to 45 thousand, assuming we reuse your current system. A firm quote will follow after scoping.",
+    "A ballpark number would be 30 to 45 thousand dollars, which assumes we reuse your system; I'll confirm after the scope is defined."
+   ],
+   "kw": [
+    [
+     "ballpark",
+     "rough",
+     "estimate"
+    ],
+    [
+     "assum",
+     "based on"
+    ],
+    [
+     "firm quote",
+     "scoped",
+     "scope"
+    ]
+   ],
+   "viet": "The price is around 30 to 45k, if you use old system, later I will give you the correct price.",
+   "why": "Dùng 'ballpark', 'based on the assumption' và 'firm quote' để nghe chuyên nghiệp và không bị hiểu là cam kết."
+  },
+  "qa": {
+   "en": "Can you promise that the final price will not exceed your estimate?",
+   "vi": "Bạn có hứa giá cuối sẽ không vượt ước tính không?",
+   "answer": "I'd rather not commit to a number until we've scoped it properly. What I can promise is a firm quote within a week, with the assumptions written down.",
+   "alts": [
+    "I don't want to give you a figure I can't stand behind. Once the scope is clear, I'll send a firm quote with all assumptions listed.",
+    "Not before the scope is defined. After the workshop, you'll get a firm quote within a week."
+   ],
+   "kw": [
+    [
+     "rather not",
+     "can't",
+     "not before"
+    ],
+    [
+     "scope",
+     "scoped"
+    ],
+    [
+     "quote",
+     "assumption",
+     "written"
+    ]
+   ],
+   "why": "Từ chối khéo cam kết sớm và đưa mốc báo giá chính thức."
+  },
+  "rp": {
+   "roleVi": "Bạn là giám đốc dự án outsource.",
+   "partnerVi": "Khách vội, muốn một con số chắc chắn.",
+   "objVi": "Đưa khoảng giá kèm giả định, không cam kết sớm, đề xuất bước tiếp theo.",
+   "turns": [
+    {
+     "p": "Just give me one number. I don't need a range.",
+     "pVi": "Cho tôi một con số thôi, không cần khoảng.",
+     "goalVi": "Giải thích vì sao đưa khoảng.",
+     "sug": "Just to give you a ballpark figure, it's 40 to 60 thousand. The number could move depending on the integrations.",
+     "kw": [
+      "ballpark",
+      "move",
+      "depending"
+     ]
+    },
+    {
+     "p": "Can I tell my board it's 40?",
+     "pVi": "Tôi báo hội đồng là 40 được không?",
+     "goalVi": "Từ chối cam kết, đề xuất workshop.",
+     "sug": "I'd rather not commit to a number until we've scoped it properly. Could we run a workshop first?",
+     "kw": [
+      "rather not",
+      "scoped",
+      "workshop"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "A client asks how much a project will cost before the requirements are clear. Explain how you'd respond.",
+   "vi": "Khách hỏi chi phí dự án khi yêu cầu chưa rõ. Hãy nói bạn sẽ phản hồi thế nào.",
+   "structure": [
+    "1. Đưa khoảng ước tính",
+    "2. Nêu giả định",
+    "3. Nêu yếu tố làm thay đổi",
+    "4. Hẹn báo giá chính thức"
+   ],
+   "dur": 45,
+   "answer": "Just to give you a ballpark figure, I'd say 20 to 30 thousand dollars. That's based on the assumption that the design is simple. The number could move depending on how many features you need. Once we've scoped it, I'll send a firm quote within a week.",
+   "kw": [
+    [
+     "ballpark",
+     "rough",
+     "estimate"
+    ],
+    [
+     "assumption",
+     "assum",
+     "based on"
+    ],
+    [
+     "depend",
+     "could move",
+     "change"
+    ],
+    [
+     "firm quote",
+     "scoped",
+     "quote"
+    ]
+   ],
+   "criteria": [
+    "Có khoảng, không chỉ một số",
+    "Nêu giả định rõ",
+    "Hẹn báo giá chính thức"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Cam kết quá sớm",
+    "wrong": "It will cost exactly 40 thousand dollars, I promise.",
+    "right": "We're looking at around 40 thousand dollars, depending on the scope.",
+    "natural": "As a ballpark figure, around 40 thousand, based on what we know so far.",
+    "why": "Hứa con số chính xác khi chưa rõ phạm vi dễ dẫn đến tranh chấp; luôn kèm giả định."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I'll send a _____ quote once we've defined the scope.",
+   "vocabOptions": [
+    "firm",
+    "hard",
+    "strong",
+    "tight"
+   ],
+   "vocabWhy": "'firm quote' = báo giá chính thức/chắc chắn.",
+   "order": [
+    "That's based",
+    "on the assumption",
+    "that we reuse",
+    "your existing system."
+   ],
+   "orderWhy": "Cụm 'based on the assumption that...' + mệnh đề.",
+   "mcqPrompt": "Khách ép 'Chốt giá đi'. Dù chưa rõ phạm vi, bạn nên nói gì?",
+   "mcqOptions": [
+    "I'd rather not commit to a number until we've scoped it properly.",
+    "Okay, 30 thousand, final.",
+    "I don't know.",
+    "Ask another company."
+   ],
+   "mcqWhy": "Từ chối cam kết sớm và đề xuất hướng giải quyết.",
+   "sit": {
+    "vi": "Khách hỏi con số sơ bộ. Bạn đưa 20 đến 25 nghìn đô, kèm lưu ý có thể thay đổi.",
+    "answer": "As a rough estimate, 20 to 25 thousand dollars, though it could change once we've scoped it.",
+    "alts": [
+     "A ballpark figure would be 20 to 25 thousand, subject to scope.",
+     "Roughly 20 to 25 thousand, but the number could move depending on the requirements."
+    ],
+    "kw": [
+     [
+      "ballpark",
+      "rough",
+      "roughly"
+     ],
+     [
+      "change",
+      "move",
+      "subject",
+      "depend"
+     ]
+    ],
+    "why": "Nêu khoảng và lưu ý có thể đổi."
+   }
+  },
+  "final": {
+   "scenarioVi": "Khách tiềm năng hỏi về chi phí và thời gian làm website thương mại điện tử trong cuộc gọi đầu tiên.",
+   "en": "Give a ballpark estimate: share a range, state assumptions, mention what could change it, and promise a firm quote.",
+   "vi": "Đưa ước tính sơ bộ: nêu khoảng, giả định, yếu tố có thể thay đổi và hứa báo giá chính thức.",
+   "dur": 45,
+   "checkpoints": [
+    "Nêu khoảng giá/thời gian",
+    "Nêu giả định",
+    "Yếu tố có thể thay đổi",
+    "Hẹn báo giá chính thức"
+   ],
+   "kw": [
+    [
+     "ballpark",
+     "rough",
+     "estimate"
+    ],
+    [
+     "assum",
+     "based on"
+    ],
+    [
+     "depend",
+     "move",
+     "change"
+    ],
+    [
+     "firm quote",
+     "scoped",
+     "quote"
+    ]
+   ],
+   "rec": [
+    "Just to give you a ballpark figure...",
+    "That's based on the assumption that...",
+    "I'd rather not commit to a number until..."
+   ],
+   "sampleEn": "Just to give you a ballpark figure, we're looking at 25 to 35 thousand dollars and about three months. That's based on the assumption that you already have the product photos and content. The number could move depending on payment integrations. I'd rather not commit until we've scoped it, so I'll send a firm quote within a week.",
+   "sampleVi": "Chỉ để có con số sơ bộ, khoảng 25 đến 35 nghìn đô và ba tháng. Dựa trên giả định bạn đã có ảnh và nội dung sản phẩm. Con số có thể thay đổi tùy tích hợp thanh toán. Tôi chưa muốn cam kết khi chưa xác định phạm vi nên sẽ gửi báo giá chính thức trong một tuần.",
+   "criteria": [
+    "Rõ ràng, có giả định",
+    "Không cam kết sớm",
+    "Chuyên nghiệp và hợp tác"
+   ]
+  }
+ },
+ {
+  "id": "PK_A21",
+  "topic": "SOCIAL",
+  "titleEn": "Handling an Awkward Favor Request",
+  "subtitleVi": "Từ chối khéo khi người quen nhờ giới thiệu việc làm",
+  "minutes": 10,
+  "objectivesVi": [
+   "Từ chối mà vẫn giữ quan hệ và thể diện",
+   "Đưa lựa chọn hỗ trợ trong khả năng",
+   "Đặt giới hạn rõ ràng nhưng ấm áp"
+  ],
+  "realLifeVi": "Một người quen xa nhờ bạn xin việc cho em họ vào công ty, nhưng bạn không thấy phù hợp và không muốn mang tiếng gì.",
+  "outcomeVi": "Bạn từ chối trực tiếp mà vẫn đề xuất cách giúp khác.",
+  "warm": {
+   "situationVi": "Trong tiệc sinh nhật bạn bè, một chị quen ở xa kéo bạn ra góc nói chuyện.",
+   "qEn": "How do you say no to a favor without damaging the relationship?",
+   "qVi": "Bạn từ chối một nhờ vả mà không làm hỏng quan hệ thế nào?",
+   "aEn": "I try to be honest about my limits and offer something smaller that I can actually do.",
+   "aVi": "Tôi nói thật về giới hạn và đưa ra một việc nhỏ hơn mà tôi thực sự làm được.",
+   "prompts": [
+    "I wish I could, but...",
+    "What I can do is...",
+    "I don't want to promise something I can't deliver."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I'm flattered that you thought of me, but...",
+    "vi": "Tôi rất cảm kích vì chị nghĩ đến tôi, nhưng...",
+    "ctxVi": "Ghi nhận thiện ý trước khi từ chối.",
+    "exEn": "I'm flattered that you thought of me, but I'm not in a position to refer anyone right now.",
+    "exVi": "Tôi rất cảm kích vì chị nghĩ đến tôi, nhưng hiện giờ tôi không ở vị trí giới thiệu ai.",
+    "alt": [
+     "Thanks for trusting me with this, but...",
+     "I appreciate you asking, but..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'flattered' /ˈflæt.ərd/, nhấn âm đầu."
+   },
+   {
+    "en": "I'm not in a position to...",
+    "vi": "Tôi không ở vị trí để...",
+    "ctxVi": "Từ chối trang trọng mà không đổ lỗi cho đối phương.",
+    "exEn": "I'm not in a position to recommend someone I haven't worked with.",
+    "exVi": "Tôi không ở vị trí giới thiệu người mình chưa từng làm chung.",
+    "alt": [
+     "It's not something I can do.",
+     "That's outside what I can offer."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "Giọng chậm, rõ để nghe chân thành."
+   },
+   {
+    "en": "What I can do is...",
+    "vi": "Điều tôi có thể làm là...",
+    "ctxVi": "Chuyển sang giúp đỡ trong khả năng.",
+    "exEn": "What I can do is share the careers page and some interview tips.",
+    "exVi": "Điều tôi có thể làm là gửi trang tuyển dụng và vài mẹo phỏng vấn.",
+    "alt": [
+     "Here's what I can offer:",
+     "The best I can do is..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn mạnh 'can' để thể hiện thiện chí."
+   },
+   {
+    "en": "I don't want to promise something I can't deliver.",
+    "vi": "Tôi không muốn hứa điều mình không làm được.",
+    "ctxVi": "Giải thích lý do từ chối bằng sự trung thực.",
+    "exEn": "I don't want to promise something I can't deliver and let you down.",
+    "exVi": "Tôi không muốn hứa điều không làm được rồi làm chị thất vọng.",
+    "alt": [
+     "I'd rather be honest than overpromise.",
+     "I don't want to give you false hope."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'promise something' nối thành 'prom-is-sum-thing'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "refer",
+    "vi": "giới thiệu (ứng viên)",
+    "exEn": "Our company pays a bonus if you refer a good candidate.",
+    "exVi": "Công ty thưởng nếu bạn giới thiệu ứng viên tốt.",
+    "coll": [
+     "refer a candidate",
+     "refer someone to",
+     "a referral"
+    ],
+    "mistakeVi": "Không nói 'introduce job'; dùng 'refer someone for a position'."
+   },
+   {
+    "w": "overpromise",
+    "vi": "hứa quá lời",
+    "exEn": "I'd rather not overpromise and disappoint you.",
+    "exVi": "Tôi không muốn hứa quá lời rồi làm chị thất vọng.",
+    "coll": [
+     "overpromise and underdeliver",
+     "tend to overpromise",
+     "avoid overpromising"
+    ],
+    "mistakeVi": "Viết liền 'overpromise', nhấn âm 'ver'."
+   },
+   {
+    "w": "boundary",
+    "vi": "ranh giới",
+    "exEn": "It's okay to set a boundary politely.",
+    "exVi": "Đặt ranh giới một cách lịch sự là ổn.",
+    "coll": [
+     "set a boundary",
+     "respect boundaries",
+     "cross a boundary"
+    ],
+    "mistakeVi": "Số nhiều 'boundaries'; đừng đọc 'bao-đa-ri' /ˈbaʊn.dər.i/."
+   },
+   {
+    "w": "let someone down",
+    "vi": "làm ai đó thất vọng",
+    "exEn": "I don't want to let you down.",
+    "exVi": "Tôi không muốn làm chị thất vọng.",
+    "coll": [
+     "feel let down",
+     "let a friend down",
+     "don't let me down"
+    ],
+    "mistakeVi": "Là cụm động từ, phải tách 'let ... down' khi có tân ngữ đại từ."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Chị Mai nhờ Nam xin việc cho em họ tại công ty anh ở tiệc sinh nhật.",
+   "chars": [
+    "Mai",
+    "Nam"
+   ],
+   "lines": [
+    [
+     "Mai",
+     "Nam, my cousin just graduated. Could you get him a job at your company?",
+     "Nam, em họ chị mới tốt nghiệp. Em xin cho cậu ấy vào công ty em được không?"
+    ],
+    [
+     "Nam",
+     "I'm flattered that you thought of me, but I'm not in a position to recommend someone I haven't worked with.",
+     "Em rất cảm kích vì chị nghĩ tới em, nhưng em không ở vị trí giới thiệu người em chưa từng làm chung."
+    ],
+    [
+     "Mai",
+     "It's just a word to HR. Everyone does it in Vietnam.",
+     "Chỉ cần nói một tiếng với nhân sự. Ở Việt Nam ai cũng làm vậy."
+    ],
+    [
+     "Nam",
+     "I know it's common. I don't want to promise something I can't deliver and let you down.",
+     "Em biết là phổ biến. Em không muốn hứa điều không làm được rồi làm chị thất vọng."
+    ],
+    [
+     "Mai",
+     "So you can't help at all?",
+     "Vậy em hoàn toàn không giúp được à?"
+    ],
+    [
+     "Nam",
+     "What I can do is share the careers page and some interview tips, and he can apply directly.",
+     "Điều em làm được là gửi trang tuyển dụng và mẹo phỏng vấn, cậu ấy tự nộp hồ sơ."
+    ],
+    [
+     "Mai",
+     "That's fair. I appreciate the honesty.",
+     "Cũng hợp lý. Chị cảm ơn sự thẳng thắn."
+    ],
+    [
+     "Nam",
+     "Anytime. Let me know if he wants me to look over his CV.",
+     "Không có gì. Nếu cậu ấy muốn em xem CV thì cứ báo."
+    ]
+   ],
+   "impt": [
+    "I'm flattered that you thought of me, but...",
+    "I don't want to promise something I can't deliver.",
+    "What I can do is..."
+   ],
+   "alts": [
+    "I can't help -> I'm not in a position to...",
+    "I'll try -> What I can do is..."
+   ],
+   "notes": [
+    "Tại Việt Nam nhờ vả quen biết khá phổ biến; khi từ chối, ghi nhận mối quan hệ rồi đưa lựa chọn khác.",
+    "Nói 'I'll try' dễ bị hiểu là đồng ý; hãy rõ ràng."
+   ]
+  },
+  "listen": {
+   "audio": "I'm flattered you asked, but I don't want to overpromise. What I can do is send him the job link and review his CV.",
+   "options": [
+    "She declines to refer him but offers to share the link and check his CV.",
+    "She promises to get him the job.",
+    "She refuses to help in any way.",
+    "She wants him to apply to a different company."
+   ],
+   "why": "Từ chối giới thiệu nhưng đề nghị gửi link và xem CV."
+  },
+  "fill": {
+   "promptEn": "I don't want to _____ something I can't deliver.",
+   "audio": "I don't want to promise something I can't deliver.",
+   "answer": "promise",
+   "alt": [
+    "overpromise"
+   ],
+   "why": "'promise something I can't deliver' = hứa điều mình không làm được."
+  },
+  "tr": {
+   "vi": "Từ chối giới thiệu em họ vào công ty nhưng đề nghị gửi trang tuyển dụng và xem giúp CV.",
+   "answer": "I'm flattered you thought of me, but I'm not in a position to refer him. What I can do is send the careers page and look over his CV.",
+   "alts": [
+    "I appreciate you asking, but I can't refer him. I can share the job link and review his CV, though.",
+    "Thanks for thinking of me, but I'd rather not refer someone I haven't worked with. What I can do is check his CV."
+   ],
+   "kw": [
+    [
+     "flattered",
+     "appreciate",
+     "thanks"
+    ],
+    [
+     "not in a position",
+     "can't",
+     "rather not",
+     "refer"
+    ],
+    [
+     "what i can do",
+     "can send",
+     "can share",
+     "cv"
+    ]
+   ],
+   "viet": "I cannot help you push him into my company because it is difficult, sorry sister.",
+   "why": "Ghi nhận thiện ý, từ chối lịch sự và đưa lựa chọn hỗ trợ thay vì nói 'cannot' cộc."
+  },
+  "qa": {
+   "en": "Why don't you want to recommend someone you don't know well?",
+   "vi": "Sao bạn không muốn giới thiệu người mình chưa biết rõ?",
+   "answer": "Because my recommendation reflects on me. I'd rather be honest than overpromise, and I'd prefer to help in a way that's fair to everyone.",
+   "alts": [
+    "Since a referral carries my name, I don't want to give false hope. I'd rather offer practical help.",
+    "It would reflect on my own credibility, so I'd rather not. I'm happy to share tips instead."
+   ],
+   "kw": [
+    [
+     "reflect",
+     "name",
+     "credibility"
+    ],
+    [
+     "honest",
+     "overpromise",
+     "false hope"
+    ],
+    [
+     "help",
+     "fair",
+     "tips"
+    ]
+   ],
+   "why": "Giải thích bằng uy tín cá nhân, không đổ lỗi."
+  },
+  "rp": {
+   "roleVi": "Bạn là nhân viên được người quen nhờ giới thiệu việc.",
+   "partnerVi": "Người quen lớn tuổi hơn, hơi nài nỉ.",
+   "objVi": "Từ chối khéo và đưa cách giúp khác.",
+   "turns": [
+    {
+     "p": "Please, just put his name forward. It won't cost you anything.",
+     "pVi": "Làm ơn đưa tên cậu ấy lên. Em có mất gì đâu.",
+     "goalVi": "Từ chối ấm áp, nêu lý do trung thực.",
+     "sug": "I'm flattered you asked, but I don't want to promise something I can't deliver.",
+     "kw": [
+      "flattered",
+      "promise",
+      "deliver"
+     ]
+    },
+    {
+     "p": "So what will you do for him then?",
+     "pVi": "Vậy em sẽ giúp cậu ấy thế nào?",
+     "goalVi": "Đưa việc cụ thể mình làm được.",
+     "sug": "What I can do is share the careers page and give him interview tips.",
+     "kw": [
+      "what i can do",
+      "careers",
+      "tips"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe a time you had to turn down a friend's request, and how you kept the relationship strong.",
+   "vi": "Kể lại lần bạn phải từ chối một người quen nhờ vả và cách bạn giữ quan hệ.",
+   "structure": [
+    "1. Bối cảnh lời nhờ",
+    "2. Cách bạn ghi nhận thiện ý",
+    "3. Lý do từ chối",
+    "4. Việc bạn đề xuất thay thế"
+   ],
+   "dur": 45,
+   "answer": "A distant friend once asked me to recommend her cousin for a job. I told her I was flattered, but I wasn't in a position to refer someone I didn't know. I explained that I didn't want to overpromise. What I offered instead was to share the careers page and review his CV.",
+   "kw": [
+    [
+     "asked",
+     "request"
+    ],
+    [
+     "flattered",
+     "appreciate"
+    ],
+    [
+     "not in a position",
+     "overpromise",
+     "can't",
+     "didn't want"
+    ],
+    [
+     "offered",
+     "instead",
+     "what i can do"
+    ]
+   ],
+   "criteria": [
+    "Có ghi nhận thiện ý",
+    "Lý do trung thực",
+    "Có phương án thay thế"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Từ chối cộc / hứa hão",
+    "wrong": "I will try to help you, maybe it's okay.",
+    "right": "I'm not in a position to refer him, but I can share the job link.",
+    "natural": "I'm flattered you asked, but I'd rather be honest: I can't refer him. I can share the job link, though.",
+    "why": "Hứa mơ hồ 'I will try' gây kỳ vọng sai; nói rõ và đưa việc làm được."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I don't want to _____ and then disappoint you.",
+   "vocabOptions": [
+    "overpromise",
+    "overpass",
+    "overtake",
+    "overtell"
+   ],
+   "vocabWhy": "'overpromise' = hứa quá khả năng.",
+   "order": [
+    "What I can do",
+    "is share",
+    "the careers page",
+    "and some tips."
+   ],
+   "orderWhy": "Câu chuyển sang giúp đỡ trong khả năng.",
+   "mcqPrompt": "Người quen nhờ giới thiệu em họ. Câu từ chối khéo nhất là gì?",
+   "mcqOptions": [
+    "I'm flattered you thought of me, but I'm not in a position to refer him. What I can do is share the careers page.",
+    "No way, I don't know him.",
+    "Maybe, I'll see.",
+    "Ask someone else."
+   ],
+   "mcqWhy": "Ghi nhận, từ chối rõ, đưa lựa chọn.",
+   "sit": {
+    "vi": "Bạn cảm ơn họ đã hiểu và hứa xem CV khi họ nộp.",
+    "answer": "Thanks for understanding. Send me his CV and I'll take a look.",
+    "alts": [
+     "I appreciate your understanding. I'm happy to look over his CV.",
+     "Thanks for being understanding. Feel free to share his CV."
+    ],
+    "kw": [
+     [
+      "thanks",
+      "appreciate"
+     ],
+     [
+      "cv",
+      "look",
+      "review"
+     ]
+    ],
+    "why": "Cảm ơn và đưa việc cụ thể."
+   }
+  },
+  "final": {
+   "scenarioVi": "Một người quen nhờ bạn xin cho con họ thực tập tại công ty, nhưng chương trình thực tập đã đầy.",
+   "en": "Decline the request kindly: acknowledge them, explain your limit, offer an alternative, and keep the relationship warm.",
+   "vi": "Từ chối khéo: ghi nhận họ, nêu giới hạn, đưa lựa chọn và giữ quan hệ ấm áp.",
+   "dur": 45,
+   "checkpoints": [
+    "Ghi nhận thiện ý",
+    "Nêu giới hạn trung thực",
+    "Đưa lựa chọn thay thế",
+    "Giữ quan hệ"
+   ],
+   "kw": [
+    [
+     "flattered",
+     "appreciate",
+     "thank"
+    ],
+    [
+     "not in a position",
+     "can't",
+     "overpromise"
+    ],
+    [
+     "what i can do",
+     "offer",
+     "share"
+    ],
+    [
+     "let me know",
+     "keep in touch",
+     "happy to"
+    ]
+   ],
+   "rec": [
+    "I'm flattered that you thought of me, but...",
+    "I don't want to promise something I can't deliver.",
+    "What I can do is..."
+   ],
+   "sampleEn": "I'm flattered that you thought of me, but our internship program is full, and I don't want to promise something I can't deliver. What I can do is share the application link for next semester and review his CV. I'm happy to help with that, and please keep in touch.",
+   "sampleVi": "Em rất cảm kích vì bác nghĩ đến em, nhưng chương trình thực tập đã đầy, và em không muốn hứa điều không làm được. Em có thể gửi link nộp hồ sơ kỳ sau và xem giúp CV. Em sẵn lòng giúp, và bác cứ giữ liên lạc nhé.",
+   "criteria": [
+    "Lịch sự, chân thành",
+    "Từ chối rõ ràng",
+    "Có đề xuất thay thế"
+   ]
+  }
+ }
+]

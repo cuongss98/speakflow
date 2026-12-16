@@ -1,0 +1,71 @@
+[
+{"id":"nn_b21","topic":"FAMILY","titleEn":"Allergy Note for the Teacher","titleVi":"Dặn cô giáo quốc tế về dị ứng của bé",
+"tag":"Trực tiếp · Cô giáo bận · Nhờ vả","partner":"Teacher (Ms. Lee)","minutes":5,
+"contextVi":"Sáng đưa con đến trường mầm non quốc tế, bạn chỉ có vài phút để dặn cô giáo bé dị ứng tôm và hải sản. Nút thắt: nói rõ mức độ nghiêm trọng mà không làm cô hoảng. Mẹo: nêu dị ứng, triệu chứng, cách xử lý.",
+"phrases":[
+{"en":"My son is allergic to shrimp.","vi":"Con trai tôi dị ứng với tôm.","noteVi":"'Allergic to' đi với giới từ 'to'. Đừng nói 'allergic with'.","tipVi":"'Allergic' nhấn âm hai: ə-LER-jik.","focus":["allergic","shrimp"]},
+{"en":"His face gets red and he coughs.","vi":"Mặt bé đỏ lên và ho.","noteVi":"Mô tả triệu chứng bằng động từ đơn giản.","tipVi":"'Coughs' đọc /kɒfs/.","focus":["face","coughs"]},
+{"en":"Please call me right away if that happens.","vi":"Nếu vậy xin cô gọi tôi ngay.","noteVi":"'Right away' = ngay lập tức.","tipVi":"'Right away' nối 'rai-tə-wei'.","focus":["call","away"]}],
+"turns":[
+{"ai":"Good morning! Is there anything I should know?","aiVi":"Chào buổi sáng! Có gì tôi cần biết không?","you":"Yes. My son is allergic to shrimp and seafood.","alt":"Please remember he can't eat shrimp. He's allergic.","kw":["allergic","shrimp","seafood","eat","remember","son"],"tipVi":"Nêu ngay điều quan trọng nhất."},
+{"ai":"Oh, thanks for telling me. What happens if he eats it?","aiVi":"Cảm ơn bạn đã báo. Chuyện gì xảy ra nếu bé ăn phải?","you":"His face gets red and he coughs. Sometimes he can't breathe well.","alt":"His skin turns red and he has trouble breathing.","kw":["face","red","coughs","breathe","skin","trouble"],"tipVi":"Mô tả triệu chứng thật cụ thể để cô nhận ra sớm."},
+{"ai":"I'll tell the kitchen. Should I do anything else?","aiVi":"Tôi sẽ báo nhà bếp. Tôi cần làm gì khác không?","you":"Please call me right away. I'll bring his medicine tomorrow.","alt":"Call me and the school doctor immediately. Thank you!","kw":["call","right","away","medicine","doctor","bring"],"tipVi":"Có số liên lạc khẩn là điều bắt buộc với dị ứng."}],
+"freeEn":"Tell a teacher or caregiver about your child's food allergy and what to do in an emergency.","freeVi":"Nói với cô giáo hoặc người trông trẻ về dị ứng thức ăn của con và cách xử lý khi khẩn cấp trong 60 giây.",
+"key":[["He's allergic to…","Bé dị ứng với…"],["His face gets red.","Mặt bé đỏ lên."],["Please call me right away.","Xin gọi tôi ngay."]]},
+
+{"id":"nn_b22","topic":"SOCIAL","titleEn":"Joining a Badminton Game","titleVi":"Xin chơi cầu lông ké với nhóm người nước ngoài",
+"tag":"Trực tiếp · Người lạ thân thiện · Nhờ vả","partner":"Player (Ben)","minutes":4,
+"contextVi":"Cuối tuần ở sân cầu lông chung cư, bạn thấy nhóm người nước ngoài đang thiếu một người. Bạn muốn xin chơi cùng nhưng ngại mở lời. Mẹo: hỏi 'Do you need another player?' rồi giới thiệu trình độ khiêm tốn vừa phải.",
+"phrases":[
+{"en":"Excuse me, do you need another player?","vi":"Xin lỗi, các bạn có cần thêm người chơi không?","noteVi":"Câu hỏi trực tiếp, dễ được đồng ý.","tipVi":"'Another' nối 'ə-nu-thər'.","focus":["need","player"]},
+{"en":"I'm not great, but I'm learning.","vi":"Mình chơi không giỏi, nhưng đang học.","noteVi":"Khiêm tốn vừa phải, không nói 'I play very bad'.","tipVi":"'Learning' đọc LER-ning.","focus":["great","learning"]},
+{"en":"Thanks for letting me join!","vi":"Cảm ơn đã cho mình chơi cùng!","noteVi":"'Let me join' tự nhiên hơn 'You allow me'.","tipVi":"'Join' đọc /dʒɔɪn/.","focus":["letting","join"]}],
+"turns":[
+{"ai":"Hi! Are you waiting for a court?","aiVi":"Chào! Bạn đang đợi sân à?","you":"Hi! Excuse me, do you need another player?","alt":"Hello, can I play with you? I just need a partner.","kw":["need","another","player","play","partner","excuse"],"tipVi":"Nói thẳng mục đích, kèm nụ cười."},
+{"ai":"We do! Are you good at badminton?","aiVi":"Có chứ! Bạn chơi giỏi không?","you":"I'm not great, but I'm learning. I play every weekend.","alt":"I'm okay. I'm still a beginner.","kw":["great","learning","play","weekend","beginner","okay"],"tipVi":"Khiêm tốn nhưng vẫn cho thấy bạn có chơi thật."},
+{"ai":"No problem. Join the next game!","aiVi":"Không sao. Vào ván tiếp theo nhé!","you":"Thanks for letting me join! I'll bring some water next time.","alt":"Great, thank you! Which side should I play?","kw":["thanks","join","water","next","side","great"],"tipVi":"Hứa lần sau mang nước để tạo thiện cảm."}],
+"freeEn":"Ask to join a group of strangers playing a sport. Say your level honestly.","freeVi":"Xin tham gia một nhóm người lạ đang chơi thể thao và nói thật về trình độ của bạn trong 60 giây.",
+"key":[["Do you need another player?","Các bạn cần thêm người chơi không?"],["I'm not great, but I'm learning.","Mình chơi không giỏi nhưng đang học."],["Thanks for letting me join!","Cảm ơn đã cho mình chơi cùng!"]]},
+
+{"id":"nn_b23","topic":"SOCIAL","titleEn":"Housewarming Party","titleVi":"Dự tiệc tân gia của hàng xóm nước ngoài",
+"tag":"Trực tiếp · Chủ nhà thân thiện · Giải thích hiểu lầm văn hóa","partner":"Neighbor host (Grace)","minutes":5,
+"contextVi":"Bạn được hàng xóm nước ngoài mời dự tiệc tân gia. Ở Việt Nam bạn quen tặng trái cây hoặc phong bao và cởi giày ở cửa. Nút thắt: hỏi có cần cởi giày không và giải thích món quà bạn mang.",
+"phrases":[
+{"en":"Thanks for inviting me. Here's a small gift.","vi":"Cảm ơn đã mời mình. Đây là món quà nhỏ.","noteVi":"Khi tặng quà nói 'small gift' cho khiêm tốn.","tipVi":"'Inviting' đọc in-VAI-ting.","focus":["inviting","gift"]},
+{"en":"Should I take off my shoes?","vi":"Mình có cần cởi giày không?","noteVi":"'Take off' = cởi. Hỏi trước là lịch sự.","tipVi":"'Take off' nối 'tay-koff'.","focus":["take","shoes"]},
+{"en":"In Vietnam, fruit is a lucky gift.","vi":"Ở Việt Nam, trái cây là món quà may mắn.","noteVi":"Giải thích văn hóa ngắn gọn.","tipVi":"'Lucky' đọc LUK-i.","focus":["fruit","lucky"]}],
+"turns":[
+{"ai":"Welcome! Come on in!","aiVi":"Chào mừng! Mời vào!","you":"Thanks for inviting me. Here's a small gift for your new home.","alt":"Hi Grace! Congratulations on your new apartment.","kw":["thanks","inviting","gift","home","congratulations","apartment"],"tipVi":"Chúc mừng nhà mới là cách mở đầu hợp lý."},
+{"ai":"Oh, you didn't have to! Fruit? How lovely.","aiVi":"Ôi, bạn không cần làm vậy đâu! Trái cây à? Dễ thương quá.","you":"In Vietnam, fruit is a lucky gift for a new home.","alt":"It's our custom to bring fruit for good luck.","kw":["vietnam","fruit","lucky","gift","custom","luck"],"tipVi":"Giải thích ý nghĩa món quà để chủ nhà trân trọng."},
+{"ai":"Thank you! Make yourself at home.","aiVi":"Cảm ơn! Cứ tự nhiên nhé.","you":"Should I take off my shoes? I don't want to dirty your floor.","alt":"Do you want me to leave my shoes at the door?","kw":["take","off","shoes","floor","door","leave"],"tipVi":"Hỏi trước thể hiện sự tôn trọng nhà người khác."}],
+"freeEn":"You go to a foreign neighbor's housewarming. Greet them, give a gift and ask about the shoe custom.","freeVi":"Bạn dự tiệc tân gia của hàng xóm nước ngoài: chào, tặng quà và hỏi về việc cởi giày trong 60 giây.",
+"key":[["Here's a small gift.","Đây là món quà nhỏ."],["Should I take off my shoes?","Mình có cần cởi giày không?"],["Fruit is a lucky gift.","Trái cây là quà may mắn."]]},
+
+{"id":"nn_b24","topic":"TRAVEL","titleEn":"Immigration Counter","titleVi":"Trả lời nhân viên nhập cảnh khi du lịch nước ngoài",
+"tag":"Trực tiếp · Nhân viên khó tính · Giải thích hiểu lầm","partner":"Immigration officer (Ms. Tan)","minutes":4,
+"contextVi":"Bạn đến Singapore du lịch lần đầu. Nhân viên nhập cảnh hỏi nhanh và hơi nghiêm. Nút thắt: trả lời ngắn gọn, rõ ràng về mục đích, số ngày và nơi ở. Đừng nói quá dài hoặc đùa cợt.",
+"phrases":[
+{"en":"I'm here on vacation.","vi":"Tôi đến đây để du lịch.","noteVi":"'On vacation' là cụm chuẩn; không cần nói 'I go tourist'.","tipVi":"'Vacation' nhấn âm hai: vay-KAY-shən.","focus":["here","vacation"]},
+{"en":"I'll stay for five days.","vi":"Tôi sẽ ở lại năm ngày.","noteVi":"Dùng 'I'll stay for + khoảng thời gian'.","tipVi":"'Stay' đọc /steɪ/, âm 'st' liền nhau.","focus":["stay","days"]},
+{"en":"I'm staying at the Sunrise Hotel.","vi":"Tôi ở khách sạn Sunrise.","noteVi":"'Staying at' cho nơi ở tạm thời.","tipVi":"'Sunrise' đọc SUN-raiz.","focus":["staying","hotel"]}],
+"turns":[
+{"ai":"Passport, please. What is the purpose of your visit?","aiVi":"Vui lòng cho xem hộ chiếu. Mục đích chuyến đi của bạn là gì?","you":"Here you are. I'm here on vacation.","alt":"It's a holiday. I'm a tourist.","kw":["vacation","holiday","tourist","here","passport","visit"],"tipVi":"Đưa hộ chiếu kèm câu trả lời để không mất thời gian."},
+{"ai":"How long will you stay?","aiVi":"Bạn sẽ ở bao lâu?","you":"I'll stay for five days. I have a return ticket.","alt":"Five days. I fly back on Sunday.","kw":["stay","five","days","return","ticket","sunday"],"tipVi":"Nhắc 'return ticket' để chứng minh bạn sẽ về."},
+{"ai":"Where are you staying?","aiVi":"Bạn ở đâu?","you":"I'm staying at the Sunrise Hotel. Here is my booking.","alt":"At a hotel near Orchard Road. I have the address.","kw":["staying","sunrise","hotel","booking","address","near"],"tipVi":"Chuẩn bị sẵn xác nhận đặt phòng để đưa ngay."}],
+"freeEn":"Answer an immigration officer's questions about your trip clearly and briefly.","freeVi":"Trả lời câu hỏi của nhân viên nhập cảnh về chuyến đi của bạn một cách ngắn gọn rõ ràng trong 60 giây.",
+"key":[["I'm here on vacation.","Tôi đến để du lịch."],["I'll stay for five days.","Tôi ở năm ngày."],["I'm staying at…","Tôi ở tại…"]]},
+
+{"id":"nn_b25","topic":"BUSINESS","titleEn":"Confirming a Delivery Date","titleVi":"Nhắn xác nhận ngày giao hàng với đối tác",
+"tag":"Nhắn tin · Đối tác gián tiếp · Nhờ vả","partner":"Supplier (Mr. Park)","minutes":4,
+"contextVi":"Bạn nhắn tin cho nhà cung cấp nước ngoài để xác nhận ngày giao lô vải. Đối tác hay trả lời mơ hồ như 'We will try'. Nút thắt: hỏi lại ngày cụ thể một cách lịch sự và chốt bằng văn bản.",
+"phrases":[
+{"en":"Could you confirm the delivery date?","vi":"Anh xác nhận ngày giao hàng giúp tôi nhé?","noteVi":"'Confirm' thay cho 'make sure again'.","tipVi":"'Delivery' đọc di-LIV-ə-ri.","focus":["confirm","delivery"]},
+{"en":"Is it still the fifteenth?","vi":"Vẫn là ngày 15 chứ?","noteVi":"Câu hỏi đóng, dễ nhận được trả lời rõ.","tipVi":"'Fifteenth' có hai âm 'th' cuối.","focus":["still","fifteenth"]},
+{"en":"Thank you. Please send me an email.","vi":"Cảm ơn anh. Vui lòng gửi email cho tôi.","noteVi":"Xin văn bản xác nhận là cách chốt chuyên nghiệp.","tipVi":"'Email' đọc EE-mayl.","focus":["send","email"]}],
+"turns":[
+{"ai":"Hello. The goods are almost ready.","aiVi":"Chào bạn. Hàng gần xong rồi.","you":"Hi Mr. Park. Could you confirm the delivery date?","alt":"Hello! When will the goods arrive exactly?","kw":["confirm","delivery","date","goods","arrive","when"],"tipVi":"'Almost ready' chưa phải ngày giao, nên hỏi ngay ngày cụ thể."},
+{"ai":"We will try to deliver next week.","aiVi":"Chúng tôi sẽ cố gắng giao tuần sau.","you":"Thank you. Is it still the fifteenth? We need it by then.","alt":"Can you give me an exact day, please?","kw":["fifteenth","exact","day","need","still","week"],"tipVi":"'We will try' thường nghĩa là chưa chắc chắn, nên hỏi lại."},
+{"ai":"Yes, the fifteenth is fine.","aiVi":"Vâng, ngày 15 được.","you":"Great. Please send me an email to confirm.","alt":"Perfect. Could you write that in an email?","kw":["great","send","email","confirm","write","perfect"],"tipVi":"Văn bản giúp tránh hiểu lầm sau này."}],
+"freeEn":"Write a short message to a supplier to confirm a delivery date and ask for an email.","freeVi":"Viết tin nhắn ngắn cho nhà cung cấp để xác nhận ngày giao và xin họ gửi email trong 60 giây.",
+"key":[["Could you confirm the date?","Anh xác nhận ngày được không?"],["Is it still the fifteenth?","Vẫn là ngày 15 chứ?"],["Please send me an email.","Vui lòng gửi email cho tôi."]]}
+]

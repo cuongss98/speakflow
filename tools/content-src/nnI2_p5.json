@@ -1,0 +1,536 @@
+[
+ {
+  "id": "nn_i46",
+  "topic": "LOVE",
+  "titleEn": "Fever at Two in the Morning",
+  "titleVi": "Gọi phòng khám xin khám gấp cho người yêu bị sốt cao",
+  "tag": "Khẩn cấp · Nhân viên phòng khám vội · Nhờ vả",
+  "partner": "Busy clinic nurse (Nurse Carter)",
+  "minutes": 5,
+  "contextVi": "Người yêu của bạn, một người nước ngoài đang sống ở Sài Gòn, sốt 39,5 độ lúc 2 giờ sáng và chưa có bảo hiểm tại Việt Nam. Bạn gọi phòng khám quốc tế, và y tá trực nói rất nhanh. Mẹo: nêu triệu chứng, thời gian, địa chỉ, và hỏi thẳng có tiếp nhận ngay không.",
+  "phrases": [
+   {
+    "en": "My partner has a high fever and can't stop shivering.",
+    "vi": "Người yêu tôi sốt cao và run không ngừng.",
+    "noteVi": "Shivering là run vì lạnh/sốt. Người Việt hay nói He is very hot, nghe không rõ ý y tế.",
+    "tipVi": "Nhấn FE-ver và SHIV-er-ing.",
+    "focus": [
+     "fever",
+     "shivering"
+    ]
+   },
+   {
+    "en": "It started about three hours ago, and it's 39.5 degrees now.",
+    "vi": "Bắt đầu cách đây khoảng ba giờ, và bây giờ là 39,5 độ.",
+    "noteVi": "Nêu thời gian và số đo cụ thể giúp y tá đánh giá nhanh.",
+    "tipVi": "Đọc 39.5 là thirty-nine point five.",
+    "focus": [
+     "started",
+     "degrees"
+    ]
+   },
+   {
+    "en": "Can you take a patient right now, or should we go to the ER?",
+    "vi": "Phòng khám nhận bệnh nhân ngay bây giờ được không, hay chúng tôi nên đến phòng cấp cứu?",
+    "noteVi": "ER là phòng cấp cứu. Câu hỏi hai lựa chọn giúp người vội trả lời nhanh.",
+    "tipVi": "Nhấn PA-tient, đọc ER là ee-ar.",
+    "focus": [
+     "patient",
+     "ER"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "International clinic, night service. What's the emergency?",
+    "aiVi": "Phòng khám quốc tế, trực đêm. Trường hợp khẩn cấp là gì?",
+    "you": "My partner has a high fever and can't stop shivering. It's 39.5 degrees now.",
+    "alt": "My boyfriend has been running a fever of thirty-nine point five and feels very weak.",
+    "kw": [
+     "partner",
+     "fever",
+     "shivering",
+     "degrees",
+     "weak",
+     "high"
+    ],
+    "tipVi": "Nói triệu chứng quan trọng nhất trước."
+   },
+   {
+    "ai": "How long has it been going on? Any allergies or medication?",
+    "aiVi": "Việc này kéo dài bao lâu rồi? Có dị ứng hay đang dùng thuốc gì không?",
+    "you": "It started about three hours ago. He's allergic to penicillin and took paracetamol one hour ago.",
+    "alt": "Around three hours. He has a penicillin allergy and had one paracetamol an hour ago.",
+    "kw": [
+     "started",
+     "hours",
+     "allergic",
+     "penicillin",
+     "paracetamol",
+     "medication"
+    ],
+    "tipVi": "Allergic to + chất. Nêu dị ứng thuốc là thông tin sống còn."
+   },
+   {
+    "ai": "All right. I need to be quick. Do you have insurance?",
+    "aiVi": "Được rồi. Tôi cần nhanh. Bạn có bảo hiểm không?",
+    "you": "Not in Vietnam. Can you take a patient right now, or should we go to the ER? I can pay by card.",
+    "alt": "No, we'll pay ourselves. Can he be seen immediately? We're ten minutes away by Grab.",
+    "kw": [
+     "insurance",
+     "patient",
+     "right now",
+     "er",
+     "pay",
+     "card",
+     "grab"
+    ],
+    "tipVi": "Hỏi thẳng có nhận ngay không để quyết định bước tiếp theo."
+   }
+  ],
+  "freeEn": "Talk for about 60 seconds: describe how you would call for medical help for someone you love in an emergency, step by step.",
+  "freeVi": "Nói khoảng 60 giây: mô tả từng bước bạn sẽ gọi trợ giúp y tế cho người thân yêu trong tình huống khẩn cấp.",
+  "key": [
+   [
+    "My partner has a high fever.",
+    "Người yêu tôi sốt cao."
+   ],
+   [
+    "It started about three hours ago.",
+    "Nó bắt đầu cách đây khoảng ba giờ."
+   ],
+   [
+    "Can you take a patient right now?",
+    "Bên bạn nhận bệnh nhân ngay được không?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_i47",
+  "topic": "FAMILY",
+  "titleEn": "Auntie the Matchmaker",
+  "titleVi": "Từ chối khéo khi dì Việt kiều mai mối",
+  "tag": "Trực tiếp · Dì Việt kiều bảo thủ · Từ chối khéo",
+  "partner": "Traditional aunt from the U.S. (Aunt Lan)",
+  "minutes": 5,
+  "contextVi": "Trong bữa cơm ngày Tết, dì Lan từ Mỹ về chỉ vào một anh chàng và nói \"Dì thấy cháu hợp với nó lắm\". Cả nhà đang nhìn bạn. Mẹo: biết ơn thiện ý, từ chối rõ ràng nhưng không cắt ngang, và chuyển chủ đề sang chuyện khác dì quan tâm.",
+  "phrases": [
+   {
+    "en": "Thank you for thinking of me, Auntie. That's very kind.",
+    "vi": "Cảm ơn dì đã nghĩ đến cháu. Dì tốt quá.",
+    "noteVi": "Thank you for thinking of me là cách đáp lễ phép trước khi từ chối.",
+    "tipVi": "Nhấn THINK-ing và KIND.",
+    "focus": [
+     "thinking",
+     "kind"
+    ]
+   },
+   {
+    "en": "I'd prefer to meet someone on my own timing.",
+    "vi": "Cháu muốn tự gặp ai đó vào lúc cháu thấy phù hợp.",
+    "noteVi": "I'd prefer to… là cách từ chối nhẹ nhàng, tôn trọng người lớn.",
+    "tipVi": "Nhấn pre-FER, TI-ming.",
+    "focus": [
+     "prefer",
+     "timing"
+    ]
+   },
+   {
+    "en": "I promise I'll tell you the moment I'm ready.",
+    "vi": "Cháu hứa sẽ nói với dì ngay khi cháu sẵn sàng.",
+    "noteVi": "Lời hứa nhỏ giúp người lớn yên tâm, vẫn giữ quyền quyết định của bạn.",
+    "tipVi": "Nhấn PROM-ise và MO-ment.",
+    "focus": [
+     "promise",
+     "ready"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "You are thirty already! I know a nice young man, a doctor. You should meet him.",
+    "aiVi": "Cháu ba mươi rồi! Dì biết một cậu trai tốt, làm bác sĩ. Cháu nên gặp.",
+    "you": "Thank you for thinking of me, Auntie. That's very kind of you.",
+    "alt": "That's so thoughtful of you, Auntie. I really appreciate you looking out for me.",
+    "kw": [
+     "thank",
+     "thinking",
+     "auntie",
+     "kind",
+     "thoughtful",
+     "appreciate"
+    ],
+    "tipVi": "Cảm ơn trước giúp người lớn không thấy bị chê."
+   },
+   {
+    "ai": "Don't wait too long. A woman's time is not unlimited.",
+    "aiVi": "Đừng chờ lâu quá. Thời gian của phụ nữ không phải vô hạn.",
+    "you": "I understand you worry about me. I'd prefer to meet someone on my own timing, though.",
+    "alt": "I know you care, Auntie. But I'd rather find the right person at my own pace.",
+    "kw": [
+     "understand",
+     "worry",
+     "prefer",
+     "meet",
+     "own",
+     "timing",
+     "pace"
+    ],
+    "tipVi": "Thừa nhận lo lắng của họ, rồi nói ranh giới của mình."
+   },
+   {
+    "ai": "Hmm, young people today are too picky. What if he is perfect?",
+    "aiVi": "Hmm, người trẻ bây giờ kén quá. Nếu cậu ấy hoàn hảo thì sao?",
+    "you": "I promise I'll tell you the moment I'm ready. Now, tell me about your trip. How long are you staying?",
+    "alt": "If the time comes, you'll be the first to know. Tell me, how was your flight?",
+    "kw": [
+     "promise",
+     "tell",
+     "moment",
+     "ready",
+     "trip",
+     "staying",
+     "flight"
+    ],
+    "tipVi": "Chuyển chủ đề sang điều dì thích kể."
+   }
+  ],
+  "freeEn": "Talk for about 60 seconds: how would you politely decline relatives who pressure you about marriage or dating?",
+  "freeVi": "Nói khoảng 60 giây: bạn sẽ từ chối lịch sự khi họ hàng thúc ép chuyện hôn nhân hay hẹn hò ra sao?",
+  "key": [
+   [
+    "Thank you for thinking of me.",
+    "Cảm ơn đã nghĩ đến cháu."
+   ],
+   [
+    "I'd prefer to do it on my own timing.",
+    "Cháu muốn làm vào lúc phù hợp với mình."
+   ],
+   [
+    "I'll tell you when I'm ready.",
+    "Cháu sẽ nói khi cháu sẵn sàng."
+   ]
+  ]
+ },
+ {
+  "id": "nn_i48",
+  "topic": "FAMILY",
+  "titleEn": "Splitting Dad's Birthday Costs",
+  "titleVi": "Thương lượng chia tiền tổ chức sinh nhật bố qua cuộc gọi Zoom",
+  "tag": "Họp online · Anh chị thân thiện · Thương lượng",
+  "partner": "Friendly older brother abroad (Minh)",
+  "minutes": 6,
+  "contextVi": "Cả nhà họp Zoom bàn tiệc mừng thọ bố 70 tuổi. Anh trai Minh sống ở Úc, bạn ở lại Việt Nam lo mọi thứ nên muốn anh đóng góp nhiều hơn. Mẹo: nói thẳng nhưng nhẹ, dùng số cụ thể, và ghi nhận phần việc của nhau thay vì so sánh công sức.",
+  "phrases": [
+   {
+    "en": "I've covered most of the planning, so could we share the cost?",
+    "vi": "Em đã lo phần lớn việc chuẩn bị, nên mình chia chi phí được không anh?",
+    "noteVi": "Cover nghĩa là gánh. Mở đầu bằng sự thật rồi mới đề nghị tránh nghe như trách móc.",
+    "tipVi": "Nhấn PLAN-ning và COST.",
+    "focus": [
+     "covered",
+     "cost"
+    ]
+   },
+   {
+    "en": "Would you be comfortable contributing sixty percent?",
+    "vi": "Anh có thấy thoải mái đóng góp sáu mươi phần trăm không?",
+    "noteVi": "Contribute là đóng góp. Would you be comfortable… giúp hỏi con số nhạy cảm nhẹ nhàng.",
+    "tipVi": "Nhấn con-TRIB-ut-ing.",
+    "focus": [
+     "comfortable",
+     "contributing"
+    ]
+   },
+   {
+    "en": "I don't mind doing the work, I just want it to feel fair.",
+    "vi": "Em không ngại làm, em chỉ muốn thấy công bằng.",
+    "noteVi": "Feel fair thể hiện cảm xúc thay vì kết tội.",
+    "tipVi": "Nhấn FAIR và nối âm: just_want.",
+    "focus": [
+     "mind",
+     "fair"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Okay, so the restaurant is booked. How much will we need for Dad's party?",
+    "aiVi": "Được rồi, nhà hàng đã đặt. Chúng ta cần bao nhiêu cho tiệc của bố?",
+    "you": "About thirty million dong in total. I've covered most of the planning, so could we share the cost?",
+    "alt": "Roughly thirty million. Since I'm handling everything here, could we split the cost?",
+    "kw": [
+     "thirty",
+     "million",
+     "total",
+     "covered",
+     "planning",
+     "share",
+     "cost"
+    ],
+    "tipVi": "Đưa con số tổng trước, rồi mới đề nghị chia."
+   },
+   {
+    "ai": "Sure, I can pay half. I'm busy with my own expenses here, you know.",
+    "aiVi": "Được, anh trả một nửa. Anh cũng bận chi phí riêng ở đây mà.",
+    "you": "I understand. Would you be comfortable contributing sixty percent? I'm also taking time off work to organize everything.",
+    "alt": "Thanks. Could you consider a little more, since I'm using my vacation days for this?",
+    "kw": [
+     "understand",
+     "comfortable",
+     "contributing",
+     "sixty",
+     "percent",
+     "time off",
+     "organize"
+    ],
+    "tipVi": "Nêu lý do công bằng thay vì nói anh không quan tâm."
+   },
+   {
+    "ai": "Hmm, fifty-five percent? I'll also send a gift for Mom.",
+    "aiVi": "Hmm, năm mươi lăm phần trăm nhé? Anh cũng sẽ gửi quà cho mẹ.",
+    "you": "That works for me. I don't mind doing the work, I just want it to feel fair. Thanks, Minh.",
+    "alt": "Deal. I really appreciate that. I just wanted everyone to feel comfortable.",
+    "kw": [
+     "works",
+     "mind",
+     "work",
+     "fair",
+     "thanks",
+     "deal",
+     "appreciate"
+    ],
+    "tipVi": "Chốt lại và cảm ơn để giữ hòa khí trong gia đình."
+   }
+  ],
+  "freeEn": "Talk for about 60 seconds: describe how you would ask family members to share costs for a big family event.",
+  "freeVi": "Nói khoảng 60 giây: bạn sẽ đề nghị các thành viên trong gia đình chia chi phí cho một sự kiện lớn như thế nào?",
+  "key": [
+   [
+    "Could we share the cost?",
+    "Mình chia chi phí được không?"
+   ],
+   [
+    "Would you be comfortable contributing…?",
+    "Anh có thoải mái đóng góp… không?"
+   ],
+   [
+    "I just want it to feel fair.",
+    "Em chỉ muốn thấy công bằng."
+   ]
+  ]
+ },
+ {
+  "id": "nn_i49",
+  "topic": "SOCIAL",
+  "titleEn": "Rent Increase Talk",
+  "titleVi": "Thương lượng khi chủ nhà tăng tiền thuê",
+  "tag": "Gọi điện · Chủ nhà bảo thủ · Thương lượng",
+  "partner": "Landlord (Mr. Dang)",
+  "minutes": 7,
+  "contextVi": "Chủ nhà gọi báo sẽ tăng tiền thuê căn hộ 15% từ tháng sau. Bạn muốn ở lâu dài nhưng ngại mặc cả; hãy bày tỏ sự cảm kích, nêu lý do hợp lý và đề xuất mức giữa hai bên thay vì chỉ nói \"Too expensive\".",
+  "phrases": [
+   {
+    "en": "I really appreciate you letting me know in advance.",
+    "vi": "Mình rất cảm kích vì bác báo trước cho mình.",
+    "noteVi": "Mở đầu bằng lời cảm ơn giúp cuộc thương lượng êm hơn, hợp văn hóa tôn trọng người lớn tuổi.",
+    "tipVi": "Nhấn \"appreciate\" (/əˈpriːʃieɪt/) và nối \"letting me\".",
+    "focus": [
+     "appreciate",
+     "advance"
+    ]
+   },
+   {
+    "en": "I was hoping we could meet somewhere in the middle.",
+    "vi": "Mình mong hai bên có thể thỏa thuận ở mức giữa.",
+    "noteVi": "\"Meet in the middle\" là thành ngữ thương lượng quen thuộc, nhẹ hơn \"Please reduce\".",
+    "tipVi": "Đọc rõ /d/ cuối \"middle\" thành âm /dəl/ nhanh.",
+    "focus": [
+     "hoping",
+     "middle"
+    ]
+   },
+   {
+    "en": "Would a five percent increase be possible for a two-year lease?",
+    "vi": "Tăng 5% với hợp đồng hai năm có được không ạ?",
+    "noteVi": "Đưa ra đề nghị cụ thể kèm lợi ích cho chủ nhà (thuê dài hạn).",
+    "tipVi": "Nối \"increase be\" và nhấn \"five percent\".",
+    "focus": [
+     "percent",
+     "increase",
+     "lease"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello, it's Mr. Dang. I wanted to let you know the rent will go up fifteen percent next month.",
+    "aiVi": "Chào bạn, bác Đặng đây. Bác báo tiền thuê sẽ tăng 15% từ tháng sau.",
+    "you": "Hello, Mr. Dang. Thank you for letting me know in advance. That's quite a big jump for me.",
+    "alt": "Thanks for the heads-up. I have to say, fifteen percent is higher than I expected.",
+    "kw": [
+     "thank",
+     "advance",
+     "big",
+     "jump",
+     "expected",
+     "percent"
+    ],
+    "tipVi": "Cảm ơn trước, rồi mới nói khó khăn."
+   },
+   {
+    "ai": "Well, prices in this area have gone up a lot. I have to follow the market.",
+    "aiVi": "Giá khu này tăng nhiều rồi. Bác phải theo thị trường.",
+    "you": "I understand. I've been a reliable tenant for two years, and I'd like to stay long term.",
+    "alt": "I see your point. I always pay on time, and I'd love to renew for another two years.",
+    "kw": [
+     "understand",
+     "tenant",
+     "stay",
+     "renew",
+     "time",
+     "years"
+    ],
+    "tipVi": "Nhắc lại giá trị của mình (trả đúng hạn, ở lâu) để làm đòn bẩy."
+   },
+   {
+    "ai": "Hmm, so what do you suggest?",
+    "aiVi": "Vậy bạn đề nghị thế nào?",
+    "you": "I was hoping we could meet in the middle. Would five percent work if I sign a two-year lease?",
+    "alt": "Could we settle on eight percent with a longer contract? That would be fair for both of us.",
+    "kw": [
+     "middle",
+     "percent",
+     "lease",
+     "contract",
+     "fair",
+     "settle"
+    ],
+    "tipVi": "Đề xuất con số cụ thể kèm điều kiện có lợi cho đối phương."
+   }
+  ],
+  "freeEn": "Talk about a time you negotiated a price or a rent. What did you say, and how did you stay polite?",
+  "freeVi": "Kể về một lần bạn thương lượng giá hoặc tiền thuê. Bạn đã nói gì và giữ thái độ lịch sự ra sao?",
+  "key": [
+   [
+    "Meet in the middle",
+    "Thỏa thuận ở mức giữa"
+   ],
+   [
+    "Thanks for the heads-up.",
+    "Cảm ơn đã báo trước."
+   ],
+   [
+    "Would ... be possible for ...?",
+    "... có được không nếu ...?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_i50",
+  "topic": "FAMILY",
+  "titleEn": "A Room for My Cousin",
+  "titleVi": "Gọi điện nhờ anh rể ở nước ngoài cho em họ ở nhờ",
+  "tag": "Gọi điện · Anh rể gián tiếp · Nhờ vả",
+  "partner": "Indirect brother-in-law (Tom)",
+  "minutes": 5,
+  "contextVi": "Em họ bạn sắp sang Úc du học và cần chỗ ở tạm hai tuần. Bạn gọi anh rể Tom, người Úc kín đáo, hay nói \"I'll see what I can do\". Mẹo: nhờ rõ thời gian và lý do, cho anh đường lui, và xác nhận lại để chắc anh thật sự đồng ý.",
+  "phrases": [
+   {
+    "en": "I wanted to ask you a favor, if that's okay.",
+    "vi": "Em muốn nhờ anh một việc, nếu anh thấy tiện.",
+    "noteVi": "Ask a favor là cụm chuẩn. Thêm if that's okay để lịch sự và mở đường lui.",
+    "tipVi": "Nhấn FA-vor, nối âm: ask_you_a.",
+    "focus": [
+     "favor",
+     "okay"
+    ]
+   },
+   {
+    "en": "My cousin needs a place to stay for two weeks in March.",
+    "vi": "Em họ em cần chỗ ở trong hai tuần vào tháng Ba.",
+    "noteVi": "Nêu rõ thời gian, tránh nói He wants to follow you ở nhờ chung chung.",
+    "tipVi": "Nhấn COUS-in, nối âm: needs_a_place.",
+    "focus": [
+     "cousin",
+     "stay"
+    ]
+   },
+   {
+    "en": "Please feel free to say no if it's not convenient.",
+    "vi": "Anh cứ nói không nếu không tiện nhé.",
+    "noteVi": "Feel free to say no giúp người nói gián tiếp thoải mái trả lời thật.",
+    "tipVi": "Nhấn con-VEE-nient.",
+    "focus": [
+     "free",
+     "convenient"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hey, it's nice to hear from you. Is everything all right at home?",
+    "aiVi": "Này, vui khi nghe em gọi. Ở nhà mọi chuyện ổn chứ?",
+    "you": "Everything's fine, thanks. I wanted to ask you a favor, if that's okay.",
+    "alt": "All good here. Actually, could I ask for your help with something?",
+    "kw": [
+     "fine",
+     "ask",
+     "favor",
+     "okay",
+     "help",
+     "something"
+    ],
+    "tipVi": "Báo trước là có việc nhờ để anh chuẩn bị tinh thần."
+   },
+   {
+    "ai": "Sure, what is it?",
+    "aiVi": "Được, việc gì thế?",
+    "you": "My cousin is starting university in Sydney. He needs a place to stay for two weeks in March.",
+    "alt": "My cousin is coming to study in Australia and needs temporary accommodation for two weeks.",
+    "kw": [
+     "cousin",
+     "university",
+     "sydney",
+     "place",
+     "stay",
+     "weeks",
+     "march"
+    ],
+    "tipVi": "Nêu ba thông tin: ai, bao lâu, khi nào."
+   },
+   {
+    "ai": "Hmm. I'll see what I can do. We have a small place.",
+    "aiVi": "Hmm. Anh sẽ xem sao. Nhà anh nhỏ.",
+    "you": "Please feel free to say no if it's not convenient. Could you let me know by the end of the month?",
+    "alt": "I'd completely understand if it's too much. Just to be sure, is that a maybe or a yes?",
+    "kw": [
+     "feel free",
+     "say no",
+     "convenient",
+     "let me know",
+     "end of the month",
+     "maybe",
+     "yes"
+    ],
+    "tipVi": "I'll see what I can do là chưa chắc. Cho hạn trả lời để biết chắc."
+   }
+  ],
+  "freeEn": "Talk for about 60 seconds: describe how you would ask a relative abroad for a big favor without putting pressure on them.",
+  "freeVi": "Nói khoảng 60 giây: mô tả bạn sẽ nhờ một người thân ở nước ngoài một việc lớn mà không gây áp lực cho họ.",
+  "key": [
+   [
+    "I wanted to ask you a favor.",
+    "Em muốn nhờ anh một việc."
+   ],
+   [
+    "He needs a place to stay.",
+    "Em ấy cần chỗ ở."
+   ],
+   [
+    "Please feel free to say no.",
+    "Anh cứ nói không nếu không tiện."
+   ]
+  ]
+ }
+]

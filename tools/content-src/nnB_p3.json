@@ -1,0 +1,71 @@
+[
+{"id":"nn_b11","topic":"SOCIAL","titleEn":"One More Beer?","titleVi":"Từ chối ly bia thứ ba",
+"tag":"Trực tiếp · Đồng nghiệp thân thiện · Từ chối khéo","partner":"Cheerful colleague (Jack)","minutes":4,
+"contextVi":"Buổi liên hoan cuối tháng, đồng nghiệp rủ 'dzô' ly bia thứ ba. Bạn không muốn uống thêm nhưng không muốn mất vui. Mẹo: từ chối bằng lý do nhẹ, rồi đề nghị thứ khác như nước ngọt hoặc cụng ly.",
+"phrases":[
+{"en":"I'm good, thanks. I've had enough.","vi":"Mình ổn, cảm ơn. Mình uống đủ rồi.","noteVi":"'I'm good' là cách từ chối mềm, thân mật. Tránh 'No, I don't want'.","tipVi":"'Enough' đọc /ɪˈnʌf/, âm cuối là 'f'.","focus":["good","enough"]},
+{"en":"I have to drive home tomorrow morning.","vi":"Mai sáng mình phải lái xe về.","noteVi":"Lý do ngắn, thực tế, ít ai phản đối.","tipVi":"'Drive' đọc /draɪv/, âm cuối 'v' rung.","focus":["drive","morning"]},
+{"en":"I'll have a soda instead. Cheers!","vi":"Mình uống nước ngọt thay vậy. Cạn ly nhé!","noteVi":"'Instead' giúp đưa phương án khác để giữ không khí vui.","tipVi":"'Cheers' đọc /tʃɪrz/.","focus":["instead","cheers"]}],
+"turns":[
+{"ai":"Come on! One more beer! Dzo!","aiVi":"Nào! Thêm một ly nữa đi! Dzô!","you":"I'm good, thanks. I've had enough.","alt":"No, thank you. Two is my limit.","kw":["good","thanks","enough","limit","two","thank"],"tipVi":"Cười và nói bằng giọng vui để tránh nghe như từ chối lạnh lùng."},
+{"ai":"Why? It's a party!","aiVi":"Sao vậy? Đang tiệc mà!","you":"I have to drive home tomorrow morning.","alt":"I have an early meeting tomorrow.","kw":["drive","home","tomorrow","morning","early","meeting"],"tipVi":"Lý do liên quan an toàn hoặc công việc dễ được chấp nhận."},
+{"ai":"Okay, okay. Then what will you drink?","aiVi":"Được rồi, được rồi. Vậy bạn uống gì?","you":"I'll have a soda instead. Cheers!","alt":"Just some orange juice, please. Cheers!","kw":["soda","instead","cheers","juice","orange","drink"],"tipVi":"Cụng ly bằng nước ngọt vẫn là một cách hòa nhập."}],
+"freeEn":"Your friends offer you more drinks at a party. Say no politely and keep the mood fun.","freeVi":"Bạn bè mời thêm đồ uống ở một buổi tiệc. Hãy từ chối lịch sự và giữ không khí vui trong 60 giây.",
+"key":[["I'm good, thanks.","Mình ổn, cảm ơn."],["I've had enough.","Mình uống đủ rồi."],["I'll have a soda instead.","Mình uống nước ngọt thay."]]},
+
+{"id":"nn_b12","topic":"SOCIAL","titleEn":"Who Pays?","titleVi":"Ai trả tiền ở quán cà phê",
+"tag":"Trực tiếp · Bạn nước ngoài thân thiện · Giải thích hiểu lầm văn hóa","partner":"Foreign friend (Anna)","minutes":5,
+"contextVi":"Bạn nước ngoài muốn chia tiền, còn bạn quen 'mời' khi gặp bạn mới. Nút thắt: giải thích nhẹ nhàng rằng ở Việt Nam mời nhau là chuyện thường, và hẹn lần sau bạn ấy mời.",
+"phrases":[
+{"en":"This one is on me.","vi":"Lần này mình mời.","noteVi":"'On me' = mình trả. Đừng nói 'I invite you' (nghe giống mời đi chơi).","tipVi":"'On me' nối thành 'o-nmi'.","focus":["on","me"]},
+{"en":"In Vietnam, we often pay for our friends.","vi":"Ở Việt Nam, bọn mình hay trả tiền cho bạn.","noteVi":"Giải thích văn hóa ngắn gọn bằng 'often'.","tipVi":"'Often' đọc OF-ən, 't' thường câm.","focus":["often","friends"]},
+{"en":"You can get the next one.","vi":"Lần sau bạn mời nhé.","noteVi":"Cách nói tinh tế để bạn không thấy mắc nợ.","tipVi":"'Next one' nối thành 'nek-swan'.","focus":["next","get"]}],
+"turns":[
+{"ai":"Let's split the bill. How much is mine?","aiVi":"Mình chia hóa đơn nhé. Phần mình là bao nhiêu?","you":"No, no. This one is on me.","alt":"Please, let me pay this time.","kw":["on","me","pay","time","please","let"],"tipVi":"Nói nhanh và mỉm cười để thể hiện thành ý."},
+{"ai":"Really? Why? I can pay my part.","aiVi":"Thật sao? Sao vậy? Mình trả phần mình được mà.","you":"In Vietnam, we often pay for our friends.","alt":"It's our custom. We like to treat friends.","kw":["vietnam","often","pay","friends","custom","treat"],"tipVi":"'Custom' = phong tục, dùng khi giải thích văn hóa."},
+{"ai":"That's kind. But I don't want to owe you.","aiVi":"Bạn tốt quá. Nhưng mình không muốn mắc nợ.","you":"Don't worry. You can get the next one.","alt":"Okay, you pay next time. Deal?","kw":["worry","next","one","deal","pay","time"],"tipVi":"'Deal?' kết thúc thân thiện và hẹn gặp lại."}],
+"freeEn":"Explain to a foreign friend why you want to pay for coffee. Offer a fair solution.","freeVi":"Giải thích với bạn nước ngoài vì sao bạn muốn trả tiền cà phê và đưa ra giải pháp công bằng trong 60 giây.",
+"key":[["This one is on me.","Lần này mình mời."],["We often pay for friends.","Bọn mình hay trả tiền cho bạn."],["You can get the next one.","Lần sau bạn mời nhé."]]},
+
+{"id":"nn_b13","topic":"SOCIAL","titleEn":"Elevator Small Talk","titleVi":"Chào hỏi hàng xóm Tây trong thang máy",
+"tag":"Trực tiếp · Hàng xóm thân thiện · Giải thích hiểu lầm văn hóa","partner":"Neighbor (Mark)","minutes":4,
+"contextVi":"Bạn gặp hàng xóm nước ngoài trong thang máy chung cư. Thay vì hỏi 'Anh ăn cơm chưa?' (nghe lạ với người Tây), hãy dùng câu hỏi thăm tự nhiên như 'How's your day?'. Giữ ngắn vì thang máy chỉ vài chục giây.",
+"phrases":[
+{"en":"Hi! How's your day going?","vi":"Chào! Ngày của anh thế nào?","noteVi":"Thay cho 'Have you eaten?'. Người Tây hiểu đó là lời mời ăn.","tipVi":"'How's' đọc /haʊz/, nhẹ giọng.","focus":["how","day"]},
+{"en":"It's really hot today, isn't it?","vi":"Hôm nay nóng thật nhỉ?","noteVi":"Nói về thời tiết là mở đầu an toàn.","tipVi":"'Isn't it' nối thành 'i-zə-nit', lên giọng cuối.","focus":["hot","isn't"]},
+{"en":"Have a nice evening!","vi":"Chúc anh buổi tối vui vẻ!","noteVi":"Câu tạm biệt ngắn khi ra khỏi thang máy.","tipVi":"'Evening' đọc EEV-ning, hai âm tiết.","focus":["nice","evening"]}],
+"turns":[
+{"ai":"Hi there. Going up?","aiVi":"Chào bạn. Bạn lên tầng à?","you":"Hi! Yes, to the tenth floor. How's your day going?","alt":"Hello! Yes, thank you. How are you today?","kw":["hi","floor","tenth","how","day","going"],"tipVi":"Trả lời câu hỏi trước rồi mới hỏi lại."},
+{"ai":"Pretty good, thanks. Hot day, right?","aiVi":"Khá tốt, cảm ơn. Hôm nay nóng nhỉ?","you":"Yes, it's really hot today, isn't it?","alt":"Yes, so hot! I need an iced coffee.","kw":["hot","today","isn't","iced","coffee","yes"],"tipVi":"Đồng ý rồi thêm một ý nhỏ để câu chuyện không cụt."},
+{"ai":"Well, this is my floor. See you around!","aiVi":"À, đến tầng của mình rồi. Hẹn gặp lại!","you":"See you! Have a nice evening!","alt":"Take care! Have a good one!","kw":["see","evening","nice","take","care","good"],"tipVi":"'Have a good one' là cách chào thân mật hay dùng."}],
+"freeEn":"You meet a foreign neighbor in the elevator. Start a short, friendly conversation.","freeVi":"Bạn gặp hàng xóm nước ngoài trong thang máy. Hãy bắt chuyện ngắn và thân thiện trong 60 giây.",
+"key":[["How's your day going?","Ngày của bạn thế nào?"],["It's really hot today, isn't it?","Hôm nay nóng thật nhỉ?"],["Have a nice evening!","Chúc buổi tối vui vẻ!"]]},
+
+{"id":"nn_b14","topic":"LOVE","titleEn":"First Message on a Dating App","titleVi":"Tin nhắn đầu trên app hẹn hò",
+"tag":"Nhắn tin · Người lạ thân thiện · Nhờ vả","partner":"Match on app (Chloe)","minutes":4,
+"contextVi":"Bạn vừa match với một người nước ngoài trên app hẹn hò. Tin đầu tiên chỉ 'Hi' rất dễ bị bỏ qua. Mẹo: nhắc đến một chi tiết trong hồ sơ của họ và hỏi một câu mở.",
+"phrases":[
+{"en":"Hi Chloe! I love your hiking photo.","vi":"Chào Chloe! Mình thích ảnh leo núi của bạn.","noteVi":"Nhắc chi tiết cụ thể giúp tin nhắn nổi bật hơn 'Hi, how are you?'.","tipVi":"'Hiking' đọc HAI-king.","focus":["love","photo"]},
+{"en":"Where was it taken?","vi":"Bạn chụp ở đâu vậy?","noteVi":"'Taken' là bị động tự nhiên khi hỏi về ảnh.","tipVi":"'Taken' đọc TAY-kən.","focus":["where","taken"]},
+{"en":"I'd love to hear more about it.","vi":"Mình rất muốn nghe thêm về chuyện đó.","noteVi":"Thể hiện sự quan tâm mà không quá sỗ sàng.","tipVi":"'I'd love' đọc nhanh 'aid-luv'.","focus":["love","hear"]}],
+"turns":[
+{"ai":"Hey! Thanks for the match. What's your name?","aiVi":"Chào! Cảm ơn vì đã match. Bạn tên gì?","you":"Hi Chloe! I'm Nam. I love your hiking photo.","alt":"Hello! I'm Nam. Your hiking photo is amazing!","kw":["nam","love","hiking","photo","amazing","hi"],"tipVi":"Giới thiệu tên và khen một chi tiết cụ thể."},
+{"ai":"Thanks! It was in Sapa last year.","aiVi":"Cảm ơn! Ở Sa Pa năm ngoái đó.","you":"Sapa is beautiful! Did you like the weather there?","alt":"Wow, I'm from Vietnam. Sapa is my favorite place!","kw":["sapa","beautiful","weather","favorite","vietnam","like"],"tipVi":"Kết nối chủ đề chung (Sa Pa) làm câu chuyện tự nhiên."},
+{"ai":"I loved it! What do you like to do for fun?","aiVi":"Mình rất thích! Bạn thích làm gì lúc rảnh?","you":"I like coffee shops and street food. What about you?","alt":"I enjoy cooking and traveling. Do you like Vietnamese food?","kw":["coffee","street","food","cooking","traveling","like"],"tipVi":"Luôn hỏi lại 'What about you?' để cuộc trò chuyện hai chiều."}],
+"freeEn":"Write your first message to someone you matched with on a dating app. Be friendly and ask one question.","freeVi":"Hãy viết tin nhắn đầu tiên cho người bạn vừa match trên app hẹn hò: thân thiện và hỏi một câu trong 60 giây.",
+"key":[["I love your photo.","Mình thích ảnh của bạn."],["Where was it taken?","Ảnh chụp ở đâu vậy?"],["What about you?","Còn bạn thì sao?"]]},
+
+{"id":"nn_b15","topic":"LOVE","titleEn":"Rain Delay","titleVi":"Báo trễ hẹn vì mưa ngập",
+"tag":"Nhắn tin · Người yêu lo lắng · Giải thích hiểu lầm","partner":"Date (Ryan)","minutes":4,
+"contextVi":"Bạn có hẹn tối nay nhưng đường ngập vì mưa. Bạn cần nhắn hoặc gọi báo trễ, xin lỗi vừa đủ và hẹn lại giờ. Mẹo: nêu lý do, nói giờ dự kiến, hỏi họ có đồng ý đợi không.",
+"phrases":[
+{"en":"Sorry, I'm running late because of the rain.","vi":"Xin lỗi, mình đến trễ vì trời mưa.","noteVi":"'Running late' tự nhiên hơn 'I will late'.","tipVi":"'Running' đọc RUN-ing.","focus":["running","rain"]},
+{"en":"The streets are flooded.","vi":"Đường ngập hết rồi.","noteVi":"'Flooded' dùng cho đường ngập nước.","tipVi":"'Flooded' đọc FLUD-id.","focus":["streets","flooded"]},
+{"en":"Could we meet at eight instead?","vi":"Mình gặp lúc tám giờ được không?","noteVi":"Đề nghị giờ mới cụ thể thể hiện sự tôn trọng.","tipVi":"'Eight' đọc /eɪt/, 't' nhẹ.","focus":["meet","instead"]}],
+"turns":[
+{"ai":"Hey, are you on your way?","aiVi":"Này, bạn đang trên đường chưa?","you":"Sorry, I'm running late because of the rain.","alt":"I'm so sorry. The rain is heavy.","kw":["sorry","running","late","rain","heavy","because"],"tipVi":"Xin lỗi một lần là đủ."},
+{"ai":"Oh no. Is it bad where you are?","aiVi":"Ôi không. Chỗ bạn tệ lắm à?","you":"Yes, the streets are flooded. I'll be there in an hour.","alt":"The road is flooded. I need to wait a bit.","kw":["streets","flooded","hour","road","wait","bit"],"tipVi":"Đưa thời gian dự kiến giúp người kia sắp xếp."},
+{"ai":"No problem. Do you want to change the time?","aiVi":"Không sao. Bạn có muốn đổi giờ không?","you":"Yes, could we meet at eight instead? Thank you for understanding.","alt":"If that's okay, let's meet at eight. Thanks!","kw":["meet","eight","instead","thank","understanding","okay"],"tipVi":"Cảm ơn sự thông cảm của họ để tạo thiện cảm."}],
+"freeEn":"You are late for a date because of the rain. Send a short message and suggest a new time.","freeVi":"Bạn đến trễ buổi hẹn vì mưa. Hãy nhắn ngắn gọn và đề nghị giờ mới trong 60 giây.",
+"key":[["I'm running late.","Mình đang trễ."],["The streets are flooded.","Đường ngập hết rồi."],["Could we meet at eight?","Mình gặp lúc tám giờ nhé?"]]}
+]

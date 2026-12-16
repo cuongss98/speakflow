@@ -2,9 +2,11 @@ package com.speakflow.app
 
 import android.app.Application
 import com.speakflow.app.data.repository.AcademyRepository
+import com.speakflow.app.data.repository.CurriculumRepository
 import com.speakflow.app.data.repository.CustomScenarioRepository
 import com.speakflow.app.data.repository.ModelManagerRepository
 import com.speakflow.app.data.repository.ProgressRepository
+import com.speakflow.app.data.repository.ScenarioPackRepository
 import com.speakflow.app.data.repository.SpeakNowRepository
 import com.speakflow.app.engine.AppUpdateManager
 import com.speakflow.app.engine.LocalLlmRoleplayEngine
@@ -39,6 +41,7 @@ class SpeakFlowApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        CurriculumRepository.installPack(ScenarioPackRepository.load(this))
         speechEngine = OfflineSpeechEngine(this, appScope)
         ttsEngine = OfflineTtsEngine(this)
         roleplayEngine = LocalLlmRoleplayEngine(this)

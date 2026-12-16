@@ -1,0 +1,824 @@
+[
+ {
+  "id": "PK_B36",
+  "topic": "FAMILY",
+  "titleEn": "Planning a Family Dinner Together",
+  "subtitleVi": "Cùng bàn kế hoạch bữa cơm gia đình",
+  "minutes": 8,
+  "objectivesVi": [
+   "Đề xuất món ăn và chia việc bằng Can you / Let's",
+   "Hỏi ý kiến người thân",
+   "Đồng ý hoặc đề nghị đổi nhẹ nhàng"
+  ],
+  "realLifeVi": "Gia đình có bữa cơm cuối tuần và bạn cùng người thân (hoặc bạn đời nước ngoài) bàn món và chia việc.",
+  "outcomeVi": "Bạn đề xuất món, chia việc và chốt giờ trong 3–4 câu.",
+  "warm": {
+   "situationVi": "Cuối tuần có khách đến nhà ăn tối và cả nhà đang bàn nấu gì.",
+   "qEn": "Who cooks in your family?",
+   "qVi": "Ai nấu ăn trong gia đình bạn?",
+   "aEn": "My mother cooks, but I help her because I like cooking.",
+   "aVi": "Mẹ mình nấu, nhưng mình giúp mẹ vì mình thích nấu ăn.",
+   "prompts": [
+    "We eat at six.",
+    "I can buy vegetables.",
+    "My father cleans the table."
+   ]
+  },
+  "expr": [
+   {
+    "en": "What should we cook for dinner on Saturday?",
+    "vi": "Tối thứ Bảy mình nấu món gì nhỉ?",
+    "ctxVi": "Mở đầu bàn kế hoạch.",
+    "exEn": "What should we cook for dinner on Saturday? We have guests.",
+    "exVi": "Tối thứ Bảy mình nấu gì nhỉ? Có khách đến.",
+    "alt": [
+     "What do you want to make?",
+     "Any ideas for dinner?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Should we' nối thành 'shud-wi'."
+   },
+   {
+    "en": "Let's make spring rolls, and maybe a soup.",
+    "vi": "Mình làm chả giò và có lẽ thêm món canh nhé.",
+    "ctxVi": "Đề xuất món ăn.",
+    "exEn": "Let's make spring rolls, and maybe a soup.",
+    "exVi": "Mình làm chả giò và có lẽ thêm món canh nhé.",
+    "alt": [
+     "How about spring rolls?",
+     "I think we should make soup."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Let's' đọc /lets/, âm 's' cuối rõ."
+   },
+   {
+    "en": "Can you buy the vegetables while I clean the house?",
+    "vi": "Bạn mua rau trong lúc mình dọn nhà được không?",
+    "ctxVi": "Chia việc.",
+    "exEn": "Can you buy the vegetables while I clean the house?",
+    "exVi": "Bạn mua rau trong lúc mình dọn nhà được không?",
+    "alt": [
+     "Could you go to the market?",
+     "I'll clean up, and you shop."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Vegetables' đọc /ˈvedʒtəblz/, 3 âm tiết."
+   },
+   {
+    "en": "That sounds good, but can we eat a bit earlier?",
+    "vi": "Nghe được đó, nhưng mình ăn sớm hơn chút được không?",
+    "ctxVi": "Đồng ý và đề nghị chỉnh nhẹ.",
+    "exEn": "That sounds good, but can we eat a bit earlier?",
+    "exVi": "Nghe được đó, nhưng mình ăn sớm hơn chút được không?",
+    "alt": [
+     "Sounds good, but six is better for me.",
+     "Okay, but maybe a little earlier."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Earlier' đọc /ˈɜːrliər/, nhấn âm đầu."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "guest",
+    "vi": "khách",
+    "exEn": "We have two guests tonight, so we need more food.",
+    "exVi": "Tối nay có hai khách nên mình cần thêm đồ ăn.",
+    "coll": [
+     "have guests",
+     "special guest",
+     "guest room"
+    ],
+    "mistakeVi": "Đừng nhầm 'guest' /ɡest/ với 'guess' /ɡes/."
+   },
+   {
+    "w": "vegetables",
+    "vi": "rau củ",
+    "exEn": "I'll buy vegetables at the market because they are fresh.",
+    "exVi": "Mình sẽ mua rau ở chợ vì rau tươi.",
+    "coll": [
+     "fresh vegetables",
+     "cook vegetables",
+     "buy vegetables"
+    ],
+    "mistakeVi": "Luôn dùng số nhiều 'vegetables', phát âm 3 âm tiết."
+   },
+   {
+    "w": "set the table",
+    "vi": "dọn bàn ăn",
+    "exEn": "I'll set the table, and you cook the rice.",
+    "exVi": "Mình dọn bàn, còn bạn nấu cơm.",
+    "coll": [
+     "set the table",
+     "clear the table",
+     "table for six"
+    ],
+    "mistakeVi": "Đừng nói 'arrange the table'; cụm đúng là 'set the table'."
+   },
+   {
+    "w": "leftover",
+    "vi": "đồ ăn thừa",
+    "exEn": "We have leftover rice, so we can make fried rice.",
+    "exVi": "Mình còn cơm nguội nên có thể làm cơm chiên.",
+    "coll": [
+     "leftover food",
+     "eat leftovers",
+     "leftover rice"
+    ],
+    "mistakeVi": "Thường dùng số nhiều 'leftovers'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Hương bàn với mẹ và chồng nước ngoài, Paul, về bữa cơm thứ Bảy.",
+   "chars": [
+    "Huong",
+    "Paul"
+   ],
+   "lines": [
+    [
+     "Huong",
+     "What should we cook for dinner on Saturday?",
+     "Tối thứ Bảy mình nấu món gì nhỉ?"
+    ],
+    [
+     "Paul",
+     "Let's make spring rolls, and maybe a soup.",
+     "Mình làm chả giò và có lẽ thêm món canh nhé."
+    ],
+    [
+     "Huong",
+     "Good idea. Can you buy the vegetables while I clean the house?",
+     "Ý hay đó. Anh mua rau trong lúc em dọn nhà được không?"
+    ],
+    [
+     "Paul",
+     "Sure, I can go to the market in the morning.",
+     "Được, anh có thể đi chợ vào buổi sáng."
+    ],
+    [
+     "Huong",
+     "Thanks. My mother will help me cook in the afternoon.",
+     "Cảm ơn anh. Mẹ em sẽ giúp em nấu buổi chiều."
+    ],
+    [
+     "Paul",
+     "That sounds good, but can we eat a bit earlier?",
+     "Nghe được đó, nhưng mình ăn sớm hơn chút được không?"
+    ],
+    [
+     "Huong",
+     "Of course. Let's eat at six because the guests come at five thirty.",
+     "Tất nhiên. Mình ăn lúc sáu giờ vì khách đến lúc năm rưỡi."
+    ],
+    [
+     "Paul",
+     "Perfect. I'll set the table when I come back.",
+     "Hoàn hảo. Anh sẽ dọn bàn khi anh về."
+    ]
+   ],
+   "impt": [
+    "What should we cook...?",
+    "Can you ... while I ...?",
+    "That sounds good, but..."
+   ],
+   "alts": [
+    "We cook what? -> What should we cook?",
+    "You buy vegetables -> Can you buy the vegetables?"
+   ],
+   "notes": [
+    "'Let's' dùng khi đề xuất cùng làm.",
+    "Chia việc bằng 'Can you... while I...' nghe cân bằng, không ra lệnh."
+   ]
+  },
+  "listen": {
+   "audio": "Can you buy the vegetables while I clean the house?",
+   "options": [
+    "Can you buy the vegetables while I clean the house?",
+    "Can you buy the vegetable while I cleaning house?",
+    "Can you buy the vegetables when I clean the horse?",
+    "You can buy vegetables while me clean house?"
+   ],
+   "why": "Câu đúng dùng 'while I clean' (hai việc cùng lúc) và 'the house'."
+  },
+  "fill": {
+   "promptEn": "Let's make spring rolls, and maybe a _____.",
+   "audio": "Let's make spring rolls, and maybe a soup.",
+   "answer": "soup",
+   "alt": [],
+   "why": "Câu đề xuất món canh, 'a soup' phù hợp ngữ cảnh."
+  },
+  "tr": {
+   "vi": "Bạn nhờ chồng mua rau trong lúc bạn dọn nhà.",
+   "answer": "Can you buy the vegetables while I clean the house?",
+   "alts": [
+    "Could you go to the market while I clean the house?",
+    "Can you shop for vegetables? I'll clean the house."
+   ],
+   "kw": [
+    [
+     "can",
+     "could"
+    ],
+    [
+     "buy",
+     "shop",
+     "market"
+    ]
+   ],
+   "viet": "You buy vegetable, I clean house same time.",
+   "why": "Dùng 'Can you' và 'while' để nối hai việc cùng lúc."
+  },
+  "qa": {
+   "en": "How do you share work when your family has a dinner?",
+   "vi": "Gia đình bạn chia việc thế nào khi có bữa tiệc?",
+   "answer": "My mother cooks, and I help her, because I want her to rest.",
+   "alts": [
+    "We share the work, but my father always cleans.",
+    "I buy food, and my sister sets the table."
+   ],
+   "kw": [
+    [
+     "cook",
+     "clean",
+     "buy",
+     "set"
+    ],
+    [
+     "because",
+     "and",
+     "but"
+    ]
+   ],
+   "why": "Nói ai làm gì và vì sao chia như vậy."
+  },
+  "rp": {
+   "roleVi": "Bạn đang bàn kế hoạch bữa cơm với người thân.",
+   "partnerVi": "Người thân đưa ý kiến nhưng muốn đổi giờ.",
+   "objVi": "Đề xuất món, chia việc và chốt giờ.",
+   "turns": [
+    {
+     "p": "What should we cook on Saturday?",
+     "pVi": "Thứ Bảy mình nấu món gì?",
+     "goalVi": "Đề xuất món.",
+     "sug": "Let's make spring rolls, and maybe a soup.",
+     "kw": [
+      "let's",
+      "spring rolls",
+      "soup"
+     ]
+    },
+    {
+     "p": "Good idea. Who will buy the food?",
+     "pVi": "Ý hay. Ai sẽ mua đồ?",
+     "goalVi": "Chia việc.",
+     "sug": "I can buy the food, and you can clean the house.",
+     "kw": [
+      "buy",
+      "clean",
+      "can"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Tell us about a family dinner you planned and how everyone helped.",
+   "vi": "Kể về một bữa cơm gia đình bạn đã bàn và mọi người giúp thế nào.",
+   "structure": [
+    "1. Nói dịp và có bao nhiêu người.",
+    "2. Nói món ăn.",
+    "3. Dùng and/but nói ai làm gì.",
+    "4. Nói cảm xúc cuối buổi."
+   ],
+   "dur": 30,
+   "answer": "Last Saturday we had a family dinner because my cousin visited. We made spring rolls and soup. My mother cooked, and I bought vegetables, but my father cleaned the house. Everyone was happy because the food was good.",
+   "kw": [
+    [
+     "dinner",
+     "cook",
+     "made"
+    ],
+    [
+     "because",
+     "but",
+     "and"
+    ]
+   ],
+   "criteria": [
+    "Nêu dịp và món",
+    "Chia việc rõ",
+    "Dùng từ nối"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Ra lệnh khi chia việc",
+    "wrong": "You go market.",
+    "right": "Can you go to the market?",
+    "natural": "Could you go to the market?",
+    "why": "Dùng 'Can/Could you' để nhờ thay vì nói như ra lệnh."
+   },
+   {
+    "cat": "Từ vựng guest",
+    "wrong": "We have two guess tonight.",
+    "right": "We have two guests tonight.",
+    "natural": "We have two guests coming for dinner.",
+    "why": "'Guess' là đoán; 'guest' là khách."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "We have two _____ tonight, so we need more food.",
+   "vocabOptions": [
+    "guests",
+    "guess",
+    "goals",
+    "games"
+   ],
+   "vocabWhy": "'Guests' là khách, hợp ngữ cảnh bữa cơm.",
+   "order": [
+    "Can you",
+    "buy the vegetables",
+    "while I",
+    "clean the house?"
+   ],
+   "orderWhy": "Mẫu chia việc: Can you + việc 1 + while I + việc 2.",
+   "mcqPrompt": "Bạn đồng ý nhưng muốn ăn sớm hơn. Câu nào hay nhất?",
+   "mcqOptions": [
+    "That sounds good, but can we eat a bit earlier?",
+    "No, too late.",
+    "I eat early, you wait.",
+    "Earlier is better, change."
+   ],
+   "mcqWhy": "Câu đúng đồng ý trước, chỉnh nhẹ sau.",
+   "sit": {
+    "vi": "Bạn đề xuất làm chả giò và canh cho bữa tối.",
+    "answer": "Let's make spring rolls and soup for dinner.",
+    "alts": [
+     "How about spring rolls and soup?",
+     "I think we should make spring rolls and a soup."
+    ],
+    "kw": [
+     [
+      "let's",
+      "how about",
+      "should"
+     ],
+     [
+      "spring",
+      "soup"
+     ]
+    ],
+    "why": "Dùng 'Let's' để đề xuất cùng nhau."
+   }
+  },
+  "final": {
+   "scenarioVi": "Gia đình có bữa cơm cuối tuần; bạn bàn với người thân.",
+   "en": "Suggest dishes, share the work, and agree on a time.",
+   "vi": "Đề xuất món, chia việc và chốt giờ.",
+   "dur": 30,
+   "checkpoints": [
+    "Hỏi nấu món gì",
+    "Đề xuất món",
+    "Chia việc",
+    "Chốt giờ ăn"
+   ],
+   "kw": [
+    [
+     "what",
+     "cook",
+     "make"
+    ],
+    [
+     "can you",
+     "could you",
+     "i'll"
+    ],
+    [
+     "time",
+     "six",
+     "earlier"
+    ]
+   ],
+   "rec": [
+    "What should we cook?",
+    "Can you ... while I ...?",
+    "Let's eat at ..."
+   ],
+   "sampleEn": "What should we cook on Saturday? Let's make spring rolls and soup. Can you buy the vegetables while I clean the house? Let's eat at six because the guests come early.",
+   "sampleVi": "Thứ Bảy mình nấu món gì nhỉ? Mình làm chả giò và canh nhé. Bạn mua rau trong lúc mình dọn nhà được không? Mình ăn lúc sáu giờ vì khách đến sớm.",
+   "criteria": [
+    "Đề xuất rõ",
+    "Chia việc cân bằng",
+    "Chốt giờ cụ thể"
+   ]
+  }
+ },
+ {
+  "id": "PK_B37",
+  "topic": "BUSINESS",
+  "titleEn": "Describing Your Job and Daily Tasks",
+  "subtitleVi": "Nói về công việc và nhiệm vụ hằng ngày",
+  "minutes": 8,
+  "objectivesVi": [
+   "Nói chức danh và công ty bằng câu ngắn",
+   "Mô tả 3 việc hằng ngày với từ nối",
+   "Nói điều bạn thích và khó khăn trong công việc"
+  ],
+  "realLifeVi": "Trong buổi giao lưu nghề nghiệp, một người nước ngoài hỏi 'Bạn làm gì?' và muốn nghe nhiều hơn một câu.",
+  "outcomeVi": "Bạn trả lời được 3–4 câu về công việc, nhiệm vụ và điều bạn thích.",
+  "warm": {
+   "situationVi": "Một đối tác nước ngoài hỏi về công việc của bạn khi ăn trưa.",
+   "qEn": "What do you do, and where do you work?",
+   "qVi": "Bạn làm nghề gì và làm ở đâu?",
+   "aEn": "I work as an accountant at a small company in Hanoi.",
+   "aVi": "Mình làm kế toán ở một công ty nhỏ tại Hà Nội.",
+   "prompts": [
+    "I work in sales.",
+    "My job is busy, but interesting.",
+    "I start at eight."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I work as a sales assistant at a small company in Hanoi.",
+    "vi": "Mình làm trợ lý bán hàng ở một công ty nhỏ tại Hà Nội.",
+    "ctxVi": "Nói nghề và nơi làm.",
+    "exEn": "I work as a sales assistant at a small company in Hanoi.",
+    "exVi": "Mình làm trợ lý bán hàng ở một công ty nhỏ tại Hà Nội.",
+    "alt": [
+     "I'm a sales assistant.",
+     "I work in sales."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Work as' nối nhẹ, nhấn 'sales'."
+   },
+   {
+    "en": "My main job is to answer customers and prepare quotes.",
+    "vi": "Việc chính của mình là trả lời khách và chuẩn bị báo giá.",
+    "ctxVi": "Nói nhiệm vụ chính.",
+    "exEn": "My main job is to answer customers and prepare quotes.",
+    "exVi": "Việc chính của mình là trả lời khách và chuẩn bị báo giá.",
+    "alt": [
+     "I mainly talk to customers.",
+     "I'm responsible for quotes."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Quotes' đọc /kwoʊts/."
+   },
+   {
+    "en": "I like my job because I meet different people every day.",
+    "vi": "Mình thích công việc vì ngày nào cũng gặp người khác nhau.",
+    "ctxVi": "Nói điều thích.",
+    "exEn": "I like my job because I meet different people every day.",
+    "exVi": "Mình thích công việc vì ngày nào cũng gặp người khác nhau.",
+    "alt": [
+     "It's interesting.",
+     "I enjoy talking to clients."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Different' đọc 2 hoặc 3 âm tiết, đều được."
+   },
+   {
+    "en": "It's busy, but sometimes it's stressful when deadlines are close.",
+    "vi": "Công việc bận, nhưng đôi khi áp lực khi gần hạn chót.",
+    "ctxVi": "Nói khó khăn nhẹ nhàng.",
+    "exEn": "It's busy, but sometimes it's stressful when deadlines are close.",
+    "exVi": "Công việc bận, nhưng đôi khi áp lực khi gần hạn chót.",
+    "alt": [
+     "It can be tiring.",
+     "We often work late."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Stressful' nhấn âm đầu /ˈstresfl/."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "responsible for",
+    "vi": "chịu trách nhiệm về",
+    "exEn": "I'm responsible for customer emails, but I also help with orders.",
+    "exVi": "Mình phụ trách email khách hàng, nhưng cũng hỗ trợ đơn hàng.",
+    "coll": [
+     "responsible for sales",
+     "responsible for training",
+     "be responsible for"
+    ],
+    "mistakeVi": "Đi với 'for', không dùng 'responsible about'."
+   },
+   {
+    "w": "customer",
+    "vi": "khách hàng",
+    "exEn": "Our customers like fast delivery because they are busy.",
+    "exVi": "Khách hàng của chúng tôi thích giao hàng nhanh vì họ bận.",
+    "coll": [
+     "customer service",
+     "happy customers",
+     "regular customer"
+    ],
+    "mistakeVi": "Nhấn âm đầu /ˈkʌstəmər/."
+   },
+   {
+    "w": "prepare",
+    "vi": "chuẩn bị",
+    "exEn": "I prepare reports every Friday, and I send them to my boss.",
+    "exVi": "Mình chuẩn bị báo cáo mỗi thứ Sáu và gửi cho sếp.",
+    "coll": [
+     "prepare a report",
+     "prepare for a meeting",
+     "get prepared"
+    ],
+    "mistakeVi": "Nhấn âm hai /prɪˈper/."
+   },
+   {
+    "w": "team",
+    "vi": "nhóm",
+    "exEn": "I work in a team of six, and we meet every Monday.",
+    "exVi": "Mình làm trong nhóm sáu người, và chúng mình họp mỗi thứ Hai.",
+    "coll": [
+     "work in a team",
+     "team leader",
+     "team meeting"
+    ],
+    "mistakeVi": "Đọc /tiːm/ dài, không đọc 'tim'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Duy giới thiệu công việc của mình với Sarah ở một buổi giao lưu doanh nghiệp.",
+   "chars": [
+    "Duy",
+    "Sarah"
+   ],
+   "lines": [
+    [
+     "Sarah",
+     "Nice to meet you, Duy. What do you do?",
+     "Rất vui được gặp, Duy. Bạn làm nghề gì?"
+    ],
+    [
+     "Duy",
+     "I work as a sales assistant at a small company in Hanoi.",
+     "Mình làm trợ lý bán hàng ở một công ty nhỏ tại Hà Nội."
+    ],
+    [
+     "Sarah",
+     "What do you do every day?",
+     "Hằng ngày bạn làm gì?"
+    ],
+    [
+     "Duy",
+     "My main job is to answer customers and prepare quotes.",
+     "Việc chính của mình là trả lời khách và chuẩn bị báo giá."
+    ],
+    [
+     "Sarah",
+     "Do you like it?",
+     "Bạn có thích không?"
+    ],
+    [
+     "Duy",
+     "Yes, because I meet different people every day.",
+     "Có, vì ngày nào mình cũng gặp người khác nhau."
+    ],
+    [
+     "Sarah",
+     "Is it ever difficult?",
+     "Có bao giờ khó không?"
+    ],
+    [
+     "Duy",
+     "It's busy, but sometimes it's stressful when deadlines are close.",
+     "Công việc bận, nhưng đôi khi áp lực khi gần hạn chót."
+    ]
+   ],
+   "impt": [
+    "I work as a ... at ...",
+    "My main job is to...",
+    "I like my job because..."
+   ],
+   "alts": [
+    "I am working sales -> I work in sales",
+    "My work is... -> My job is..."
+   ],
+   "notes": [
+    "Dùng thì hiện tại đơn cho công việc thường xuyên.",
+    "Thêm 'because' giúp câu trả lời tự nhiên và có chiều sâu."
+   ]
+  },
+  "listen": {
+   "audio": "My main job is to answer customers and prepare quotes.",
+   "options": [
+    "My main job is to answer customers and prepare quotes.",
+    "My main job is answer customer and prepare quote.",
+    "My many job is to answer customer and prepare quotes.",
+    "My main job to answer customers and prepare coats."
+   ],
+   "why": "Câu đúng dùng 'is to' + động từ nguyên mẫu, và 'quotes' (báo giá)."
+  },
+  "fill": {
+   "promptEn": "I work _____ a sales assistant at a small company.",
+   "audio": "I work as a sales assistant at a small company.",
+   "answer": "as",
+   "alt": [],
+   "why": "'Work as' dùng để nói nghề, chức vụ."
+  },
+  "tr": {
+   "vi": "Bạn nói: mình làm kế toán và việc chính là kiểm tra hóa đơn.",
+   "answer": "I work as an accountant, and my main job is to check invoices.",
+   "alts": [
+    "I'm an accountant. My main job is checking invoices.",
+    "I work as an accountant, and I check invoices every day."
+   ],
+   "kw": [
+    [
+     "accountant",
+     "work as"
+    ],
+    [
+     "invoices",
+     "check"
+    ]
+   ],
+   "viet": "I work accountant, main job check invoice.",
+   "why": "Cần 'as an' và 'my main job is to...'."
+  },
+  "qa": {
+   "en": "What do you like and not like about your job?",
+   "vi": "Bạn thích và không thích điều gì ở công việc của mình?",
+   "answer": "I like meeting customers, but I don't like working late because I get tired.",
+   "alts": [
+    "I enjoy my team, but deadlines are stressful.",
+    "I like the work because it's interesting, but it's very busy."
+   ],
+   "kw": [
+    [
+     "like",
+     "enjoy",
+     "love"
+    ],
+    [
+     "but",
+     "because",
+     "don't"
+    ]
+   ],
+   "why": "Nêu điều thích và không thích bằng but/because."
+  },
+  "rp": {
+   "roleVi": "Bạn đang giao lưu nghề nghiệp.",
+   "partnerVi": "Một người nước ngoài tò mò về công việc của bạn.",
+   "objVi": "Nói nghề, nhiệm vụ và điều thích.",
+   "turns": [
+    {
+     "p": "What do you do for a living?",
+     "pVi": "Bạn kiếm sống bằng nghề gì?",
+     "goalVi": "Nói nghề và nơi làm.",
+     "sug": "I work as a sales assistant at a small company in Hanoi.",
+     "kw": [
+      "work",
+      "sales",
+      "company"
+     ]
+    },
+    {
+     "p": "What does your day look like?",
+     "pVi": "Một ngày của bạn thế nào?",
+     "goalVi": "Nói nhiệm vụ chính và điều thích.",
+     "sug": "I answer customers and prepare quotes, and I like it because it's interesting.",
+     "kw": [
+      "answer",
+      "prepare",
+      "because"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe your job and what you do every day.",
+   "vi": "Mô tả công việc và việc bạn làm hằng ngày.",
+   "structure": [
+    "1. Nói nghề và nơi làm.",
+    "2. Nói 2 việc chính.",
+    "3. Nói điều bạn thích (because).",
+    "4. Nói điều khó (but)."
+   ],
+   "dur": 30,
+   "answer": "I work as a sales assistant at a small company in Hanoi. I answer customers and prepare quotes every day. I like my job because I meet different people. It's busy, but sometimes it's stressful when deadlines are close.",
+   "kw": [
+    [
+     "work",
+     "job"
+    ],
+    [
+     "because",
+     "but",
+     "and"
+    ]
+   ],
+   "criteria": [
+    "Nói rõ nghề và nơi",
+    "Có nhiệm vụ cụ thể",
+    "Có điều thích và khó"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Thì hiện tại",
+    "wrong": "I am working sales every day.",
+    "right": "I work in sales.",
+    "natural": "I work in sales, and I answer customers every day.",
+    "why": "Công việc thường xuyên dùng hiện tại đơn, không dùng tiếp diễn."
+   },
+   {
+    "cat": "Thiếu 'as'",
+    "wrong": "I work accountant.",
+    "right": "I work as an accountant.",
+    "natural": "I'm an accountant, and I work in Hanoi.",
+    "why": "Dùng 'work as' hoặc 'be' + nghề."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I'm _____ for customer emails, but I also help with orders.",
+   "vocabOptions": [
+    "responsible",
+    "reasonable",
+    "repeatable",
+    "regular"
+   ],
+   "vocabWhy": "'Responsible for' nghĩa là phụ trách.",
+   "order": [
+    "My main job",
+    "is to",
+    "answer customers",
+    "and prepare quotes."
+   ],
+   "orderWhy": "Mẫu: My main job is to + động từ.",
+   "mcqPrompt": "Bạn muốn nói mình thích việc vì gặp nhiều người. Câu nào đúng?",
+   "mcqOptions": [
+    "I like my job because I meet many people.",
+    "I like my job because meet many people.",
+    "I like job because many people meeting.",
+    "I like my job but I meet because people."
+   ],
+   "mcqWhy": "Because + mệnh đề đầy đủ (chủ ngữ + động từ).",
+   "sit": {
+    "vi": "Bạn muốn nói công việc bận nhưng đôi khi áp lực.",
+    "answer": "It's busy, but sometimes it's stressful.",
+    "alts": [
+     "It's very busy, and sometimes it's stressful.",
+     "My job is busy, but I like it."
+    ],
+    "kw": [
+     [
+      "busy"
+     ],
+     [
+      "stressful",
+      "stress",
+      "tiring"
+     ]
+    ],
+    "why": "Dùng 'but' để nối hai mặt của công việc."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn giới thiệu công việc với đối tác nước ngoài trong bữa trưa.",
+   "en": "Say your job, your main tasks, and what you like about it.",
+   "vi": "Nói nghề, nhiệm vụ chính và điều bạn thích.",
+   "dur": 30,
+   "checkpoints": [
+    "Nói nghề và công ty",
+    "Nói 2 nhiệm vụ chính",
+    "Nói điều bạn thích",
+    "Nói một khó khăn nhẹ"
+   ],
+   "kw": [
+    [
+     "work as",
+     "job"
+    ],
+    [
+     "answer",
+     "prepare",
+     "check",
+     "manage"
+    ],
+    [
+     "because",
+     "but",
+     "like"
+    ]
+   ],
+   "rec": [
+    "I work as a ... at ...",
+    "My main job is to...",
+    "I like my job because..."
+   ],
+   "sampleEn": "I work as a sales assistant at a small company in Hanoi. My main job is to answer customers and prepare quotes. I like my job because I meet different people, but it's sometimes stressful.",
+   "sampleVi": "Mình làm trợ lý bán hàng ở một công ty nhỏ tại Hà Nội. Việc chính của mình là trả lời khách và chuẩn bị báo giá. Mình thích công việc vì gặp người khác nhau, nhưng đôi khi áp lực.",
+   "criteria": [
+    "Nói rõ nghề",
+    "Có nhiệm vụ chính",
+    "Có lý do và khó khăn"
+   ]
+  }
+ }
+]

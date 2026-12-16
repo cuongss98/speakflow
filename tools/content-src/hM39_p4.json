@@ -1,0 +1,428 @@
+[
+ {
+  "id": "PK_M49",
+  "topic": "LOVE",
+  "titleEn": "Persuading Your Partner to Spend Tet at Home",
+  "subtitleVi": "Thuyết phục người yêu nước ngoài về Tết cùng gia đình",
+  "minutes": 10,
+  "objectivesVi": [
+   "Giải thích vì sao Tết quan trọng với người Việt, nói bằng cảm xúc",
+   "Đưa lý do và cách giải quyết mối lo của người yêu",
+   "Đề xuất kế hoạch cụ thể để cả hai đều thoải mái"
+  ],
+  "realLifeVi": "Người yêu người Pháp của bạn muốn nhân dịp Tết đi du lịch Thái Lan, còn bạn muốn về quê ăn Tết với gia đình.",
+  "outcomeVi": "Bạn thuyết phục được trong 5 câu: cảm xúc, lý do văn hóa, đồng cảm, đề xuất kế hoạch, chốt.",
+  "warm": {
+   "situationVi": "Bạn và người yêu đang ngồi ở nhà, bàn kế hoạch cho kỳ nghỉ Tết sắp đến.",
+   "qEn": "What does your family usually do during Tet?",
+   "qVi": "Gia đình bạn thường làm gì dịp Tết?",
+   "aEn": "We clean the house, cook special dishes, and visit relatives. It's the one time everyone comes home.",
+   "aVi": "Nhà mình dọn dẹp, nấu món đặc biệt và đi thăm họ hàng. Đó là dịp duy nhất ai cũng về nhà.",
+   "prompts": [
+    "We usually clean the house and...",
+    "We visit relatives and...",
+    "Tet is special because..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "It really means a lot to me because...",
+    "vi": "Điều này thật sự rất ý nghĩa với anh/em vì...",
+    "ctxVi": "Mở đầu bằng cảm xúc thật để người yêu hiểu.",
+    "exEn": "It really means a lot to me because Tet is the one time my whole family is together.",
+    "exVi": "Điều này rất ý nghĩa với em vì Tết là lúc cả nhà em quây quần.",
+    "alt": [
+     "This is really important to me because...",
+     "I care about this deeply because..."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'means a lot' nối 'means-a-lot', nhấn LOT."
+   },
+   {
+    "en": "In our culture, Tet is like Christmas and New Year together.",
+    "vi": "Trong văn hóa chúng mình, Tết như Giáng sinh và Năm mới gộp lại.",
+    "ctxVi": "So sánh dễ hiểu để người nước ngoài hình dung.",
+    "exEn": "In our culture, Tet is like Christmas and New Year together, so everyone goes home.",
+    "exVi": "Trong văn hóa của em, Tết như Giáng sinh và Năm mới gộp lại, nên ai cũng về nhà.",
+    "alt": [
+     "Tet is our biggest family holiday.",
+     "Tet matters to us the way Christmas matters to you."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Christmas' đọc KRIS-məs, âm /t/ câm."
+   },
+   {
+    "en": "I understand you wanted to travel, and I don't want you to feel left out.",
+    "vi": "Em hiểu anh muốn đi du lịch, và em không muốn anh cảm thấy bị bỏ rơi.",
+    "ctxVi": "Đồng cảm trước khi đề xuất giải pháp.",
+    "exEn": "I understand you wanted to travel, and I don't want you to feel left out.",
+    "exVi": "Em hiểu anh muốn đi du lịch, và em không muốn anh thấy bị bỏ rơi.",
+    "alt": [
+     "I know you were looking forward to a trip.",
+     "I get that this isn't what you planned."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'left out' nối thành 'left-out', nhấn OUT."
+   },
+   {
+    "en": "What if we spend Tet with my family and then travel afterwards?",
+    "vi": "Nếu mình ăn Tết với gia đình em rồi đi du lịch sau thì sao?",
+    "ctxVi": "Đề xuất phương án dung hòa cụ thể.",
+    "exEn": "What if we spend the first three days of Tet with my family and then fly to Thailand?",
+    "exVi": "Nếu mình dành ba ngày đầu Tết với gia đình em rồi bay sang Thái Lan thì sao?",
+    "alt": [
+     "How about we do both?",
+     "Could we split the holiday?"
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'afterwards' đọc AF-tər-wərdz."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "tradition",
+    "vi": "truyền thống",
+    "exEn": "Visiting grandparents is a tradition in my family.",
+    "exVi": "Thăm ông bà là truyền thống của nhà em.",
+    "coll": [
+     "family tradition",
+     "follow a tradition",
+     "keep the tradition"
+    ],
+    "mistakeVi": "Nhấn âm hai: trə-DISH-ən; không nói 'traditional' như danh từ."
+   },
+   {
+    "w": "reunion",
+    "vi": "sự đoàn tụ",
+    "exEn": "Tet is our big family reunion.",
+    "exVi": "Tết là buổi đoàn tụ lớn của gia đình em.",
+    "coll": [
+     "family reunion",
+     "a happy reunion",
+     "hold a reunion"
+    ],
+    "mistakeVi": "Nhấn âm hai: ree-YOON-yən."
+   },
+   {
+    "w": "compromise",
+    "vi": "thỏa hiệp",
+    "exEn": "We found a compromise that works for both of us.",
+    "exVi": "Chúng mình tìm được cách thỏa hiệp ổn cho cả hai.",
+    "coll": [
+     "reach a compromise",
+     "a fair compromise",
+     "willing to compromise"
+    ],
+    "mistakeVi": "Nhấn âm đầu: KOM-prə-mize."
+   },
+   {
+    "w": "obligation",
+    "vi": "nghĩa vụ",
+    "exEn": "It's not just an obligation; I truly want to be there.",
+    "exVi": "Đó không chỉ là nghĩa vụ; em thật sự muốn có mặt ở đó.",
+    "coll": [
+     "family obligation",
+     "feel an obligation",
+     "moral obligation"
+    ],
+    "mistakeVi": "Nhấn âm ba: ob-li-GAY-shən."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Mai nói với người yêu người Pháp, Louis, về kế hoạch Tết khi anh muốn đi Thái Lan.",
+   "chars": [
+    "Louis",
+    "Mai"
+   ],
+   "lines": [
+    [
+     "Louis",
+     "Mai, I found cheap flights to Thailand for Tet. We could have a nice break, just the two of us.",
+     "Mai, anh tìm được vé rẻ đi Thái Lan dịp Tết. Mình có thể nghỉ ngơi, chỉ hai đứa."
+    ],
+    [
+     "Mai",
+     "That sounds lovely, but it really means a lot to me to spend Tet with my family.",
+     "Nghe thật tuyệt, nhưng em rất muốn đón Tết cùng gia đình."
+    ],
+    [
+     "Louis",
+     "I thought Tet was just a holiday. Why is it so important?",
+     "Anh tưởng Tết chỉ là một kỳ nghỉ. Sao lại quan trọng đến vậy?"
+    ],
+    [
+     "Mai",
+     "In our culture, Tet is like Christmas and New Year together. It's the one time my whole family is under one roof.",
+     "Trong văn hóa của em, Tết như Giáng sinh và Năm mới gộp lại. Đó là lúc cả nhà em ở chung một mái nhà."
+    ],
+    [
+     "Louis",
+     "I see. But I don't want to feel like a stranger in a big family gathering.",
+     "Anh hiểu. Nhưng anh không muốn thấy mình như người lạ trong buổi họp mặt đông người."
+    ],
+    [
+     "Mai",
+     "I understand, and I don't want you to feel left out. I'll stay next to you and translate.",
+     "Em hiểu, và em không muốn anh thấy bị bỏ rơi. Em sẽ ngồi cạnh và dịch cho anh."
+    ],
+    [
+     "Louis",
+     "Hmm, that helps. But I'd still love some time to travel.",
+     "Hmm, vậy thì ổn hơn. Nhưng anh vẫn muốn có thời gian đi chơi."
+    ],
+    [
+     "Mai",
+     "What if we spend the first three days with my family and then fly to Thailand? That way we both get what we want.",
+     "Nếu mình dành ba ngày đầu với gia đình em rồi bay sang Thái Lan thì sao? Vậy cả hai đều có điều mình muốn."
+    ]
+   ],
+   "impt": [
+    "It really means a lot to me to spend Tet with my family.",
+    "I understand, and I don't want you to feel left out.",
+    "What if we spend the first three days with my family and then travel?"
+   ],
+   "alts": [
+    "It really means a lot to me -> This is really important to me",
+    "What if we spend... -> How about we do both?"
+   ],
+   "notes": [
+    "Nói bằng cảm xúc ('means a lot') hiệu quả hơn nói 'you must' hay 'it's our rule'.",
+    "So sánh với Giáng sinh giúp người yêu hiểu giá trị văn hóa mà không cần giải thích dài."
+   ]
+  },
+  "listen": {
+   "audio": "I know you wanted to travel, but Tet is the one time my whole family comes together. What if we do both?",
+   "options": [
+    "She wants to join her family at Tet and also find a way to travel.",
+    "She refuses to travel at all.",
+    "She wants to travel alone.",
+    "She doesn't care about her family."
+   ],
+   "why": "'whole family comes together' và 'do both'."
+  },
+  "fill": {
+   "promptEn": "It really _____ a lot to me to be with my family at Tet.",
+   "audio": "It really means a lot to me to be with my family at Tet.",
+   "answer": "means",
+   "alt": [],
+   "why": "'means a lot to me' là cách diễn đạt cảm xúc."
+  },
+  "tr": {
+   "vi": "Bạn muốn nói với người yêu: 'Điều này rất ý nghĩa với em vì Tết là lúc cả nhà em quây quần.'",
+   "answer": "It really means a lot to me because Tet is the one time my whole family is together.",
+   "alts": [
+    "This is really important to me because Tet is when my whole family gets together.",
+    "It means so much to me, since Tet is our big family reunion."
+   ],
+   "kw": [
+    [
+     "means a lot",
+     "important",
+     "means so much"
+    ],
+    [
+     "tet"
+    ],
+    [
+     "family",
+     "together"
+    ]
+   ],
+   "viet": "This is very important with me because Tet is time all family gather.",
+   "why": "Cần 'means a lot to me' và 'my whole family is together'; câu Vietlish sai giới từ 'with me'."
+  },
+  "qa": {
+   "en": "How do you explain an important family tradition to a partner from another culture?",
+   "vi": "Bạn giải thích một truyền thống gia đình quan trọng cho người yêu khác văn hóa thế nào?",
+   "answer": "I explain what it means to me, compare it to something from their culture, and invite them to join so they feel included.",
+   "alts": [
+    "I share a personal story and tell them why it matters, then suggest how they can take part.",
+    "I use a simple comparison, like Christmas, and promise to support them during the event."
+   ],
+   "kw": [
+    [
+     "explain",
+     "share",
+     "story",
+     "compare"
+    ],
+    [
+     "join",
+     "included",
+     "support",
+     "take part"
+    ]
+   ],
+   "why": "Có cảm xúc, so sánh và mời tham gia."
+  },
+  "rp": {
+   "roleVi": "Bạn là người muốn về quê ăn Tết",
+   "partnerVi": "Người yêu nước ngoài lo lắng và muốn đi du lịch riêng",
+   "objVi": "Giải thích cảm xúc, đồng cảm, đề xuất thỏa hiệp",
+   "turns": [
+    {
+     "p": "Honestly, I'm a bit nervous about meeting your whole extended family during Tet.",
+     "pVi": "Thật ra mình hơi lo khi gặp cả đại gia đình bạn dịp Tết.",
+     "goalVi": "Đồng cảm và trấn an",
+     "sug": "I understand, and I don't want you to feel left out. I'll stay next to you the whole time.",
+     "kw": [
+      "understand",
+      "left out",
+      "next to"
+     ]
+    },
+    {
+     "p": "Okay, but I still want a real holiday. Can we travel too?",
+     "pVi": "Được, nhưng mình vẫn muốn một kỳ nghỉ đúng nghĩa. Mình cũng đi du lịch được không?",
+     "goalVi": "Đề xuất thỏa hiệp",
+     "sug": "What if we spend the first three days with my family and then travel afterwards?",
+     "kw": [
+      "what if",
+      "first three days",
+      "afterwards"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Imagine your partner wants to spend a holiday differently from you. Explain why the holiday matters and suggest a compromise.",
+   "vi": "Tưởng tượng người yêu muốn trải qua một kỳ nghỉ khác bạn. Giải thích vì sao kỳ nghỉ quan trọng và đề xuất thỏa hiệp.",
+   "structure": [
+    "1. Cảm xúc: It really means a lot to me because...",
+    "2. Văn hóa: In our culture...",
+    "3. Đồng cảm: I understand...",
+    "4. Đề xuất: What if we..."
+   ],
+   "dur": 30,
+   "answer": "It really means a lot to me to spend Tet with my family because it's our biggest reunion of the year. In our culture, Tet is like Christmas. I understand you wanted to travel, and I don't want you to feel left out. What if we stay with my family for three days and then take a short trip together?",
+   "kw": [
+    [
+     "means a lot",
+     "important",
+     "matters"
+    ],
+    [
+     "culture",
+     "tet",
+     "family"
+    ],
+    [
+     "what if",
+     "how about",
+     "compromise",
+     "afterwards"
+    ]
+   ],
+   "criteria": [
+    "Nêu cảm xúc thật",
+    "Giải thích văn hóa",
+    "Đề xuất thỏa hiệp rõ ràng"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Nói như bổn phận",
+    "wrong": "You must go to my hometown. It is our rule.",
+    "right": "It really means a lot to me if you come to my hometown for Tet.",
+    "natural": "I'd love for you to come with me. It means a lot to my family too.",
+    "why": "'must' và 'rule' nghe ép buộc; dùng cảm xúc và lời mời."
+   },
+   {
+    "cat": "Thiếu đồng cảm",
+    "wrong": "Tet is more important than your trip.",
+    "right": "I understand you wanted a trip. Tet is just really special for us.",
+    "natural": "I know you were looking forward to travelling. Can we find a way to do both?",
+    "why": "So sánh 'quan trọng hơn' làm người yêu cảm thấy bị gạt; hãy công nhận cảm xúc họ."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Tet is our big family _____ when everyone returns home.",
+   "vocabOptions": [
+    "reunion",
+    "reaction",
+    "reduction",
+    "revision"
+   ],
+   "vocabWhy": "'reunion' là sự đoàn tụ.",
+   "order": [
+    "What if we spend",
+    "the first three days",
+    "with my family",
+    "and then travel?"
+   ],
+   "orderWhy": "Đề xuất: What if we + V + thời gian + với ai + kế hoạch sau.",
+   "mcqPrompt": "Which sentence shows empathy for your partner?",
+   "mcqOptions": [
+    "I understand you wanted to travel, and I don't want you to feel left out.",
+    "You are being selfish about the holiday.",
+    "Travelling is not important.",
+    "Just follow my plan without questions."
+   ],
+   "mcqWhy": "Đồng cảm làm đối phương dễ thỏa hiệp.",
+   "sit": {
+    "vi": "Người yêu không muốn dự giỗ gia đình bạn vì ngại gặp họ hàng. Bạn trấn an và đề xuất chỉ ở ngắn.",
+    "answer": "I understand you feel nervous. It really means a lot to me, so how about we stay for two hours and I'll stay next to you?",
+    "alts": [
+     "I know it feels strange. What if we go for just a short time, and I'll introduce you slowly?",
+     "I get that you're nervous. Could we try it for one hour, and leave whenever you like?"
+    ],
+    "kw": [
+     [
+      "understand",
+      "know",
+      "get that"
+     ],
+     [
+      "what if",
+      "how about",
+      "could we",
+      "stay"
+     ]
+    ],
+    "why": "Có đồng cảm, cảm xúc và đề xuất nhỏ."
+   }
+  },
+  "final": {
+   "scenarioVi": "Người yêu bạn muốn đi chơi xa dịp Tết, nhưng bạn muốn về quê. Bạn nói chuyện tối nay để thuyết phục và cùng tìm hướng giải quyết.",
+   "en": "Persuade your partner to spend part of Tet at home. Share your feelings, explain the culture, show empathy and suggest a compromise.",
+   "vi": "Thuyết phục người yêu dành một phần Tết ở nhà: chia sẻ cảm xúc, giải thích văn hóa, đồng cảm và đề xuất thỏa hiệp.",
+   "dur": 30,
+   "checkpoints": [
+    "Nói cảm xúc thật",
+    "Giải thích ý nghĩa Tết",
+    "Đồng cảm với người yêu",
+    "Đề xuất thỏa hiệp"
+   ],
+   "kw": [
+    [
+     "means a lot",
+     "important",
+     "special"
+    ],
+    [
+     "culture",
+     "tet",
+     "family"
+    ],
+    [
+     "what if",
+     "how about",
+     "afterwards",
+     "compromise"
+    ]
+   ],
+   "rec": [
+    "It really means a lot to me because...",
+    "I understand you wanted to...",
+    "What if we spend... and then...?"
+   ],
+   "sampleEn": "It really means a lot to me to be home for Tet, because it's the one time my whole family is together. In our culture, it's like Christmas and New Year at the same time. I understand you wanted to travel, and I don't want you to feel left out. What if we spend the first three days with my family and then take a trip to the beach together?",
+   "sampleVi": "Em rất muốn ở nhà dịp Tết, vì đó là lúc duy nhất cả nhà em quây quần. Trong văn hóa của em, Tết như Giáng sinh và Năm mới gộp lại. Em hiểu anh muốn đi du lịch và em không muốn anh thấy bị bỏ rơi. Nếu mình dành ba ngày đầu với gia đình em rồi cùng đi biển thì sao?",
+   "criteria": [
+    "Chân thành, không áp đặt",
+    "Có đồng cảm",
+    "Đề xuất thỏa hiệp cụ thể"
+   ]
+  }
+ }
+]

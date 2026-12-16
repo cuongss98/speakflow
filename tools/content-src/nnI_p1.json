@@ -1,0 +1,97 @@
+[
+{
+"id":"nn_i01","topic":"OFFICE","titleEn":"Missed Deadline","titleVi":"Báo trễ deadline với sếp",
+"tag":"Họp trực tiếp · Sếp vội · Giải trình",
+"partner":"Busy manager (Daniel)","minutes":6,
+"contextVi":"Báo cáo quý sẽ trễ hai ngày vì phòng Kế toán chưa gửi số liệu. Sếp đang vội và không thích nghe bào chữa. Hãy nói thẳng vấn đề trước, nêu lý do ngắn gọn, rồi đưa luôn phương án khắc phục thay vì chỉ xin lỗi.",
+"phrases":[
+{"en":"I wanted to give you a heads-up that the report will be two days late.","vi":"Mình muốn báo trước là báo cáo sẽ trễ hai ngày.","noteVi":"\"Give you a heads-up\" là cách báo tin xấu sớm rất tự nhiên. Tránh nói \"I am so sorry, I cannot finish\" nghe như bỏ cuộc.","tipVi":"Nối \"heads-up\" thành /hedz ʌp/ gọn; nhấn mạnh \"late\".","focus":["heads-up","late"]},
+{"en":"We're still waiting on the figures from Accounting, which is holding things up.","vi":"Chúng tôi vẫn chờ số liệu từ phòng Kế toán nên bị chậm.","noteVi":"\"Waiting on\" tự nhiên hơn \"waiting for\" khi chờ ai đó gửi gì. Nêu nguyên nhân như sự thật, không đổ lỗi.","tipVi":"\"Waiting on\" nối âm thành \"wayting-on\"; nhấn \"Accounting\".","focus":["waiting on","figures"]},
+{"en":"Here's what I suggest: I'll draft everything else now and plug in the numbers once they arrive.","vi":"Đề xuất của mình là soạn trước phần còn lại, có số liệu thì điền vào.","noteVi":"Người Việt hay dừng ở lời xin lỗi. Người nước ngoài muốn nghe \"what I suggest\" – giải pháp đi kèm.","tipVi":"Nhấn \"suggest\" và \"draft\"; \"plug in\" nối thành \"plugin\".","focus":["suggest","draft"]}
+],
+"turns":[
+{"ai":"Daniel, quick one. Is the quarterly report ready for tomorrow's meeting?","aiVi":"Daniel: Hỏi nhanh nhé, báo cáo quý đã sẵn sàng cho cuộc họp ngày mai chưa?","you":"Not quite. I wanted to give you a heads-up that it will be two days late.","alt":"Unfortunately it won't be ready by tomorrow. I'm expecting to finish it in two days.","kw":["heads-up","late","tomorrow","delay","two days","finish"],"tipVi":"Báo ngay đầu câu, đừng vòng vo giải thích trước."},
+{"ai":"Two days? That's a problem. What happened?","aiVi":"Hai ngày à? Vậy là có vấn đề. Chuyện gì xảy ra vậy?","you":"We're still waiting on the figures from Accounting, and I can't finalize the numbers without them.","alt":"Accounting hasn't sent the final figures yet, so that part is holding me up.","kw":["waiting","accounting","figures","numbers","holding","finalize"],"tipVi":"Nêu nguyên nhân như dữ kiện, không nói xấu bộ phận khác."},
+{"ai":"All right. What are you going to do about it?","aiVi":"Được rồi. Bạn định xử lý thế nào?","you":"I'll draft everything else today and follow up with Accounting this afternoon, so we can send it by Thursday.","alt":"My plan is to finish the other sections now and chase the numbers today, so it's ready Thursday.","kw":["draft","follow up","chase","afternoon","thursday","plan","send"],"tipVi":"Đưa mốc thời gian cụ thể để sếp yên tâm."}
+],
+"freeEn":"Tell your manager that a project will be late. Explain why, say what you are doing about it, and give a new date.",
+"freeVi":"Báo với sếp rằng một dự án sẽ trễ. Giải thích lý do, nói bạn đang làm gì để khắc phục và đưa ra ngày hoàn thành mới.",
+"key":[["I wanted to give you a heads-up that…","Mình muốn báo trước là…"],["We're still waiting on…","Chúng tôi vẫn đang chờ… (từ ai đó)"],["Here's what I suggest.","Đây là đề xuất của mình."]]
+},
+{
+"id":"nn_i02","topic":"OFFICE","titleEn":"Saying No to Extra Work","titleVi":"Từ chối nhận thêm việc",
+"tag":"Trực tiếp · Sếp khó tính · Từ chối khéo",
+"partner":"Demanding team lead (Karen)","minutes":6,
+"contextVi":"Trưởng nhóm muốn bạn nhận thêm một bài thuyết trình đột xuất trong khi lịch tuần này đã kín. Người Việt hay gật đầu cho êm rồi quá tải. Hãy nói rõ khối lượng hiện tại và hỏi sếp muốn ưu tiên việc nào.",
+"phrases":[
+{"en":"I'd love to help, but my plate is pretty full this week.","vi":"Mình rất muốn giúp nhưng tuần này lịch của mình khá kín.","noteVi":"\"My plate is full\" là thành ngữ lịch sự để từ chối. Tránh \"I cannot, I am busy\" nghe cộc.","tipVi":"Nhấn \"love\" và \"full\"; \"plate\" đọc /pleɪt/ kéo dài.","focus":["plate","full"]},
+{"en":"If I take this on, something else will have to slip. Which one matters more to you?","vi":"Nếu nhận việc này thì việc khác sẽ trễ. Bạn thấy việc nào quan trọng hơn?","noteVi":"Đưa quyền ưu tiên về cho sếp, cách từ chối chuyên nghiệp thay vì \"không\".","tipVi":"Nhấn \"slip\" và \"matters\"; lên giọng ở cuối câu hỏi.","focus":["slip","matters"]},
+{"en":"Could we revisit this next week, or could someone else take the first draft?","vi":"Mình bàn lại tuần sau được không, hoặc ai khác làm bản nháp đầu?","noteVi":"Luôn kèm lựa chọn thay thế sau khi từ chối để giữ quan hệ.","tipVi":"\"Revisit\" nhấn âm 2: re-VI-sit.","focus":["revisit","draft"]}
+],
+"turns":[
+{"ai":"I need someone to prepare a client presentation by Friday. You're the best person for it.","aiVi":"Karen: Mình cần người chuẩn bị bài thuyết trình cho khách trước thứ Sáu. Bạn là người phù hợp nhất.","you":"Thanks for thinking of me. I'd love to help, but my plate is pretty full this week.","alt":"I appreciate that, but I'm already at capacity with the budget review this week.","kw":["plate","full","capacity","busy","thanks","week","appreciate"],"tipVi":"Cảm ơn trước rồi mới từ chối cho mềm mỏng."},
+{"ai":"It's only a few slides. Can't you fit it in?","aiVi":"Chỉ vài slide thôi mà. Bạn không xoay xở được sao?","you":"I could try, but then the budget review would slip. Which one should I prioritize?","alt":"If I do the slides, the budget review will be late. Which is more urgent for you?","kw":["slip","budget","prioritize","urgent","late","review","important"],"tipVi":"Nêu hệ quả cụ thể thay vì nói \"mệt quá\"."},
+{"ai":"Hmm. The budget review can wait a bit, I suppose.","aiVi":"Hmm. Chắc bản rà soát ngân sách có thể đợi một chút.","you":"Okay, if you're happy to move it to Monday, I can take the slides on and send a draft by Thursday.","alt":"Then let's push the review to Monday and I'll have the first draft ready Thursday.","kw":["monday","draft","thursday","move","push","slides","happy"],"tipVi":"Chốt lại thỏa thuận bằng ngày giờ rõ ràng."}
+],
+"freeEn":"Your boss asks you to take on an extra task, but you are already busy. Decline politely and suggest a solution.",
+"freeVi":"Sếp nhờ bạn nhận thêm một việc nhưng bạn đã quá bận. Hãy từ chối lịch sự và đề xuất giải pháp.",
+"key":[["My plate is pretty full this week.","Tuần này lịch của mình khá kín."],["Which one should I prioritize?","Mình nên ưu tiên việc nào?"],["Could we revisit this next week?","Mình bàn lại tuần sau được không?"]]
+},
+{
+"id":"nn_i03","topic":"BUSINESS","titleEn":"Online Meeting, Frozen Screen","titleVi":"Họp online bị đứng hình khi đang thuyết trình",
+"tag":"Họp online · Khách thân thiện · Xử lý sự cố",
+"partner":"Friendly client (Sophie)","minutes":6,
+"contextVi":"Bạn đang thuyết trình qua Zoom cho khách thì mạng lag, hình đứng, tiếng bị ngắt. Điều quan trọng là báo cho mọi người biết, đổi cách kết nối và tóm tắt lại ý đã nói. Đừng im lặng hay cười trừ.",
+"phrases":[
+{"en":"I think my connection is unstable. Could you hear my last point?","vi":"Mình nghĩ mạng đang không ổn định. Mọi người nghe được ý cuối của mình không?","noteVi":"Hỏi lại xem phần nào bị mất thay vì lặp lại tất cả. \"Unstable\" tự nhiên hơn \"not good\".","tipVi":"\"Unstable\" nhấn âm 2: un-STAY-bul.","focus":["unstable","connection"]},
+{"en":"Let me turn off my camera to save bandwidth.","vi":"Để mình tắt camera cho đỡ tốn băng thông.","noteVi":"Giải pháp thực tế, được người nước ngoài đánh giá cao.","tipVi":"\"Bandwidth\" nhấn âm đầu: BAND-width.","focus":["camera","bandwidth"]},
+{"en":"Sorry about that. Let me quickly recap the main point before I move on.","vi":"Xin lỗi nhé. Để mình tóm tắt nhanh ý chính trước khi nói tiếp.","noteVi":"\"Recap\" là từ họp hành rất hay dùng. Tránh \"I repeat again\" (thừa).","tipVi":"\"Recap\" /ˈriːkæp/ nhấn âm đầu.","focus":["recap","main point"]}
+],
+"turns":[
+{"ai":"Sorry, your screen has frozen. We can only see the title slide.","aiVi":"Sophie: Xin lỗi, màn hình của bạn bị đứng. Chúng tôi chỉ thấy slide tiêu đề.","you":"Oh, sorry about that. I think my connection is unstable. Give me a second to fix it.","alt":"Apologies, my internet seems to be lagging. Let me try reconnecting.","kw":["connection","unstable","second","fix","internet","lagging","reconnect"],"tipVi":"Xin lỗi ngắn gọn rồi hành động ngay."},
+{"ai":"Now we can see you, but the voice keeps cutting out.","aiVi":"Giờ chúng tôi thấy bạn rồi nhưng tiếng cứ bị ngắt.","you":"Let me turn off my camera to save bandwidth. Is the audio clearer now?","alt":"I'll switch the video off so the sound improves. Can you hear me better?","kw":["camera","bandwidth","audio","clearer","video","sound","hear"],"tipVi":"Luôn hỏi xác nhận sau khi sửa."},
+{"ai":"Yes, much better. Where did you get to before it froze?","aiVi":"Vâng, tốt hơn nhiều. Bạn nói đến đâu thì bị đứng?","you":"I was explaining our three-month timeline. Let me quickly recap the main point and then move on.","alt":"I was on the timeline slide. Let me summarize it in one minute, then continue.","kw":["timeline","recap","main point","summarize","continue","move on","explaining"],"tipVi":"Tóm tắt lại 1–2 câu, đừng bắt đầu lại từ đầu."}
+],
+"freeEn":"Your internet drops during an online presentation. Tell the audience what happened, fix it, and continue.",
+"freeVi":"Mạng bị rớt khi đang thuyết trình online. Hãy báo cho người nghe, xử lý sự cố rồi tiếp tục.",
+"key":[["I think my connection is unstable.","Mình nghĩ mạng đang không ổn định."],["Could you hear my last point?","Mọi người có nghe được ý cuối của mình không?"],["Let me quickly recap the main point.","Để mình tóm tắt nhanh ý chính."]]
+},
+{
+"id":"nn_i04","topic":"OFFICE","titleEn":"Disagree Politely","titleVi":"Phản biện ý kiến của đồng nghiệp lớn tuổi",
+"tag":"Họp trực tiếp · Đồng nghiệp bảo thủ · Nêu quan điểm",
+"partner":"Senior colleague (Mr. Hung)","minutes":6,
+"contextVi":"Anh Hùng, đồng nghiệp lâu năm, muốn tiếp tục nhập đơn hàng bằng tay trên Excel. Bạn thấy cách này chậm và hay sai. Hãy ghi nhận kinh nghiệm của anh trước, rồi đề xuất cách khác dưới dạng câu hỏi, không phủ nhận thẳng.",
+"phrases":[
+{"en":"That's a fair point, and it has worked well for us so far.","vi":"Anh nói có lý, và cách đó đến giờ vẫn ổn với chúng ta.","noteVi":"Ghi nhận trước khi phản biện giúp giữ thể diện cho người lớn tuổi.","tipVi":"Nhấn \"fair\" và \"worked\"; \"point\" nối nhẹ sang \"and\".","focus":["fair point","worked"]},
+{"en":"I wonder if we could try a different approach to cut down on errors.","vi":"Không biết mình có thể thử cách khác để giảm sai sót không.","noteVi":"\"I wonder if\" làm câu mềm hơn \"You are wrong\" hay \"We must change\".","tipVi":"\"Wonder\" /ˈwʌndər/; đừng đọc là \"wonda\" quá nặng.","focus":["wonder","approach"]},
+{"en":"Could we test it on a small batch first and see how it goes?","vi":"Mình thử với một lô nhỏ trước rồi xem thế nào nhé?","noteVi":"Đề xuất thử nghiệm giảm áp lực, người bảo thủ dễ đồng ý hơn.","tipVi":"\"Batch\" /bætʃ/; nhấn \"small\" và \"test\".","focus":["test","batch"]}
+],
+"turns":[
+{"ai":"We've always entered orders by hand. It's reliable. No need to change it.","aiVi":"Anh Hùng: Chúng ta luôn nhập đơn bằng tay. Cách đó đáng tin cậy. Không cần đổi đâu.","you":"That's a fair point, and it has worked well for us. I just wonder if there's a faster way.","alt":"I respect that, and your experience matters here. I'm just thinking about saving time.","kw":["fair point","worked","wonder","faster","respect","experience","time"],"tipVi":"Mở đầu bằng sự đồng tình một phần."},
+{"ai":"Faster, maybe, but new tools make mistakes too.","aiVi":"Nhanh hơn thì có thể, nhưng công cụ mới cũng gây lỗi mà.","you":"True, but last month we had five typos in invoices. A template could help reduce those.","alt":"That's possible, but manual entry caused five errors last month. Maybe a template would cut them down.","kw":["typos","invoices","template","errors","reduce","last month","mistakes"],"tipVi":"Dùng con số cụ thể thay vì cảm tính."},
+{"ai":"Hmm. I'm not convinced, but I'm listening.","aiVi":"Hmm. Anh chưa tin lắm nhưng anh nghe đây.","you":"Could we test it on a small batch first, and then you can decide if it's worth it?","alt":"How about trying it with ten orders, and we'll review the results together?","kw":["test","small batch","decide","worth","review","together","orders"],"tipVi":"Trao quyền quyết định cho người đối diện."}
+],
+"freeEn":"A senior colleague wants to keep an old method. Respect their experience and politely suggest a better way.",
+"freeVi":"Một đồng nghiệp lớn tuổi muốn giữ cách làm cũ. Hãy tôn trọng kinh nghiệm của họ và lịch sự đề xuất cách tốt hơn.",
+"key":[["That's a fair point, but…","Bạn nói có lý, nhưng…"],["I wonder if we could try…","Không biết mình có thể thử… không."],["Let's test it on a small batch first.","Mình thử với một lô nhỏ trước nhé."]]
+},
+{
+"id":"nn_i05","topic":"OFFICE","titleEn":"Credit for My Work","titleVi":"Nói lại công lao khi bị nhận hộ",
+"tag":"Họp trực tiếp · Đồng nghiệp gián tiếp · Nêu quan điểm",
+"partner":"Colleague (Jason)","minutes":6,
+"contextVi":"Trong buổi họp, Jason trình bày ý tưởng tiết kiệm chi phí mà bạn đã gửi cho anh ấy tuần trước, như thể của riêng anh ấy. Người Việt hay im lặng cho khỏi mất lòng. Hãy làm rõ nhẹ nhàng, không buộc tội, nhưng đủ để mọi người biết ai làm.",
+"phrases":[
+{"en":"Just to add some background, I put that analysis together last week.","vi":"Bổ sung chút bối cảnh: mình là người làm bản phân tích đó tuần trước.","noteVi":"\"Just to add\" giúp câu nghe như bổ sung, không như tố cáo.","tipVi":"Nhấn \"background\" và \"analysis\"; \"put that\" nối thành \"puttat\".","focus":["background","analysis"]},
+{"en":"I'm glad it's getting attention. I'd be happy to walk everyone through the details.","vi":"Mình vui vì nó được quan tâm. Mình sẵn lòng trình bày chi tiết cho mọi người.","noteVi":"Cách tự nhiên để giành lại vai trò chủ sở hữu ý tưởng.","tipVi":"\"Walk through\" nối âm, nhấn \"details\".","focus":["glad","walk through"]},
+{"en":"Next time, could we make sure the team knows who contributed what?","vi":"Lần sau mình ghi rõ ai đóng góp phần nào cho cả nhóm biết nhé?","noteVi":"Góp ý hướng về quy trình, không chỉ trích cá nhân.","tipVi":"\"Contributed\" nhấn âm 2: con-TRIB-u-ted.","focus":["contributed","next time"]}
+],
+"turns":[
+{"ai":"As you can see, my proposal could save the department twenty percent.","aiVi":"Jason: Như mọi người thấy, đề xuất của tôi có thể giúp phòng tiết kiệm hai mươi phần trăm.","you":"Just to add some background, I put that analysis together last week and shared it with Jason.","alt":"If I may add, I prepared those figures last week and sent them to Jason.","kw":["background","analysis","last week","shared","prepared","figures","add"],"tipVi":"Giọng bình tĩnh, nói như bổ sung thông tin."},
+{"ai":"Oh, right. We worked on it together, in a way.","aiVi":"À đúng rồi. Theo một nghĩa nào đó thì chúng tôi cùng làm.","you":"I'm glad it's getting attention. I built the model and ran the numbers myself, so I can explain them.","alt":"It's great that people like it. I did the calculations, so I'm happy to answer questions.","kw":["glad","built","model","numbers","explain","calculations","questions"],"tipVi":"Nêu việc bạn làm bằng động từ cụ thể: built, ran, wrote."},
+{"ai":"Sure. Let's hear from you, then.","aiVi":"Được thôi. Vậy mời bạn trình bày.","you":"Thanks. And next time, could we make sure the team knows who contributed what?","alt":"Happy to. Going forward, let's credit each person's input on the slides.","kw":["thanks","next time","team","contributed","credit","slides","going forward"],"tipVi":"Kết bằng đề xuất tích cực cho tương lai."}
+],
+"freeEn":"A coworker presents your idea as their own in a meeting. Politely make clear that it was your work.",
+"freeVi":"Một đồng nghiệp trình bày ý tưởng của bạn như của họ trong cuộc họp. Hãy lịch sự nói rõ đó là công sức của bạn.",
+"key":[["Just to add some background…","Bổ sung chút bối cảnh…"],["I put that analysis together.","Mình là người làm bản phân tích đó."],["Could we make sure everyone gets credit?","Mình ghi nhận đóng góp của mọi người nhé?"]]
+}
+]

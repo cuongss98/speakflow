@@ -256,3 +256,21 @@ Kiểm thử chạy sau lần chỉnh sửa cuối cùng bằng Gradle 8.5 (`tes
 **Sửa lỗi cùng đợt (đã mô tả ở các mục trên):** kịch bản backup rỗng hoặc trùng ID bị lọc khi nhập và khi đọc (`sanitizeScenarios`, test `BackupImportTest`); `startRecording()` thất bại thì báo lỗi thay vì báo đang ghi; audio lỗi tự chuyển sang TTS.
 
 **Chưa làm:** build và chạy thử trên máy thật (môi trường này không có Android SDK); nâng `version.json`.
+
+---
+
+## 16. Gói 300 tình huống mở rộng (2026-12-16, chưa build/chạy thử)
+
+**Phạm vi.** 150 tình huống tab "Nói nhanh" và 150 bài tab "Học", mỗi tab 50 cho mỗi nhóm Cơ bản, Trung cấp, Nâng cao. Hai bộ khác nhau hoàn toàn về tên và bối cảnh (có test đối chiếu tên). Chủ đề: công sở, kinh doanh/thương mại/IT, du lịch, giao tiếp xã hội, tình yêu, gia đình hiện đại. Mỗi tình huống ghi 3 biến của ma trận (bối cảnh, thái độ đối phương, mục tiêu giao tiếp).
+
+**Nói nhanh.** `assets/scenarios/speaknow_pack.json` (150 tình huống: `nn_b01..50`, `nn_i01..50`, `nn_a01..50`). `ScenarioPackRepository` nạp file khi app khởi động (`SpeakFlowApp`) và `CurriculumRepository.scenarios` = tình huống có sẵn + gói này. Thêm danh mục `BUSINESS`, `TRAVEL`, `SOCIAL`, `LOVE`, `FAMILY`, cấp `A2_BASIC` và thuộc tính `DifficultyLevel.group`. Thư viện tình huống có bộ chọn Tất cả/Cơ bản/Trung cấp/Nâng cao và chip cho mọi chủ đề.
+
+**Học.** 6 file `assets/academy/lessons_pack_{basic,mid,adv}_{1,2}.json` (150 bài `PK_B01..50`, `PK_M01..50`, `PK_A01..50`) và `curriculum_index.json` có thêm 6 chủ đề `T_PK_*`. Phân bổ mức: Cơ bản 25 Foundation + 25 Elementary; Trung cấp 25 Pre-Intermediate + 25 Intermediate; Nâng cao 17 Upper-Intermediate + 17 Advanced + 16 Proficient. Bài rút gọn nhưng đủ 9 bước và 17 loại bài tập vẫn có mặt trong toàn bộ giáo trình.
+
+**IPA.** Để trống trong file, sinh khi nạp bằng `PhonemeDictionary` (từ điển + quy tắc xấp xỉ), nên đây là phiên âm gần đúng, chưa được người rà soát.
+
+**Cách tái tạo.** Nguồn là 25 file spec gọn trong `tools/content-src/`. Chạy `node tools/build-scenario-packs.js` để dựng lại các asset ở trên (idempotent).
+
+**Test.** `ScenarioPackContentTest` (150 tình huống, 50 mỗi nhóm, IPA được sinh, đáp án nằm trong lựa chọn, tên Học và Nói nhanh không trùng). `AcademyContentAndEngineTest` cập nhật: 31 chủ đề, 175 bài, gợi ý lên nhóm sau khi xong toàn bộ nhóm Cơ bản.
+
+**Chưa làm:** nội dung do AI soạn, chưa có biên tập viên bản ngữ rà soát câu tiếng Anh/Việt; chưa build, chưa chạy test (không có Android SDK); chưa nâng `version.json`.

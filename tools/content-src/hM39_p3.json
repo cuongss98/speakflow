@@ -1,0 +1,857 @@
+[
+ {
+  "id": "PK_M46",
+  "topic": "TRAVEL",
+  "titleEn": "Persuading Friends to Change the Trip Plan",
+  "subtitleVi": "Thuyết phục nhóm bạn đổi lịch trình chuyến đi",
+  "minutes": 9,
+  "objectivesVi": [
+   "Đưa đề xuất thay thế kèm lý do hợp lý",
+   "Công nhận ý kiến của bạn bè trước khi thuyết phục",
+   "Đạt thỏa hiệp bằng cách đề xuất phương án dung hòa"
+  ],
+  "realLifeVi": "Nhóm 4 người định đi Sa Pa nhưng dự báo mưa lớn cả tuần; bạn muốn đổi sang Đà Lạt.",
+  "outcomeVi": "Bạn thuyết phục nhóm trong 5 câu: đề xuất, lý do, công nhận ý kiến khác, thỏa hiệp, chốt.",
+  "warm": {
+   "situationVi": "Nhóm bạn đang chat trên Zalo để chốt điểm đến cho kỳ nghỉ cuối tuần dài.",
+   "qEn": "When you plan a trip with friends, who usually makes the final decision?",
+   "qVi": "Khi lên kế hoạch đi chơi với bạn bè, ai thường quyết định cuối?",
+   "aEn": "We usually vote, but sometimes one person who researched a lot makes the final decision.",
+   "aVi": "Chúng mình thường bỏ phiếu, nhưng đôi khi một người tìm hiểu nhiều sẽ quyết định.",
+   "prompts": [
+    "We usually vote because...",
+    "Usually our leader decides because...",
+    "We discuss until everyone agrees..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "How about we change the plan to...?",
+    "vi": "Hay là mình đổi kế hoạch sang... nhé?",
+    "ctxVi": "Đề xuất đổi kế hoạch một cách nhẹ nhàng.",
+    "exEn": "How about we change the plan to Da Lat, since it'll be sunny all week?",
+    "exVi": "Hay là mình đổi sang Đà Lạt, vì cả tuần sẽ nắng?",
+    "alt": [
+     "What if we went to... instead?",
+     "Would it be an option to switch to...?"
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'How about' nối thành 'how-a-bout', nhấn ABOUT."
+   },
+   {
+    "en": "The reason I suggest this is...",
+    "vi": "Lý do mình gợi ý là...",
+    "ctxVi": "Đưa lý do hợp lý, tránh áp đặt.",
+    "exEn": "The reason I suggest this is that the forecast shows heavy rain in Sa Pa for five days.",
+    "exVi": "Lý do mình gợi ý là dự báo có mưa lớn ở Sa Pa trong năm ngày.",
+    "alt": [
+     "My main reason is that...",
+     "I'm suggesting it because..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'forecast' nhấn âm đầu: FOR-kast."
+   },
+   {
+    "en": "I get that you were looking forward to...",
+    "vi": "Mình hiểu là bạn đã mong chờ...",
+    "ctxVi": "Công nhận cảm xúc của bạn trước khi đề xuất.",
+    "exEn": "I get that you were looking forward to the rice terraces, but the road might be unsafe.",
+    "exVi": "Mình hiểu bạn mong chờ ruộng bậc thang, nhưng đường có thể không an toàn.",
+    "alt": [
+     "I know you were excited about...",
+     "I understand how much you wanted..."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'looking forward to' nối nhanh: lookin'-forwardta."
+   },
+   {
+    "en": "Maybe we could meet in the middle.",
+    "vi": "Có lẽ mình có thể dung hòa.",
+    "ctxVi": "Đưa phương án thỏa hiệp.",
+    "exEn": "Maybe we could meet in the middle: Da Lat first, and Sa Pa next month.",
+    "exVi": "Có lẽ dung hòa là: Đà Lạt trước, Sa Pa tháng sau.",
+    "alt": [
+     "How about a compromise?",
+     "Why don't we do a bit of both?"
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'middle' đọc MID-l, không đọc 'mi-đồ'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "itinerary",
+    "vi": "lịch trình",
+    "exEn": "Let's review the itinerary together tonight.",
+    "exVi": "Tối nay cùng xem lại lịch trình nhé.",
+    "coll": [
+     "plan the itinerary",
+     "change the itinerary",
+     "a flexible itinerary"
+    ],
+    "mistakeVi": "Nhấn âm hai: eye-TIN-ə-rer-ee; không nói 'schedule trip'."
+   },
+   {
+    "w": "compromise",
+    "vi": "sự thỏa hiệp",
+    "exEn": "We found a compromise that made everyone happy.",
+    "exVi": "Chúng tôi tìm được thỏa hiệp làm mọi người hài lòng.",
+    "coll": [
+     "reach a compromise",
+     "make a compromise",
+     "a fair compromise"
+    ],
+    "mistakeVi": "Nhấn âm đầu: KOM-prə-mize."
+   },
+   {
+    "w": "forecast",
+    "vi": "dự báo (thời tiết)",
+    "exEn": "The forecast says it will rain all week.",
+    "exVi": "Dự báo nói cả tuần sẽ mưa.",
+    "coll": [
+     "weather forecast",
+     "check the forecast",
+     "heavy rain forecast"
+    ],
+    "mistakeVi": "Không nói 'weather predict'; dùng 'forecast'."
+   },
+   {
+    "w": "alternative",
+    "vi": "phương án thay thế",
+    "exEn": "Da Lat is a good alternative to Sa Pa.",
+    "exVi": "Đà Lạt là phương án thay thế tốt cho Sa Pa.",
+    "coll": [
+     "a good alternative",
+     "an alternative plan",
+     "consider alternatives"
+    ],
+    "mistakeVi": "Nhấn âm hai: awl-TUR-nə-tiv."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Hai người bạn trao đổi trong cuộc gọi nhóm. Linh muốn đổi điểm đến vì dự báo mưa; Hùng đã háo hức đi Sa Pa.",
+   "chars": [
+    "Linh",
+    "Hung"
+   ],
+   "lines": [
+    [
+     "Linh",
+     "Hung, I checked the forecast. It says heavy rain in Sa Pa for the whole week.",
+     "Hùng, mình xem dự báo rồi. Nó báo mưa lớn ở Sa Pa cả tuần."
+    ],
+    [
+     "Hung",
+     "Really? But I already booked the homestay.",
+     "Thật hả? Nhưng mình đã đặt homestay rồi."
+    ],
+    [
+     "Linh",
+     "I get that you were looking forward to it. How about we change the plan to Da Lat? It'll be sunny all week.",
+     "Mình hiểu là bạn rất mong chờ. Hay là mình đổi sang Đà Lạt? Cả tuần sẽ nắng."
+    ],
+    [
+     "Hung",
+     "Hmm, but Da Lat is so crowded during holidays.",
+     "Hmm, nhưng Đà Lạt rất đông vào dịp lễ."
+    ],
+    [
+     "Linh",
+     "That's true. The reason I suggest this is that the roads in Sa Pa might be unsafe with heavy rain.",
+     "Đúng vậy. Lý do mình gợi ý là đường ở Sa Pa có thể không an toàn khi mưa lớn."
+    ],
+    [
+     "Hung",
+     "Okay, safety matters. Can we still keep part of the trip in Sa Pa?",
+     "Được, an toàn là quan trọng. Mình vẫn giữ một phần chuyến ở Sa Pa được không?"
+    ],
+    [
+     "Linh",
+     "Maybe we could meet in the middle: Da Lat this time, and Sa Pa next month when the weather is better.",
+     "Có lẽ dung hòa: lần này Đà Lạt, tháng sau đi Sa Pa khi thời tiết tốt hơn."
+    ],
+    [
+     "Hung",
+     "That works for me. I'll ask the homestay to move our booking.",
+     "Được đó. Mình sẽ nhờ homestay dời lịch đặt."
+    ]
+   ],
+   "impt": [
+    "How about we change the plan to Da Lat?",
+    "The reason I suggest this is that the roads might be unsafe.",
+    "Maybe we could meet in the middle."
+   ],
+   "alts": [
+    "How about we change the plan -> What if we went somewhere else",
+    "Maybe we could meet in the middle -> How about a compromise?"
+   ],
+   "notes": [
+    "Công nhận 'I get that you were looking forward to it' trước khi đề xuất giúp bạn bè không thấy bị gạt bỏ.",
+    "Đưa phương án kết hợp (lần này - lần sau) là cách thỏa hiệp dễ được chấp nhận."
+   ]
+  },
+  "listen": {
+   "audio": "I know you wanted to see the rice terraces, but the forecast looks bad. How about we go to Da Lat instead?",
+   "options": [
+    "She suggests going to Da Lat because the forecast is bad.",
+    "She wants to cancel the whole trip.",
+    "She prefers to see the rice terraces immediately.",
+    "She thinks the forecast looks great."
+   ],
+   "why": "'forecast looks bad' và 'go to Da Lat instead'."
+  },
+  "fill": {
+   "promptEn": "Maybe we could meet in the _____ and visit both places.",
+   "audio": "Maybe we could meet in the middle and visit both places.",
+   "answer": "middle",
+   "alt": [],
+   "why": "'meet in the middle' nghĩa là thỏa hiệp."
+  },
+  "tr": {
+   "vi": "Bạn muốn nói: 'Hay là mình đổi sang Đà Nẵng, vì mình nghe nói thời tiết ở đó tốt hơn.'",
+   "answer": "How about we change the plan to Da Nang, since I heard the weather there is better?",
+   "alts": [
+    "What if we went to Da Nang instead? I heard the weather is better.",
+    "Why don't we switch to Da Nang, because the weather should be nicer there?"
+   ],
+   "kw": [
+    [
+     "how about",
+     "what if",
+     "why don't"
+    ],
+    [
+     "da nang",
+     "instead",
+     "change"
+    ],
+    [
+     "weather",
+     "better",
+     "nicer"
+    ]
+   ],
+   "viet": "How about we change go Da Nang, because I hear weather there more good?",
+   "why": "Cần 'since I heard' và 'better'; câu Vietlish sai dạng so sánh."
+  },
+  "qa": {
+   "en": "If your friends disagree with your travel plan, how do you convince them?",
+   "vi": "Nếu bạn bè không đồng ý với kế hoạch của bạn, bạn thuyết phục thế nào?",
+   "answer": "I would listen to their concerns first, explain my reasons clearly, and suggest a compromise so everybody is happy.",
+   "alts": [
+    "I'd show them the facts, like the forecast, and propose a middle option.",
+    "I'd ask what matters most to them and try to find a plan that fits everyone."
+   ],
+   "kw": [
+    [
+     "listen",
+     "ask",
+     "concerns",
+     "reasons"
+    ],
+    [
+     "compromise",
+     "middle",
+     "option",
+     "plan"
+    ]
+   ],
+   "why": "Có lắng nghe, lý do và thỏa hiệp."
+  },
+  "rp": {
+   "roleVi": "Bạn là người muốn đổi điểm đến chuyến đi nhóm",
+   "partnerVi": "Bạn thân đã đặt vé và hơi giận",
+   "objVi": "Công nhận cảm xúc, đưa lý do, đề xuất thỏa hiệp",
+   "turns": [
+    {
+     "p": "I already bought the bus tickets. Changing now would be a waste of money.",
+     "pVi": "Mình đã mua vé xe rồi. Đổi lúc này phí tiền lắm.",
+     "goalVi": "Công nhận và đưa lý do",
+     "sug": "I get that you already paid. The reason I suggest this is that the forecast shows heavy rain.",
+     "kw": [
+      "get",
+      "reason",
+      "forecast"
+     ]
+    },
+    {
+     "p": "So what do you want to do? I don't want to cancel everything.",
+     "pVi": "Vậy bạn muốn làm gì? Mình không muốn hủy hết.",
+     "goalVi": "Đề xuất thỏa hiệp",
+     "sug": "Maybe we could meet in the middle. How about we keep the tickets and go one week later?",
+     "kw": [
+      "middle",
+      "how about",
+      "later"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Persuade a friend to change a plan for a trip or a weekend outing. Give a reason and suggest a compromise.",
+   "vi": "Thuyết phục một người bạn đổi kế hoạch chuyến đi hoặc buổi đi chơi cuối tuần. Có lý do và đề xuất thỏa hiệp.",
+   "structure": [
+    "1. Đề xuất: How about we...",
+    "2. Lý do: The reason I suggest this is...",
+    "3. Công nhận: I get that you...",
+    "4. Thỏa hiệp: Maybe we could..."
+   ],
+   "dur": 30,
+   "answer": "How about we change our beach trip to the mountains? The reason I suggest this is that the beach will be very crowded this weekend. I get that you were looking forward to swimming, but the mountains are cooler and quieter. Maybe we could meet in the middle and go to the beach on a weekday next month.",
+   "kw": [
+    [
+     "how about",
+     "what if",
+     "why don't"
+    ],
+    [
+     "reason",
+     "because",
+     "since"
+    ],
+    [
+     "maybe",
+     "compromise",
+     "middle"
+    ]
+   ],
+   "criteria": [
+    "Có đề xuất rõ ràng",
+    "Có lý do hợp lý",
+    "Có thỏa hiệp lịch sự"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Áp đặt",
+    "wrong": "We must go to Da Lat. Don't argue.",
+    "right": "How about we go to Da Lat? What do you think?",
+    "natural": "What if we went to Da Lat instead? I think it'd be better this time.",
+    "why": "Ra lệnh khiến bạn bè phản ứng; đề xuất dạng câu hỏi mềm hơn."
+   },
+   {
+    "cat": "Dịch từng chữ",
+    "wrong": "I think better we go Da Lat because Sa Pa rain much.",
+    "right": "I think it'd be better to go to Da Lat because it's raining a lot in Sa Pa.",
+    "natural": "I think Da Lat is a better choice since it's pouring in Sa Pa.",
+    "why": "Thiếu 'it'd be' và 'to'; 'rain much' nên là 'rains a lot'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "We found a _____ that made everyone happy: Da Lat first, Sa Pa next month.",
+   "vocabOptions": [
+    "compromise",
+    "competition",
+    "comparison",
+    "complaint"
+   ],
+   "vocabWhy": "'compromise' là thỏa hiệp.",
+   "order": [
+    "How about",
+    "we change the plan",
+    "to Da Lat",
+    "since it will be sunny?"
+   ],
+   "orderWhy": "Cấu trúc đề xuất: How about + we + V + lý do.",
+   "mcqPrompt": "Which phrase acknowledges your friend's feelings before suggesting a change?",
+   "mcqOptions": [
+    "I get that you were looking forward to it.",
+    "You should have checked the forecast.",
+    "It doesn't matter what you think.",
+    "Stop complaining about it."
+   ],
+   "mcqWhy": "Công nhận cảm xúc giảm xung đột.",
+   "sit": {
+    "vi": "Bạn muốn đổi nhà hàng cho buổi tụ tập vì nhà hàng cũ quá ồn. Bạn đề xuất nhà hàng yên tĩnh hơn.",
+    "answer": "How about we try a quieter place? The reason I suggest this is that the old one is too loud to talk.",
+    "alts": [
+     "What if we went somewhere quieter? It's hard to chat in that noisy place.",
+     "Why don't we choose a calmer restaurant so we can hear each other?"
+    ],
+    "kw": [
+     [
+      "how about",
+      "what if",
+      "why don't"
+     ],
+     [
+      "quieter",
+      "calmer",
+      "noisy",
+      "loud"
+     ]
+    ],
+    "why": "Có đề xuất và lý do."
+   }
+  },
+  "final": {
+   "scenarioVi": "Nhóm bạn định đi biển Vũng Tàu nhưng ngày đó là cuối tuần lễ nên cực đông. Bạn muốn đổi sang đi giữa tuần.",
+   "en": "Persuade your friends to change the plan. Suggest an alternative, give a reason, acknowledge their feelings and offer a compromise.",
+   "vi": "Thuyết phục bạn bè đổi kế hoạch: đề xuất phương án thay thế, nêu lý do, công nhận cảm xúc và thỏa hiệp.",
+   "dur": 30,
+   "checkpoints": [
+    "Đề xuất phương án mới",
+    "Nêu lý do",
+    "Công nhận cảm xúc bạn bè",
+    "Đề xuất thỏa hiệp"
+   ],
+   "kw": [
+    [
+     "how about",
+     "what if",
+     "why don't"
+    ],
+    [
+     "reason",
+     "because",
+     "since"
+    ],
+    [
+     "maybe",
+     "compromise",
+     "middle"
+    ]
+   ],
+   "rec": [
+    "How about we change the plan to...?",
+    "The reason I suggest this is...",
+    "Maybe we could meet in the middle."
+   ],
+   "sampleEn": "How about we go to Vung Tau on a Wednesday instead of this weekend? The reason I suggest this is that the beach will be extremely crowded during the holiday. I get that you were looking forward to the long weekend, but we'd save money and avoid traffic. Maybe we could meet in the middle: go midweek, and then have a relaxing barbecue at home on Saturday.",
+   "sampleVi": "Hay là mình đi Vũng Tàu vào thứ Tư thay vì cuối tuần này? Lý do mình gợi ý là biển sẽ cực kỳ đông trong dịp lễ. Mình hiểu các bạn mong chờ kỳ nghỉ dài, nhưng bọn mình sẽ tiết kiệm tiền và tránh kẹt xe. Có lẽ dung hòa: đi giữa tuần, rồi thứ Bảy nướng BBQ thư giãn ở nhà.",
+   "criteria": [
+    "Đề xuất khéo léo",
+    "Lý do rõ ràng",
+    "Có thỏa hiệp"
+   ]
+  }
+ },
+ {
+  "id": "PK_M47",
+  "topic": "SOCIAL",
+  "titleEn": "Why We Keep Offering You Food",
+  "subtitleVi": "Giải thích văn hóa mời ăn của người Việt cho bạn nước ngoài",
+  "minutes": 9,
+  "objectivesVi": [
+   "Giải thích vì sao người Việt mời ăn nhiều lần và gắp thức ăn cho khách",
+   "Cho bạn nước ngoài cách từ chối lịch sự khi đã no",
+   "Dùng so sánh văn hóa mà không phán xét"
+  ],
+  "realLifeVi": "Bạn người Đức đến nhà bạn Việt ăn cơm, bà chủ nhà liên tục gắp thêm đồ ăn và bạn ấy cảm thấy áp lực.",
+  "outcomeVi": "Bạn giải thích được trong 5 câu: sự việc, ý nghĩa, cách từ chối, so sánh, trấn an.",
+  "warm": {
+   "situationVi": "Bạn là người Việt ngồi cạnh bạn nước ngoài trong bữa cơm gia đình, thấy bạn ấy ngại ngùng.",
+   "qEn": "How do people in your family show care during meals?",
+   "qVi": "Người trong nhà bạn thể hiện sự quan tâm trong bữa ăn thế nào?",
+   "aEn": "My mother always puts food in my bowl, even when I say I'm full. It's her way of showing love.",
+   "aVi": "Mẹ mình luôn gắp thức ăn vào bát mình, dù mình nói no rồi. Đó là cách mẹ thể hiện tình thương.",
+   "prompts": [
+    "My mother always...",
+    "In my family, people...",
+    "We show care by..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "In Vietnam, offering food is a way of showing care.",
+    "vi": "Ở Việt Nam, mời ăn là cách thể hiện sự quan tâm.",
+    "ctxVi": "Giải thích ý nghĩa tích cực đằng sau việc mời ăn.",
+    "exEn": "In Vietnam, offering food is a way of showing care, especially to guests.",
+    "exVi": "Ở Việt Nam, mời ăn là cách thể hiện sự quan tâm, nhất là với khách.",
+    "alt": [
+     "Offering food shows that you're welcome.",
+     "It's how we express hospitality."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'hospitality' nhấn âm ba: hos-pi-TAL-i-ty."
+   },
+   {
+    "en": "Please don't feel pressured to finish everything.",
+    "vi": "Bạn đừng cảm thấy áp lực phải ăn hết.",
+    "ctxVi": "Trấn an bạn nước ngoài, giảm lo lắng.",
+    "exEn": "Please don't feel pressured to finish everything. Eat as much as you like.",
+    "exVi": "Bạn đừng cảm thấy áp lực phải ăn hết. Cứ ăn theo ý bạn.",
+    "alt": [
+     "You don't have to finish it all.",
+     "It's okay to leave some food."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'pressured' đọc PRESH-ərd."
+   },
+   {
+    "en": "You can politely say, 'I'm full, but it was delicious.'",
+    "vi": "Bạn có thể lịch sự nói: 'Tôi no rồi, nhưng rất ngon.'",
+    "ctxVi": "Dạy cách từ chối khéo, giữ lòng chủ nhà.",
+    "exEn": "You can politely say, 'I'm full, but it was delicious. Thank you so much.'",
+    "exVi": "Bạn có thể lịch sự nói: 'Tôi no rồi, nhưng rất ngon. Cảm ơn nhiều.'",
+    "alt": [
+     "I couldn't eat another bite, but thank you.",
+     "I'm stuffed, but everything was wonderful."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'delicious' nhấn âm hai: di-LISH-əs."
+   },
+   {
+    "en": "Some people take it as rude to refuse right away.",
+    "vi": "Một số người cho rằng từ chối ngay là bất lịch sự.",
+    "ctxVi": "Giải thích lý do chủ nhà có thể mời lại nhiều lần.",
+    "exEn": "Some people take it as rude to refuse right away, so we offer a few times.",
+    "exVi": "Một số người cho rằng từ chối ngay là bất lịch sự, nên chúng tôi mời vài lần.",
+    "alt": [
+     "Refusing immediately can feel impolite to some.",
+     "Many hosts will insist a little to be polite."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'refuse' nhấn âm hai: ri-FYOOZ."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "hospitality",
+    "vi": "lòng hiếu khách",
+    "exEn": "Vietnamese hospitality is famous around the world.",
+    "exVi": "Lòng hiếu khách của người Việt nổi tiếng thế giới.",
+    "coll": [
+     "show hospitality",
+     "warm hospitality",
+     "famous for hospitality"
+    ],
+    "mistakeVi": "Nhiều người đọc nhầm thành 'hospital'; nhấn âm ba."
+   },
+   {
+    "w": "insist",
+    "vi": "nài, cứ khăng khăng",
+    "exEn": "Our hosts insisted that we try one more dish.",
+    "exVi": "Chủ nhà nài chúng tôi thử thêm một món.",
+    "coll": [
+     "insist on",
+     "insist that",
+     "politely insist"
+    ],
+    "mistakeVi": "Dùng 'insist on + V-ing', không nói 'insist to eat'."
+   },
+   {
+    "w": "polite",
+    "vi": "lịch sự",
+    "exEn": "It's polite to accept the first offer of tea.",
+    "exVi": "Nhận ly trà được mời đầu tiên là lịch sự.",
+    "coll": [
+     "polite way",
+     "be polite",
+     "polite refusal"
+    ],
+    "mistakeVi": "Đọc pə-LAYT, nhấn âm hai."
+   },
+   {
+    "w": "stuffed",
+    "vi": "no căng (thân mật)",
+    "exEn": "I'm stuffed after that big lunch.",
+    "exVi": "Mình no căng sau bữa trưa lớn đó.",
+    "coll": [
+     "feel stuffed",
+     "I'm stuffed",
+     "stuffed with food"
+    ],
+    "mistakeVi": "Chỉ dùng thân mật; trong bối cảnh trang trọng nói 'I'm full'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Mai giải thích cho bạn người Đức Anna vì sao bà chủ nhà cứ gắp thêm đồ ăn trong bữa cơm gia đình.",
+   "chars": [
+    "Anna",
+    "Mai"
+   ],
+   "lines": [
+    [
+     "Anna",
+     "Mai, your grandmother keeps putting food in my bowl. I'm full, but I don't know how to say it.",
+     "Mai, bà bạn cứ gắp thức ăn vào bát mình. Mình no rồi nhưng không biết nói sao."
+    ],
+    [
+     "Mai",
+     "I'm sorry, Anna. In Vietnam, offering food is a way of showing care.",
+     "Xin lỗi Anna. Ở Việt Nam, mời ăn là cách thể hiện sự quan tâm."
+    ],
+    [
+     "Anna",
+     "I understand, but I feel a bit pressured to eat everything.",
+     "Mình hiểu, nhưng thấy hơi áp lực phải ăn hết."
+    ],
+    [
+     "Mai",
+     "Please don't feel pressured. Some people take it as rude to refuse right away, so hosts offer a few times.",
+     "Đừng cảm thấy áp lực. Một số người cho là từ chối ngay là bất lịch sự, nên chủ nhà mời vài lần."
+    ],
+    [
+     "Anna",
+     "So what can I say to refuse politely?",
+     "Vậy mình nói gì để từ chối lịch sự?"
+    ],
+    [
+     "Mai",
+     "You can say, 'I'm full, but it was delicious. Thank you so much.' She'll be happy.",
+     "Bạn có thể nói: 'Cháu no rồi, nhưng rất ngon. Cảm ơn bà nhiều.' Bà sẽ vui."
+    ],
+    [
+     "Anna",
+     "That's helpful. In Germany, hosts usually respect it when you say no the first time.",
+     "Hữu ích đó. Ở Đức, chủ nhà thường tôn trọng khi bạn nói không lần đầu."
+    ],
+    [
+     "Mai",
+     "That's interesting. Different ways of showing hospitality, but the same kind heart.",
+     "Thú vị đó. Cách thể hiện hiếu khách khác nhau, nhưng cùng một tấm lòng tốt."
+    ]
+   ],
+   "impt": [
+    "In Vietnam, offering food is a way of showing care.",
+    "Please don't feel pressured to finish everything.",
+    "I'm full, but it was delicious. Thank you so much."
+   ],
+   "alts": [
+    "a way of showing care -> how we express hospitality",
+    "I'm full, but it was delicious -> I couldn't eat another bite, but thank you"
+   ],
+   "notes": [
+    "Từ chối kiểu 'No, thanks' đơn thuần có thể bị hiểu là lạnh; thêm lời khen món ăn làm chủ nhà vui.",
+    "Kết bằng nhận xét tích cực về sự khác biệt giúp cuộc trò chuyện ấm áp, không phải bài giảng."
+   ]
+  },
+  "listen": {
+   "audio": "Please don't feel pressured to finish everything. She just wants to show that you're welcome.",
+   "options": [
+    "She wants to show that you are welcome, not force you to finish.",
+    "She is angry that you didn't eat.",
+    "She wants you to leave soon.",
+    "She doesn't like your cooking."
+   ],
+   "why": "'don't feel pressured' và 'show that you're welcome'."
+  },
+  "fill": {
+   "promptEn": "In Vietnam, offering food is a way of showing _____.",
+   "audio": "In Vietnam, offering food is a way of showing care.",
+   "answer": "care",
+   "alt": [
+    "hospitality",
+    "kindness"
+   ],
+   "why": "'showing care' là cách diễn đạt ý nghĩa của việc mời ăn."
+  },
+  "tr": {
+   "vi": "Bạn muốn nói với bạn nước ngoài: 'Đừng cảm thấy áp lực. Bạn có thể nói bạn no rồi nhưng món rất ngon.'",
+   "answer": "Please don't feel pressured. You can say you're full, but the food was delicious.",
+   "alts": [
+    "There's no pressure. You can politely say you're full but it was delicious.",
+    "Don't worry about finishing it. Just say you're full and thank them."
+   ],
+   "kw": [
+    [
+     "pressure",
+     "pressured",
+     "worry",
+     "finish"
+    ],
+    [
+     "full"
+    ],
+    [
+     "delicious",
+     "thank"
+    ]
+   ],
+   "viet": "Don't feel pressure. You can say you are full but food is very delicious.",
+   "why": "Cần 'pressured' và 'was delicious'; câu Vietlish thiếu mạo từ/thì."
+  },
+  "qa": {
+   "en": "How do you politely refuse more food when you are full?",
+   "vi": "Làm sao từ chối lịch sự khi đã no mà vẫn được mời thêm?",
+   "answer": "I smile and say, 'It was delicious, but I'm really full. Thank you so much.' That way I show I appreciate the food.",
+   "alts": [
+    "I say I couldn't eat another bite, but I praise the dish.",
+    "I thank them and say I'd love to try it next time."
+   ],
+   "kw": [
+    [
+     "full",
+     "couldn't eat",
+     "no more"
+    ],
+    [
+     "delicious",
+     "thank",
+     "appreciate"
+    ]
+   ],
+   "why": "Từ chối kèm lời khen."
+  },
+  "rp": {
+   "roleVi": "Bạn là người Việt đang giải thích cho khách nước ngoài",
+   "partnerVi": "Khách thân thiện nhưng bối rối vì bị mời ăn liên tục",
+   "objVi": "Giải thích ý nghĩa, hướng dẫn cách từ chối khéo",
+   "turns": [
+    {
+     "p": "Why does everyone keep insisting that I eat more? I already said I'm full.",
+     "pVi": "Sao ai cũng cứ nài tôi ăn thêm? Tôi đã nói no rồi.",
+     "goalVi": "Giải thích ý nghĩa tích cực",
+     "sug": "In Vietnam, offering food is a way of showing care. Please don't feel pressured.",
+     "kw": [
+      "offering",
+      "care",
+      "pressured"
+     ]
+    },
+    {
+     "p": "What should I say so I don't offend them?",
+     "pVi": "Tôi nên nói gì để không làm họ phật lòng?",
+     "goalVi": "Hướng dẫn câu từ chối khéo",
+     "sug": "You can say, 'I'm full, but it was delicious. Thank you so much.'",
+     "kw": [
+      "full",
+      "delicious",
+      "thank"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Explain a Vietnamese eating or hospitality custom to a foreign friend and say what they can do politely.",
+   "vi": "Giải thích một phong tục ăn uống hay hiếu khách của Việt Nam cho bạn nước ngoài và nói họ có thể làm gì cho lịch sự.",
+   "structure": [
+    "1. Mô tả: In Vietnam...",
+    "2. Ý nghĩa: It's a way of...",
+    "3. Trấn an: Please don't feel...",
+    "4. Gợi ý cách làm: You can politely say..."
+   ],
+   "dur": 30,
+   "answer": "In Vietnam, hosts often serve guests a lot of food. It's a way of showing hospitality and care. Please don't feel pressured to finish everything. You can politely say, 'It was delicious, but I'm full.' The hosts will be happy that you enjoyed it.",
+   "kw": [
+    [
+     "often",
+     "common",
+     "in vietnam"
+    ],
+    [
+     "care",
+     "hospitality",
+     "show"
+    ],
+    [
+     "full",
+     "polite",
+     "say"
+    ]
+   ],
+   "criteria": [
+    "Mô tả rõ ràng",
+    "Giải thích ý nghĩa tích cực",
+    "Có gợi ý hành động lịch sự"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Giải thích cứng",
+    "wrong": "You must eat everything because it's our custom.",
+    "right": "We offer food to show care, but you don't have to finish everything.",
+    "natural": "It's our way of showing hospitality. Just eat what you like.",
+    "why": "'must' tạo áp lực; nói rõ ý nghĩa và cho họ quyền chọn."
+   },
+   {
+    "cat": "Từ chối cộc",
+    "wrong": "No. I don't eat more.",
+    "right": "I'm full, but it was delicious. Thank you.",
+    "natural": "I couldn't eat another bite, but everything was wonderful.",
+    "why": "Từ chối cộc dễ làm chủ nhà buồn; thêm lời cảm ơn và khen món."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Vietnamese _____ is famous: guests are always offered food and tea.",
+   "vocabOptions": [
+    "hospitality",
+    "hospital",
+    "hostility",
+    "hesitation"
+   ],
+   "vocabWhy": "'hospitality' là lòng hiếu khách.",
+   "order": [
+    "Please don't feel",
+    "pressured",
+    "to finish",
+    "everything"
+   ],
+   "orderWhy": "Cấu trúc: Please don't feel + pressured + to + V.",
+   "mcqPrompt": "What's the most polite way to refuse more food?",
+   "mcqOptions": [
+    "It was delicious, but I'm really full. Thank you.",
+    "No more. I don't want it.",
+    "This food is too much.",
+    "I'll leave it on the plate."
+   ],
+   "mcqWhy": "Khen món và cảm ơn.",
+   "sit": {
+    "vi": "Chủ nhà mời bạn nước ngoài thêm bia lần nữa, nhưng bạn ấy không uống nhiều. Bạn giải thích giúp.",
+    "answer": "In Vietnam, people offer drinks to show friendship. You can politely say, 'I'm fine, thank you, but this is great.'",
+    "alts": [
+     "It's a friendly gesture. You can say you're okay with water.",
+     "Please don't feel pressured. A polite 'no, thank you' with a smile is fine."
+    ],
+    "kw": [
+     [
+      "offer",
+      "show",
+      "friendship",
+      "gesture"
+     ],
+     [
+      "polite",
+      "say",
+      "thank",
+      "fine"
+     ]
+    ],
+    "why": "Giải thích và hướng dẫn cách từ chối."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn đưa đồng nghiệp người Canada về ăn giỗ nhà bạn ở quê, và các cô dì liên tục mời cơm, gắp thức ăn.",
+   "en": "Explain why the family keeps offering food, reassure your colleague, and teach a polite way to refuse.",
+   "vi": "Giải thích vì sao gia đình cứ mời ăn, trấn an đồng nghiệp và chỉ cách từ chối lịch sự.",
+   "dur": 30,
+   "checkpoints": [
+    "Giải thích ý nghĩa của việc mời ăn",
+    "Trấn an không cần ăn hết",
+    "Đưa câu từ chối lịch sự",
+    "Nhận xét tích cực về khác biệt"
+   ],
+   "kw": [
+    [
+     "offering",
+     "food",
+     "care",
+     "hospitality"
+    ],
+    [
+     "pressured",
+     "finish",
+     "worry"
+    ],
+    [
+     "full",
+     "delicious",
+     "thank"
+    ]
+   ],
+   "rec": [
+    "In Vietnam, offering food is a way of showing...",
+    "Please don't feel pressured to...",
+    "I'm full, but it was delicious."
+   ],
+   "sampleEn": "In Vietnam, offering food is a way of showing care, especially during family events like death anniversaries. Some people take it as rude to refuse right away, so they offer a few times. Please don't feel pressured to finish everything. You can politely say, 'It was delicious, but I'm full. Thank you so much.' Everyone will be happy that you came.",
+   "sampleVi": "Ở Việt Nam, mời ăn là cách thể hiện sự quan tâm, nhất là trong các dịp gia đình như giỗ. Một số người cho rằng từ chối ngay là bất lịch sự, nên họ mời vài lần. Bạn đừng cảm thấy áp lực phải ăn hết. Bạn có thể lịch sự nói: 'Rất ngon, nhưng tôi no rồi. Cảm ơn nhiều.' Mọi người sẽ vui vì bạn đã đến.",
+   "criteria": [
+    "Giải thích rõ ý nghĩa",
+    "Trấn an đối phương",
+    "Có câu từ chối mẫu"
+   ]
+  }
+ }
+]

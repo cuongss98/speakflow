@@ -1,0 +1,859 @@
+[
+ {
+  "id": "PK_A04",
+  "topic": "BUSINESS",
+  "titleEn": "Announcing a Price Increase to a Loyal Customer",
+  "subtitleVi": "Báo tăng giá cho khách hàng lâu năm",
+  "minutes": 11,
+  "objectivesVi": [
+   "Báo tin tăng giá thẳng thắn nhưng đồng cảm",
+   "Giải thích lý do bằng chi phí thực tế, không đổ lỗi",
+   "Giữ quan hệ bằng ưu đãi hoặc lộ trình chuyển tiếp"
+  ],
+  "realLifeVi": "Bạn quản lý khách hàng cho một nhà cung cấp bao bì; giá giấy và cước vận chuyển tăng nên phải tăng giá 8% với khách đã hợp tác 5 năm.",
+  "outcomeVi": "Bạn thông báo mức tăng, giải thích lý do, xử lý phản ứng và đề xuất giải pháp giữ quan hệ.",
+  "warm": {
+   "situationVi": "Bạn phải báo tăng giá cho khách quen, người luôn thanh toán đúng hạn.",
+   "qEn": "Why is it difficult to raise prices for a long-term customer?",
+   "qVi": "Vì sao khó tăng giá với khách hàng lâu năm?",
+   "aEn": "Because the relationship matters, and you don't want them to feel taken for granted.",
+   "aVi": "Vì mối quan hệ quan trọng, và mình không muốn họ cảm thấy bị coi thường.",
+   "prompts": [
+    "I wanted to tell you personally...",
+    "Costs have gone up...",
+    "We'd like to offer..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I wanted to let you know personally that...",
+    "vi": "Tôi muốn trực tiếp báo anh rằng...",
+    "ctxVi": "Mở đầu tin không dễ nghe, thể hiện sự tôn trọng",
+    "exEn": "I wanted to let you know personally that our prices will go up by eight percent from March.",
+    "exVi": "Tôi muốn trực tiếp báo anh rằng giá của chúng tôi sẽ tăng tám phần trăm từ tháng Ba.",
+    "alt": [
+     "I'd rather you heard this from me:",
+     "I wanted to give you advance notice that..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nối 'let you' thành 'let-chu'."
+   },
+   {
+    "en": "This is driven by rising input costs.",
+    "vi": "Việc này xuất phát từ chi phí đầu vào tăng.",
+    "ctxVi": "Giải thích lý do khách quan",
+    "exEn": "This is driven by rising input costs, mainly paper and freight, which are beyond our control.",
+    "exVi": "Việc này xuất phát từ chi phí đầu vào tăng, chủ yếu là giấy và cước vận chuyển, ngoài tầm kiểm soát của chúng tôi.",
+    "alt": [
+     "We've seen our own costs climb sharply.",
+     "We've absorbed as much as we can."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'driven' /ˈdrɪvən/, đừng đọc thành 'đờ-ra-vần'."
+   },
+   {
+    "en": "We value our partnership, so we'd like to offer...",
+    "vi": "Chúng tôi coi trọng sự hợp tác, nên muốn đề nghị...",
+    "ctxVi": "Đưa ưu đãi để giữ quan hệ",
+    "exEn": "We value our partnership, so we'd like to offer a phased increase over six months.",
+    "exVi": "Chúng tôi coi trọng sự hợp tác, nên muốn đề nghị tăng giá theo lộ trình sáu tháng.",
+    "alt": [
+     "To ease the transition, we could...",
+     "As a thank-you for your loyalty, we can..."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "Nhấn 'VAL-ue' và 'PART-ner-ship'."
+   },
+   {
+    "en": "I understand this isn't what you wanted to hear.",
+    "vi": "Tôi hiểu đây không phải điều anh muốn nghe.",
+    "ctxVi": "Đồng cảm khi khách phản ứng tiêu cực",
+    "exEn": "I understand this isn't what you wanted to hear, and I'm happy to walk you through the numbers.",
+    "exVi": "Tôi hiểu đây không phải điều anh muốn nghe, và tôi sẵn lòng giải thích số liệu.",
+    "alt": [
+     "I realize this is disappointing news.",
+     "I know the timing isn't ideal."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Giọng đi xuống nhẹ ở cuối câu để thể hiện sự đồng cảm."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "absorb",
+    "vi": "gánh chịu (chi phí) thay khách",
+    "exEn": "We absorbed the increase for two years.",
+    "exVi": "Chúng tôi đã tự gánh khoản tăng đó suốt hai năm.",
+    "coll": [
+     "absorb the cost",
+     "absorb the increase",
+     "absorb the shock"
+    ],
+    "mistakeVi": "Phát âm /əbˈzɔːrb/ (âm 'z'), người Việt hay đọc 'ab-sorp'."
+   },
+   {
+    "w": "input costs",
+    "vi": "chi phí đầu vào",
+    "exEn": "Input costs rose by twelve percent this year.",
+    "exVi": "Chi phí đầu vào tăng mười hai phần trăm năm nay.",
+    "coll": [
+     "rising input costs",
+     "raw material costs",
+     "reduce input costs"
+    ],
+    "mistakeVi": "Đừng dịch 'cost of enter'; dùng 'input costs'."
+   },
+   {
+    "w": "phase in",
+    "vi": "áp dụng dần theo lộ trình",
+    "exEn": "We'll phase in the new pricing over two quarters.",
+    "exVi": "Chúng tôi sẽ áp dụng giá mới dần trong hai quý.",
+    "coll": [
+     "phase in gradually",
+     "phased increase",
+     "phase-in period"
+    ],
+    "mistakeVi": "Đừng nói 'step by step increase' dài dòng; dùng 'phased increase'."
+   },
+   {
+    "w": "margin",
+    "vi": "biên lợi nhuận",
+    "exEn": "Our margins are already very thin.",
+    "exVi": "Biên lợi nhuận của chúng tôi vốn đã rất mỏng.",
+    "coll": [
+     "thin margin",
+     "protect our margins",
+     "margin pressure"
+    ],
+    "mistakeVi": "Đừng nhầm 'margin' (biên lợi nhuận) với 'profit' (lợi nhuận tuyệt đối)."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Cuộc gọi. Phương là account manager của nhà cung cấp bao bì; ông Henry là khách mua hàng 5 năm.",
+   "chars": [
+    "Phuong",
+    "Henry"
+   ],
+   "lines": [
+    [
+     "Phuong",
+     "Henry, I wanted to let you know personally that our prices will go up by eight percent from March.",
+     "Henry, tôi muốn trực tiếp báo ông rằng giá của chúng tôi sẽ tăng tám phần trăm từ tháng Ba."
+    ],
+    [
+     "Henry",
+     "Eight percent? After five years with you, that's a big jump.",
+     "Tám phần trăm sao? Sau năm năm hợp tác, đó là mức tăng lớn."
+    ],
+    [
+     "Phuong",
+     "I understand this isn't what you wanted to hear. This is driven by rising input costs, mainly paper and freight.",
+     "Tôi hiểu đây không phải điều ông muốn nghe. Việc này xuất phát từ chi phí đầu vào tăng, chủ yếu là giấy và cước vận chuyển."
+    ],
+    [
+     "Henry",
+     "Other suppliers haven't raised prices. Why should I stay with you?",
+     "Các nhà cung cấp khác chưa tăng giá. Sao tôi phải ở lại với các cô?"
+    ],
+    [
+     "Phuong",
+     "We've absorbed as much as we can for two years, but our margins are now too thin. I'm happy to walk you through the numbers.",
+     "Chúng tôi đã tự gánh trong hai năm, nhưng biên lợi nhuận giờ quá mỏng. Tôi sẵn lòng giải thích số liệu."
+    ],
+    [
+     "Henry",
+     "I'd need something in return. Eight percent at once is hard to explain to my CFO.",
+     "Tôi cần được đền đáp điều gì đó. Tám phần trăm một lúc rất khó giải trình với giám đốc tài chính của tôi."
+    ],
+    [
+     "Phuong",
+     "We value our partnership, so we'd like to offer a phased increase: four percent in March and four in September.",
+     "Chúng tôi coi trọng sự hợp tác, nên muốn đề nghị tăng theo lộ trình: bốn phần trăm vào tháng Ba và bốn vào tháng Chín."
+    ],
+    [
+     "Henry",
+     "That's more reasonable. Send me the details in writing.",
+     "Như thế hợp lý hơn. Hãy gửi chi tiết bằng văn bản cho tôi."
+    ]
+   ],
+   "impt": [
+    "I wanted to let you know personally that...",
+    "This is driven by rising input costs.",
+    "We value our partnership, so we'd like to offer a phased increase."
+   ],
+   "alts": [
+    "I wanted to let you know personally -> I'd rather you heard this from me",
+    "We've absorbed as much as we can -> We can't absorb any more"
+   ],
+   "notes": [
+    "Báo trực tiếp (gọi điện/gặp mặt) trước khi gửi email chính thức, nhất là với khách lâu năm.",
+    "Nêu con số trước, lý do sau, rồi mới đến ưu đãi; đừng vòng vo quá lâu."
+   ]
+  },
+  "listen": {
+   "audio": "We've absorbed the increase for two years, but we can't continue, so we're proposing a phased adjustment.",
+   "options": [
+    "They can't absorb the cost anymore and propose a gradual increase.",
+    "They will lower the price next year.",
+    "They want to end the contract.",
+    "They will absorb the cost forever."
+   ],
+   "why": "Họ đã gánh chi phí hai năm, không thể tiếp tục nên đề xuất tăng dần."
+  },
+  "fill": {
+   "promptEn": "This is driven by rising _____ costs.",
+   "audio": "This is driven by rising input costs.",
+   "answer": "input",
+   "alt": [],
+   "why": "'Input costs' là chi phí đầu vào như nguyên vật liệu, vận chuyển."
+  },
+  "tr": {
+   "vi": "Nói với khách rằng bạn muốn trực tiếp báo giá sẽ tăng tám phần trăm vì chi phí đầu vào tăng.",
+   "answer": "I wanted to let you know personally that our prices will rise by eight percent, driven by rising input costs.",
+   "alts": [
+    "I'd rather you heard this from me: prices are going up eight percent because of higher input costs.",
+    "I wanted to give you advance notice of an eight percent increase due to rising input costs."
+   ],
+   "kw": [
+    [
+     "personally",
+     "from me",
+     "advance notice"
+    ],
+    [
+     "eight",
+     "8"
+    ],
+    [
+     "input costs",
+     "costs"
+    ]
+   ],
+   "viet": "Sorry, we must increase price 8 percent because everything is expensive now.",
+   "why": "Câu Vietlish thiếu cấu trúc lịch sự và lý do mơ hồ ('everything is expensive')."
+  },
+  "qa": {
+   "en": "Eight percent is steep. Why should I accept it?",
+   "vi": "Tám phần trăm là nhiều. Tại sao tôi nên chấp nhận?",
+   "answer": "I understand. We've absorbed costs for two years, but our margins are too thin now. We'd like to offer a phased increase to ease the transition.",
+   "alts": [
+    "Fair question. We can't absorb any more, but we're happy to phase it in over six months.",
+    "I hear you. Let me walk you through the numbers and propose a gradual increase."
+   ],
+   "kw": [
+    [
+     "understand",
+     "hear",
+     "fair"
+    ],
+    [
+     "absorb",
+     "margins",
+     "costs"
+    ],
+    [
+     "phase",
+     "gradual",
+     "offer"
+    ]
+   ],
+   "why": "Công nhận cảm xúc, giải thích bằng chi phí và đề xuất phương án."
+  },
+  "rp": {
+   "roleVi": "Account manager nhà cung cấp",
+   "partnerVi": "Khách hàng lâu năm phản ứng khó chịu",
+   "objVi": "Báo tăng giá, giải thích và đề nghị lộ trình",
+   "turns": [
+    {
+     "p": "Why are you calling? Is something wrong?",
+     "pVi": "Sao gọi tôi? Có chuyện gì à?",
+     "goalVi": "Báo tin tăng giá trực tiếp",
+     "sug": "I wanted to let you know personally that our prices will go up by eight percent from March.",
+     "kw": [
+      "personally",
+      "eight",
+      "march"
+     ]
+    },
+    {
+     "p": "That's too much. I'm thinking of switching suppliers.",
+     "pVi": "Nhiều quá. Tôi đang nghĩ đến việc đổi nhà cung cấp.",
+     "goalVi": "Đồng cảm và đề xuất lộ trình",
+     "sug": "I understand this isn't what you wanted to hear. We value our partnership, so we'd like to offer a phased increase.",
+     "kw": [
+      "understand",
+      "value",
+      "phased"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Announce a price increase to a loyal customer and offer a way to soften the impact.",
+   "vi": "Báo tăng giá cho khách quen và đề nghị cách giảm tác động.",
+   "structure": [
+    "1. Nêu tin tăng giá thẳng thắn",
+    "2. Giải thích lý do",
+    "3. Thể hiện sự đồng cảm",
+    "4. Đề nghị lộ trình hoặc ưu đãi"
+   ],
+   "dur": 30,
+   "answer": "I wanted to let you know personally that our prices will rise by eight percent from March. This is driven by rising input costs. I understand this isn't what you wanted to hear. We value our partnership, so we'd like to offer a phased increase.",
+   "kw": [
+    [
+     "personally",
+     "let you know"
+    ],
+    [
+     "driven",
+     "costs",
+     "input"
+    ],
+    [
+     "phased",
+     "offer",
+     "value"
+    ]
+   ],
+   "criteria": [
+    "Thẳng thắn nhưng lịch sự",
+    "Lý do khách quan",
+    "Có đề nghị giữ quan hệ"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Giọng điệu",
+    "wrong": "We increase price because we need more profit.",
+    "right": "This is driven by rising input costs.",
+    "natural": "We've absorbed as much as we can, but our input costs have risen sharply.",
+    "why": "Nói 'cần thêm lợi nhuận' làm khách cảm thấy bị lợi dụng; hãy nêu chi phí khách quan."
+   },
+   {
+    "cat": "Từ vựng",
+    "wrong": "We will raise your price step by step.",
+    "right": "We'd like to offer a phased increase.",
+    "natural": "We can phase the increase in over six months.",
+    "why": "Dùng 'phased increase' hoặc 'phase in' tự nhiên và chuyên nghiệp hơn 'step by step'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "We've _____ the increase for two years, but our margins are now too thin.",
+   "vocabOptions": [
+    "absorbed",
+    "absorbing",
+    "absorb up",
+    "absorption"
+   ],
+   "vocabWhy": "Thì hoàn thành 'have absorbed' đi với 'the increase'.",
+   "order": [
+    "We value our partnership,",
+    "so we'd like",
+    "to offer",
+    "a phased increase"
+   ],
+   "orderWhy": "Nêu lý do quan hệ, rồi đưa đề nghị cụ thể.",
+   "mcqPrompt": "Khách nói 'That's a lot.' Phản ứng nào giữ quan hệ tốt nhất?",
+   "mcqOptions": [
+    "I understand this isn't what you wanted to hear. Let me walk you through the numbers.",
+    "There's nothing I can do.",
+    "You can find another supplier.",
+    "Everyone is raising prices."
+   ],
+   "mcqWhy": "Đáp đúng đồng cảm và mở đường giải thích; các đáp khác nghe lạnh lùng hoặc đẩy khách đi.",
+   "sit": {
+    "vi": "Bạn muốn đề nghị áp dụng tăng giá dần trong sáu tháng để khách dễ chấp nhận.",
+    "answer": "To ease the transition, we could phase the increase in over six months.",
+    "alts": [
+     "We'd like to offer a phased increase over six months.",
+     "We could spread the increase across two steps to make it easier."
+    ],
+    "kw": [
+     [
+      "phase",
+      "phased",
+      "spread"
+     ],
+     [
+      "six months",
+      "two steps",
+      "transition"
+     ]
+    ],
+    "why": "Lộ trình chuyển tiếp là cách giữ khách phổ biến khi tăng giá."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn phải báo với khách hàng lâu năm rằng giá dịch vụ sẽ tăng 10% từ quý sau do chi phí nhân công và vận chuyển tăng.",
+   "en": "Announce the increase, explain the reason, respond to pushback and offer a transition plan.",
+   "vi": "Báo tăng giá, giải thích lý do, xử lý phản ứng và đề xuất lộ trình.",
+   "dur": 30,
+   "checkpoints": [
+    "Báo tin trực tiếp và rõ ràng",
+    "Giải thích lý do bằng chi phí",
+    "Đồng cảm với phản ứng của khách",
+    "Đề xuất lộ trình hoặc ưu đãi"
+   ],
+   "kw": [
+    [
+     "personally",
+     "let you know"
+    ],
+    [
+     "driven",
+     "costs",
+     "input"
+    ],
+    [
+     "understand",
+     "hear"
+    ],
+    [
+     "phased",
+     "offer",
+     "value"
+    ]
+   ],
+   "rec": [
+    "I wanted to let you know personally that...",
+    "I understand this isn't what you wanted to hear.",
+    "We value our partnership, so we'd like to offer..."
+   ],
+   "sampleEn": "I wanted to let you know personally that our fees will rise by ten percent next quarter. This is driven by higher labor and freight costs. I understand this isn't what you wanted to hear. We value our partnership, so we'd like to offer a phased increase over six months.",
+   "sampleVi": "Tôi muốn trực tiếp báo ông rằng phí của chúng tôi sẽ tăng mười phần trăm vào quý sau. Việc này do chi phí nhân công và vận chuyển tăng. Tôi hiểu đây không phải điều ông muốn nghe. Chúng tôi coi trọng sự hợp tác nên muốn đề nghị tăng dần trong sáu tháng.",
+   "criteria": [
+    "Thẳng thắn nhưng tế nhị",
+    "Lý do thuyết phục",
+    "Giữ được quan hệ"
+   ]
+  }
+ },
+ {
+  "id": "PK_A05",
+  "topic": "BUSINESS",
+  "titleEn": "Questioning the Numbers in a Budget Review",
+  "subtitleVi": "Chất vấn số liệu trong buổi rà soát ngân sách",
+  "minutes": 11,
+  "objectivesVi": [
+   "Hỏi làm rõ số liệu mà không buộc tội",
+   "Chỉ ra điểm không khớp một cách tế nhị",
+   "Yêu cầu bằng chứng hoặc điều chỉnh có thời hạn"
+  ],
+  "realLifeVi": "Trong họp rà soát ngân sách quý, bạn là kế toán trưởng thấy chi phí marketing của phòng kinh doanh vượt 30% so với kế hoạch mà không có giải thích.",
+  "outcomeVi": "Bạn đặt câu hỏi sắc bén, chỉ ra điểm lệch và chốt việc bổ sung giải trình.",
+  "warm": {
+   "situationVi": "Bạn phát hiện số liệu không khớp giữa báo cáo và bảng sao kê.",
+   "qEn": "How do you question someone's numbers without sounding accusatory?",
+   "qVi": "Làm sao chất vấn số liệu của ai đó mà không nghe như buộc tội?",
+   "aEn": "I ask neutral questions and focus on the data, not the person.",
+   "aVi": "Mình hỏi trung lập và tập trung vào dữ liệu, không vào con người.",
+   "prompts": [
+    "Help me understand...",
+    "I'm seeing a discrepancy...",
+    "Could you walk me through..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Help me understand how you arrived at this figure.",
+    "vi": "Giúp tôi hiểu bạn đã ra con số này thế nào.",
+    "ctxVi": "Mở đầu chất vấn một cách trung lập",
+    "exEn": "Help me understand how you arrived at this marketing figure.",
+    "exVi": "Giúp tôi hiểu bạn đã ra con số marketing này thế nào.",
+    "alt": [
+     "Could you walk me through the calculation?",
+     "What's this number based on?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nối 'arrived at' thành 'uh-RIVD-at'."
+   },
+   {
+    "en": "I'm seeing a discrepancy between... and...",
+    "vi": "Tôi thấy có sự chênh lệch giữa... và...",
+    "ctxVi": "Chỉ ra điểm không khớp",
+    "exEn": "I'm seeing a discrepancy between the forecast and the actuals in line 14.",
+    "exVi": "Tôi thấy có sự chênh lệch giữa dự báo và thực tế ở dòng 14.",
+    "alt": [
+     "These two figures don't seem to reconcile.",
+     "There's a gap I can't account for."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'discrepancy' /dɪˈskrepənsi/, nhấn âm hai."
+   },
+   {
+    "en": "Can we break that down by category?",
+    "vi": "Mình tách số đó theo từng hạng mục được không?",
+    "ctxVi": "Yêu cầu chi tiết hóa",
+    "exEn": "Can we break that down by category, say advertising versus events?",
+    "exVi": "Mình tách theo hạng mục được không, ví dụ quảng cáo và sự kiện?",
+    "alt": [
+     "Could we see a line-item breakdown?",
+     "What's included in that figure?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'break that down' nối thành 'bray-kut-down'."
+   },
+   {
+    "en": "I'd need supporting documentation before we sign off.",
+    "vi": "Tôi cần tài liệu chứng minh trước khi mình duyệt.",
+    "ctxVi": "Yêu cầu bằng chứng một cách chuyên nghiệp",
+    "exEn": "I'd need supporting documentation by Friday before we sign off on this overrun.",
+    "exVi": "Tôi cần tài liệu chứng minh trước thứ Sáu để duyệt khoản vượt chi này.",
+    "alt": [
+     "Could you send the backup for that?",
+     "We can't approve this without receipts."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'documentation' /ˌdɑːkjumenˈteɪʃn/, nhấn âm 'TAY'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "variance",
+    "vi": "chênh lệch (so với kế hoạch)",
+    "exEn": "The variance this quarter is thirty percent over budget.",
+    "exVi": "Chênh lệch quý này vượt ngân sách ba mươi phần trăm.",
+    "coll": [
+     "budget variance",
+     "explain the variance",
+     "favorable variance"
+    ],
+    "mistakeVi": "Đừng dùng 'difference' trong ngữ cảnh tài chính; dùng 'variance'."
+   },
+   {
+    "w": "overrun",
+    "vi": "khoản vượt chi",
+    "exEn": "We need to justify this cost overrun.",
+    "exVi": "Chúng ta cần giải trình khoản vượt chi này.",
+    "coll": [
+     "cost overrun",
+     "budget overrun",
+     "avoid an overrun"
+    ],
+    "mistakeVi": "Đừng nói 'over cost'; dùng 'overrun'."
+   },
+   {
+    "w": "reconcile",
+    "vi": "đối chiếu, làm cho khớp",
+    "exEn": "These two reports don't reconcile.",
+    "exVi": "Hai báo cáo này không khớp nhau.",
+    "coll": [
+     "reconcile the accounts",
+     "reconcile figures",
+     "fail to reconcile"
+    ],
+    "mistakeVi": "Đọc /ˈrekənsaɪl/; nhấn âm đầu, không đọc 'ri-con-xai'."
+   },
+   {
+    "w": "justify",
+    "vi": "giải trình, biện minh",
+    "exEn": "Can you justify this spending?",
+    "exVi": "Anh giải trình khoản chi này được không?",
+    "coll": [
+     "justify the cost",
+     "justify a decision",
+     "hard to justify"
+    ],
+    "mistakeVi": "'Justify' nghe cứng; dùng kèm giọng trung lập tránh nghe như buộc tội."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Họp rà soát ngân sách quý. Kế toán trưởng Hà hỏi trưởng phòng kinh doanh Brian về khoản marketing vượt kế hoạch.",
+   "chars": [
+    "Ha",
+    "Brian"
+   ],
+   "lines": [
+    [
+     "Ha",
+     "Brian, thanks for the update. I'm seeing a discrepancy between the forecast and the actuals on the marketing line.",
+     "Brian, cảm ơn cập nhật. Tôi thấy có chênh lệch giữa dự báo và thực tế ở dòng marketing."
+    ],
+    [
+     "Brian",
+     "Yes, we spent a bit more on the launch campaign.",
+     "Vâng, chúng tôi chi thêm một chút cho chiến dịch ra mắt."
+    ],
+    [
+     "Ha",
+     "A bit? The variance is thirty percent. Help me understand how you arrived at this figure.",
+     "Một chút sao? Chênh lệch là ba mươi phần trăm. Giúp tôi hiểu các anh ra con số này thế nào."
+    ],
+    [
+     "Brian",
+     "It includes the event, some paid ads and an agency fee.",
+     "Gồm sự kiện, quảng cáo trả phí và phí agency."
+    ],
+    [
+     "Ha",
+     "Can we break that down by category? I only see one lump sum in the report.",
+     "Mình tách theo hạng mục được không? Tôi chỉ thấy một khoản gộp trong báo cáo."
+    ],
+    [
+     "Brian",
+     "I can get you the details, but the numbers are roughly right.",
+     "Tôi có thể gửi chi tiết, nhưng các con số cơ bản là đúng."
+    ],
+    [
+     "Ha",
+     "I'm not doubting you, but I'd need supporting documentation before we sign off on this overrun.",
+     "Tôi không nghi ngờ anh, nhưng tôi cần tài liệu chứng minh trước khi mình duyệt khoản vượt chi này."
+    ],
+    [
+     "Brian",
+     "Understood. I'll send the invoices by Friday.",
+     "Hiểu rồi. Tôi sẽ gửi hóa đơn trước thứ Sáu."
+    ]
+   ],
+   "impt": [
+    "I'm seeing a discrepancy between... and...",
+    "Help me understand how you arrived at this figure.",
+    "I'd need supporting documentation before we sign off."
+   ],
+   "alts": [
+    "I'm not doubting you, but -> This isn't about trust, but",
+    "roughly right -> approximately accurate"
+   ],
+   "notes": [
+    "Nói 'I'm not doubting you, but...' để tách vấn đề dữ liệu khỏi con người.",
+    "Luôn chốt hạn nộp tài liệu để buổi họp không kết thúc mơ hồ."
+   ]
+  },
+  "listen": {
+   "audio": "The two reports don't reconcile. Could you send the supporting documents by Friday?",
+   "options": [
+    "The reports don't match, so he asks for documents by Friday.",
+    "The reports match perfectly.",
+    "He asks to cancel the budget.",
+    "He wants a new report next month."
+   ],
+   "why": "Hai báo cáo không khớp nên anh ấy yêu cầu tài liệu trước thứ Sáu."
+  },
+  "fill": {
+   "promptEn": "I'm seeing a _____ between the forecast and the actuals.",
+   "audio": "I'm seeing a discrepancy between the forecast and the actuals.",
+   "answer": "discrepancy",
+   "alt": [
+    "variance",
+    "gap"
+   ],
+   "why": "'Discrepancy' là sự chênh lệch/không khớp giữa hai nguồn số liệu."
+  },
+  "tr": {
+   "vi": "Nói với trưởng phòng rằng bạn thấy có chênh lệch giữa dự báo và thực tế và nhờ họ giải thích cách tính.",
+   "answer": "I'm seeing a discrepancy between the forecast and the actuals. Could you walk me through how you calculated this?",
+   "alts": [
+    "There's a gap between forecast and actuals. Help me understand how you got this figure.",
+    "These numbers don't seem to reconcile. Can you explain the calculation?"
+   ],
+   "kw": [
+    [
+     "discrepancy",
+     "gap",
+     "reconcile"
+    ],
+    [
+     "walk me through",
+     "explain",
+     "how you"
+    ]
+   ],
+   "viet": "Your number is wrong. Why you spend so much?",
+   "why": "Câu Vietlish buộc tội trực tiếp và sai ngữ pháp, dễ gây đối đầu."
+  },
+  "qa": {
+   "en": "The numbers are roughly right. Isn't that good enough?",
+   "vi": "Con số cơ bản là đúng. Vậy chưa đủ sao?",
+   "answer": "I'm not doubting you, but I'd need supporting documentation before we sign off on this overrun.",
+   "alts": [
+    "It's not about trust. We need the backup so we can reconcile the figures.",
+    "I understand, but approving a thirty percent variance requires the invoices."
+   ],
+   "kw": [
+    [
+     "not doubting",
+     "trust",
+     "understand"
+    ],
+    [
+     "documentation",
+     "backup",
+     "invoices",
+     "reconcile"
+    ]
+   ],
+   "why": "Tách vấn đề thủ tục khỏi sự tin tưởng cá nhân là cách chất vấn tế nhị."
+  },
+  "rp": {
+   "roleVi": "Kế toán trưởng",
+   "partnerVi": "Trưởng phòng kinh doanh",
+   "objVi": "Chỉ ra chênh lệch và yêu cầu chứng từ",
+   "turns": [
+    {
+     "p": "The marketing budget is fine. We just spent a bit more.",
+     "pVi": "Ngân sách marketing ổn mà. Chúng tôi chỉ chi hơn một chút.",
+     "goalVi": "Chỉ ra chênh lệch cụ thể",
+     "sug": "I'm seeing a discrepancy of thirty percent. Help me understand how you arrived at this figure.",
+     "kw": [
+      "discrepancy",
+      "thirty",
+      "figure"
+     ]
+    },
+    {
+     "p": "I'll explain it later. Can we just approve it?",
+     "pVi": "Tôi sẽ giải thích sau. Mình duyệt luôn được không?",
+     "goalVi": "Yêu cầu chứng từ trước khi duyệt",
+     "sug": "I'd need supporting documentation by Friday before we sign off.",
+     "kw": [
+      "documentation",
+      "friday",
+      "sign off"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Question a budget overrun in a meeting without sounding accusatory.",
+   "vi": "Chất vấn khoản vượt ngân sách trong họp mà không nghe như buộc tội.",
+   "structure": [
+    "1. Nêu điểm chênh lệch",
+    "2. Hỏi cách tính",
+    "3. Yêu cầu tách theo hạng mục",
+    "4. Chốt hạn nộp tài liệu"
+   ],
+   "dur": 30,
+   "answer": "I'm seeing a discrepancy between the forecast and the actuals. Help me understand how you arrived at this figure. Can we break that down by category? I'm not doubting you, but I'd need supporting documentation by Friday before we sign off.",
+   "kw": [
+    [
+     "discrepancy",
+     "variance",
+     "gap"
+    ],
+    [
+     "break",
+     "breakdown",
+     "category"
+    ],
+    [
+     "documentation",
+     "friday",
+     "sign off"
+    ]
+   ],
+   "criteria": [
+    "Giọng trung lập",
+    "Câu hỏi cụ thể",
+    "Chốt hạn rõ"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Buộc tội",
+    "wrong": "Your number is wrong. You spend too much money.",
+    "right": "I'm seeing a discrepancy between the forecast and the actuals.",
+    "natural": "Help me understand how you arrived at this figure.",
+    "why": "Câu sai quy kết cá nhân; câu đúng tập trung vào số liệu và mời giải thích."
+   },
+   {
+    "cat": "Từ vựng",
+    "wrong": "The cost is over than the plan.",
+    "right": "The cost is over the plan.",
+    "natural": "We're thirty percent over budget.",
+    "why": "'Over' không đi với 'than'; nói 'over budget' hoặc 'above the plan'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "The two reports don't _____, so we can't sign off yet.",
+   "vocabOptions": [
+    "reconcile",
+    "recognize",
+    "reaction",
+    "rewrite"
+   ],
+   "vocabWhy": "'Reconcile' nghĩa là đối chiếu cho khớp.",
+   "order": [
+    "Can we break that down",
+    "by category",
+    "before",
+    "we sign off?"
+   ],
+   "orderWhy": "Yêu cầu tách số liệu rồi nêu điều kiện duyệt.",
+   "mcqPrompt": "Bạn muốn hỏi cách tính một con số mà không gây phòng thủ. Câu nào tốt nhất?",
+   "mcqOptions": [
+    "Help me understand how you arrived at this figure.",
+    "Why is this number wrong?",
+    "You must have made a mistake.",
+    "I don't trust your report."
+   ],
+   "mcqWhy": "Câu đúng mời giải thích một cách trung lập; các câu còn lại buộc tội.",
+   "sit": {
+    "vi": "Bạn muốn yêu cầu đồng nghiệp gửi hóa đơn trước thứ Sáu để duyệt khoản chi.",
+    "answer": "I'd need supporting documentation by Friday before we sign off on this.",
+    "alts": [
+     "Could you send the backup for that by Friday?",
+     "We can't approve this without the invoices, so please send them by Friday."
+    ],
+    "kw": [
+     [
+      "documentation",
+      "backup",
+      "invoices",
+      "receipts"
+     ],
+     [
+      "friday",
+      "sign off",
+      "approve"
+     ]
+    ],
+    "why": "Yêu cầu chứng từ kèm hạn là cách chuyên nghiệp để chốt vấn đề."
+   }
+  },
+  "final": {
+   "scenarioVi": "Phòng vận hành báo chi phí logistics vượt kế hoạch 25% và nói rằng 'giá cước tăng', nhưng bạn thấy số liệu chưa khớp.",
+   "en": "Question the numbers, ask for a breakdown, and agree on a deadline for supporting documents.",
+   "vi": "Chất vấn số liệu, yêu cầu tách chi tiết và chốt hạn nộp tài liệu.",
+   "dur": 30,
+   "checkpoints": [
+    "Chỉ ra chênh lệch cụ thể",
+    "Hỏi cách tính một cách trung lập",
+    "Yêu cầu tách theo hạng mục",
+    "Chốt hạn nộp tài liệu chứng minh"
+   ],
+   "kw": [
+    [
+     "discrepancy",
+     "variance",
+     "gap"
+    ],
+    [
+     "help me understand",
+     "walk me through",
+     "how you"
+    ],
+    [
+     "break",
+     "category"
+    ],
+    [
+     "documentation",
+     "friday",
+     "sign off"
+    ]
+   ],
+   "rec": [
+    "I'm seeing a discrepancy between... and...",
+    "Can we break that down by category?",
+    "I'd need supporting documentation before we sign off."
+   ],
+   "sampleEn": "I'm seeing a discrepancy between the forecast and the logistics actuals. Help me understand how you arrived at this figure. Can we break that down by category? I'm not doubting you, but I'd need supporting documentation by Friday before we sign off.",
+   "sampleVi": "Tôi thấy có chênh lệch giữa dự báo và thực tế logistics. Giúp tôi hiểu các anh ra con số này thế nào. Mình tách theo hạng mục được không? Tôi không nghi ngờ anh, nhưng tôi cần tài liệu chứng minh trước thứ Sáu để duyệt.",
+   "criteria": [
+    "Trung lập và chuyên nghiệp",
+    "Hỏi đúng trọng tâm",
+    "Có hạn rõ ràng"
+   ]
+  }
+ }
+]

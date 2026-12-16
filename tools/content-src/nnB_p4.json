@@ -1,0 +1,71 @@
+[
+{"id":"nn_b16","topic":"FAMILY","titleEn":"The Shipper Can't Find the Alley","titleVi":"Hướng dẫn shipper tìm hẻm",
+"tag":"Gọi điện · Shipper vội · Nhờ vả","partner":"Delivery driver (Tuan)","minutes":4,
+"contextVi":"Shipper gọi vì không tìm thấy hẻm vào nhà bạn. Bạn cần mô tả mốc dễ nhớ như quán phở, cột điện, cổng xanh. Nhà bạn có người nước ngoài sống cùng nên cuộc gọi bằng tiếng Anh để luyện tập. Mẹo: nói chậm, nhắc từng mốc.",
+"phrases":[
+{"en":"Do you see the pho restaurant?","vi":"Anh có thấy quán phở không?","noteVi":"Dùng mốc quen thuộc; 'Do you see…?' rất dễ hiểu.","tipVi":"'Pho' đọc /fʌ/, nhẹ giọng.","focus":["see","restaurant"]},
+{"en":"Turn right at the electric pole.","vi":"Rẽ phải chỗ cột điện.","noteVi":"'Electric pole' là cột điện.","tipVi":"'Electric' nhấn âm thứ hai: ih-LEK-trik.","focus":["turn","pole"]},
+{"en":"My house has a green gate.","vi":"Nhà tôi có cổng màu xanh.","noteVi":"'Has' + đặc điểm giúp xác định nhà.","tipVi":"'Green gate' hai âm 'g' nối nhẹ.","focus":["green","gate"]}],
+"turns":[
+{"ai":"Hello, I'm at your street, but I can't find the alley.","aiVi":"Alô, tôi đang ở đường nhà bạn nhưng không tìm thấy hẻm.","you":"Hi! Do you see the pho restaurant?","alt":"Hello! Please look for the pho shop on your left.","kw":["pho","restaurant","see","shop","left","look"],"tipVi":"Bắt đầu bằng mốc lớn dễ thấy nhất."},
+{"ai":"Yes, I see it. Then what?","aiVi":"Có, tôi thấy rồi. Rồi sao nữa?","you":"Turn right at the electric pole. Go straight for thirty meters.","alt":"Next to the pho shop, there is a small alley. Go in.","kw":["turn","right","pole","straight","thirty","alley"],"tipVi":"Mỗi câu một hành động để người nghe không bị rối."},
+{"ai":"Okay, I'm in the alley. Which house?","aiVi":"Ok, tôi vào hẻm rồi. Nhà nào?","you":"My house has a green gate. I'll wait outside.","alt":"It's the house with the green gate. I'll come out.","kw":["house","green","gate","wait","outside","come"],"tipVi":"Đề nghị ra ngoài đón sẽ tiện cho shipper."}],
+"freeEn":"A delivery driver cannot find your house. Explain how to get there using landmarks.","freeVi":"Shipper không tìm thấy nhà bạn. Hãy hướng dẫn họ đến nhà bằng các mốc quen thuộc trong 60 giây.",
+"key":[["Do you see the…?","Bạn có thấy… không?"],["Turn right at the pole.","Rẽ phải chỗ cột điện."],["It has a green gate.","Nhà có cổng màu xanh."]]},
+
+{"id":"nn_b17","topic":"FAMILY","titleEn":"Instructions for the Nanny","titleVi":"Dặn dò bảo mẫu nước ngoài",
+"tag":"Trực tiếp · Bảo mẫu thân thiện · Nhờ vả","partner":"Nanny (Sarah)","minutes":5,
+"contextVi":"Bạn dặn dò bảo mẫu nước ngoài về giờ ăn và giờ ngủ của bé. Nút thắt: yêu cầu rõ ràng nhưng không như ra lệnh. Mẹo: dùng 'Could you…' và 'Please' nhưng vẫn nói thẳng giờ giấc.",
+"phrases":[
+{"en":"Lunch is at twelve, please.","vi":"Bé ăn trưa lúc mười hai giờ nhé.","noteVi":"Câu khẳng định + 'please' vừa rõ vừa lịch sự.","tipVi":"'Lunch' đọc /lʌntʃ/.","focus":["lunch","twelve"]},
+{"en":"She usually naps at one o'clock.","vi":"Bé thường ngủ trưa lúc một giờ.","noteVi":"'Nap' = ngủ trưa ngắn. Đừng dùng 'sleep noon'.","tipVi":"'Naps' đọc /næps/.","focus":["usually","naps"]},
+{"en":"Could you call me if she cries?","vi":"Nếu bé khóc, chị gọi tôi được không?","noteVi":"'Could you…?' thay cho mệnh lệnh.","tipVi":"'Cries' đọc /kraɪz/.","focus":["call","cries"]}],
+"turns":[
+{"ai":"Hi! What time does the baby eat?","aiVi":"Chào! Mấy giờ bé ăn vậy?","you":"Lunch is at twelve, please. She eats rice porridge.","alt":"She eats at twelve. The food is in the fridge.","kw":["lunch","twelve","eats","porridge","fridge","please"],"tipVi":"Nói luôn món ăn để nanny chuẩn bị."},
+{"ai":"And when does she sleep?","aiVi":"Còn bé ngủ lúc nào?","you":"She usually naps at one o'clock for two hours.","alt":"After lunch, she sleeps for about two hours.","kw":["usually","naps","one","two","hours","sleeps"],"tipVi":"Dùng 'usually' để mềm hóa, vì bé có thể khác một chút."},
+{"ai":"Okay. What if she cries?","aiVi":"Được. Nếu bé khóc thì sao?","you":"Please hold her first. Could you call me if she doesn't stop?","alt":"Try to comfort her. Call me if you need help.","kw":["hold","call","cries","stop","comfort","help"],"tipVi":"Nói bước 1 rồi mới tới 'call me' giúp nanny biết thứ tự."}],
+"freeEn":"Explain your child's daily routine to a nanny. Be clear and polite.","freeVi":"Giải thích lịch sinh hoạt hằng ngày của con cho bảo mẫu một cách rõ ràng và lịch sự trong 60 giây.",
+"key":[["Lunch is at twelve.","Bé ăn trưa lúc 12 giờ."],["She usually naps at one.","Bé thường ngủ trưa lúc 1 giờ."],["Could you call me?","Chị gọi tôi được không?"]]},
+
+{"id":"nn_b18","topic":"LOVE","titleEn":"Anniversary Dinner Booking","titleVi":"Đặt bàn nhà hàng cho dịp kỷ niệm",
+"tag":"Gọi điện · Nhân viên nhà hàng vội · Nhờ vả","partner":"Restaurant staff (Thu)","minutes":5,
+"contextVi":"Bạn gọi điện đặt bàn cho tối kỷ niệm một năm yêu nhau. Nhà hàng khá đông nên nhân viên nói nhanh. Bạn cần nêu ngày giờ, số người và nhờ bàn yên tĩnh có hoa. Mẹo: nghe và xác nhận lại giờ.",
+"phrases":[
+{"en":"I'd like to book a table for two.","vi":"Tôi muốn đặt bàn cho hai người.","noteVi":"'Book a table' là cách đặt bàn chuẩn.","tipVi":"'Table for two' nối 'ta-bəl-fə-tu'.","focus":["book","table"]},
+{"en":"It's our first anniversary.","vi":"Đó là kỷ niệm một năm của chúng tôi.","noteVi":"'Anniversary' dùng cho kỷ niệm yêu nhau; đừng nói 'memory day'.","tipVi":"'Anniversary' nhấn âm ba: an-ə-VER-sə-ri.","focus":["first","anniversary"]},
+{"en":"Could we have a quiet table, please?","vi":"Cho chúng tôi bàn yên tĩnh được không?","noteVi":"'Could we have…?' nhờ vả lịch sự.","tipVi":"'Quiet' đọc KWAI-ət.","focus":["quiet","table"]}],
+"turns":[
+{"ai":"Good afternoon. How can I help you?","aiVi":"Chào buổi chiều. Tôi giúp gì được cho anh?","you":"Hi, I'd like to book a table for two on Saturday at seven.","alt":"Hello, can I reserve a table for Saturday evening?","kw":["book","table","two","saturday","seven","reserve"],"tipVi":"Nói số người, ngày, giờ ngay từ câu đầu."},
+{"ai":"Sure. Is it a special occasion?","aiVi":"Được ạ. Có dịp gì đặc biệt không?","you":"Yes, it's our first anniversary. Could we have a quiet table?","alt":"It's our anniversary. A table by the window, please.","kw":["anniversary","quiet","table","window","first","special"],"tipVi":"Nói đúng dịp thì nhà hàng thường chuẩn bị chu đáo hơn."},
+{"ai":"No problem. May I have your name and number?","aiVi":"Không vấn đề gì. Cho tôi xin tên và số điện thoại?","you":"It's Nam, N-A-M. Please put some flowers on the table.","alt":"My name is Nam. Could you add a small candle?","kw":["nam","flowers","table","candle","please","number"],"tipVi":"Đánh vần tên để tránh ghi nhầm."}],
+"freeEn":"Call a restaurant to book a table for a special evening. Ask for something extra.","freeVi":"Gọi nhà hàng đặt bàn cho một tối đặc biệt và nhờ thêm một điều nhỏ trong 60 giây.",
+"key":[["I'd like to book a table.","Tôi muốn đặt bàn."],["It's our anniversary.","Hôm đó là ngày kỷ niệm."],["Could we have a quiet table?","Cho bàn yên tĩnh được không?"]]},
+
+{"id":"nn_b19","topic":"LOVE","titleEn":"Cooking Pho for My Boyfriend","titleVi":"Nấu phở cho bạn trai người nước ngoài",
+"tag":"Trực tiếp · Người yêu tò mò · Giải thích hiểu lầm văn hóa","partner":"Boyfriend (Leo)","minutes":5,
+"contextVi":"Bạn nấu phở lần đầu cho bạn trai nước ngoài và giải thích cách ăn: thêm rau, chanh, ớt và đừng bỏ tương đen quá nhiều. Nút thắt: giải thích các thành phần bằng từ đơn giản mà không làm anh ấy sợ món lạ.",
+"phrases":[
+{"en":"This is pho. It's a noodle soup.","vi":"Đây là phở. Là món súp mì.","noteVi":"Giải thích ngắn: 'noodle soup'.","tipVi":"'Noodle' đọc NOO-dəl.","focus":["pho","noodle"]},
+{"en":"Add some herbs and a little lime.","vi":"Thêm ít rau thơm và một chút chanh.","noteVi":"'Herbs' = rau thơm; 'lime' = chanh.","tipVi":"'Herbs' có thể đọc /ɜːrbz/ (Mỹ) hoặc /hɜːrbz/ (Anh).","focus":["herbs","lime"]},
+{"en":"Be careful, the chili is spicy.","vi":"Cẩn thận, ớt cay lắm.","noteVi":"'Spicy' = cay. Không dùng 'hot' khi nói về độ cay của ớt.","tipVi":"'Spicy' đọc SPAI-si.","focus":["careful","spicy"]}],
+"turns":[
+{"ai":"Wow, it smells great! What is this?","aiVi":"Ồ, thơm quá! Đây là gì vậy?","you":"This is pho. It's a Vietnamese noodle soup.","alt":"It's pho, my favorite soup. I made it for you.","kw":["pho","noodle","soup","vietnamese","made","favorite"],"tipVi":"Nói 'I made it for you' tạo cảm giác ấm áp."},
+{"ai":"How do I eat it?","aiVi":"Anh ăn thế nào?","you":"Add some herbs and a little lime. Then taste it.","alt":"Put the herbs in the bowl and squeeze the lime.","kw":["add","herbs","lime","taste","bowl","squeeze"],"tipVi":"Dùng động từ mệnh lệnh nhẹ kèm 'a little'."},
+{"ai":"Is this red thing spicy?","aiVi":"Thứ màu đỏ này có cay không?","you":"Yes, be careful. The chili is very spicy.","alt":"Try a small piece first. It's really hot.","kw":["careful","chili","spicy","small","piece","hot"],"tipVi":"Nhắc nhẹ để bạn trai không bị bất ngờ."}],
+"freeEn":"Explain a Vietnamese dish to a foreign partner and tell them how to eat it.","freeVi":"Giải thích một món Việt cho người yêu nước ngoài và hướng dẫn cách ăn trong 60 giây.",
+"key":[["It's a noodle soup.","Đó là món súp mì."],["Add some herbs and lime.","Thêm rau thơm và chanh."],["Be careful, it's spicy.","Cẩn thận, cay đấy."]]},
+
+{"id":"nn_b20","topic":"FAMILY","titleEn":"Playdate Invitation","titleVi":"Mời con bạn nước ngoài sang chơi",
+"tag":"Nhắn tin · Phụ huynh thân thiện · Nhờ vả","partner":"Parent (Julia)","minutes":4,
+"contextVi":"Con bạn học cùng lớp quốc tế với con của chị Julia. Bạn nhắn Zalo hoặc WhatsApp mời hai bé chơi cuối tuần ở nhà bạn. Mẹo: nêu ngày giờ, địa điểm và hỏi bé có dị ứng gì không.",
+"phrases":[
+{"en":"Would your son like to come over on Saturday?","vi":"Con trai chị có muốn sang nhà em chơi thứ Bảy không?","noteVi":"'Come over' = sang nhà chơi. 'Would … like to' lịch sự hơn 'Do you want'.","tipVi":"'Come over' nối 'ku-mo-vər'.","focus":["come","saturday"]},
+{"en":"They can play from three to five.","vi":"Hai bé chơi từ 3 đến 5 giờ nhé.","noteVi":"'From … to …' giúp chốt giờ rõ ràng.","tipVi":"'Five' đọc /faɪv/, nhớ âm cuối 'v'.","focus":["play","five"]},
+{"en":"Does he have any food allergies?","vi":"Bé có dị ứng thức ăn nào không?","noteVi":"'Allergies' là danh từ số nhiều; thể hiện sự chu đáo.","tipVi":"'Allergies' nhấn âm đầu: AL-er-jeez.","focus":["food","allergies"]}],
+"turns":[
+{"ai":"Hi! Our boys had so much fun at school.","aiVi":"Chào! Hai bé chơi vui lắm ở trường.","you":"Yes! Would your son like to come over on Saturday?","alt":"They are good friends. Can he visit us this weekend?","kw":["come","over","saturday","visit","weekend","son"],"tipVi":"Đáp lời trước rồi mới đưa lời mời."},
+{"ai":"That sounds lovely. What time?","aiVi":"Nghe tuyệt đấy. Mấy giờ?","you":"They can play from three to five. We have a big yard.","alt":"Around three. Is that okay for you?","kw":["three","five","play","yard","time","okay"],"tipVi":"Đưa khung giờ cụ thể để phụ huynh dễ sắp xếp."},
+{"ai":"Great. Anything I should know?","aiVi":"Tuyệt. Có gì tôi cần biết không?","you":"Does he have any food allergies? I'll make some snacks.","alt":"Please tell me about his allergies. I'll prepare snacks.","kw":["allergies","food","snacks","prepare","tell","make"],"tipVi":"Hỏi dị ứng là bước an toàn quan trọng khi mời trẻ em."}],
+"freeEn":"Invite a foreign parent to bring their child for a playdate. Include the day, time and one question.","freeVi":"Mời phụ huynh nước ngoài cho con sang chơi, nêu ngày giờ và một câu hỏi trong 60 giây.",
+"key":[["Would he like to come over?","Bé có muốn sang chơi không?"],["From three to five.","Từ 3 đến 5 giờ."],["Does he have any allergies?","Bé có dị ứng gì không?"]]}
+]

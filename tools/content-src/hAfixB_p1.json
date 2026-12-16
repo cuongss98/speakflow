@@ -1,0 +1,861 @@
+[
+ {
+  "id": "PK_A08",
+  "topic": "OFFICE",
+  "titleEn": "Responding to a Review You Disagree With",
+  "subtitleVi": "Phản hồi đánh giá hiệu suất mà bạn không đồng ý",
+  "minutes": 11,
+  "objectivesVi": [
+   "Ghi nhận góp ý trước khi nêu quan điểm khác",
+   "Dùng bằng chứng, con số để phản biện thay vì cảm xúc",
+   "Đề nghị bước tiếp theo cụ thể thay vì cãi tay đôi"
+  ],
+  "realLifeVi": "Trong buổi đánh giá cuối năm với sếp, bạn nhận điểm 'cần cải thiện' ở mục chủ động, trong khi bạn có nhiều dẫn chứng ngược lại.",
+  "outcomeVi": "Bạn nói được 1 phút: cảm ơn góp ý, nêu hai bằng chứng khác biệt và xin thêm một buổi trao đổi để thống nhất.",
+  "warm": {
+   "situationVi": "Bạn là chuyên viên vận hành tại một công ty logistics ở TP.HCM. Sếp người Anh vừa đưa bản đánh giá năm, trong đó có nhận xét bạn bạn thấy chưa công bằng.",
+   "qEn": "If you got feedback you thought was unfair, how would you bring it up with your manager?",
+   "qVi": "Nếu nhận góp ý mà bạn thấy chưa công bằng, bạn sẽ nêu với sếp thế nào?",
+   "aEn": "I'd thank them first, then say I see it a bit differently. I'd back it up with a couple of concrete examples and ask if we can talk it through.",
+   "aVi": "Mình sẽ cảm ơn trước, rồi nói mình nhìn hơi khác. Mình dẫn vài ví dụ cụ thể và hỏi xem hai bên có thể trao đổi thêm không.",
+   "prompts": [
+    "I appreciate the feedback, but...",
+    "I see it a little differently because...",
+    "Could we go over a few examples?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "I appreciate the feedback, though I see a couple of points a little differently.",
+    "vi": "Tôi trân trọng góp ý, dù tôi nhìn một vài điểm hơi khác.",
+    "ctxVi": "Dùng để mở đầu khi không đồng ý nhưng muốn giữ thiện chí.",
+    "exEn": "I appreciate the feedback, though I see my role in the delay a little differently.",
+    "exVi": "Tôi trân trọng góp ý, dù tôi nhìn vai trò của mình trong việc trễ hơi khác.",
+    "alt": [
+     "Thank you for being candid; may I share another perspective?",
+     "I understand where that's coming from, but..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'appreciate' nhấn âm 2: uh-PREE-shee-ayt."
+   },
+   {
+    "en": "Could we go through a few specific examples together?",
+    "vi": "Chúng ta có thể xem qua vài ví dụ cụ thể cùng nhau không?",
+    "ctxVi": "Dùng khi nhận xét chung chung và bạn muốn được dẫn chứng.",
+    "exEn": "Could we go through a few specific examples from the last quarter?",
+    "exVi": "Chúng ta có thể xem vài ví dụ cụ thể của quý trước không?",
+    "alt": [
+     "Do you have a particular instance in mind?",
+     "Would you mind pointing me to an example?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'specific' nhấn âm 2: spuh-SIF-ik."
+   },
+   {
+    "en": "The data actually shows that I closed 95 percent of tickets within the SLA.",
+    "vi": "Số liệu thực tế cho thấy tôi đóng 95 phần trăm phiếu trong thời hạn SLA.",
+    "ctxVi": "Dùng để đưa bằng chứng khách quan thay vì cảm tính.",
+    "exEn": "The data actually shows that I led three process fixes this year.",
+    "exVi": "Số liệu thực tế cho thấy tôi dẫn dắt ba cải tiến quy trình năm nay.",
+    "alt": [
+     "If you look at the numbers, I hit my target.",
+     "The record shows a different picture."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'percent' nhấn âm 2: per-SENT; 'SLA' đọc từng chữ cái S-L-A."
+   },
+   {
+    "en": "What would you need to see from me to change that rating?",
+    "vi": "Anh/chị cần thấy gì từ tôi để thay đổi mức đánh giá đó?",
+    "ctxVi": "Dùng để chuyển tranh cãi thành mục tiêu hành động rõ ràng.",
+    "exEn": "What would you need to see from me by June to revisit that rating?",
+    "exVi": "Anh/chị cần thấy gì từ tôi trước tháng Sáu để xem xét lại mức đánh giá?",
+    "alt": [
+     "What would a stronger result look like to you?",
+     "How can we agree on a measurable goal?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'rating' đọc RAY-ting, không đọc 'ra-ting'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "constructive feedback",
+    "vi": "góp ý mang tính xây dựng",
+    "exEn": "I welcome constructive feedback, but I'd like more detail.",
+    "exVi": "Tôi hoan nghênh góp ý xây dựng, nhưng tôi muốn biết thêm chi tiết.",
+    "coll": [
+     "give constructive feedback",
+     "welcome constructive feedback",
+     "constructive criticism"
+    ],
+    "mistakeVi": "Hay nói 'comment' đơn thuần; 'feedback' là danh từ không đếm được, không thêm 's'."
+   },
+   {
+    "w": "push back",
+    "vi": "phản bác, không đồng tình một cách lịch sự",
+    "exEn": "I'd like to push back gently on the proactivity rating.",
+    "exVi": "Tôi muốn nhẹ nhàng phản biện mục đánh giá về tính chủ động.",
+    "coll": [
+     "push back on a decision",
+     "push back politely",
+     "get pushback"
+    ],
+    "mistakeVi": "Dịch 'đẩy lại' theo nghĩa đen; đây là thành ngữ nghĩa là phản đối."
+   },
+   {
+    "w": "evidence",
+    "vi": "bằng chứng, dẫn chứng",
+    "exEn": "I have some evidence to support my case.",
+    "exVi": "Tôi có vài bằng chứng để ủng hộ ý mình.",
+    "coll": [
+     "provide evidence",
+     "concrete evidence",
+     "evidence of progress"
+    ],
+    "mistakeVi": "Không có dạng số nhiều 'evidences'; nhấn âm 1: EV-i-dens."
+   },
+   {
+    "w": "calibrate",
+    "vi": "hiệu chỉnh cho thống nhất tiêu chí",
+    "exEn": "Can we calibrate on what proactive means for this role?",
+    "exVi": "Chúng ta có thể thống nhất 'chủ động' nghĩa là gì với vai trò này không?",
+    "coll": [
+     "calibrate expectations",
+     "calibrate ratings",
+     "calibrate on a definition"
+    ],
+    "mistakeVi": "Đọc KAL-i-brayt, không đọc 'ca-LI-brate'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Mai gặp sếp Oliver trong buổi review cuối năm, nơi cô thấy mục 'proactivity' bị đánh giá thấp.",
+   "chars": [
+    "Mai",
+    "Oliver"
+   ],
+   "lines": [
+    [
+     "Oliver",
+     "Overall it's a solid year, Mai, but I've marked you as 'needs improvement' on proactivity.",
+     "Nhìn chung là một năm tốt, Mai, nhưng tôi đánh dấu bạn 'cần cải thiện' ở mục chủ động."
+    ],
+    [
+     "Mai",
+     "Thank you for being candid. I appreciate the feedback, though I see that point a little differently.",
+     "Cảm ơn anh đã thẳng thắn. Tôi trân trọng góp ý, dù tôi nhìn điểm đó hơi khác."
+    ],
+    [
+     "Oliver",
+     "Go ahead. What's your view?",
+     "Cứ nói đi. Bạn nghĩ sao?"
+    ],
+    [
+     "Mai",
+     "Could we go through a few specific examples? I proposed the new tracking sheet in March, and it cut errors by 20 percent.",
+     "Chúng ta xem vài ví dụ cụ thể được không? Tôi đề xuất bảng theo dõi mới hồi tháng Ba, và nó giảm lỗi 20 phần trăm."
+    ],
+    [
+     "Oliver",
+     "I remember that, but I felt you waited to be asked on other projects.",
+     "Tôi nhớ chuyện đó, nhưng tôi thấy bạn chờ được giao ở các dự án khác."
+    ],
+    [
+     "Mai",
+     "That's fair, and I'd like to understand what you expected there. What would you need to see from me to change that rating?",
+     "Điều đó hợp lý, và tôi muốn hiểu anh kỳ vọng gì ở đó. Anh cần thấy gì từ tôi để thay đổi mức đánh giá đó?"
+    ],
+    [
+     "Oliver",
+     "If you lead the next vendor onboarding without being asked, I'll gladly revisit it.",
+     "Nếu bạn tự dẫn đợt tiếp nhận nhà cung cấp tới mà không cần giao, tôi sẽ sẵn lòng xem lại."
+    ],
+    [
+     "Mai",
+     "Deal. Can we set a check-in in June to review progress?",
+     "Chốt. Chúng ta đặt một buổi trao đổi vào tháng Sáu để xem tiến độ nhé?"
+    ]
+   ],
+   "impt": [
+    "I appreciate the feedback, though I see that a little differently.",
+    "Could we go through a few specific examples?",
+    "What would you need to see from me to change that rating?"
+   ],
+   "alts": [
+    "I see that a little differently -> I have a slightly different perspective",
+    "Could we go through examples -> Would you mind pointing me to an instance"
+   ],
+   "notes": [
+    "Người Việt hay im lặng chịu đựng hoặc nói 'I don't agree' quá thẳng; hãy ghi nhận trước rồi dùng 'though I see... differently'.",
+    "Kết bằng một mốc kiểm tra (check-in) giúp cuộc trao đổi mang tính hành động, không chỉ cãi."
+   ]
+  },
+  "listen": {
+   "audio": "I appreciate the feedback, but I'd like to push back gently on one point and share some numbers.",
+   "options": [
+    "The speaker disagrees politely and will back it up with data.",
+    "The speaker accepts the whole review without question.",
+    "The speaker is refusing to discuss the review.",
+    "The speaker wants to resign because of the rating."
+   ],
+   "why": "'Push back gently' là phản biện nhẹ nhàng, 'share some numbers' là đưa dẫn chứng; không phải chấp nhận hay từ chối."
+  },
+  "fill": {
+   "promptEn": "Could we go through a few _____ examples from this quarter?",
+   "audio": "Could we go through a few specific examples from this quarter?",
+   "answer": "specific",
+   "alt": [
+    "concrete"
+   ],
+   "why": "'Specific examples' là cách xin dẫn chứng cụ thể khi nhận xét còn chung chung."
+  },
+  "tr": {
+   "vi": "Nói với sếp: 'Tôi trân trọng góp ý, nhưng tôi nhìn điểm này hơi khác. Chúng ta xem vài ví dụ cụ thể được không?'",
+   "answer": "I appreciate the feedback, but I see that point a little differently. Could we go through a few specific examples?",
+   "alts": [
+    "Thank you for the feedback; I have a slightly different view. Would you mind going over some examples?",
+    "I understand where that's coming from, but I see it differently. Can we look at a few specific cases?"
+   ],
+   "kw": [
+    [
+     "appreciate",
+     "thank",
+     "understand"
+    ],
+    [
+     "differently",
+     "different",
+     "another view"
+    ],
+    [
+     "examples",
+     "instances",
+     "cases"
+    ]
+   ],
+   "viet": "I don't agree with your review, you should give me example.",
+   "why": "'Don't agree' trước sếp nghe cứng; nên ghi nhận trước và dùng 'see differently'. Cần 'could we' thay vì ra lệnh 'you should'."
+  },
+  "qa": {
+   "en": "Your manager says you lack initiative, but you disagree. What do you say?",
+   "vi": "Sếp nói bạn thiếu chủ động nhưng bạn không đồng ý. Bạn nói gì?",
+   "answer": "I appreciate the honesty. I see it a little differently, because I proposed the new tracking sheet and led two process fixes. Could we go through examples and agree on what proactive means for this role?",
+   "alts": [
+    "Thanks for raising it. I'd like to share a few examples where I took the lead, if that's okay.",
+    "I hear you, but the data shows otherwise. Can we calibrate on expectations?"
+   ],
+   "kw": [
+    [
+     "appreciate",
+     "thank",
+     "hear"
+    ],
+    [
+     "differently",
+     "examples",
+     "data"
+    ]
+   ],
+   "why": "Công nhận, đưa bằng chứng, rồi đề nghị thống nhất tiêu chí: ba bước phản biện chuyên nghiệp."
+  },
+  "rp": {
+   "roleVi": "Bạn là nhân viên nhận đánh giá thấp",
+   "partnerVi": "Oliver, sếp người Anh, khá thẳng",
+   "objVi": "Ghi nhận góp ý, đưa một bằng chứng và hỏi cần làm gì để đổi đánh giá",
+   "turns": [
+    {
+     "p": "I think you tend to wait for instructions rather than taking the lead.",
+     "pVi": "Tôi nghĩ bạn có xu hướng chờ chỉ dẫn hơn là chủ động dẫn dắt.",
+     "goalVi": "Ghi nhận rồi nêu quan điểm khác kèm bằng chứng",
+     "sug": "I appreciate you saying that, but I see it a little differently. For example, the tracking sheet I proposed cut errors by 20 percent.",
+     "kw": [
+      "appreciate",
+      "differently",
+      "example"
+     ]
+    },
+    {
+     "p": "Okay, but I want to see that consistently, not once a year.",
+     "pVi": "Được, nhưng tôi muốn thấy điều đó thường xuyên, không phải năm một lần.",
+     "goalVi": "Đề nghị mục tiêu đo được và mốc kiểm tra",
+     "sug": "That's fair. What would you need to see from me, and can we check in again in June?",
+     "kw": [
+      "fair",
+      "need to see",
+      "check in"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe how you would respond if your manager gave you a rating you thought was unfair.",
+   "vi": "Mô tả cách bạn phản hồi khi sếp cho bạn mức đánh giá bạn thấy không công bằng.",
+   "structure": [
+    "1. Cảm ơn và ghi nhận góp ý",
+    "2. Nêu quan điểm khác nhẹ nhàng",
+    "3. Đưa hai bằng chứng cụ thể",
+    "4. Đề nghị bước tiếp theo"
+   ],
+   "dur": 30,
+   "answer": "First I'd thank my manager for being honest. Then I'd say I see it a little differently. I'd share two examples, like the process fix I proposed and the numbers from my team. Finally I'd ask what I would need to show to change the rating, and suggest a check-in in a few months.",
+   "kw": [
+    [
+     "thank",
+     "appreciate"
+    ],
+    [
+     "differently",
+     "different",
+     "perspective"
+    ],
+    [
+     "example",
+     "evidence",
+     "data"
+    ]
+   ],
+   "criteria": [
+    "Ghi nhận trước khi phản biện",
+    "Có dẫn chứng cụ thể",
+    "Kết thúc bằng bước hành động"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Quá thẳng",
+    "wrong": "I don't agree. Your review is not fair.",
+    "right": "I see that a little differently.",
+    "natural": "I appreciate the feedback, though I see that a little differently.",
+    "why": "Nói 'not fair' như buộc tội; nên bắt đầu bằng ghi nhận và nói quan điểm của mình."
+   },
+   {
+    "cat": "Dịch thẳng",
+    "wrong": "I want you to give me evidences.",
+    "right": "Could we go through a few specific examples?",
+    "natural": "Could we go through a few specific examples together?",
+    "why": "'Evidence' không có số nhiều và 'I want you to' nghe như ra lệnh; dùng 'Could we...'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I'd like to _____ gently on the proactivity rating, if that's okay.",
+   "vocabOptions": [
+    "push back",
+    "push away",
+    "throw back",
+    "turn down"
+   ],
+   "vocabWhy": "'Push back on' là thành ngữ nghĩa phản biện, không đồng tình một cách lịch sự.",
+   "order": [
+    "I appreciate the feedback,",
+    "though I see",
+    "that point",
+    "a little differently."
+   ],
+   "orderWhy": "Khung lịch sự: ghi nhận trước rồi nêu quan điểm khác với 'though'.",
+   "mcqPrompt": "Which reply best disagrees with a review while staying professional?",
+   "mcqOptions": [
+    "I see that differently; could we go through some examples?",
+    "That's wrong, and you know it.",
+    "I will not accept this rating at all.",
+    "Fine, whatever you decide."
+   ],
+   "mcqWhy": "Câu đầu vừa nêu quan điểm vừa mời trao đổi dẫn chứng; các câu còn lại gây đối đầu hoặc bỏ cuộc.",
+   "sit": {
+    "vi": "Sếp nói bạn 'thiếu chủ động'. Hãy hỏi lại ví dụ cụ thể.",
+    "answer": "Thank you for sharing that. Could you give me a specific example so I can understand what you had in mind?",
+    "alts": [
+     "Would you mind pointing me to a particular situation?",
+     "Which projects did you have in mind? I'd like to learn from them."
+    ],
+    "kw": [
+     [
+      "example",
+      "instance",
+      "situation",
+      "projects"
+     ],
+     [
+      "could",
+      "would",
+      "which"
+     ]
+    ],
+    "why": "Xin ví dụ cụ thể giúp bạn hiểu rõ và biến cuộc nói chuyện thành xây dựng."
+   }
+  },
+  "final": {
+   "scenarioVi": "Sếp vừa giao bản đánh giá có một mục bạn thấy chưa đúng. Bạn đáp lại ngay trong buổi họp.",
+   "en": "Respond to the review: thank your manager, explain your view with evidence, and propose a next step.",
+   "vi": "Phản hồi bản đánh giá: cảm ơn sếp, giải thích quan điểm có dẫn chứng và đề xuất bước tiếp theo.",
+   "dur": 30,
+   "checkpoints": [
+    "Cảm ơn và ghi nhận góp ý",
+    "Nêu quan điểm khác",
+    "Đưa bằng chứng cụ thể",
+    "Đề xuất bước tiếp theo"
+   ],
+   "kw": [
+    [
+     "appreciate",
+     "thank"
+    ],
+    [
+     "differently",
+     "different",
+     "perspective"
+    ],
+    [
+     "example",
+     "data",
+     "evidence",
+     "numbers"
+    ]
+   ],
+   "rec": [
+    "I appreciate the feedback, though I see that a little differently.",
+    "The data actually shows that...",
+    "What would you need to see from me to change that rating?"
+   ],
+   "sampleEn": "Thank you for the feedback, Oliver. I appreciate it, though I see the proactivity point a little differently. The data actually shows I proposed a new tracking sheet that cut errors by 20 percent, and I led two process fixes. Could we go through a few more examples? And what would you need to see from me to revisit that rating by June?",
+   "sampleVi": "Cảm ơn góp ý của anh, Oliver. Tôi trân trọng, dù tôi nhìn điểm chủ động hơi khác. Số liệu cho thấy tôi đề xuất bảng theo dõi mới giúp giảm lỗi 20 phần trăm và dẫn hai cải tiến quy trình. Chúng ta xem thêm vài ví dụ được không? Và anh cần thấy gì từ tôi để xem lại mức đánh giá đó trước tháng Sáu?",
+   "criteria": [
+    "Giữ thái độ tôn trọng",
+    "Có số liệu hoặc ví dụ",
+    "Chốt hành động tiếp theo"
+   ]
+  }
+ },
+ {
+  "id": "PK_A09",
+  "topic": "TRAVEL",
+  "titleEn": "Disputing a Car Rental Damage Charge",
+  "subtitleVi": "Tranh luận khoản phí hư hại khi thuê xe",
+  "minutes": 11,
+  "objectivesVi": [
+   "Nêu rõ bạn không đồng ý với khoản phí và lý do",
+   "Dùng bằng chứng (ảnh, biên bản nhận xe) để bảo vệ lập trường",
+   "Yêu cầu giải pháp cụ thể: hủy phí, gửi chi tiết hoặc chuyển cấp trên"
+  ],
+  "realLifeVi": "Bạn thuê xe ở Đà Nẵng, trả xe xong thì nhận email tính 4 triệu đồng cho một vết xước mà bạn chắc đã có sẵn lúc nhận xe.",
+  "outcomeVi": "Bạn gọi điện nói được 1 phút: phản đối khoản phí, dẫn chứng ảnh lúc nhận xe và yêu cầu hủy hoặc chuyển cấp quản lý.",
+  "warm": {
+   "situationVi": "Bạn đi du lịch cùng gia đình, thuê xe tự lái của một hãng quốc tế. Sau chuyến đi, hãng gửi hóa đơn thêm một khoản phí hư hại.",
+   "qEn": "Have you ever been charged for something you didn't think you should pay for? What did you do?",
+   "qVi": "Bạn đã bao giờ bị tính tiền cho thứ bạn nghĩ mình không phải trả chưa? Bạn đã làm gì?",
+   "aEn": "Yes, once. I checked my receipt first, then I called and calmly explained why the charge was wrong. They removed it after I showed them proof.",
+   "aVi": "Có, một lần. Mình kiểm tra hóa đơn trước, rồi gọi và bình tĩnh giải thích vì sao khoản phí sai. Họ bỏ khoản đó sau khi mình đưa bằng chứng.",
+   "prompts": [
+    "I'd like to dispute a charge...",
+    "I have photos from pickup...",
+    "Could you escalate this to...?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "I'd like to formally dispute this damage charge.",
+    "vi": "Tôi muốn chính thức phản đối khoản phí hư hại này.",
+    "ctxVi": "Dùng khi mở đầu cuộc gọi hoặc email, cho thấy bạn nghiêm túc.",
+    "exEn": "I'd like to formally dispute the charge on my account dated March 5.",
+    "exVi": "Tôi muốn chính thức phản đối khoản phí trên tài khoản ngày 5 tháng Ba.",
+    "alt": [
+     "I'm contesting this charge.",
+     "I'd like to challenge the damage fee."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'dispute' nhấn âm 2: dis-PYOOT; 'formally' nhấn âm 1."
+   },
+   {
+    "en": "That scratch was already there when I picked up the car; I have photos to prove it.",
+    "vi": "Vết xước đó đã có sẵn khi tôi nhận xe; tôi có ảnh làm chứng.",
+    "ctxVi": "Dùng để đưa bằng chứng cho lập trường của bạn.",
+    "exEn": "That dent was already there when I picked up the car; it's noted on the inspection form.",
+    "exVi": "Vết lõm đó đã có sẵn khi tôi nhận xe; có ghi trong biên bản kiểm tra.",
+    "alt": [
+     "The damage was pre-existing.",
+     "It's documented in my pickup photos."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'picked up' nối âm thành 'pik-tup'."
+   },
+   {
+    "en": "I'm not prepared to pay this until I've seen an itemized breakdown.",
+    "vi": "Tôi chưa sẵn sàng trả khoản này cho đến khi thấy bảng kê chi tiết.",
+    "ctxVi": "Dùng khi hãng báo tổng tiền mà không giải thích.",
+    "exEn": "I'm not prepared to pay this until I've seen the repair estimate.",
+    "exVi": "Tôi chưa sẵn sàng trả cho đến khi thấy bản báo giá sửa chữa.",
+    "alt": [
+     "Could you send me a detailed invoice first?",
+     "I won't authorize payment without documentation."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'itemized' đọc AI-tuh-maizd, nhấn âm 1."
+   },
+   {
+    "en": "If we can't resolve this today, I'd like to speak to your supervisor.",
+    "vi": "Nếu hôm nay chưa giải quyết xong, tôi muốn nói chuyện với cấp quản lý.",
+    "ctxVi": "Dùng khi nhân viên đầu dây không có thẩm quyền hoặc cứ từ chối.",
+    "exEn": "If we can't resolve this today, I'd like this escalated to your supervisor.",
+    "exVi": "Nếu hôm nay chưa giải quyết xong, tôi muốn chuyển lên cấp quản lý.",
+    "alt": [
+     "Could you escalate this to a manager?",
+     "I'd like a written response within 48 hours."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'supervisor' nhấn âm 1: SOO-per-vai-zer."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "pre-existing damage",
+    "vi": "hư hại có sẵn từ trước",
+    "exEn": "The scratch is pre-existing damage and should not be charged to me.",
+    "exVi": "Vết xước là hư hại có sẵn và không nên tính cho tôi.",
+    "coll": [
+     "document pre-existing damage",
+     "note pre-existing damage",
+     "pre-existing condition"
+    ],
+    "mistakeVi": "Hay nói 'old damage'; 'pre-existing' là từ chuẩn trong hợp đồng."
+   },
+   {
+    "w": "liability",
+    "vi": "trách nhiệm pháp lý",
+    "exEn": "I don't accept liability for damage I didn't cause.",
+    "exVi": "Tôi không nhận trách nhiệm cho hư hại tôi không gây ra.",
+    "coll": [
+     "accept liability",
+     "limit liability",
+     "liability waiver"
+    ],
+    "mistakeVi": "Nhầm với 'responsibility' thông thường; 'liability' mang nghĩa pháp lý, bồi thường."
+   },
+   {
+    "w": "inspection report",
+    "vi": "biên bản kiểm tra xe",
+    "exEn": "Please check the inspection report from the day I collected the car.",
+    "exVi": "Xin kiểm tra biên bản ngày tôi nhận xe.",
+    "coll": [
+     "sign the inspection report",
+     "a pickup inspection report",
+     "review the report"
+    ],
+    "mistakeVi": "Hay nói 'check paper'; dùng 'inspection report' hoặc 'condition report'."
+   },
+   {
+    "w": "waive",
+    "vi": "miễn (phí), bỏ qua",
+    "exEn": "Would you be willing to waive the fee as a goodwill gesture?",
+    "exVi": "Anh/chị có thể miễn khoản phí như một cử chỉ thiện chí không?",
+    "coll": [
+     "waive a fee",
+     "waive the charge",
+     "a waiver"
+    ],
+    "mistakeVi": "Đọc 'wayv' (vần với 'save'), không đọc 'waiv-ơ'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Khoa gọi điện cho nhân viên hãng thuê xe, Emily, để phản đối khoản phí hư hại trên thẻ của anh.",
+   "chars": [
+    "Khoa",
+    "Emily"
+   ],
+   "lines": [
+    [
+     "Emily",
+     "Thank you for calling. How can I help you today?",
+     "Cảm ơn anh đã gọi. Tôi có thể giúp gì hôm nay?"
+    ],
+    [
+     "Khoa",
+     "Hi, I'd like to formally dispute a damage charge of four million dong on my account.",
+     "Xin chào, tôi muốn chính thức phản đối khoản phí hư hại bốn triệu đồng trên tài khoản của tôi."
+    ],
+    [
+     "Emily",
+     "I see. The report says there's a scratch on the rear bumper that wasn't there at pickup.",
+     "Tôi thấy rồi. Báo cáo ghi có vết xước ở cản sau mà lúc nhận xe chưa có."
+    ],
+    [
+     "Khoa",
+     "That scratch was already there when I picked up the car, and I have timestamped photos to prove it.",
+     "Vết xước đó đã có sẵn khi tôi nhận xe, và tôi có ảnh có ghi thời gian để chứng minh."
+    ],
+    [
+     "Emily",
+     "Unfortunately, the pickup form doesn't mention it, so the policy says the customer is liable.",
+     "Rất tiếc, biên bản nhận xe không ghi, nên theo chính sách khách hàng chịu trách nhiệm."
+    ],
+    [
+     "Khoa",
+     "I understand the policy, but I'm not prepared to pay until I've seen an itemized repair estimate and compared it with my photos.",
+     "Tôi hiểu chính sách, nhưng tôi chưa sẵn sàng trả cho đến khi thấy bản báo giá sửa chi tiết và so với ảnh của tôi."
+    ],
+    [
+     "Emily",
+     "I can send the estimate, but I can't promise the fee will be waived.",
+     "Tôi có thể gửi báo giá, nhưng tôi không hứa được là sẽ miễn phí."
+    ],
+    [
+     "Khoa",
+     "Thank you. If we can't resolve this, I'd like it escalated to your supervisor, with a written reply within 48 hours.",
+     "Cảm ơn chị. Nếu không giải quyết được, tôi muốn chuyển lên cấp quản lý, kèm phản hồi bằng văn bản trong 48 giờ."
+    ]
+   ],
+   "impt": [
+    "I'd like to formally dispute this charge.",
+    "That damage was already there when I picked up the car.",
+    "I'd like it escalated to your supervisor."
+   ],
+   "alts": [
+    "I'd like to formally dispute -> I'm contesting this charge",
+    "escalated to your supervisor -> passed to a manager"
+   ],
+   "notes": [
+    "Giữ giọng bình tĩnh, lịch sự nhưng kiên định; người bản xứ đánh giá cao việc nêu rõ bằng chứng và yêu cầu bằng văn bản.",
+    "Tránh 'You are cheating me'; hãy nói về khoản phí và bằng chứng, không buộc tội cá nhân."
+   ]
+  },
+  "listen": {
+   "audio": "That damage was already there when I picked up the car, so I'd like to dispute this charge and request a written breakdown.",
+   "options": [
+    "The speaker says the damage pre-existed and wants the charge reviewed.",
+    "The speaker admits causing the damage and will pay.",
+    "The speaker wants to rent another car.",
+    "The speaker is asking for a refund of the rental fee."
+   ],
+   "why": "'Already there when I picked up' nghĩa là hư hại có sẵn; 'dispute' và 'written breakdown' là phản đối và xin chi tiết."
+  },
+  "fill": {
+   "promptEn": "I'm not _____ to pay this until I've seen an itemized breakdown.",
+   "audio": "I'm not prepared to pay this until I've seen an itemized breakdown.",
+   "answer": "prepared",
+   "alt": [
+    "willing"
+   ],
+   "why": "'I'm not prepared to...' nghĩa là chưa sẵn sàng, nghe kiên định mà vẫn lịch sự."
+  },
+  "tr": {
+   "vi": "Nói với hãng thuê xe: 'Vết xước đó đã có từ lúc tôi nhận xe. Tôi có ảnh làm bằng chứng và muốn phản đối khoản phí này.'",
+   "answer": "That scratch was already there when I picked up the car. I have photos as proof, and I'd like to dispute this charge.",
+   "alts": [
+    "The damage was pre-existing; I have pickup photos, so I'm contesting this fee.",
+    "That scratch was there at pickup. I can send photos and I'd like to challenge the charge."
+   ],
+   "kw": [
+    [
+     "already there",
+     "pre-existing",
+     "at pickup",
+     "picked up"
+    ],
+    [
+     "photos",
+     "proof",
+     "evidence"
+    ],
+    [
+     "dispute",
+     "contest",
+     "challenge"
+    ]
+   ],
+   "viet": "This scratch is old from before, I have picture, you charge me wrong.",
+   "why": "Vietlish thiếu thì quá khứ và dùng 'charge me wrong'; nói 'was already there when I picked up' và 'dispute this charge'."
+  },
+  "qa": {
+   "en": "The rental company insists you must pay for the damage. How do you respond?",
+   "vi": "Hãng thuê xe khăng khăng bạn phải trả tiền hư hại. Bạn đáp thế nào?",
+   "answer": "I understand your policy, but I have photos showing the damage was there at pickup. I'm not prepared to pay without an itemized estimate, and I'd like to speak to a supervisor.",
+   "alts": [
+    "I hear you, but this is pre-existing damage. Could you escalate this and send me a written explanation?",
+    "I'm contesting the charge. Please send the full breakdown and the inspection report."
+   ],
+   "kw": [
+    [
+     "understand",
+     "hear"
+    ],
+    [
+     "photos",
+     "pre-existing",
+     "proof",
+     "report"
+    ],
+    [
+     "supervisor",
+     "manager",
+     "escalate"
+    ]
+   ],
+   "why": "Ghi nhận chính sách, nêu bằng chứng, rồi yêu cầu chuyển cấp là chiến lược chuẩn khi bị từ chối."
+  },
+  "rp": {
+   "roleVi": "Bạn là khách thuê xe",
+   "partnerVi": "Emily, nhân viên hãng thuê xe, hơi cứng nhắc",
+   "objVi": "Phản đối khoản phí và đưa bằng chứng",
+   "turns": [
+    {
+     "p": "The system shows a scratch on the rear bumper, so the charge stands unless you can prove otherwise.",
+     "pVi": "Hệ thống ghi có vết xước ở cản sau, nên khoản phí giữ nguyên trừ khi bạn chứng minh được khác.",
+     "goalVi": "Nói vết xước có sẵn và đưa bằng chứng",
+     "sug": "That scratch was already there when I picked up the car. I have timestamped photos, and I'd like to formally dispute the charge.",
+     "kw": [
+      "already there",
+      "photos",
+      "dispute"
+     ]
+    },
+    {
+     "p": "I can pass your photos to our damage team, but it may take two weeks.",
+     "pVi": "Tôi có thể chuyển ảnh cho bộ phận hư hại, nhưng có thể mất hai tuần.",
+     "goalVi": "Yêu cầu tạm hoãn khoản phí và phản hồi bằng văn bản",
+     "sug": "That's fine, but please put the charge on hold and send me a written reply. If it isn't resolved, I'd like to speak to your supervisor.",
+     "kw": [
+      "hold",
+      "written",
+      "supervisor"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe how you would dispute an unfair charge on a hotel or car rental bill.",
+   "vi": "Mô tả cách bạn phản đối một khoản phí không công bằng trên hóa đơn khách sạn hoặc thuê xe.",
+   "structure": [
+    "1. Nêu mục đích cuộc gọi",
+    "2. Giải thích vì sao khoản phí sai",
+    "3. Đưa bằng chứng",
+    "4. Yêu cầu giải pháp hoặc chuyển cấp trên"
+   ],
+   "dur": 30,
+   "answer": "I'd say I'd like to formally dispute the charge. I'd explain the damage was pre-existing and show my pickup photos. I'd ask for an itemized breakdown, and say I'm not prepared to pay until I've seen it. If needed, I'd ask for a supervisor and a written reply.",
+   "kw": [
+    [
+     "dispute",
+     "contest",
+     "challenge"
+    ],
+    [
+     "photos",
+     "evidence",
+     "proof"
+    ],
+    [
+     "supervisor",
+     "manager",
+     "written",
+     "itemized"
+    ]
+   ],
+   "criteria": [
+    "Giọng kiên định nhưng lịch sự",
+    "Có bằng chứng cụ thể",
+    "Có yêu cầu hành động rõ ràng"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Buộc tội",
+    "wrong": "You are lying and cheating customers.",
+    "right": "I'd like to dispute this charge.",
+    "natural": "I'd like to formally dispute this charge and see the documentation.",
+    "why": "Buộc tội làm đối phương phòng thủ; tập trung vào khoản phí và bằng chứng."
+   },
+   {
+    "cat": "Dịch thẳng",
+    "wrong": "I no pay money for this scratch, it is old.",
+    "right": "I'm not prepared to pay for a scratch that was already there.",
+    "natural": "I'm not prepared to pay for damage that was already there at pickup.",
+    "why": "Phủ định bằng 'I no pay' sai ngữ pháp; dùng 'I'm not prepared to pay' và 'was already there'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Would you be willing to _____ the fee as a goodwill gesture?",
+   "vocabOptions": [
+    "waive",
+    "wave",
+    "weave",
+    "remove up"
+   ],
+   "vocabWhy": "'Waive a fee' nghĩa là miễn phí; 'wave' là vẫy tay, dễ nhầm do phát âm giống.",
+   "order": [
+    "I'm not prepared",
+    "to pay this",
+    "until I've seen",
+    "an itemized breakdown."
+   ],
+   "orderWhy": "Câu chuẩn khi chưa chấp nhận trả tiền: 'I'm not prepared to pay this until I've seen an itemized breakdown.'",
+   "mcqPrompt": "Which sentence best presents your evidence?",
+   "mcqOptions": [
+    "I have timestamped photos showing the scratch at pickup.",
+    "I'm sure it was there, trust me.",
+    "Everyone knows your cars are always scratched.",
+    "I never touched the car at all."
+   ],
+   "mcqWhy": "Ảnh có dấu thời gian là bằng chứng khách quan; các câu còn lại cảm tính hoặc cường điệu.",
+   "sit": {
+    "vi": "Nhân viên nói họ không thể miễn phí. Hãy yêu cầu chuyển lên cấp quản lý.",
+    "answer": "I understand, but I'd like this escalated to your supervisor, and I'd appreciate a written response within 48 hours.",
+    "alts": [
+     "Could you pass this to a manager who can review the photos?",
+     "Please escalate this case; I'd like a written reply by Friday."
+    ],
+    "kw": [
+     [
+      "escalate",
+      "supervisor",
+      "manager"
+     ],
+     [
+      "written",
+      "reply",
+      "response"
+     ]
+    ],
+    "why": "Yêu cầu chuyển cấp kèm phản hồi bằng văn bản tạo bằng chứng và thúc đẩy xử lý."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn nhận email tính phí hư hại cho một vết xước có sẵn. Bạn gọi hãng thuê xe để phản đối.",
+   "en": "Dispute the charge, present your evidence, and ask for a clear next step.",
+   "vi": "Phản đối khoản phí, đưa bằng chứng và yêu cầu bước tiếp theo rõ ràng.",
+   "dur": 30,
+   "checkpoints": [
+    "Nêu mục đích cuộc gọi",
+    "Giải thích hư hại đã có sẵn",
+    "Đưa bằng chứng ảnh",
+    "Yêu cầu bảng kê hoặc chuyển cấp trên"
+   ],
+   "kw": [
+    [
+     "dispute",
+     "contest"
+    ],
+    [
+     "already",
+     "pre-existing",
+     "photos"
+    ],
+    [
+     "supervisor",
+     "manager",
+     "breakdown",
+     "written"
+    ]
+   ],
+   "rec": [
+    "I'd like to formally dispute this charge.",
+    "That damage was already there when I picked up the car.",
+    "I'd like it escalated to your supervisor."
+   ],
+   "sampleEn": "Hello, I'd like to formally dispute a damage charge on my account. The scratch was already there when I picked up the car, and I have timestamped photos to prove it. I'm not prepared to pay until I've seen an itemized estimate. If we can't resolve this today, I'd like it escalated to your supervisor with a written reply within 48 hours.",
+   "sampleVi": "Xin chào, tôi muốn chính thức phản đối một khoản phí hư hại trên tài khoản. Vết xước đã có sẵn khi tôi nhận xe, và tôi có ảnh ghi thời gian làm bằng chứng. Tôi chưa sẵn sàng trả cho đến khi thấy bản báo giá chi tiết. Nếu hôm nay không giải quyết xong, tôi muốn chuyển lên cấp quản lý, kèm phản hồi bằng văn bản trong 48 giờ.",
+   "criteria": [
+    "Giọng bình tĩnh, kiên định",
+    "Bằng chứng rõ ràng",
+    "Yêu cầu hành động cụ thể"
+   ]
+  }
+ }
+]

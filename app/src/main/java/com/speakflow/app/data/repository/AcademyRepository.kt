@@ -8,6 +8,7 @@ import com.speakflow.app.data.model.AcademyLessonSummary
 import com.speakflow.app.data.model.AcademyProgressState
 import com.speakflow.app.data.model.LessonProgressStatus
 import com.speakflow.app.data.model.SpeakingLevelId
+import com.speakflow.app.engine.PhonemeDictionary
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -75,7 +76,17 @@ class AcademyRepository(private val context: Context) {
             require(bundle.schemaVersion <= SUPPORTED_BUNDLE_SCHEMA) {
                 "Unsupported academy bundle schema ${bundle.schemaVersion}"
             }
-            return bundle
+            return bundle.copy(lessons = bundle.lessons.map(::fillMissingIpa))
         }
+
+        /** Bài trong gói mở rộng để trống IPA; sinh bằng từ điển offline khi nạp. */
+        private fun fillMissingIpa(lesson: AcademyLesson): AcademyLesson = lesson.copy(
+            expressions = lesson.expressions.map {
+                if (it.ipa.isBlank()) it.copy(ipa = PhonemeDictionary.sentenceToIpa(it.english)) else it
+            },
+            vocabulary = lesson.vocabulary.map {
+                if (it.ipa.isBlank()) it.copy(ipa = PhonemeDictionary.sentenceToIpa(it.phrase)) else it
+            }
+        )
     }
 }

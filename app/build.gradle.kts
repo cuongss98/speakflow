@@ -29,9 +29,8 @@ android {
         versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        vectorDrawables {
-            useSupportLibrary = true
-        }
+        // Only the languages the app ships: drops translated strings of androidx / Material / Compose.
+        resourceConfigurations += listOf("en", "vi")
 
         ndk {
             // 64-bit only by default: sherpa-onnx + MediaPipe add ~25 MB per extra ABI, and the
@@ -86,6 +85,16 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
+        // Skip the null-check intrinsics Kotlin inserts into every function (smaller dex).
+        freeCompilerArgs += listOf(
+            "-Xno-param-assertions", "-Xno-call-assertions", "-Xno-receiver-assertions"
+        )
+    }
+
+    // No signed dependency-metadata blob in the APK / bundle.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     buildFeatures {
@@ -95,7 +104,17 @@ android {
 
     packaging {
         resources {
-            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+            excludes += listOf(
+                "/META-INF/{AL2.0,LGPL2.1}",
+                "/META-INF/*.version",
+                "/META-INF/INDEX.LIST",
+                "/META-INF/proguard/**",
+                "/META-INF/DEPENDENCIES",
+                "/META-INF/LICENSE*",
+                "/META-INF/NOTICE*",
+                "/DebugProbesKt.bin",
+                "/kotlin/**"
+            )
         }
         jniLibs {
             // Only libsherpa-onnx-jni.so is loaded (System.loadLibrary in the AAR); it links to

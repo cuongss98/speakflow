@@ -1,0 +1,853 @@
+[
+ {
+  "id": "PK_A39",
+  "topic": "BUSINESS",
+  "titleEn": "Hedging a Bold Forecast",
+  "subtitleVi": "Dự báo doanh thu có rào đón, không hứa quá tay",
+  "minutes": 11,
+  "objectivesVi": [
+   "Dùng ngôn ngữ rào đón (hedging) để trình bày dự báo mà không cam kết cứng",
+   "Nêu ballpark figure, giả định và rủi ro (headwinds/tailwinds) rõ ràng",
+   "Trả lời câu hỏi dồn của lãnh đạo mà vẫn giữ uy tín"
+  ],
+  "realLifeVi": "Giám đốc khu vực yêu cầu bạn chốt con số doanh thu quý sau ngay trong buổi họp ngân sách, dù dữ liệu chưa đầy đủ.",
+  "outcomeVi": "Bạn đưa ra một con số khoảng kèm giả định và điều kiện, vừa trung thực vừa chuyên nghiệp.",
+  "warm": {
+   "situationVi": "Bạn là trưởng nhóm kinh doanh, sếp hỏi con số chính xác cho quý sau trong khi hai hợp đồng lớn chưa ký.",
+   "qEn": "When someone pushes you for a number you are not sure about, what do you usually say?",
+   "qVi": "Khi bị ép đưa con số mà bạn chưa chắc, bạn thường nói gì?",
+   "aEn": "I usually give a range and explain what it depends on, rather than promising one exact figure.",
+   "aVi": "Mình thường đưa một khoảng và giải thích nó phụ thuộc vào điều gì, thay vì hứa một con số cố định.",
+   "prompts": [
+    "It depends on whether the two deals close.",
+    "A rough estimate would be...",
+    "I'd rather give you a range than a false number."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Ballpark, we're looking at...",
+    "vi": "Ước chừng thì khoảng...",
+    "ctxVi": "Mở đầu một con số gần đúng khi chưa có dữ liệu chốt.",
+    "exEn": "Ballpark, we're looking at twelve to fourteen percent growth next quarter.",
+    "exVi": "Ước chừng thì tăng trưởng quý sau khoảng 12 đến 14 phần trăm.",
+    "alt": [
+     "Roughly speaking, we're in the region of...",
+     "Off the top of my head, I'd say..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nói 'ballpark' với trọng âm đầu: BALL-park, âm /l/ cuối âm tiết đầu rõ."
+   },
+   {
+    "en": "That figure is contingent on...",
+    "vi": "Con số đó phụ thuộc vào...",
+    "ctxVi": "Gắn điều kiện vào dự báo để không bị coi là cam kết.",
+    "exEn": "That figure is contingent on the Hanoi distributor signing before the end of the month.",
+    "exVi": "Con số đó phụ thuộc vào việc nhà phân phối Hà Nội ký trước cuối tháng.",
+    "alt": [
+     "That number hinges on...",
+     "That assumes that..."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "Contingent đọc /kənˈtɪndʒənt/, nhấn âm thứ hai, đừng nuốt âm /t/."
+   },
+   {
+    "en": "I wouldn't want to over-promise, but...",
+    "vi": "Tôi không muốn hứa quá lời, nhưng...",
+    "ctxVi": "Mở đầu tin tốt mà vẫn thận trọng.",
+    "exEn": "I wouldn't want to over-promise, but the pipeline looks healthier than it did in March.",
+    "exVi": "Tôi không muốn hứa quá lời, nhưng danh mục cơ hội trông khả quan hơn hồi tháng Ba.",
+    "alt": [
+     "I don't want to get ahead of ourselves, but...",
+     "Let's stay cautious, though..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nối 'over-promise' thành /ˌoʊvərˈprɑːmɪs/, nhấn âm 'prom'."
+   },
+   {
+    "en": "The main headwind is... while the tailwind is...",
+    "vi": "Yếu tố bất lợi chính là... còn yếu tố thuận lợi là...",
+    "ctxVi": "Phân tích rủi ro và cơ hội gọn trong một câu.",
+    "exEn": "The main headwind is the weaker dong, while the tailwind is steady demand from Korean buyers.",
+    "exVi": "Yếu tố bất lợi chính là tiền đồng yếu đi, còn yếu tố thuận lợi là nhu cầu đều từ khách Hàn Quốc.",
+    "alt": [
+     "On the downside... on the upside...",
+     "The risk is... the opportunity is..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Headwind /ˈhedwɪnd/, tailwind /ˈteɪlwɪnd/; nhấn âm đầu, âm 'wind' đọc ngắn."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "headwind",
+    "vi": "yếu tố bất lợi, lực cản",
+    "exEn": "Rising freight costs are a major headwind for exporters.",
+    "exVi": "Cước vận chuyển tăng là lực cản lớn với nhà xuất khẩu.",
+    "coll": [
+     "face headwinds",
+     "economic headwinds",
+     "strong headwinds"
+    ],
+    "mistakeVi": "Hay dịch là 'gió ngược' trong văn nói; trong kinh doanh dùng như danh từ chỉ rủi ro."
+   },
+   {
+    "w": "contingent on",
+    "vi": "phụ thuộc vào, có điều kiện",
+    "exEn": "The budget is contingent on board approval.",
+    "exVi": "Ngân sách phụ thuộc vào sự phê duyệt của hội đồng quản trị.",
+    "coll": [
+     "contingent upon approval",
+     "be contingent on results",
+     "contingency plan"
+    ],
+    "mistakeVi": "Người Việt hay nói 'depend of'; đúng là 'contingent on' hoặc 'depend on'."
+   },
+   {
+    "w": "conservative estimate",
+    "vi": "ước tính thận trọng",
+    "exEn": "Even on a conservative estimate, we break even by Q3.",
+    "exVi": "Ngay cả với ước tính thận trọng, chúng ta hòa vốn vào quý 3.",
+    "coll": [
+     "a conservative estimate",
+     "conservative assumption",
+     "err on the conservative side"
+    ],
+    "mistakeVi": "'Conservative' ở đây không có nghĩa bảo thủ chính trị mà là dè dặt, an toàn."
+   },
+   {
+    "w": "downside risk",
+    "vi": "rủi ro xấu nhất",
+    "exEn": "The downside risk is that one anchor client walks away.",
+    "exVi": "Rủi ro xấu nhất là một khách hàng lớn rời đi.",
+    "coll": [
+     "limit the downside",
+     "downside scenario",
+     "upside and downside"
+    ],
+    "mistakeVi": "Đừng nói 'bad risk'; dùng 'downside risk' hoặc 'worst-case scenario'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Họp ngân sách quý, Giám đốc khu vực Daniel hỏi Linh chốt con số doanh thu quý sau.",
+   "chars": [
+    "Daniel",
+    "Linh"
+   ],
+   "lines": [
+    [
+     "Daniel",
+     "Linh, I need a number for next quarter. Just give me one figure, no ranges.",
+     "Linh, tôi cần một con số cho quý sau. Chỉ một con số thôi, đừng đưa khoảng."
+    ],
+    [
+     "Linh",
+     "I understand, Daniel. Ballpark, we're looking at around four million dollars, but that figure is contingent on two deals closing.",
+     "Tôi hiểu, Daniel. Ước chừng khoảng bốn triệu đô, nhưng con số đó phụ thuộc vào việc hai hợp đồng được ký."
+    ],
+    [
+     "Daniel",
+     "And if they don't close?",
+     "Còn nếu họ không ký thì sao?"
+    ],
+    [
+     "Linh",
+     "Then the downside is closer to three point one million. I'd rather show you both than give you a number I can't defend.",
+     "Vậy rủi ro xấu nhất gần 3,1 triệu. Tôi thà cho anh xem cả hai còn hơn đưa con số mà tôi không bảo vệ được."
+    ],
+    [
+     "Daniel",
+     "Fair enough. What's your confidence level on the first deal?",
+     "Cũng hợp lý. Mức tự tin của chị với hợp đồng đầu tiên là bao nhiêu?"
+    ],
+    [
+     "Linh",
+     "I wouldn't want to over-promise, but I'd put it at about eighty percent. The client has already cleared legal review.",
+     "Tôi không muốn hứa quá lời, nhưng tôi ước khoảng 80 phần trăm. Khách đã qua vòng pháp lý."
+    ],
+    [
+     "Daniel",
+     "Good. Plan on the conservative number and treat the rest as upside.",
+     "Tốt. Hãy lập kế hoạch theo con số thận trọng và coi phần còn lại là phần thưởng thêm."
+    ],
+    [
+     "Linh",
+     "Understood. I'll send a one-page summary of the assumptions by Friday.",
+     "Rõ ạ. Tôi sẽ gửi bản tóm tắt một trang về các giả định trước thứ Sáu."
+    ]
+   ],
+   "impt": [
+    "Ballpark, we're looking at...",
+    "That figure is contingent on...",
+    "I'd rather show you both than give you a number I can't defend."
+   ],
+   "alts": [
+    "Just give me one figure -> I need a single number to plan with",
+    "I'd put it at eighty percent -> I'm fairly confident, around eighty percent"
+   ],
+   "notes": [
+    "Hedging không phải là né tránh: luôn kèm điều kiện và con số cụ thể.",
+    "Người bản xứ hay dùng 'I'd rather... than...' để nêu lập trường chuyên nghiệp mà không đối đầu."
+   ]
+  },
+  "listen": {
+   "audio": "I wouldn't want to over-promise, but the pipeline looks healthier than it did last quarter.",
+   "options": [
+    "The speaker is optimistic but careful not to promise too much.",
+    "The speaker is certain the pipeline will double.",
+    "The speaker refuses to talk about the pipeline.",
+    "The speaker says the pipeline is worse than before."
+   ],
+   "why": "'I wouldn't want to over-promise, but...' mở đầu tin tốt kèm sự thận trọng; 'healthier than last quarter' nghĩa là khả quan hơn."
+  },
+  "fill": {
+   "promptEn": "That figure is _____ on the distributor signing this month.",
+   "audio": "That figure is contingent on the distributor signing this month.",
+   "answer": "contingent",
+   "alt": [
+    "dependent"
+   ],
+   "why": "'Contingent on' là cụm trang trọng chỉ sự phụ thuộc điều kiện; không dùng 'contingent of'."
+  },
+  "tr": {
+   "vi": "Sếp ép bạn đưa một con số doanh thu. Hãy nói: ước chừng khoảng 5 triệu đô, nhưng phụ thuộc vào việc khách hàng chính gia hạn hợp đồng.",
+   "answer": "Ballpark, we're looking at around five million dollars, but that's contingent on our main client renewing.",
+   "alts": [
+    "Roughly speaking, it's about five million, assuming our key client renews.",
+    "I'd say around five million, though that hinges on our biggest client renewing."
+   ],
+   "kw": [
+    [
+     "ballpark",
+     "roughly",
+     "around",
+     "about"
+    ],
+    [
+     "contingent",
+     "hinges",
+     "depends",
+     "assuming"
+    ]
+   ],
+   "viet": "The revenue is about 5 million dollars, depend of the main customer renew contract.",
+   "why": "Cần cấu trúc rào đón: con số khoảng + điều kiện. Câu Vietlish thiếu 'depends on' và 'renews'."
+  },
+  "qa": {
+   "en": "Why do you prefer to give a range instead of a single number?",
+   "vi": "Vì sao bạn thích đưa một khoảng thay vì một con số duy nhất?",
+   "answer": "Because a range reflects the uncertainty honestly. A single number can look precise but fall apart if one assumption changes.",
+   "alts": [
+    "A range protects both of us from surprises, since the outcome depends on factors we can't fully control.",
+    "I'd rather be roughly right than precisely wrong."
+   ],
+   "kw": [
+    [
+     "range",
+     "honest",
+     "uncertain",
+     "assumption"
+    ],
+    [
+     "because",
+     "since",
+     "depends"
+    ]
+   ],
+   "why": "Câu trả lời nêu lý do tin cậy: trung thực về bất định và giả định có thể thay đổi."
+  },
+  "rp": {
+   "roleVi": "Bạn là trưởng nhóm kinh doanh đang báo cáo dự báo",
+   "partnerVi": "Giám đốc khu vực yêu cầu một con số duy nhất",
+   "objVi": "Đưa con số khoảng, nêu điều kiện, chốt hành động tiếp theo",
+   "turns": [
+    {
+     "p": "I don't have time for maybes. What will we close next quarter?",
+     "pVi": "Tôi không có thời gian cho những chữ 'có thể'. Quý sau ta sẽ chốt được bao nhiêu?",
+     "goalVi": "Đưa ballpark và điều kiện",
+     "sug": "Ballpark, around two million, contingent on the Danang tender going our way.",
+     "kw": [
+      "ballpark",
+      "around",
+      "contingent"
+     ]
+    },
+    {
+     "p": "What's the worst case, then?",
+     "pVi": "Vậy trường hợp xấu nhất là gì?",
+     "goalVi": "Nêu downside và cách bảo vệ",
+     "sug": "The downside is one point four million, and I'd suggest we plan on that and treat the rest as upside.",
+     "kw": [
+      "downside",
+      "plan",
+      "upside"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Present a sales forecast for next quarter, with a range, two assumptions, and one risk.",
+   "vi": "Trình bày dự báo doanh số quý sau, có khoảng giá trị, hai giả định và một rủi ro.",
+   "structure": [
+    "1. Con số ballpark và khoảng",
+    "2. Hai giả định chính",
+    "3. Rủi ro lớn nhất (headwind)",
+    "4. Điều bạn sẽ báo cáo lại và khi nào"
+   ],
+   "dur": 45,
+   "answer": "Ballpark, we're looking at between three and three point five million next quarter. That assumes our two pending contracts close and the dong stays stable. The main headwind is a possible delay in customs clearance. I'd rather give you a range than a number I can't defend, and I'll update you every Friday.",
+   "kw": [
+    [
+     "ballpark",
+     "range",
+     "between"
+    ],
+    [
+     "assume",
+     "contingent",
+     "depends"
+    ],
+    [
+     "headwind",
+     "risk",
+     "downside"
+    ]
+   ],
+   "criteria": [
+    "Dùng ít nhất hai cụm rào đón",
+    "Nêu rõ giả định và rủi ro",
+    "Giọng chắc chắn, không ấp úng"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Cam kết quá cứng",
+    "wrong": "I guarantee we will get five million next quarter.",
+    "right": "I'm fairly confident we'll reach around five million, assuming the deals close.",
+    "natural": "Ballpark, five million, though that depends on two deals closing.",
+    "why": "Người Việt hay muốn 'chắc ăn' bằng từ 'guarantee'. Trong dự báo, từ này tạo áp lực và rủi ro uy tín; nên dùng ước lượng có điều kiện."
+   },
+   {
+    "cat": "Dịch từng từ",
+    "wrong": "The number is not sure because many risk.",
+    "right": "The number isn't certain because there are several risks.",
+    "natural": "I can't give you a firm number, as there are a few moving parts.",
+    "why": "'Moving parts' là cách nói tự nhiên chỉ các yếu tố chưa chốt; tránh 'not sure because many risk' vì thiếu số nhiều và ngữ pháp."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Rising freight costs are a major _____ for exporters this year.",
+   "vocabOptions": [
+    "headwind",
+    "tailwind",
+    "backlog",
+    "windfall"
+   ],
+   "vocabWhy": "Headwind là lực cản; tailwind là yếu tố thuận lợi, trái nghĩa với câu.",
+   "order": [
+    "I wouldn't want",
+    "to over-promise,",
+    "but the pipeline",
+    "looks healthier"
+   ],
+   "orderWhy": "Cấu trúc 'I wouldn't want to V, but...' mở đầu tin tốt kèm thận trọng.",
+   "mcqPrompt": "Your boss demands one exact figure. Which reply is the most professional?",
+   "mcqOptions": [
+    "Ballpark, around four million, contingent on two deals closing.",
+    "It will definitely be four million, I promise.",
+    "I have no idea, it's impossible to say.",
+    "Please ask someone else, I'm not responsible."
+   ],
+   "mcqWhy": "Đáp án đúng cho ước chừng, nêu điều kiện, không né tránh và không hứa chắc.",
+   "sit": {
+    "vi": "Sếp hỏi mức tự tin của bạn với một hợp đồng chưa ký. Hãy trả lời thận trọng.",
+    "answer": "I wouldn't want to over-promise, but I'd put it at around seventy percent.",
+    "alts": [
+     "I'm fairly optimistic, though I can't guarantee it.",
+     "I'd say it's more likely than not, about seventy percent."
+    ],
+    "kw": [
+     [
+      "over-promise",
+      "optimistic",
+      "fairly",
+      "guarantee"
+     ],
+     [
+      "percent",
+      "likely",
+      "around"
+     ]
+    ],
+    "why": "Dùng rào đón + con số xác suất để trả lời có căn cứ."
+   }
+  },
+  "final": {
+   "scenarioVi": "Họp ngân sách, giám đốc yêu cầu con số cuối cùng cho quý sau và nhấn mạnh 'không khoảng, chỉ một con số'.",
+   "en": "Give a hedged forecast: a ballpark range, two assumptions, one headwind, and your plan to update leadership.",
+   "vi": "Đưa dự báo có rào đón: khoảng ước chừng, hai giả định, một yếu tố bất lợi và kế hoạch cập nhật.",
+   "dur": 45,
+   "checkpoints": [
+    "Nêu con số ballpark và khoảng",
+    "Nêu hai giả định",
+    "Nêu một headwind",
+    "Hứa cập nhật theo lịch cụ thể"
+   ],
+   "kw": [
+    [
+     "ballpark",
+     "range",
+     "around"
+    ],
+    [
+     "contingent",
+     "assumes",
+     "depends"
+    ],
+    [
+     "headwind",
+     "risk",
+     "downside"
+    ]
+   ],
+   "rec": [
+    "Ballpark, we're looking at...",
+    "That figure is contingent on...",
+    "I'd rather give you a range than a number I can't defend."
+   ],
+   "sampleEn": "Ballpark, we're looking at between four and four point five million. That figure is contingent on the Danang tender and a stable exchange rate. The main headwind is slower customs clearance. I'd rather give you a range than a number I can't defend, and I'll update you every Friday.",
+   "sampleVi": "Ước chừng khoảng bốn đến bốn phẩy năm triệu. Con số này phụ thuộc vào gói thầu Đà Nẵng và tỷ giá ổn định. Yếu tố bất lợi chính là thông quan chậm. Tôi thà đưa một khoảng còn hơn con số không bảo vệ được, và sẽ cập nhật mỗi thứ Sáu.",
+   "criteria": [
+    "Có con số hoặc khoảng cụ thể",
+    "Giả định nêu rõ ràng",
+    "Giữ giọng tự tin, chuyên nghiệp"
+   ]
+  }
+ },
+ {
+  "id": "PK_A41",
+  "topic": "BUSINESS",
+  "titleEn": "Escalating an SLA Breach",
+  "subtitleVi": "Leo thang khi nhà cung cấp IT vi phạm SLA",
+  "minutes": 12,
+  "objectivesVi": [
+   "Nêu vi phạm SLA bằng số liệu, không cảm tính",
+   "Yêu cầu root cause analysis, kế hoạch khắc phục và bồi hoàn dịch vụ (service credit)",
+   "Leo thang cứng rắn nhưng giữ quan hệ làm việc"
+  ],
+  "realLifeVi": "Nhà cung cấp cloud hoặc outsource IT làm hệ thống ngừng quá thời gian cam kết, ảnh hưởng khách hàng của bạn.",
+  "outcomeVi": "Bạn trình bày vi phạm, yêu cầu phân tích nguyên nhân và đạt cam kết bằng văn bản.",
+  "warm": {
+   "situationVi": "Hệ thống thanh toán chạy trên hạ tầng của đối tác bị gián đoạn hơn bốn giờ trong một tháng.",
+   "qEn": "How would you raise a serious service problem with a vendor you still want to work with?",
+   "qVi": "Bạn sẽ nêu một vấn đề dịch vụ nghiêm trọng với nhà cung cấp mà bạn vẫn muốn hợp tác ra sao?",
+   "aEn": "I'd stick to the facts and numbers, state the impact, and ask for a clear plan rather than assign blame.",
+   "aVi": "Mình bám vào dữ kiện và số liệu, nêu tác động, và yêu cầu kế hoạch rõ ràng thay vì đổ lỗi.",
+   "prompts": [
+    "Our records show...",
+    "The impact on our customers was...",
+    "We need a plan by..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Our records show that uptime fell below the agreed SLA.",
+    "vi": "Số liệu của chúng tôi cho thấy thời gian hoạt động thấp hơn mức SLA đã cam kết.",
+    "ctxVi": "Mở đầu bằng dữ kiện, tránh buộc tội.",
+    "exEn": "Our records show that uptime fell to ninety-nine point one percent, below the agreed ninety-nine point nine.",
+    "exVi": "Số liệu cho thấy uptime còn 99,1 phần trăm, thấp hơn mức cam kết 99,9.",
+    "alt": [
+     "The data we have indicates a breach of the SLA.",
+     "According to our monitoring, you missed the uptime target."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'SLA' đọc từng chữ cái /es el eɪ/; 'uptime' nhấn 'UP'."
+   },
+   {
+    "en": "We'd need a root cause analysis within five business days.",
+    "vi": "Chúng tôi cần báo cáo phân tích nguyên nhân gốc trong vòng năm ngày làm việc.",
+    "ctxVi": "Đặt yêu cầu có thời hạn rõ ràng.",
+    "exEn": "We'd need a root cause analysis within five business days, including a remediation plan.",
+    "exVi": "Chúng tôi cần báo cáo nguyên nhân gốc trong năm ngày làm việc, kèm kế hoạch khắc phục.",
+    "alt": [
+     "Could you share a post-mortem by next Friday?",
+     "We'd expect a written RCA by the end of next week."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'Root cause' nhấn cả hai từ: ROOT CAUSE, RCA đọc /ɑːr siː eɪ/."
+   },
+   {
+    "en": "This is putting us at risk of breaching our own commitments.",
+    "vi": "Việc này khiến chúng tôi có nguy cơ vi phạm cam kết với khách hàng.",
+    "ctxVi": "Nêu hệ quả dây chuyền để tăng sức nặng.",
+    "exEn": "This is putting us at risk of breaching our own commitments to enterprise clients.",
+    "exVi": "Việc này khiến chúng tôi có nguy cơ vi phạm cam kết với khách doanh nghiệp.",
+    "alt": [
+     "This exposes us to contractual penalties downstream.",
+     "This has a knock-on effect on our customers."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'Breaching' /ˈbriːtʃɪŋ/, âm 'ee' dài, khác 'breaking'."
+   },
+   {
+    "en": "I'd like to understand what you're doing to prevent a recurrence.",
+    "vi": "Tôi muốn biết các bạn làm gì để việc này không tái diễn.",
+    "ctxVi": "Chuyển cuộc nói chuyện sang giải pháp dài hạn.",
+    "exEn": "I'd like to understand what you're doing to prevent a recurrence, not just fix this one incident.",
+    "exVi": "Tôi muốn biết các bạn làm gì để ngăn tái diễn, chứ không chỉ sửa sự cố lần này.",
+    "alt": [
+     "What safeguards are you putting in place?",
+     "How do you intend to stop this from happening again?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Recurrence' /rɪˈkɜːrəns/, nhấn âm thứ hai."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "uptime",
+    "vi": "thời gian hệ thống hoạt động",
+    "exEn": "We were promised ninety-nine point nine percent uptime.",
+    "exVi": "Chúng tôi được cam kết uptime 99,9 phần trăm.",
+    "coll": [
+     "guaranteed uptime",
+     "monthly uptime",
+     "maintain uptime"
+    ],
+    "mistakeVi": "Không nói 'time working'; từ chuẩn là 'uptime', trái nghĩa là 'downtime'."
+   },
+   {
+    "w": "service credit",
+    "vi": "khoản bồi hoàn dịch vụ",
+    "exEn": "The contract entitles us to a service credit for each breach.",
+    "exVi": "Hợp đồng cho phép chúng tôi nhận bồi hoàn dịch vụ cho mỗi lần vi phạm.",
+    "coll": [
+     "claim a service credit",
+     "apply for a service credit",
+     "entitled to service credits"
+    ],
+    "mistakeVi": "Không phải 'credit card'; đây là giảm trừ phí dịch vụ."
+   },
+   {
+    "w": "remediation",
+    "vi": "biện pháp khắc phục",
+    "exEn": "We expect a clear remediation plan with owners and dates.",
+    "exVi": "Chúng tôi mong có kế hoạch khắc phục rõ với người phụ trách và thời hạn.",
+    "coll": [
+     "remediation plan",
+     "remediation steps",
+     "prompt remediation"
+    ],
+    "mistakeVi": "Phát âm /rɪˌmiːdiˈeɪʃn/, nhấn âm 'ay'; người Việt hay đọc nhầm nhấn âm đầu."
+   },
+   {
+    "w": "escalate",
+    "vi": "leo thang, đẩy lên cấp cao hơn",
+    "exEn": "If we don't hear back today, we'll have to escalate to your VP.",
+    "exVi": "Nếu hôm nay chưa có phản hồi, chúng tôi buộc phải báo lên phó chủ tịch của anh.",
+    "coll": [
+     "escalate an issue",
+     "escalate to management",
+     "escalation path"
+    ],
+    "mistakeVi": "Không nói 'up the problem'; dùng 'escalate' hoặc 'raise to'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Giám đốc kỹ thuật Khôi gọi điện cho Account Director Rachel của nhà cung cấp cloud sau sự cố gián đoạn.",
+   "chars": [
+    "Khoi",
+    "Rachel"
+   ],
+   "lines": [
+    [
+     "Khoi",
+     "Rachel, thanks for jumping on this call. Our records show that uptime fell to ninety-nine point one percent this month.",
+     "Rachel, cảm ơn chị tham gia cuộc gọi. Số liệu của chúng tôi cho thấy uptime còn 99,1 phần trăm tháng này."
+    ],
+    [
+     "Rachel",
+     "I'm aware of the incident, Khoi, and I apologize. We're still investigating.",
+     "Tôi biết về sự cố, Khôi, và xin lỗi. Chúng tôi vẫn đang điều tra."
+    ],
+    [
+     "Khoi",
+     "I appreciate that, but this is putting us at risk of breaching our own commitments to enterprise clients.",
+     "Tôi trân trọng điều đó, nhưng việc này khiến chúng tôi có nguy cơ vi phạm cam kết với khách doanh nghiệp."
+    ],
+    [
+     "Rachel",
+     "Understood. What would you like from us?",
+     "Tôi hiểu. Anh muốn chúng tôi làm gì?"
+    ],
+    [
+     "Khoi",
+     "First, we'd need a root cause analysis within five business days. Second, the service credit due under the contract.",
+     "Thứ nhất, chúng tôi cần báo cáo nguyên nhân gốc trong năm ngày làm việc. Thứ hai, khoản bồi hoàn dịch vụ theo hợp đồng."
+    ],
+    [
+     "Rachel",
+     "The RCA is reasonable. On the credit, I'll need to check with finance.",
+     "Báo cáo RCA là hợp lý. Về khoản bồi hoàn, tôi cần xác nhận với tài chính."
+    ],
+    [
+     "Khoi",
+     "Fine, but I'd also like to understand what you're doing to prevent a recurrence. If we don't see progress, we'll need to escalate.",
+     "Được, nhưng tôi cũng muốn biết các chị làm gì để ngăn tái diễn. Nếu không có tiến triển, chúng tôi sẽ phải leo thang."
+    ],
+    [
+     "Rachel",
+     "Fair. I'll send a remediation outline by Wednesday and loop in our VP of engineering.",
+     "Hợp lý. Tôi sẽ gửi bản phác thảo khắc phục trước thứ Tư và mời phó chủ tịch kỹ thuật tham gia."
+    ]
+   ],
+   "impt": [
+    "Our records show that...",
+    "We'd need a root cause analysis within five business days.",
+    "If we don't see progress, we'll need to escalate."
+   ],
+   "alts": [
+    "you made the system down -> your service fell below the agreed uptime",
+    "we will complain to your boss -> we'll need to escalate this to your leadership"
+   ],
+   "notes": [
+    "Đặt dữ kiện trước, cảm xúc sau, và luôn kèm thời hạn cụ thể.",
+    "'Escalate' nên được nói như bước tiếp theo hợp lý, không phải lời đe dọa."
+   ]
+  },
+  "listen": {
+   "audio": "We'd need a root cause analysis within five business days, along with a remediation plan.",
+   "options": [
+    "The speaker requests a cause analysis and a fix plan within a set deadline.",
+    "The speaker apologizes for causing the outage.",
+    "The speaker cancels the contract immediately.",
+    "The speaker offers to extend the SLA for free."
+   ],
+   "why": "'Root cause analysis within five business days' là yêu cầu có hạn; kèm remediation plan là kế hoạch khắc phục."
+  },
+  "fill": {
+   "promptEn": "If we don't see progress, we'll need to _____ this to your leadership.",
+   "audio": "If we don't see progress, we'll need to escalate this to your leadership.",
+   "answer": "escalate",
+   "alt": [],
+   "why": "'Escalate to' là cụm chuẩn để đẩy vấn đề lên cấp cao hơn."
+  },
+  "tr": {
+   "vi": "Nói với nhà cung cấp: số liệu của bạn cho thấy họ vi phạm SLA và bạn cần báo cáo nguyên nhân gốc trong năm ngày làm việc.",
+   "answer": "Our records show a breach of the SLA, so we'd need a root cause analysis within five business days.",
+   "alts": [
+    "According to our data, you missed the SLA, and we'd expect a written RCA within five working days.",
+    "The data indicates an SLA breach; could you share a root cause analysis by next Friday?"
+   ],
+   "kw": [
+    [
+     "records",
+     "data",
+     "monitoring"
+    ],
+    [
+     "breach",
+     "missed",
+     "sla"
+    ],
+    [
+     "root cause",
+     "rca",
+     "analysis"
+    ]
+   ],
+   "viet": "Your system is broken many times, you must tell us the reason in 5 days.",
+   "why": "Cần dữ kiện + vi phạm + yêu cầu có thời hạn; câu Vietlish thiếu cấu trúc chuyên nghiệp và trực diện buộc tội."
+  },
+  "qa": {
+   "en": "Why is it important to ask for a root cause analysis and not just an apology?",
+   "vi": "Vì sao nên yêu cầu phân tích nguyên nhân gốc chứ không chỉ nhận lời xin lỗi?",
+   "answer": "An apology fixes feelings, but a root cause analysis tells us whether the problem will happen again, and what changes are needed.",
+   "alts": [
+    "Without the root cause, the same incident could recur, so we need evidence of real remediation.",
+    "Because we need to prevent a recurrence, not just hear sorry."
+   ],
+   "kw": [
+    [
+     "root cause",
+     "analysis",
+     "evidence"
+    ],
+    [
+     "recur",
+     "again",
+     "prevent",
+     "remediation"
+    ]
+   ],
+   "why": "Nhấn mạnh việc ngăn tái diễn và bằng chứng, không dừng ở xin lỗi."
+  },
+  "rp": {
+   "roleVi": "Bạn là giám đốc kỹ thuật của khách hàng",
+   "partnerVi": "Account Director của nhà cung cấp cloud",
+   "objVi": "Nêu vi phạm bằng số liệu, yêu cầu RCA và service credit",
+   "turns": [
+    {
+     "p": "We believe the outage was an isolated event outside our control.",
+     "pVi": "Chúng tôi cho rằng sự cố là biệt lập và ngoài tầm kiểm soát của chúng tôi.",
+     "goalVi": "Phản bác bằng dữ kiện",
+     "sug": "Our records show it's the second breach this quarter, so we'd need a root cause analysis within five business days.",
+     "kw": [
+      "records",
+      "second",
+      "root cause"
+     ]
+    },
+    {
+     "p": "What happens if we can't meet that timeline?",
+     "pVi": "Điều gì xảy ra nếu chúng tôi không kịp thời hạn đó?",
+     "goalVi": "Nêu bước leo thang bình tĩnh",
+     "sug": "Then we'd need to escalate to your leadership and discuss the service credit under the contract.",
+     "kw": [
+      "escalate",
+      "leadership",
+      "credit"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Explain to a vendor how their outage affected you and what you need from them.",
+   "vi": "Giải thích với nhà cung cấp sự cố của họ ảnh hưởng đến bạn thế nào và bạn cần họ làm gì.",
+   "structure": [
+    "1. Dữ kiện vi phạm",
+    "2. Tác động lên khách hàng của bạn",
+    "3. Yêu cầu RCA và khắc phục",
+    "4. Bước tiếp theo nếu không cải thiện"
+   ],
+   "dur": 45,
+   "answer": "Our records show uptime fell below the agreed SLA twice this quarter. This put us at risk of breaching our own commitments to clients. We'd need a root cause analysis within five business days and a remediation plan. If we don't see progress, we'll need to escalate.",
+   "kw": [
+    [
+     "records",
+     "uptime",
+     "sla"
+    ],
+    [
+     "risk",
+     "impact",
+     "clients",
+     "commitments"
+    ],
+    [
+     "root cause",
+     "remediation",
+     "escalate"
+    ]
+   ],
+   "criteria": [
+    "Nêu số liệu cụ thể",
+    "Nêu tác động rõ",
+    "Có yêu cầu và hạn chót"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Đổ lỗi cảm tính",
+    "wrong": "Your service is very bad, you always make the system down!",
+    "right": "Our records show the service fell below the agreed uptime.",
+    "natural": "The data shows we've had two outages beyond the SLA this quarter.",
+    "why": "Lời buộc tội cảm tính làm đối phương phòng thủ; dữ kiện và số liệu thuyết phục hơn."
+   },
+   {
+    "cat": "Từ vựng",
+    "wrong": "We need the reason root of the problem.",
+    "right": "We need the root cause of the problem.",
+    "natural": "We'd need a root cause analysis.",
+    "why": "Cụm đúng là 'root cause', không đảo thứ tự như tiếng Việt."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "The contract entitles us to a service _____ for each breach of the SLA.",
+   "vocabOptions": [
+    "credit",
+    "card",
+    "debt",
+    "loan"
+   ],
+   "vocabWhy": "Service credit là khoản giảm trừ phí khi nhà cung cấp vi phạm SLA.",
+   "order": [
+    "Our records",
+    "show that uptime",
+    "fell below",
+    "the agreed SLA"
+   ],
+   "orderWhy": "Mở đầu bằng dữ kiện: Our records show that + mệnh đề.",
+   "mcqPrompt": "The vendor only says sorry. What should you ask for next?",
+   "mcqOptions": [
+    "A root cause analysis and a plan to prevent recurrence.",
+    "A free lunch with their team.",
+    "Nothing, apologies are enough.",
+    "To change vendors tomorrow without notice."
+   ],
+   "mcqWhy": "Lời xin lỗi chưa đủ; cần RCA và kế hoạch ngăn tái diễn.",
+   "sit": {
+    "vi": "Nhà cung cấp chưa phản hồi sau hai ngày. Bạn nhắn tin nhắc và nói sẽ leo thang.",
+    "answer": "I haven't heard back on the RCA, so I'll need to escalate this to your leadership by end of day tomorrow.",
+    "alts": [
+     "Following up on my earlier request: without an update today, we'll have to escalate.",
+     "We still need the RCA; otherwise we'll escalate to your VP."
+    ],
+    "kw": [
+     [
+      "haven't heard",
+      "following up",
+      "still need"
+     ],
+     [
+      "escalate",
+      "leadership",
+      "vp"
+     ]
+    ],
+    "why": "Nhắc nhở có thời hạn, nêu hậu quả bình tĩnh."
+   }
+  },
+  "final": {
+   "scenarioVi": "Nhà cung cấp cloud vi phạm SLA hai lần trong quý, khách doanh nghiệp của bạn đang phàn nàn.",
+   "en": "Raise the SLA breach with the vendor using data, state the impact, request a root cause analysis, and set a next step.",
+   "vi": "Nêu vi phạm SLA bằng số liệu, tác động, yêu cầu RCA và bước tiếp theo.",
+   "dur": 45,
+   "checkpoints": [
+    "Nêu số liệu vi phạm",
+    "Nêu tác động lên khách hàng",
+    "Yêu cầu RCA có thời hạn",
+    "Nói bước leo thang nếu không có tiến triển"
+   ],
+   "kw": [
+    [
+     "records",
+     "data",
+     "uptime"
+    ],
+    [
+     "root cause",
+     "rca",
+     "remediation"
+    ],
+    [
+     "escalate",
+     "next step",
+     "credit"
+    ]
+   ],
+   "rec": [
+    "Our records show that...",
+    "We'd need a root cause analysis within...",
+    "If we don't see progress, we'll need to escalate."
+   ],
+   "sampleEn": "Our records show that uptime fell below the agreed SLA twice this quarter, which puts us at risk of breaching our own commitments. We'd need a root cause analysis within five business days and a remediation plan. We'd also like the service credit under the contract. If we don't see progress, we'll need to escalate.",
+   "sampleVi": "Số liệu của chúng tôi cho thấy uptime thấp hơn SLA hai lần trong quý, khiến chúng tôi có nguy cơ vi phạm cam kết. Chúng tôi cần RCA trong năm ngày làm việc kèm kế hoạch khắc phục, cùng khoản bồi hoàn theo hợp đồng. Nếu không có tiến triển, chúng tôi sẽ leo thang.",
+   "criteria": [
+    "Dữ kiện chính xác",
+    "Giọng cứng rắn mà lịch sự",
+    "Bước tiếp theo rõ ràng"
+   ]
+  }
+ }
+]

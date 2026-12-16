@@ -1,0 +1,97 @@
+[
+{
+"id":"nn_i21","topic":"SOCIAL","titleEn":"Parking Spot Mix-up","titleVi":"Hàng xóm đỗ xe vào chỗ của mình",
+"tag":"Trực tiếp · Hàng xóm bảo thủ · Phàn nàn",
+"partner":"Older neighbor (Mr. Tran)","minutes":6,
+"contextVi":"Ở hầm xe chung cư, chú Trần đỗ ô tô vào ô số 12 đã được ghi tên bạn nhiều tháng nay, nói \"đỗ đâu chẳng được\". Hãy chào hỏi, chỉ rõ hợp đồng gửi xe ghi gì, và đề xuất cách giải quyết mà vẫn giữ tình hàng xóm.",
+"phrases":[
+{"en":"Good evening, Mr. Tran. Sorry to bother you, but I think this might be my spot.","vi":"Chào chú Trần. Xin lỗi làm phiền, nhưng cháu nghĩ đây là chỗ của cháu.","noteVi":"\"I think this might be\" nhẹ nhàng hơn \"You park in my place\". \"Spot\" là chỗ đỗ xe.","tipVi":"\"Bother\" /ˈbɒðə/; nhấn \"spot\".","focus":["bother","spot"]},
+{"en":"My parking contract says space twelve, so I need it for my car.","vi":"Hợp đồng gửi xe của cháu ghi ô số mười hai nên cháu cần chỗ này.","noteVi":"Dẫn chứng bằng giấy tờ giúp tránh cãi tay đôi.","tipVi":"\"Contract\" nhấn âm đầu khi là danh từ: CON-tract.","focus":["contract","space"]},
+{"en":"Would you mind moving your car? There's a free space on the second floor.","vi":"Chú dời xe giúp cháu được không? Tầng hai còn chỗ trống.","noteVi":"\"Would you mind\" lịch sự với người lớn tuổi, kèm gợi ý chỗ khác.","tipVi":"\"Would you\" nối thành \"wood-ju\"; nhấn \"mind\".","focus":["mind","free space"]}
+],
+"turns":[
+{"ai":"Hmm? What do you need? I'm just getting my groceries.","aiVi":"Mr. Tran: Hả? Cháu cần gì? Chú đang lấy đồ đi chợ.","you":"Good evening, Mr. Tran. Sorry to bother you, but I think this might be my spot.","alt":"Hi, Mr. Tran. Excuse me, I believe this space is assigned to me.","kw":["bother","spot","space","assigned","excuse","might","believe"],"tipVi":"Chào hỏi trước để thể hiện sự tôn trọng."},
+{"ai":"It's just a parking space. Nobody owns it. I've parked here for months.","aiVi":"Chỉ là chỗ đỗ xe thôi. Chẳng ai sở hữu cả. Chú đỗ đây mấy tháng rồi.","you":"I understand, but my parking contract says space twelve. I need it for my car.","alt":"I see, but this number twelve is on my contract. I pay for it every month.","kw":["understand","contract","twelve","space","pay","month","car"],"tipVi":"Không tranh luận đúng sai, chỉ dẫn chứng bằng giấy tờ."},
+{"ai":"Well, all right. But where should I park?","aiVi":"Thôi được. Nhưng chú đỗ ở đâu?","you":"Would you mind moving your car? There's a free space on the second floor, just by the elevator.","alt":"Space twenty-one on the second floor is empty. Could you use that one, please?","kw":["mind","moving","free","second floor","elevator","empty","use"],"tipVi":"Luôn cho đối phương một lối ra."}
+],
+"freeEn":"A neighbor is using your parking space. Greet them politely, explain the problem, and suggest another option.",
+"freeVi":"Một người hàng xóm đang dùng chỗ đỗ xe của bạn. Hãy chào lịch sự, nêu vấn đề và đề xuất lựa chọn khác.",
+"key":[["Sorry to bother you, but I think this is my spot.","Xin lỗi làm phiền, nhưng cháu nghĩ đây là chỗ của cháu."],["My contract says space twelve.","Hợp đồng của cháu ghi ô số mười hai."],["Would you mind moving your car?","Chú dời xe giúp cháu được không?"]]
+},
+{
+"id":"nn_i22","topic":"LOVE","titleEn":"Slow Down, Please","titleVi":"Từ chối khéo khi đối phương muốn tiến quá nhanh",
+"tag":"Nhắn tin · Người hẹn hò nhiệt tình · Từ chối khéo",
+"partner":"Dating match (Ryan)","minutes":5,
+"contextVi":"Bạn mới nói chuyện với Ryan trên app hẹn hò hai tuần. Anh ấy đã muốn gặp cuối tuần ở nhà riêng và hỏi bạn có \"exclusive\" không. Bạn thích anh ấy nhưng cần thêm thời gian. Hãy từ chối rõ ràng nhưng ấm áp, đề xuất cách gặp thoải mái hơn.",
+"phrases":[
+{"en":"I really enjoy talking to you, but I'd like to take things slowly.","vi":"Mình rất thích nói chuyện với bạn, nhưng mình muốn mọi thứ diễn ra từ từ.","noteVi":"\"Take things slowly\" là thành ngữ chuẩn cho chuyện tình cảm. Tránh \"I don't like you fast\".","tipVi":"\"Slowly\" /ˈsləʊli/; nhấn \"enjoy\" và \"slowly\".","focus":["enjoy","slowly"]},
+{"en":"I'm not comfortable meeting at someone's home yet. Could we grab coffee in a public place?","vi":"Mình chưa thấy thoải mái khi gặp ở nhà riêng. Mình uống cà phê ở nơi công cộng nhé?","noteVi":"Nói \"I'm not comfortable\" rõ ràng mà không tố cáo. \"Grab coffee\" là gặp gỡ nhẹ nhàng.","tipVi":"\"Comfortable\" /ˈkʌmftəbl/ chỉ ba âm tiết.","focus":["comfortable","public place"]},
+{"en":"I'd rather not decide on anything exclusive yet. Let's see how it goes.","vi":"Mình chưa muốn quyết định gì độc quyền vội. Cứ xem mọi chuyện thế nào nhé.","noteVi":"\"Let's see how it goes\" cho đối phương hy vọng mà không hứa hẹn.","tipVi":"\"Exclusive\" nhấn âm 2: ik-SKLOO-siv.","focus":["exclusive","see how"]}
+],
+"turns":[
+{"ai":"Hey beautiful! I'd love to see you this Saturday. Why don't you come over to my place?","aiVi":"Ryan: Chào em! Anh muốn gặp em thứ Bảy này. Sao em không đến chỗ anh?","you":"Hi Ryan! I really enjoy talking to you, but I'd like to take things slowly.","alt":"That's sweet, but I'm not ready for that yet. I'd like to get to know you more first.","kw":["enjoy","slowly","sweet","ready","know","first","talking"],"tipVi":"Khen trước, từ chối sau cho đỡ phũ phàng."},
+{"ai":"Oh. Okay. So what do you want to do?","aiVi":"Ồ. Được rồi. Vậy em muốn làm gì?","you":"I'm not comfortable meeting at someone's home yet. Could we grab coffee in a public place?","alt":"How about a coffee near the lake on Saturday afternoon? I'd feel more relaxed.","kw":["comfortable","coffee","public","place","saturday","relaxed","meet"],"tipVi":"Luôn đề xuất phương án thay thế khi từ chối."},
+{"ai":"Sure. And, um, are we exclusive then? I don't want you seeing other people.","aiVi":"Chắc rồi. Mà, ừm, vậy mình có độc quyền không? Anh không muốn em hẹn người khác.","you":"I'd rather not decide on anything exclusive yet. Let's see how it goes after we meet.","alt":"It's too soon for me to say. Let's meet first and take it from there.","kw":["rather not","exclusive","see how","soon","meet","first","decide"],"tipVi":"Nói rõ giới hạn của bạn một cách bình tĩnh."}
+],
+"freeEn":"Someone you are dating wants to move faster than you do. Kindly set a boundary and suggest a comfortable next step.",
+"freeVi":"Người bạn đang hẹn hò muốn tiến nhanh hơn bạn. Hãy nhẹ nhàng đặt giới hạn và đề xuất bước tiếp theo thoải mái.",
+"key":[["I'd like to take things slowly.","Mình muốn mọi thứ diễn ra từ từ."],["I'm not comfortable with that yet.","Mình chưa thấy thoải mái với việc đó."],["Let's see how it goes.","Cứ xem mọi chuyện thế nào nhé."]]
+},
+{
+"id":"nn_i23","topic":"LOVE","titleEn":"Different Tet Plans","titleVi":"Giải thích vì sao Tết phải về quê",
+"tag":"Gọi điện · Người yêu nước ngoài hiểu lầm · Giải thích văn hóa",
+"partner":"Foreign partner (Sam)","minutes":6,
+"contextVi":"Sam, bạn trai người Canada, đã đặt vé đi Phú Quốc dịp Tết, nhưng gia đình bạn mong cả nhà sum họp ở quê, nhất là đêm giao thừa. Sam thấy bạn \"chọn gia đình hơn mình\". Hãy giải thích ý nghĩa của Tết, nói cảm xúc và cùng tìm cách dung hòa.",
+"phrases":[
+{"en":"Tet is the most important family holiday for us, a bit like Christmas for many people.","vi":"Tết là ngày lễ gia đình quan trọng nhất của chúng mình, hơi giống Giáng sinh với nhiều người.","noteVi":"So sánh với điều quen thuộc giúp người nước ngoài hiểu nhanh.","tipVi":"\"Important\" nhấn âm 2: im-POR-tant.","focus":["important","holiday"]},
+{"en":"It isn't about choosing my family over you. It's about being there for my grandparents.","vi":"Không phải mình chọn gia đình hơn bạn. Là mình muốn ở bên ông bà.","noteVi":"Làm rõ \"không phải/mà là\" để gỡ hiểu lầm cảm xúc.","tipVi":"\"Grandparents\" nhấn âm 2: grand-PAIR-ents; nhấn \"isn't\".","focus":["choosing","grandparents"]},
+{"en":"What if you came to my hometown for the first three days, and we traveled afterwards?","vi":"Hay bạn về quê mình ba ngày đầu, rồi sau đó mình đi du lịch nhé?","noteVi":"\"What if\" đề xuất dung hòa, không ép buộc.","tipVi":"\"Hometown\" nhấn âm đầu: HOME-town.","focus":["hometown","afterwards"]}
+],
+"turns":[
+{"ai":"I already booked us Phu Quoc for Tet. Why can't we just go?","aiVi":"Sam: Anh đã đặt Phú Quốc cho dịp Tết rồi. Sao mình không đi được?","you":"I know, and I'm sorry. Tet is the most important family holiday for us, a bit like Christmas.","alt":"I appreciate the plan. But Tet is when the whole family gathers, like Thanksgiving for you.","kw":["tet","important","family","holiday","christmas","gathers","thanksgiving"],"tipVi":"So sánh với lễ quen thuộc của họ."},
+{"ai":"It feels like you're choosing your family over me.","aiVi":"Anh cảm giác em chọn gia đình hơn anh.","you":"It isn't about choosing them over you. I want to be there for my grandparents. It matters a lot to me.","alt":"Please don't think that. My grandparents are getting older, and this tradition means a lot to them.","kw":["choosing","family","grandparents","matters","tradition","means","older"],"tipVi":"Nói cảm xúc thật thay vì chỉ giải thích khách quan."},
+{"ai":"Okay, I understand a bit more. But I don't want to spend our holiday apart.","aiVi":"Được, anh hiểu hơn rồi. Nhưng anh không muốn kỳ nghỉ này xa nhau.","you":"What if you came to my hometown for the first three days, and we traveled to Phu Quoc afterwards?","alt":"How about celebrating Tet with my family first, then flying to the beach together?","kw":["hometown","three days","traveled","phu quoc","afterwards","celebrating","together"],"tipVi":"Đề xuất kế hoạch thỏa hiệp cụ thể."}
+],
+"freeEn":"Your foreign partner does not understand why you must go home for a holiday. Explain the meaning and suggest a compromise.",
+"freeVi":"Người yêu nước ngoài không hiểu vì sao bạn phải về quê ngày lễ. Hãy giải thích ý nghĩa và đề xuất cách dung hòa.",
+"key":[["It's the most important family holiday for us.","Đó là ngày lễ gia đình quan trọng nhất của chúng mình."],["It isn't about choosing my family over you.","Không phải mình chọn gia đình hơn bạn."],["What if we did both?","Hay mình làm cả hai nhé?"]]
+},
+{
+"id":"nn_i24","topic":"FAMILY","titleEn":"Too Much Homework","titleVi":"Trao đổi với cô giáo về bài tập quá nhiều",
+"tag":"Trực tiếp · Giáo viên khó tính · Nhờ vả",
+"partner":"Teacher (Ms. Johnson)","minutes":7,
+"contextVi":"Con gái lớp bốn ở trường quốc tế thường phải làm bài tập đến mười giờ tối và hay khóc. Bạn lo nhưng ngại góp ý với cô giáo vì sợ bị cho là phụ huynh khó. Hãy cảm ơn cô, mô tả điều bạn thấy bằng ví dụ và hỏi xem có điều chỉnh được không.",
+"phrases":[
+{"en":"Thank you for meeting with me. I wanted to talk about my daughter's homework.","vi":"Cảm ơn cô đã gặp tôi. Tôi muốn trao đổi về bài tập của con gái tôi.","noteVi":"Nêu mục đích ngay từ câu đầu giúp cuộc gặp gọn.","tipVi":"\"Homework\" nhấn âm đầu: HOME-work.","focus":["meeting","homework"]},
+{"en":"She often works until ten at night, and she seems stressed and tired.","vi":"Cháu thường làm bài đến mười giờ tối và có vẻ căng thẳng, mệt.","noteVi":"Mô tả điều quan sát được thay vì nói \"Cô cho quá nhiều\".","tipVi":"\"Stressed\" /strest/; nhấn \"ten\" và \"tired\".","focus":["stressed","until ten"]},
+{"en":"Is there any way to adjust the workload, or to get extra support for her?","vi":"Có cách nào điều chỉnh khối lượng bài, hoặc hỗ trợ thêm cho cháu không?","noteVi":"\"Is there any way to\" mở lối cho giải pháp. \"Workload\" là khối lượng công việc.","tipVi":"\"Adjust\" nhấn âm 2: a-JUST.","focus":["workload","support"]}
+],
+"turns":[
+{"ai":"Thanks for coming. What would you like to discuss?","aiVi":"Ms. Johnson: Cảm ơn anh/chị đã đến. Anh/chị muốn trao đổi điều gì?","you":"Thank you for meeting with me. I wanted to talk about my daughter's homework.","alt":"Thanks for your time. I'd like to discuss how she's coping with the homework.","kw":["thank","meeting","talk","daughter","homework","coping","time"],"tipVi":"Mở đầu bằng cảm ơn để cô giáo không phòng thủ."},
+{"ai":"I see. Is there a problem? The assignments are normal for fourth grade.","aiVi":"Vậy à. Có vấn đề gì không? Bài tập này bình thường với lớp bốn.","you":"She often works until ten at night, and she seems stressed and tired. I'm worried about her.","alt":"At home she's often upset and exhausted. It takes her about three hours every night.","kw":["until ten","stressed","tired","worried","three hours","exhausted","night"],"tipVi":"Dùng quan sát và số giờ thay vì nhận xét chung."},
+{"ai":"Hmm. Some students work faster. Let me look at her work.","aiVi":"Hmm. Một số học sinh làm nhanh hơn. Để cô xem bài của cháu.","you":"That would be great. Is there any way to adjust the workload, or to get extra support for her?","alt":"Thank you. Could we try shorter assignments for a few weeks and see how she does?","kw":["adjust","workload","support","shorter","weeks","great","extra"],"tipVi":"Đề nghị thử nghiệm ngắn hạn cho dễ được chấp nhận."}
+],
+"freeEn":"Talk to your child's teacher about a worry. Describe what you see, stay respectful, and ask for a possible solution.",
+"freeVi":"Trao đổi với giáo viên của con về một mối lo. Hãy mô tả điều bạn thấy, giữ thái độ tôn trọng và hỏi về giải pháp.",
+"key":[["I wanted to talk about…","Tôi muốn trao đổi về…"],["She seems stressed and tired.","Cháu có vẻ căng thẳng và mệt."],["Is there any way to adjust the workload?","Có cách nào điều chỉnh khối lượng bài không?"]]
+},
+{
+"id":"nn_i25","topic":"FAMILY","titleEn":"Lending Money to a Cousin","titleVi":"Từ chối cho anh họ vay tiền",
+"tag":"Gọi điện · Người thân gián tiếp · Từ chối khéo",
+"partner":"Cousin (Duc)","minutes":6,
+"contextVi":"Anh họ Đức gọi điện hỏi vay năm mươi triệu để mở quán cà phê, nhưng lần trước anh chưa trả khoản vay nhỏ. Bạn cũng đang để dành mua nhà. Hãy nghe, cảm ơn vì tin tưởng, từ chối rõ ràng mà không làm tổn thương, và đề xuất cách giúp khác.",
+"phrases":[
+{"en":"Thanks for trusting me with this. I know it's not easy to ask.","vi":"Cảm ơn anh đã tin em chuyện này. Em biết hỏi vay không dễ.","noteVi":"Thể hiện đồng cảm trước khi từ chối giúp giữ tình thân.","tipVi":"\"Trusting\" nhấn âm đầu; \"easy\" /ˈiːzi/.","focus":["trusting","easy"]},
+{"en":"I'm sorry, but I can't lend money right now. I'm saving for a down payment.","vi":"Em xin lỗi, nhưng hiện giờ em không cho vay được. Em đang dành tiền đặt cọc nhà.","noteVi":"Lý do cá nhân, rõ ràng, không đổ lỗi. Tránh \"I don't trust you\".","tipVi":"\"Down payment\" nhấn \"down\"; \"can't\" /kɑːnt/ kéo dài.","focus":["lend","down payment"]},
+{"en":"What I can do is help you write a business plan or introduce you to a bank.","vi":"Việc em có thể làm là giúp anh viết kế hoạch kinh doanh hoặc giới thiệu ngân hàng.","noteVi":"\"What I can do is…\" chuyển từ từ chối sang giúp đỡ.","tipVi":"\"Business\" /ˈbɪznəs/ chỉ hai âm tiết.","focus":["business plan","introduce"]}
+],
+"turns":[
+{"ai":"Hey, it's Duc. I'm opening a coffee shop and I need fifty million. Could you lend it to me?","aiVi":"Duc: Này, anh Đức đây. Anh sắp mở quán cà phê và cần năm mươi triệu. Em cho anh vay được không?","you":"Thanks for trusting me with this, Duc. I know it's not easy to ask.","alt":"That sounds like an exciting plan, Duc. I'm glad you told me.","kw":["thanks","trusting","not easy","ask","exciting","plan","glad"],"tipVi":"Chưa từ chối vội, hãy nghe và ghi nhận."},
+{"ai":"So, can you help? I'll pay you back in a year.","aiVi":"Vậy em giúp được không? Anh sẽ trả trong một năm.","you":"I'm sorry, but I can't lend money right now. I'm saving for a down payment on an apartment.","alt":"Unfortunately I can't. All my savings are set aside for our home.","kw":["sorry","lend","right now","saving","down payment","apartment","savings"],"tipVi":"Lý do ngắn, không giải thích dài."},
+{"ai":"Oh. I see. That's disappointing.","aiVi":"Ồ. Anh hiểu. Hơi thất vọng.","you":"I understand. What I can do is help you write a business plan or introduce you to a bank.","alt":"I'm sorry. I could review your numbers with you, or connect you with someone who gives small loans.","kw":["understand","help","business plan","introduce","bank","review","loans","connect"],"tipVi":"Đề xuất giúp bằng cách khác để giữ tình cảm."}
+],
+"freeEn":"A relative asks to borrow money. Show empathy, decline clearly, and offer another way to help.",
+"freeVi":"Một người thân hỏi vay tiền. Hãy thể hiện sự đồng cảm, từ chối rõ ràng và đề xuất cách giúp khác.",
+"key":[["Thanks for trusting me with this.","Cảm ơn bạn đã tin tưởng mình chuyện này."],["I can't lend money right now.","Hiện giờ mình không cho vay được."],["What I can do is help you…","Việc mình có thể làm là giúp bạn…"]]
+}
+]

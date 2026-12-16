@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "3.4.0",
+  "versionCode": 7,
+  "versionName": "3.5.0",
   "apkUrl": "https://media.githubusercontent.com/media/cuongss98/speakflow/master/app/build/outputs/apk/debug/app-debug.apk",
-  "releaseNotesVi": "Làm mới giao diện phẳng gọn gàng với 4 tab (Học, Nói nhanh, Trò chuyện, Tôi), gom lộ trình 3 nhóm trình độ mở khóa trực tiếp, tự động dùng TTS khi lỗi phát audio, báo lỗi mic rõ ràng và lọc dữ liệu kịch bản khi khôi phục sao lưu."
+  "releaseNotesVi": "Mở rộng +150 bài Học (175 bài / 31 chủ đề), +150 tình huống Nói nhanh (50 mỗi nhóm Cơ bản · Trung cấp · Nâng cao) kèm 5 chủ đề mới (Kinh doanh, Du lịch, Xã hội, Tình yêu, Gia đình), bộ lọc trình độ & tối ưu dung lượng APK."
 }

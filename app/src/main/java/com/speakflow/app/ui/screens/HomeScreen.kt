@@ -64,6 +64,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.speakflow.app.data.model.PracticeMode
+import com.speakflow.app.data.model.LevelGroup
 import com.speakflow.app.data.model.ScenarioCategory
 import com.speakflow.app.data.model.SpeakingScenario
 import com.speakflow.app.ui.theme.IndigoSecondary
@@ -84,7 +85,8 @@ fun HomeScreen(
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
+        // top = 0: the stats block sits right under the "SpeakFlow" app bar title.
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 0.dp, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         item {
@@ -118,6 +120,7 @@ fun ScenarioLibraryScreen(
 
     var showCreateDialog by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
+    var selectedGroup by remember { mutableStateOf<LevelGroup?>(null) }
 
     val filteredScenarios = allScenarios.filter { scenario ->
         val matchesCategory = uiState.selectedCategoryFilter == null || scenario.category == uiState.selectedCategoryFilter
@@ -127,7 +130,8 @@ fun ScenarioLibraryScreen(
             scenario.subtitleVi.contains(q, ignoreCase = true) ||
             scenario.contextTagVi.contains(q, ignoreCase = true) ||
             scenario.category.labelVi.contains(q, ignoreCase = true)
-        matchesCategory && matchesQuery
+        val matchesGroup = selectedGroup == null || scenario.level.group == selectedGroup
+        matchesCategory && matchesQuery && matchesGroup
     }
 
     val groupedByTopic = remember(filteredScenarios) {
@@ -171,52 +175,26 @@ fun ScenarioLibraryScreen(
                     modifier = Modifier.fillMaxWidth()
                 )
                 Spacer(Modifier.height(8.dp))
+                FlatSegmented(
+                    options = listOf("Tất cả") + LevelGroup.entries.map { it.titleVi },
+                    selectedIndex = selectedGroup?.let { it.ordinal + 1 } ?: 0,
+                    onSelect = { selectedGroup = if (it == 0) null else LevelGroup.entries[it - 1] },
+                    modifier = Modifier.fillMaxWidth()
+                )
+                Spacer(Modifier.height(8.dp))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     item {
                         FilterChip(
                             selected = uiState.selectedCategoryFilter == null,
                             onClick = { viewModel.setCategoryFilter(null) },
-                            label = { Text("Tất cả") }
+                            label = { Text("Mọi chủ đề") }
                         )
                     }
-                    item {
+                    items(ScenarioCategory.entries) { cat ->
                         FilterChip(
-                            selected = uiState.selectedCategoryFilter == ScenarioCategory.DAILY_LIFE,
-                            onClick = { viewModel.setCategoryFilter(ScenarioCategory.DAILY_LIFE) },
-                            label = { Text("Đời thường") },
-                            leadingIcon = { Icon(Icons.Rounded.Coffee, null, modifier = Modifier.size(16.dp)) }
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.selectedCategoryFilter == ScenarioCategory.WORKPLACE,
-                            onClick = { viewModel.setCategoryFilter(ScenarioCategory.WORKPLACE) },
-                            label = { Text("Công sở") },
-                            leadingIcon = { Icon(Icons.Rounded.BusinessCenter, null, modifier = Modifier.size(16.dp)) }
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.selectedCategoryFilter == ScenarioCategory.TECH_IT,
-                            onClick = { viewModel.setCategoryFilter(ScenarioCategory.TECH_IT) },
-                            label = { Text("Công nghệ") },
-                            leadingIcon = { Icon(Icons.Rounded.Code, null, modifier = Modifier.size(16.dp)) }
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.selectedCategoryFilter == ScenarioCategory.PROCUREMENT,
-                            onClick = { viewModel.setCategoryFilter(ScenarioCategory.PROCUREMENT) },
-                            label = { Text("Thu mua") },
-                            leadingIcon = { Icon(Icons.Rounded.LocalShipping, null, modifier = Modifier.size(16.dp)) }
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.selectedCategoryFilter == ScenarioCategory.CUSTOM,
-                            onClick = { viewModel.setCategoryFilter(ScenarioCategory.CUSTOM) },
-                            label = { Text("Cá nhân") },
-                            leadingIcon = { Icon(Icons.Rounded.Person, null, modifier = Modifier.size(16.dp)) }
+                            selected = uiState.selectedCategoryFilter == cat,
+                            onClick = { viewModel.setCategoryFilter(cat) },
+                            label = { Text(cat.labelVi) }
                         )
                     }
                 }
@@ -393,6 +371,11 @@ private fun ScenarioCard(
         ScenarioCategory.WORKPLACE -> MaterialTheme.colorScheme.secondaryContainer to MaterialTheme.colorScheme.onSecondaryContainer
         ScenarioCategory.TECH_IT -> Color(0xFFDBEAFE) to Color(0xFF1E40AF)
         ScenarioCategory.PROCUREMENT -> Color(0xFFFEF3C7) to Color(0xFF92400E)
+        ScenarioCategory.BUSINESS -> Color(0xFFE0E7FF) to Color(0xFF3730A3)
+        ScenarioCategory.TRAVEL -> Color(0xFFCFFAFE) to Color(0xFF155E75)
+        ScenarioCategory.SOCIAL -> Color(0xFFDCFCE7) to Color(0xFF166534)
+        ScenarioCategory.LOVE -> Color(0xFFFCE7F3) to Color(0xFF9D174D)
+        ScenarioCategory.FAMILY -> Color(0xFFFFEDD5) to Color(0xFF9A3412)
         ScenarioCategory.CUSTOM -> Color(0xFFF3E8FF) to Color(0xFF6B21A8)
     }
 

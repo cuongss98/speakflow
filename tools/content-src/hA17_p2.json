@@ -1,0 +1,852 @@
+[
+ {
+  "id": "PK_A17",
+  "topic": "BUSINESS",
+  "titleEn": "Justifying a Budget Request",
+  "subtitleVi": "Thuyết phục tài chính duyệt ngân sách bằng ROI",
+  "minutes": 11,
+  "objectivesVi": [
+   "Nêu lý do ngân sách bằng chi phí, lợi ích và rủi ro",
+   "Trả lời phản biện về chi phí một cách bình tĩnh",
+   "Đề xuất phương án rút gọn khi bị cắt"
+  ],
+  "realLifeVi": "Bạn xin 200 triệu mua công cụ giám sát hệ thống, giám đốc tài chính hỏi 'tại sao phải bây giờ?'.",
+  "outcomeVi": "Bạn trình bày được lập luận ROI ngắn gọn và đưa phương án thay thế khi bị từ chối.",
+  "warm": {
+   "situationVi": "Bạn là trưởng nhóm vận hành. Giám đốc tài chính (CFO) hẹn 10 phút nghe đề xuất ngân sách.",
+   "qEn": "What makes a budget request convincing to a finance person?",
+   "qVi": "Điều gì làm đề xuất ngân sách thuyết phục với người làm tài chính?",
+   "aEn": "Numbers and risk. I show what it costs, what we save, and what happens if we do nothing.",
+   "aVi": "Con số và rủi ro. Tôi nêu chi phí, khoản tiết kiệm và hậu quả nếu không làm gì.",
+   "prompts": [
+    "The payback period is...",
+    "If we do nothing...",
+    "The cost is roughly..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "The business case is straightforward.",
+    "vi": "Lập luận kinh doanh khá đơn giản.",
+    "ctxVi": "Mở đầu đề xuất gọn, tự tin.",
+    "exEn": "The business case is straightforward: we spend 200 million and avoid far bigger losses.",
+    "exVi": "Lập luận khá đơn giản: chi 200 triệu để tránh tổn thất lớn hơn nhiều.",
+    "alt": [
+     "The case for this is clear.",
+     "Here's the rationale in a nutshell."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'straightforward' /ˌstreɪtˈfɔː.wəd/, nhấn âm hai."
+   },
+   {
+    "en": "It would pay for itself within...",
+    "vi": "Khoản này sẽ tự hoàn vốn trong vòng...",
+    "ctxVi": "Nêu thời gian hoàn vốn.",
+    "exEn": "It would pay for itself within eight months through fewer outages.",
+    "exVi": "Sẽ hoàn vốn trong tám tháng nhờ ít sự cố hơn.",
+    "alt": [
+     "The payback period is around...",
+     "We'd break even in..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nối 'pay-for-it-self' mượt, nhấn 'pay'."
+   },
+   {
+    "en": "The cost of doing nothing is...",
+    "vi": "Cái giá của việc không làm gì là...",
+    "ctxVi": "Đặt rủi ro lên bàn khi bị hỏi 'sao phải bây giờ'.",
+    "exEn": "The cost of doing nothing is another outage like last quarter's, which cost us fifty million.",
+    "exVi": "Không làm gì thì lại có sự cố như quý trước, thiệt hại năm mươi triệu.",
+    "alt": [
+     "If we hold off, we risk...",
+     "Delaying this exposes us to..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'nothing' /ˈnʌθ.ɪŋ/, không đọc 'nát-thing'."
+   },
+   {
+    "en": "If that's out of reach, could we phase it?",
+    "vi": "Nếu mức đó quá tầm, có thể chia giai đoạn không?",
+    "ctxVi": "Đưa phương án rút gọn khi bị cắt.",
+    "exEn": "If that's out of reach, could we phase it, starting with the critical systems?",
+    "exVi": "Nếu quá tầm, ta chia giai đoạn bắt đầu từ hệ thống quan trọng được không?",
+    "alt": [
+     "Would a phased rollout be more realistic?",
+     "We could start smaller and scale up."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'phase it' nối âm thành 'fay-zit'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "ROI (return on investment)",
+    "vi": "tỷ suất hoàn vốn",
+    "exEn": "The projected ROI is around 150% over two years.",
+    "exVi": "ROI dự kiến khoảng 150% sau hai năm.",
+    "coll": [
+     "a positive ROI",
+     "calculate the ROI",
+     "ROI of 20%"
+    ],
+    "mistakeVi": "Đọc từng chữ 'R-O-I' /ˌɑːr oʊ ˈaɪ/, không đọc 'roi'."
+   },
+   {
+    "w": "payback period",
+    "vi": "thời gian hoàn vốn",
+    "exEn": "The payback period is less than a year.",
+    "exVi": "Thời gian hoàn vốn chưa đến một năm.",
+    "coll": [
+     "a short payback period",
+     "calculate the payback period",
+     "payback period of eight months"
+    ],
+    "mistakeVi": "Không nói 'time to take back money'."
+   },
+   {
+    "w": "allocate",
+    "vi": "phân bổ",
+    "exEn": "We'd like finance to allocate 200 million for this project.",
+    "exVi": "Chúng tôi mong tài chính phân bổ 200 triệu cho dự án này.",
+    "coll": [
+     "allocate funds",
+     "allocate resources",
+     "allocated budget"
+    ],
+    "mistakeVi": "Nhấn âm đầu /ˈæl.ə.keɪt/, không đọc 'a-lô-két'."
+   },
+   {
+    "w": "contingency",
+    "vi": "khoản dự phòng",
+    "exEn": "We included a 10% contingency in case of overruns.",
+    "exVi": "Chúng tôi đã tính dự phòng 10% phòng trường hợp vượt chi.",
+    "coll": [
+     "a contingency plan",
+     "contingency fund",
+     "build in contingency"
+    ],
+    "mistakeVi": "Là danh từ 'contingency', tính từ không phải 'contingent' trong nghĩa này; đừng nhầm hai từ."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Chị Hạnh xin CFO Mr. Reed duyệt 200 triệu cho công cụ giám sát hệ thống.",
+   "chars": [
+    "Hanh",
+    "Reed"
+   ],
+   "lines": [
+    [
+     "Reed",
+     "You're asking for two hundred million dong. Convince me in two minutes.",
+     "Chị xin hai trăm triệu đồng. Thuyết phục tôi trong hai phút."
+    ],
+    [
+     "Hanh",
+     "The business case is straightforward. Last quarter's outage cost us fifty million, and it could happen again.",
+     "Lập luận khá đơn giản. Sự cố quý trước làm ta thiệt năm mươi triệu và có thể tái diễn."
+    ],
+    [
+     "Reed",
+     "Why does it have to be now? We're cutting costs this year.",
+     "Sao phải làm bây giờ? Năm nay ta đang cắt chi phí."
+    ],
+    [
+     "Hanh",
+     "The cost of doing nothing is another outage. This tool would pay for itself within eight months.",
+     "Không làm gì là chịu thêm sự cố. Công cụ này sẽ hoàn vốn trong tám tháng."
+    ],
+    [
+     "Reed",
+     "Eight months is optimistic. What if it takes longer?",
+     "Tám tháng là lạc quan. Nếu lâu hơn thì sao?"
+    ],
+    [
+     "Hanh",
+     "We built in a ten percent contingency, and even at twelve months the ROI stays positive.",
+     "Chúng tôi có dự phòng mười phần trăm, và dù mười hai tháng ROI vẫn dương."
+    ],
+    [
+     "Reed",
+     "I can't approve the full amount this quarter.",
+     "Quý này tôi không duyệt được toàn bộ."
+    ],
+    [
+     "Hanh",
+     "If that's out of reach, could we phase it, starting with the critical systems?",
+     "Nếu quá tầm, ta chia giai đoạn, bắt đầu từ hệ thống quan trọng được không?"
+    ]
+   ],
+   "impt": [
+    "The business case is straightforward.",
+    "It would pay for itself within...",
+    "The cost of doing nothing is..."
+   ],
+   "alts": [
+    "Please give us money -> We'd like to request an allocation of...",
+    "It's very useful -> It would pay for itself within eight months"
+   ],
+   "notes": [
+    "Người làm tài chính thích con số, thời gian hoàn vốn và rủi ro, không thích lời khen công cụ.",
+    "Luôn chuẩn bị phương án B (phase it) trước khi vào phòng."
+   ]
+  },
+  "listen": {
+   "audio": "If we phase the rollout, the first stage costs sixty million and would pay for itself within five months.",
+   "options": [
+    "The first stage costs sixty million and recovers its cost in five months.",
+    "The first stage costs five million and pays back in sixty months.",
+    "The full project will be finished in five months.",
+    "The rollout is cancelled because it is too expensive."
+   ],
+   "why": "Giai đoạn đầu 60 triệu, hoàn vốn trong 5 tháng."
+  },
+  "fill": {
+   "promptEn": "The cost of doing _____ is another outage like last quarter's.",
+   "audio": "The cost of doing nothing is another outage like last quarter's.",
+   "answer": "nothing",
+   "alt": [],
+   "why": "Cụm 'the cost of doing nothing' để nhấn mạnh rủi ro khi không hành động."
+  },
+  "tr": {
+   "vi": "Nói với CFO rằng khoản đầu tư sẽ hoàn vốn trong tám tháng, và nếu không làm thì sự cố có thể xảy ra lần nữa.",
+   "answer": "This investment would pay for itself within eight months. The cost of doing nothing is another outage.",
+   "alts": [
+    "It would pay for itself in eight months, whereas doing nothing risks another outage.",
+    "The payback period is around eight months, and not investing could mean another outage."
+   ],
+   "kw": [
+    [
+     "pay for itself",
+     "payback",
+     "break even"
+    ],
+    [
+     "eight",
+     "months"
+    ],
+    [
+     "nothing",
+     "outage",
+     "risk"
+    ]
+   ],
+   "viet": "This investment will make back the money after eight months, if we don't do, the problem will come again.",
+   "why": "Dùng 'pay for itself' và 'cost of doing nothing' thay vì diễn đạt dài dòng dịch từ tiếng Việt."
+  },
+  "qa": {
+   "en": "Why should we fund this now rather than next year?",
+   "vi": "Sao ta nên tài trợ ngay bây giờ thay vì năm sau?",
+   "answer": "Because the risk grows every month we wait. The cost of doing nothing is higher than the investment, and the payback period is under a year.",
+   "alts": [
+    "Waiting exposes us to another outage, which would cost more than this project. It would pay for itself within a year.",
+    "The longer we delay, the greater the risk; the investment pays back in under twelve months."
+   ],
+   "kw": [
+    [
+     "risk",
+     "outage",
+     "cost of"
+    ],
+    [
+     "payback",
+     "pay for itself",
+     "under a year",
+     "within"
+    ],
+    [
+     "because",
+     "waiting",
+     "delay"
+    ]
+   ],
+   "why": "Trả lời 'sao bây giờ' bằng rủi ro và hoàn vốn."
+  },
+  "rp": {
+   "roleVi": "Bạn là trưởng nhóm vận hành xin ngân sách.",
+   "partnerVi": "CFO hoài nghi, đang cắt chi phí.",
+   "objVi": "Thuyết phục bằng ROI và có phương án rút gọn.",
+   "turns": [
+    {
+     "p": "Give me one reason this can't wait until next year.",
+     "pVi": "Cho tôi một lý do việc này không thể chờ đến năm sau.",
+     "goalVi": "Nêu rủi ro khi không làm.",
+     "sug": "The cost of doing nothing is another outage, which cost us fifty million last time.",
+     "kw": [
+      "cost of doing nothing",
+      "outage",
+      "fifty"
+     ]
+    },
+    {
+     "p": "I can only approve half of it. What's your plan?",
+     "pVi": "Tôi chỉ duyệt được một nửa. Kế hoạch của chị là gì?",
+     "goalVi": "Đề xuất chia giai đoạn.",
+     "sug": "We could phase it, starting with the critical systems, and revisit the rest next quarter.",
+     "kw": [
+      "phase",
+      "critical",
+      "quarter"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Make a short case for a budget you need (a tool, training, or hiring) to a finance manager.",
+   "vi": "Trình bày ngắn gọn đề xuất một khoản ngân sách (công cụ, đào tạo hay tuyển người) với quản lý tài chính.",
+   "structure": [
+    "1. Nêu khoản xin và mục đích",
+    "2. Lợi ích và thời gian hoàn vốn",
+    "3. Rủi ro nếu không làm",
+    "4. Phương án rút gọn"
+   ],
+   "dur": 45,
+   "answer": "The business case is straightforward. We're requesting 150 million for a new training platform. It would pay for itself within ten months through higher productivity. The cost of doing nothing is losing good people. If the full amount is out of reach, we could phase it by department.",
+   "kw": [
+    [
+     "business case",
+     "request",
+     "need"
+    ],
+    [
+     "pay for itself",
+     "payback",
+     "roi"
+    ],
+    [
+     "cost of doing nothing",
+     "risk"
+    ],
+    [
+     "phase",
+     "start smaller",
+     "phased"
+    ]
+   ],
+   "criteria": [
+    "Có con số/thời gian hoàn vốn",
+    "Nêu rủi ro khi không làm",
+    "Có phương án dự phòng"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Lập luận cảm tính",
+    "wrong": "We really need this tool, please help us approve.",
+    "right": "The business case is clear: it would pay for itself within eight months.",
+    "natural": "This tool would pay for itself within eight months, and the cost of doing nothing is higher.",
+    "why": "Người làm tài chính duyệt theo số liệu, không theo mức độ 'cần'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "We built in a 10% _____ in case costs go over budget.",
+   "vocabOptions": [
+    "contingency",
+    "emergency",
+    "backup money",
+    "safety"
+   ],
+   "vocabWhy": "'contingency' = khoản dự phòng trong ngân sách.",
+   "order": [
+    "It would pay",
+    "for itself",
+    "within eight months",
+    "through fewer outages."
+   ],
+   "orderWhy": "Cụm 'pay for itself' + thời gian + cách hoàn vốn.",
+   "mcqPrompt": "CFO nói 'We're cutting costs'. Phản hồi tốt nhất?",
+   "mcqOptions": [
+    "I understand. The cost of doing nothing is higher, and a phased rollout could reduce the upfront spend.",
+    "But we need it!",
+    "Then forget it.",
+    "Other departments got more money."
+   ],
+   "mcqWhy": "Đồng cảm, nêu rủi ro và đưa phương án giảm chi phí ban đầu.",
+   "sit": {
+    "vi": "CFO hỏi bao lâu hoàn vốn. Bạn trả lời khoảng 9 tháng và ROI dương.",
+    "answer": "The payback period is around nine months, and the ROI is positive after that.",
+    "alts": [
+     "It would pay for itself within nine months.",
+     "We'd break even in about nine months."
+    ],
+    "kw": [
+     [
+      "payback",
+      "pay for itself",
+      "break even"
+     ],
+     [
+      "nine",
+      "months"
+     ]
+    ],
+    "why": "Trả lời ngắn, có số liệu."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn cần 300 triệu để thuê thêm hai kỹ sư. CFO đang kiểm soát chi phí.",
+   "en": "Present your budget request: the business case, payback, the risk of doing nothing, and a fallback option.",
+   "vi": "Trình bày đề xuất: lập luận kinh doanh, hoàn vốn, rủi ro nếu không làm, và phương án dự phòng.",
+   "dur": 45,
+   "checkpoints": [
+    "Khoản xin và mục đích",
+    "Hoàn vốn/ROI",
+    "Cost of doing nothing",
+    "Phương án chia giai đoạn"
+   ],
+   "kw": [
+    [
+     "business case",
+     "request"
+    ],
+    [
+     "pay for itself",
+     "payback",
+     "roi"
+    ],
+    [
+     "doing nothing",
+     "risk"
+    ],
+    [
+     "phase",
+     "smaller",
+     "fallback"
+    ]
+   ],
+   "rec": [
+    "The business case is straightforward.",
+    "It would pay for itself within...",
+    "If that's out of reach, could we phase it?"
+   ],
+   "sampleEn": "The business case is straightforward. We're requesting 300 million to hire two engineers. It would pay for itself within ten months by cutting delays. The cost of doing nothing is losing a major client. If that's out of reach, could we phase it and hire one engineer now?",
+   "sampleVi": "Lập luận khá đơn giản. Chúng tôi xin 300 triệu để thuê hai kỹ sư. Sẽ hoàn vốn trong mười tháng nhờ giảm chậm trễ. Không làm gì là có thể mất một khách lớn. Nếu quá tầm, ta chia giai đoạn, thuê một người trước được không?",
+   "criteria": [
+    "Có số liệu và logic",
+    "Giọng tự tin, không năn nỉ",
+    "Có phương án B"
+   ]
+  }
+ },
+ {
+  "id": "PK_A18",
+  "topic": "TRAVEL",
+  "titleEn": "Negotiating a Long-Stay Rate",
+  "subtitleVi": "Thương lượng giá thuê dài ngày với chủ nhà",
+  "minutes": 10,
+  "objectivesVi": [
+   "Hỏi giá dài hạn và đề nghị giảm mà không mất lòng",
+   "Làm rõ những gì đã gồm trong giá",
+   "Thỏa thuận quy tắc và chốt lại bằng văn bản"
+  ],
+  "realLifeVi": "Bạn đi làm từ xa ở Đà Lạt một tháng và muốn thuê homestay với giá tháng, hỏi rõ điện nước, dọn phòng.",
+  "outcomeVi": "Bạn thương lượng được giá tháng và chốt các khoản phụ trong một cuộc trò chuyện.",
+  "warm": {
+   "situationVi": "Bạn nhắn qua Zalo cho chủ homestay muốn ở một tháng.",
+   "qEn": "Have you ever asked for a discount on a long stay? How did it go?",
+   "qVi": "Bạn từng xin giảm giá khi ở dài ngày chưa? Kết quả ra sao?",
+   "aEn": "Yes, I asked for a monthly rate and the host gave me ten percent off if I paid upfront.",
+   "aVi": "Có, tôi hỏi giá tháng và chủ nhà giảm mười phần trăm nếu trả trước.",
+   "prompts": [
+    "Do you offer a monthly rate?",
+    "Is electricity included?",
+    "Could you do a little better?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "Do you offer a discount for longer stays?",
+    "vi": "Chị có giảm giá cho khách ở dài ngày không?",
+    "ctxVi": "Mở lời hỏi giá dài hạn.",
+    "exEn": "Do you offer a discount for longer stays? I'm planning to stay about a month.",
+    "exVi": "Chị có giảm cho ở dài ngày không? Tôi dự định ở khoảng một tháng.",
+    "alt": [
+     "Is there a monthly rate?",
+     "Would there be a better price for four weeks?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Ngữ điệu lên ở cuối câu hỏi Yes/No."
+   },
+   {
+    "en": "Is that rate all-inclusive?",
+    "vi": "Mức giá đó đã bao gồm tất cả chưa?",
+    "ctxVi": "Xác nhận điện nước, wifi, dọn phòng.",
+    "exEn": "Is that rate all-inclusive, or are utilities charged separately?",
+    "exVi": "Giá đã gồm hết chưa hay điện nước tính riêng?",
+    "alt": [
+     "What does the price cover?",
+     "Are utilities included?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'all-inclusive' nhấn 'in', đọc /ɔːl ɪnˈkluː.sɪv/."
+   },
+   {
+    "en": "Could you do a little better on the price?",
+    "vi": "Chị giảm thêm một chút được không?",
+    "ctxVi": "Đề nghị giảm lịch sự, không ép.",
+    "exEn": "Could you do a little better on the price if I pay the full month upfront?",
+    "exVi": "Nếu tôi trả trước đủ tháng thì giảm thêm chút được không?",
+    "alt": [
+     "Is there any room on the price?",
+     "Would you be able to come down a bit?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'better' và cười nhẹ qua giọng để thân thiện."
+   },
+   {
+    "en": "Could we put that in writing?",
+    "vi": "Chúng ta ghi lại bằng văn bản được không?",
+    "ctxVi": "Chốt thỏa thuận qua tin nhắn/hợp đồng để tránh hiểu lầm.",
+    "exEn": "Could we put that in writing, just so we're both clear on the terms?",
+    "exVi": "Mình ghi lại bằng văn bản để cả hai rõ điều khoản nhé?",
+    "alt": [
+     "Could you confirm that by message?",
+     "Can you send me the details on Zalo?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'put that' nối âm thành 'pu-that'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "deposit",
+    "vi": "tiền đặt cọc",
+    "exEn": "The deposit is refundable if I leave the room clean.",
+    "exVi": "Tiền cọc được hoàn nếu tôi trả phòng sạch.",
+    "coll": [
+     "pay a deposit",
+     "refundable deposit",
+     "security deposit"
+    ],
+    "mistakeVi": "Không dùng 'put money first'; dùng 'deposit'."
+   },
+   {
+    "w": "utilities",
+    "vi": "điện nước, tiện ích",
+    "exEn": "Are utilities included, or do I pay separately?",
+    "exVi": "Điện nước đã gồm chưa hay tôi trả riêng?",
+    "coll": [
+     "utilities included",
+     "pay utilities",
+     "utility bills"
+    ],
+    "mistakeVi": "Luôn dạng số nhiều 'utilities' khi nói điện nước."
+   },
+   {
+    "w": "upfront",
+    "vi": "trả trước",
+    "exEn": "I can pay the whole month upfront.",
+    "exVi": "Tôi có thể trả trước cả tháng.",
+    "coll": [
+     "pay upfront",
+     "upfront payment",
+     "upfront cost"
+    ],
+    "mistakeVi": "Là một từ, không viết 'up front' khi làm trạng từ (cũng chấp nhận nhưng ít gặp)."
+   },
+   {
+    "w": "house rules",
+    "vi": "nội quy",
+    "exEn": "Could you tell me the house rules, like quiet hours?",
+    "exVi": "Chị cho tôi biết nội quy, như giờ yên tĩnh nhé?",
+    "coll": [
+     "follow the house rules",
+     "set house rules",
+     "quiet hours"
+    ],
+    "mistakeVi": "Không nói 'house regulation'; 'house rules' tự nhiên hơn."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Tuấn muốn thuê homestay ở Đà Lạt một tháng và thương lượng với bà chủ Cô Lan.",
+   "chars": [
+    "Tuan",
+    "Lan"
+   ],
+   "lines": [
+    [
+     "Tuan",
+     "Hi, I'm planning to work remotely in Da Lat for a month. Do you offer a discount for longer stays?",
+     "Chào cô, cháu định làm việc từ xa ở Đà Lạt một tháng. Cô có giảm cho ở dài ngày không?"
+    ],
+    [
+     "Lan",
+     "The nightly rate is 600,000. For a month, I can do 14 million.",
+     "Giá một đêm 600.000. Một tháng cô tính 14 triệu."
+    ],
+    [
+     "Tuan",
+     "Thanks. Is that rate all-inclusive, or are utilities charged separately?",
+     "Cảm ơn cô. Giá đó đã gồm hết chưa hay điện nước tính riêng?"
+    ],
+    [
+     "Lan",
+     "Wi-Fi is included, but electricity is separate.",
+     "Wi-Fi đã gồm, điện tính riêng."
+    ],
+    [
+     "Tuan",
+     "Understood. Could you do a little better on the price if I pay the full month upfront?",
+     "Cháu hiểu. Nếu cháu trả trước đủ tháng, cô giảm thêm chút được không?"
+    ],
+    [
+     "Lan",
+     "If you pay upfront, I'll make it 13 million and include electricity up to a limit.",
+     "Nếu trả trước, cô làm 13 triệu và gồm điện đến một mức."
+    ],
+    [
+     "Tuan",
+     "That works well for me. Could we put that in writing, along with the house rules?",
+     "Vậy rất ổn với cháu. Mình ghi lại bằng văn bản, cùng nội quy nhé?"
+    ],
+    [
+     "Lan",
+     "Sure, I'll send it on Zalo tonight.",
+     "Được, tối nay cô gửi qua Zalo."
+    ]
+   ],
+   "impt": [
+    "Do you offer a discount for longer stays?",
+    "Is that rate all-inclusive?",
+    "Could you do a little better on the price?"
+   ],
+   "alts": [
+    "Cheaper please -> Could you do a little better on the price?",
+    "Is everything free? -> Is that rate all-inclusive?"
+   ],
+   "notes": [
+    "Hỏi 'bao gồm gì' trước khi xin giảm giá để biết nên mặc cả ở đâu.",
+    "Đưa điều kiện đổi lại (trả trước) giúp chủ nhà dễ đồng ý."
+   ]
+  },
+  "listen": {
+   "audio": "The monthly rate is thirteen million, including Wi-Fi, but electricity is billed separately after the first hundred units.",
+   "options": [
+    "Wi-Fi is included, and electricity is free only for the first hundred units.",
+    "Everything including electricity is free.",
+    "Wi-Fi costs extra and electricity is included.",
+    "The price is thirteen million per night."
+   ],
+   "why": "Giá tháng gồm Wi-Fi; điện chỉ miễn phí 100 số đầu, sau đó tính riêng."
+  },
+  "fill": {
+   "promptEn": "Is that rate all-_____, or are utilities charged separately?",
+   "audio": "Is that rate all-inclusive, or are utilities charged separately?",
+   "answer": "inclusive",
+   "alt": [],
+   "why": "'all-inclusive' = đã gồm tất cả."
+  },
+  "tr": {
+   "vi": "Hỏi chủ nhà xem có giảm giá cho ở dài ngày không, và nếu trả trước cả tháng thì giảm thêm được không.",
+   "answer": "Do you offer a discount for longer stays? And could you do a little better if I pay the full month upfront?",
+   "alts": [
+    "Is there a monthly rate? Would you be able to come down a bit if I pay upfront?",
+    "Is there a discount for a month-long stay? Is there any room on the price if I pay in advance?"
+   ],
+   "kw": [
+    [
+     "discount",
+     "monthly rate"
+    ],
+    [
+     "upfront",
+     "in advance",
+     "pay"
+    ],
+    [
+     "better",
+     "room",
+     "come down"
+    ]
+   ],
+   "viet": "Stay long time have cheap or not? If I pay first all, you reduce more price okay?",
+   "why": "Hỏi lịch sự bằng 'Do you offer...' và 'Could you do a little better...'."
+  },
+  "qa": {
+   "en": "What does the price include, and what's extra?",
+   "vi": "Giá gồm những gì, và khoản nào tính thêm?",
+   "answer": "The monthly rate includes Wi-Fi and weekly cleaning. Electricity above a hundred units and laundry are charged separately.",
+   "alts": [
+    "It covers Wi-Fi and cleaning once a week; extra electricity and laundry cost more.",
+    "Wi-Fi and weekly cleaning are included; anything beyond that, like electricity over the limit, is separate."
+   ],
+   "kw": [
+    [
+     "include",
+     "cover"
+    ],
+    [
+     "wi-fi",
+     "cleaning",
+     "wifi"
+    ],
+    [
+     "separate",
+     "extra",
+     "charged"
+    ]
+   ],
+   "why": "Liệt kê những gì gồm và khoản tính thêm."
+  },
+  "rp": {
+   "roleVi": "Bạn là khách muốn thuê một tháng.",
+   "partnerVi": "Chủ homestay thân thiện nhưng thích giữ giá.",
+   "objVi": "Hỏi giá tháng, làm rõ khoản gồm trong giá, xin giảm và chốt văn bản.",
+   "turns": [
+    {
+     "p": "The monthly price is fourteen million. That's already a discount.",
+     "pVi": "Giá tháng mười bốn triệu. Đã là giảm rồi.",
+     "goalVi": "Hỏi giá bao gồm gì, rồi xin giảm thêm.",
+     "sug": "Thank you. Is that all-inclusive? Could you do a little better if I pay upfront?",
+     "kw": [
+      "all-inclusive",
+      "better",
+      "upfront"
+     ]
+    },
+    {
+     "p": "Alright, thirteen million if you pay upfront.",
+     "pVi": "Được, mười ba triệu nếu trả trước.",
+     "goalVi": "Đồng ý và xin ghi lại.",
+     "sug": "That works for me. Could we put that in writing, including the house rules?",
+     "kw": [
+      "works",
+      "writing",
+      "rules"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe how you would negotiate a one-month stay at a guesthouse in a tourist town.",
+   "vi": "Mô tả cách bạn sẽ thương lượng thuê một tháng ở nhà nghỉ tại thị trấn du lịch.",
+   "structure": [
+    "1. Hỏi giá dài hạn",
+    "2. Hỏi giá gồm gì",
+    "3. Xin giảm có điều kiện",
+    "4. Chốt bằng văn bản"
+   ],
+   "dur": 45,
+   "answer": "First I'd ask whether they offer a discount for longer stays. Then I'd check whether the rate is all-inclusive. If utilities are separate, I'd ask if they could do a little better when I pay upfront. Finally, I'd ask them to put everything in writing.",
+   "kw": [
+    [
+     "discount",
+     "monthly"
+    ],
+    [
+     "all-inclusive",
+     "include",
+     "utilities"
+    ],
+    [
+     "upfront",
+     "better"
+    ],
+    [
+     "writing",
+     "confirm"
+    ]
+   ],
+   "criteria": [
+    "Hỏi giá gồm gì trước",
+    "Xin giảm lịch sự có điều kiện",
+    "Chốt rõ bằng văn bản"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Mặc cả thiếu lịch sự",
+    "wrong": "Your price is too expensive. Reduce for me.",
+    "right": "Do you offer a discount for longer stays?",
+    "natural": "Could you do a little better on the price if I stay a month?",
+    "why": "Chê giá khiến chủ nhà phòng thủ; hỏi mở và đưa điều kiện sẽ hiệu quả hơn."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Are the _____ included, or do I pay for electricity separately?",
+   "vocabOptions": [
+    "utilities",
+    "utility",
+    "utilizes",
+    "useful"
+   ],
+   "vocabWhy": "'utilities' (số nhiều) = điện nước.",
+   "order": [
+    "Could we put",
+    "that in writing,",
+    "just so we're both",
+    "clear on the terms?"
+   ],
+   "orderWhy": "Câu đề nghị ghi lại điều khoản.",
+   "mcqPrompt": "Chủ nhà báo 14 triệu/tháng. Bạn muốn biết giá có gồm điện nước không. Nên nói gì?",
+   "mcqOptions": [
+    "Is that rate all-inclusive, or are utilities charged separately?",
+    "Include electricity or not?",
+    "Why so expensive?",
+    "I want free electricity."
+   ],
+   "mcqWhy": "Câu hỏi rõ, lịch sự, đúng trọng tâm.",
+   "sit": {
+    "vi": "Bạn muốn biết nội quy về giờ yên tĩnh trước khi chốt.",
+    "answer": "Could you tell me the house rules, especially quiet hours?",
+    "alts": [
+     "What are the house rules, like quiet hours?",
+     "Are there any quiet hours I should know about?"
+    ],
+    "kw": [
+     [
+      "house rules",
+      "rules"
+     ],
+     [
+      "quiet",
+      "hours"
+     ]
+    ],
+    "why": "Hỏi nội quy trước khi chốt để tránh hiểu lầm."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn cần ở Hội An hai tháng. Chủ nhà báo giá đêm. Hãy thương lượng giá tháng.",
+   "en": "Negotiate a two-month stay: ask about discounts, clarify inclusions, ask for a better rate, and confirm in writing.",
+   "vi": "Thương lượng thuê hai tháng: hỏi giảm giá, hỏi bao gồm gì, xin giá tốt hơn và chốt văn bản.",
+   "dur": 45,
+   "checkpoints": [
+    "Hỏi giá dài hạn",
+    "Hỏi khoản đã gồm",
+    "Xin giảm có điều kiện",
+    "Chốt bằng văn bản"
+   ],
+   "kw": [
+    [
+     "discount",
+     "monthly"
+    ],
+    [
+     "include",
+     "all-inclusive",
+     "utilities"
+    ],
+    [
+     "better",
+     "upfront"
+    ],
+    [
+     "writing",
+     "confirm"
+    ]
+   ],
+   "rec": [
+    "Do you offer a discount for longer stays?",
+    "Is that rate all-inclusive?",
+    "Could we put that in writing?"
+   ],
+   "sampleEn": "Hi, I'm planning to stay two months. Do you offer a discount for longer stays? Is that rate all-inclusive, or are utilities charged separately? If I pay upfront, could you do a little better on the price? Great, could we put that in writing?",
+   "sampleVi": "Chào chị, tôi định ở hai tháng. Chị có giảm cho ở dài ngày không? Giá đã gồm hết chưa hay điện nước tính riêng? Nếu tôi trả trước thì giảm thêm chút được không? Tuyệt, mình ghi lại bằng văn bản nhé?",
+   "criteria": [
+    "Lịch sự và rõ ràng",
+    "Làm rõ khoản phí",
+    "Có điều kiện trao đổi"
+   ]
+  }
+ }
+]

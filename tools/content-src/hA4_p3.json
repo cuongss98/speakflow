@@ -1,0 +1,854 @@
+[
+ {
+  "id": "PK_A45",
+  "topic": "OFFICE",
+  "titleEn": "Staying Neutral in Office Politics",
+  "subtitleVi": "Giữ trung lập khi đồng nghiệp lôi kéo bè phái",
+  "minutes": 10,
+  "objectivesVi": [
+   "Từ chối chọn phe một cách khéo léo, không làm mất lòng ai",
+   "Chuyển hướng cuộc nói chuyện sang việc thay vì chuyện người",
+   "Dùng thành ngữ như 'stay out of it', 'read the room' đúng ngữ cảnh"
+  ],
+  "realLifeVi": "Đồng nghiệp rủ bạn nói xấu sếp mới hoặc đứng về phía mình trong xung đột giữa hai phòng ban.",
+  "outcomeVi": "Bạn giữ được trung lập, không bị cuốn vào tin đồn mà vẫn giữ quan hệ tốt.",
+  "warm": {
+   "situationVi": "Giờ nghỉ trưa, một đồng nghiệp bắt đầu kể xấu quản lý mới và hỏi bạn có đồng ý không.",
+   "qEn": "How do you respond when a colleague starts gossiping about your manager?",
+   "qVi": "Bạn phản ứng thế nào khi đồng nghiệp bắt đầu nói xấu quản lý của bạn?",
+   "aEn": "I stay polite, don't take sides, and try to steer the conversation back to something work-related.",
+   "aVi": "Mình giữ lịch sự, không chọn phe, và cố hướng câu chuyện về việc công.",
+   "prompts": [
+    "I'd rather not weigh in.",
+    "Let's focus on the project.",
+    "I haven't seen it that way."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I'd rather not weigh in on that.",
+    "vi": "Tôi không muốn đưa ý kiến về chuyện đó.",
+    "ctxVi": "Từ chối bình luận về chuyện người khác.",
+    "exEn": "I'd rather not weigh in on that; I don't have the full picture.",
+    "exVi": "Tôi không muốn đưa ý kiến; tôi không nắm toàn bộ bức tranh.",
+    "alt": [
+     "I'll stay out of it, if you don't mind.",
+     "That's not really my place to say."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Weigh in' /weɪ ɪn/, nối âm mượt, không đọc 'wây in' tách rời."
+   },
+   {
+    "en": "I haven't seen it that way myself.",
+    "vi": "Bản thân tôi không thấy như vậy.",
+    "ctxVi": "Không đồng ý mà không tranh cãi.",
+    "exEn": "I haven't seen it that way myself; she's been quite supportive with my projects.",
+    "exVi": "Bản thân tôi không thấy vậy; chị ấy khá hỗ trợ các dự án của tôi.",
+    "alt": [
+     "That hasn't been my experience.",
+     "I can only speak for myself."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'MYSELF' để làm rõ đó là trải nghiệm riêng."
+   },
+   {
+    "en": "Maybe it's worth raising that directly with them.",
+    "vi": "Có lẽ nên nói thẳng chuyện đó với họ.",
+    "ctxVi": "Khuyên đối phương giải quyết trực tiếp thay vì bàn tán sau lưng.",
+    "exEn": "Maybe it's worth raising that directly with her; she might not realize the impact.",
+    "exVi": "Có lẽ nên nói thẳng với chị ấy; có thể chị không nhận ra tác động.",
+    "alt": [
+     "Have you thought about talking to them?",
+     "It might be better to take it to them."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Directly' /dəˈrektli/ hoặc /daɪˈrektli/ đều được, nhấn âm hai."
+   },
+   {
+    "en": "Anyway, back to the launch plan.",
+    "vi": "Thôi, quay lại kế hoạch ra mắt.",
+    "ctxVi": "Chuyển chủ đề sang công việc một cách tự nhiên.",
+    "exEn": "Anyway, back to the launch plan: did the vendor confirm the date?",
+    "exVi": "Thôi, quay lại kế hoạch ra mắt: nhà cung cấp đã xác nhận ngày chưa?",
+    "alt": [
+     "Shall we get back to the agenda?",
+     "Let's park that and focus on the deadline."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'Anyway' nhấn âm đầu 'EN', nói nhanh gọn."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "take sides",
+    "vi": "đứng về một phe",
+    "exEn": "I try not to take sides in disputes between teams.",
+    "exVi": "Tôi cố không đứng về phe nào trong tranh chấp giữa các nhóm.",
+    "coll": [
+     "take sides with",
+     "refuse to take sides",
+     "forced to take sides"
+    ],
+    "mistakeVi": "Không nói 'choose side' bỏ 's'; cụm chuẩn là 'take sides'."
+   },
+   {
+    "w": "grapevine",
+    "vi": "tin đồn lan truyền, hệ thống truyền tai",
+    "exEn": "I heard it through the grapevine, so I wouldn't rely on it.",
+    "exVi": "Tôi nghe qua tin đồn nên sẽ không dựa vào nó.",
+    "coll": [
+     "hear it through the grapevine",
+     "the office grapevine",
+     "grapevine rumor"
+    ],
+    "mistakeVi": "Nghĩa đen là giàn nho; trong văn phòng nghĩa là tin đồn truyền miệng."
+   },
+   {
+    "w": "read the room",
+    "vi": "nắm bắt không khí, tình thế",
+    "exEn": "Good leaders know how to read the room before speaking.",
+    "exVi": "Lãnh đạo giỏi biết nắm bắt không khí trước khi phát biểu.",
+    "coll": [
+     "read the room",
+     "fail to read the room",
+     "learn to read the room"
+    ],
+    "mistakeVi": "Không dịch 'đọc căn phòng'; nghĩa là cảm nhận tâm trạng mọi người."
+   },
+   {
+    "w": "diplomatic",
+    "vi": "khéo léo, ngoại giao",
+    "exEn": "She gave a diplomatic answer without criticizing anyone.",
+    "exVi": "Cô ấy trả lời khéo mà không chỉ trích ai.",
+    "coll": [
+     "a diplomatic response",
+     "be diplomatic",
+     "diplomatic about"
+    ],
+    "mistakeVi": "Không phải 'làm ngoại giao nhà nước'; chỉ sự tế nhị trong giao tiếp."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Giờ cà phê, đồng nghiệp Brian muốn Trang đồng tình việc phê phán quản lý mới Elena.",
+   "chars": [
+    "Brian",
+    "Trang"
+   ],
+   "lines": [
+    [
+     "Brian",
+     "Trang, don't you think Elena is completely out of her depth? The whole team is saying it.",
+     "Trang, chị không nghĩ Elena hoàn toàn không đủ sức à? Cả nhóm đang nói vậy."
+    ],
+    [
+     "Trang",
+     "I'd rather not weigh in on that, Brian. I don't have the full picture.",
+     "Tôi không muốn đưa ý kiến, Brian. Tôi không nắm toàn cảnh."
+    ],
+    [
+     "Brian",
+     "Come on, you saw how she handled the client meeting.",
+     "Thôi nào, chị thấy cách cô ấy xử lý buổi họp khách rồi mà."
+    ],
+    [
+     "Trang",
+     "I haven't seen it that way myself. She did ask good questions afterward.",
+     "Bản thân tôi không thấy vậy. Cô ấy đã hỏi những câu rất hay sau đó."
+    ],
+    [
+     "Brian",
+     "I just don't think she respects our experience.",
+     "Tôi chỉ nghĩ cô ấy không tôn trọng kinh nghiệm của chúng ta."
+    ],
+    [
+     "Trang",
+     "Maybe it's worth raising that directly with her. She might not realize how it comes across.",
+     "Có lẽ nên nói thẳng với cô ấy. Cô ấy có thể không nhận ra điều đó gây ấn tượng thế nào."
+    ],
+    [
+     "Brian",
+     "I'd feel awkward doing that.",
+     "Tôi sẽ thấy ngại làm vậy."
+    ],
+    [
+     "Trang",
+     "Understandable. Anyway, back to the launch plan: did the vendor confirm the date?",
+     "Dễ hiểu. Thôi, quay lại kế hoạch ra mắt: nhà cung cấp xác nhận ngày chưa?"
+    ]
+   ],
+   "impt": [
+    "I'd rather not weigh in on that.",
+    "I haven't seen it that way myself.",
+    "Maybe it's worth raising that directly with her."
+   ],
+   "alts": [
+    "I don't want to talk about her -> I'd rather not weigh in",
+    "you are wrong -> I haven't seen it that way myself"
+   ],
+   "notes": [
+    "Không phản bác trực diện; chỉ kể trải nghiệm riêng của mình.",
+    "Chuyển chủ đề bằng 'Anyway' và một câu hỏi việc cụ thể."
+   ]
+  },
+  "listen": {
+   "audio": "I'd rather not weigh in on that. I don't have the full picture.",
+   "options": [
+    "The speaker politely avoids giving an opinion.",
+    "The speaker strongly agrees with the gossip.",
+    "The speaker wants to report the colleague.",
+    "The speaker asks for the full report."
+   ],
+   "why": "'I'd rather not weigh in' là cách lịch sự từ chối đưa ý kiến."
+  },
+  "fill": {
+   "promptEn": "I try not to _____ sides in disputes between teams.",
+   "audio": "I try not to take sides in disputes between teams.",
+   "answer": "take",
+   "alt": [],
+   "why": "Cụm cố định: take sides."
+  },
+  "tr": {
+   "vi": "Đồng nghiệp muốn bạn chê sếp. Hãy nói: tôi không muốn bình luận, tôi không thấy vậy, quay lại việc chính đi.",
+   "answer": "I'd rather not weigh in. I haven't seen it that way myself. Anyway, back to the project.",
+   "alts": [
+    "I'll stay out of it; that hasn't been my experience. Shall we get back to work?",
+    "I can only speak for myself, and I'd rather focus on the deadline."
+   ],
+   "kw": [
+    [
+     "rather not",
+     "stay out",
+     "weigh in"
+    ],
+    [
+     "haven't seen",
+     "experience",
+     "speak for myself"
+    ],
+    [
+     "anyway",
+     "back to",
+     "focus"
+    ]
+   ],
+   "viet": "I don't want comment about boss, I see boss is normal, let's go back working.",
+   "why": "Dùng cụm trung lập tự nhiên thay vì dịch từng từ."
+  },
+  "qa": {
+   "en": "Why is it risky to join in office gossip, even if you agree?",
+   "vi": "Vì sao tham gia buôn chuyện văn phòng là rủi ro, kể cả khi bạn đồng ý?",
+   "answer": "Because words travel, and being labeled as someone who talks behind people's backs can damage your credibility and relationships.",
+   "alts": [
+    "It can come back to bite you, and it erodes trust with the team.",
+    "Gossip spreads fast, and you can't control how your comments are repeated."
+   ],
+   "kw": [
+    [
+     "travel",
+     "spread",
+     "back to bite",
+     "repeat"
+    ],
+    [
+     "trust",
+     "credibility",
+     "reputation",
+     "relationship"
+    ]
+   ],
+   "why": "Nhấn mạnh uy tín và sự lan truyền của lời nói."
+  },
+  "rp": {
+   "roleVi": "Bạn là nhân viên muốn giữ trung lập",
+   "partnerVi": "Đồng nghiệp muốn lôi kéo bạn vào phe",
+   "objVi": "Từ chối khéo, nêu trải nghiệm riêng, chuyển sang việc",
+   "turns": [
+    {
+     "p": "Admit it, the new director has no idea what he's doing.",
+     "pVi": "Thừa nhận đi, giám đốc mới chẳng biết mình đang làm gì.",
+     "goalVi": "Từ chối bình luận",
+     "sug": "I'd rather not weigh in on that; I haven't seen enough to judge.",
+     "kw": [
+      "rather not",
+      "weigh in",
+      "judge"
+     ]
+    },
+    {
+     "p": "So you're on his side, then?",
+     "pVi": "Vậy là bạn đứng về phía ông ta?",
+     "goalVi": "Khẳng định không chọn phe",
+     "sug": "I'm not on anyone's side. I just want the project to succeed. Anyway, shall we review the plan?",
+     "kw": [
+      "side",
+      "project",
+      "anyway"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "A colleague asks you to criticize a manager. Explain how you stay neutral and return to work.",
+   "vi": "Đồng nghiệp muốn bạn chê một quản lý. Nói cách bạn giữ trung lập và quay lại công việc.",
+   "structure": [
+    "1. Từ chối đưa ý kiến",
+    "2. Nêu trải nghiệm riêng",
+    "3. Gợi ý nói trực tiếp",
+    "4. Chuyển về công việc"
+   ],
+   "dur": 40,
+   "answer": "I'd rather not weigh in on that. I haven't seen it that way myself; she's been supportive with my work. Maybe it's worth raising directly with her. Anyway, back to the launch plan, did the vendor confirm?",
+   "kw": [
+    [
+     "rather not",
+     "weigh in",
+     "stay out"
+    ],
+    [
+     "haven't seen",
+     "myself",
+     "experience"
+    ],
+    [
+     "anyway",
+     "back to",
+     "directly"
+    ]
+   ],
+   "criteria": [
+    "Giữ giọng lịch sự",
+    "Không chê bai ai",
+    "Chuyển hướng tự nhiên"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Phản bác trực diện",
+    "wrong": "No, you are wrong, you should not speak about boss.",
+    "right": "I haven't seen it that way myself.",
+    "natural": "That hasn't been my experience, to be honest.",
+    "why": "Phản bác thẳng khiến đối phương mất mặt; nói trải nghiệm riêng nhẹ nhàng hơn."
+   },
+   {
+    "cat": "Từ vựng",
+    "wrong": "I don't want to choose side.",
+    "right": "I don't want to take sides.",
+    "natural": "I'd rather stay neutral on this.",
+    "why": "Cụm đúng là 'take sides' (số nhiều)."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I heard it through the _____, so I wouldn't rely on it.",
+   "vocabOptions": [
+    "grapevine",
+    "hallway",
+    "backdoor",
+    "pipeline"
+   ],
+   "vocabWhy": "'Through the grapevine' nghĩa là nghe qua tin đồn.",
+   "order": [
+    "I'd rather",
+    "not weigh in",
+    "on that;",
+    "I don't have the full picture"
+   ],
+   "orderWhy": "Câu từ chối khéo kèm lý do.",
+   "mcqPrompt": "A colleague insults your manager and asks if you agree. What is the most diplomatic reply?",
+   "mcqOptions": [
+    "I'd rather not weigh in; I haven't seen it that way myself.",
+    "Yes, he is terrible, I totally agree.",
+    "You should not talk like that, it is bad.",
+    "I will tell him what you said."
+   ],
+   "mcqWhy": "Đáp án đúng trung lập, không buộc tội, không hùa theo.",
+   "sit": {
+    "vi": "Đồng nghiệp muốn bạn tham gia nhóm chat chê sếp. Từ chối khéo.",
+    "answer": "Thanks for the invite, but I'd rather stay out of it. I prefer to raise concerns directly.",
+    "alts": [
+     "I'll pass, if you don't mind; I'd rather not be part of that.",
+     "I appreciate it, but I'll stay out of it."
+    ],
+    "kw": [
+     [
+      "thanks",
+      "appreciate",
+      "pass"
+     ],
+     [
+      "stay out",
+      "rather not",
+      "directly"
+     ]
+    ],
+    "why": "Từ chối lịch sự và nêu nguyên tắc cá nhân."
+   }
+  },
+  "final": {
+   "scenarioVi": "Một đồng nghiệp lôi kéo bạn chê quản lý mới trong giờ cà phê.",
+   "en": "Decline to weigh in, share your own experience, suggest talking directly, and steer back to work.",
+   "vi": "Từ chối bình luận, kể trải nghiệm riêng, gợi ý nói trực tiếp và chuyển về công việc.",
+   "dur": 40,
+   "checkpoints": [
+    "Từ chối đưa ý kiến",
+    "Nêu trải nghiệm riêng",
+    "Gợi ý nói trực tiếp",
+    "Chuyển về công việc"
+   ],
+   "kw": [
+    [
+     "rather not",
+     "weigh in",
+     "stay out"
+    ],
+    [
+     "myself",
+     "experience",
+     "haven't seen"
+    ],
+    [
+     "anyway",
+     "back to",
+     "focus"
+    ]
+   ],
+   "rec": [
+    "I'd rather not weigh in on that.",
+    "I haven't seen it that way myself.",
+    "Anyway, back to..."
+   ],
+   "sampleEn": "I'd rather not weigh in on that. I haven't seen it that way myself; she's been quite supportive with my projects. Maybe it's worth raising directly with her. Anyway, back to the launch plan, did the vendor confirm the date?",
+   "sampleVi": "Tôi không muốn đưa ý kiến. Bản thân tôi không thấy vậy; chị ấy khá hỗ trợ dự án của tôi. Có lẽ nên nói thẳng với chị. Thôi, quay lại kế hoạch ra mắt, nhà cung cấp xác nhận ngày chưa?",
+   "criteria": [
+    "Lịch sự, không hùa theo",
+    "Nêu quan điểm cá nhân",
+    "Chuyển hướng tự nhiên"
+   ]
+  }
+ },
+ {
+  "id": "PK_A46",
+  "topic": "TRAVEL",
+  "titleEn": "Pushing Back on a Downgrade",
+  "subtitleVi": "Phản đối bị hạ hạng ghế và đòi bồi thường hợp lý",
+  "minutes": 10,
+  "objectivesVi": [
+   "Nêu quyền lợi đã trả tiền và đề nghị bồi thường rõ ràng",
+   "Giữ giọng cứng rắn nhưng lịch sự với nhân viên",
+   "Hỏi về chính sách, xin xác nhận bằng văn bản"
+  ],
+  "realLifeVi": "Bạn đã mua vé hạng thương gia cho chuyến công tác nhưng bị chuyển xuống hạng phổ thông vì hãng bán quá chỗ.",
+  "outcomeVi": "Bạn nêu quyền lợi, yêu cầu hoàn chênh lệch hoặc phương án thay thế và có xác nhận.",
+  "warm": {
+   "situationVi": "Tại quầy làm thủ tục, nhân viên báo hãng đã hạ hạng ghế của bạn xuống phổ thông.",
+   "qEn": "What would you do if you were downgraded on a flight you had paid extra for?",
+   "qVi": "Bạn sẽ làm gì nếu bị hạ hạng trên chuyến bay đã trả thêm tiền?",
+   "aEn": "I'd stay calm, ask for the policy, and request a refund of the fare difference or another option.",
+   "aVi": "Mình giữ bình tĩnh, hỏi chính sách, và yêu cầu hoàn chênh lệch giá hoặc phương án khác.",
+   "prompts": [
+    "fare difference",
+    "compensation",
+    "in writing"
+   ]
+  },
+  "expr": [
+   {
+    "en": "I booked and paid for business class.",
+    "vi": "Tôi đã đặt và trả tiền hạng thương gia.",
+    "ctxVi": "Khẳng định quyền lợi bằng dữ kiện, không nổi nóng.",
+    "exEn": "I booked and paid for business class three weeks ago, so I'd like to understand the change.",
+    "exVi": "Tôi đặt và trả tiền hạng thương gia ba tuần trước, nên tôi muốn hiểu việc thay đổi.",
+    "alt": [
+     "My ticket is for business class, confirmed and paid.",
+     "I purchased a business class fare."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Booked' đọc /bʊkt/, không đọc 'bú-kết'."
+   },
+   {
+    "en": "What options can you offer me?",
+    "vi": "Các anh/chị có thể đề xuất phương án nào?",
+    "ctxVi": "Chuyển cuộc nói chuyện sang giải pháp.",
+    "exEn": "I understand it wasn't your decision. What options can you offer me?",
+    "exVi": "Tôi hiểu không phải quyết định của anh. Anh có thể đề xuất phương án nào?",
+    "alt": [
+     "What can we do to resolve this?",
+     "Is there an alternative you can arrange?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Lên giọng ở cuối 'me' để mời gọi."
+   },
+   {
+    "en": "I'd expect a refund of the fare difference.",
+    "vi": "Tôi mong được hoàn chênh lệch giá vé.",
+    "ctxVi": "Nêu yêu cầu bồi thường cụ thể.",
+    "exEn": "If I'm moved to economy, I'd expect a refund of the fare difference plus some compensation.",
+    "exVi": "Nếu bị chuyển xuống phổ thông, tôi mong được hoàn chênh lệch giá cùng bồi thường.",
+    "alt": [
+     "I'd like the difference refunded in full.",
+     "I believe I'm entitled to a refund."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'Refund' /ˈriːfʌnd/ danh từ nhấn âm đầu; động từ nhấn âm sau."
+   },
+   {
+    "en": "Could you confirm that in writing?",
+    "vi": "Anh có thể xác nhận bằng văn bản không?",
+    "ctxVi": "Yêu cầu bằng chứng để khiếu nại sau.",
+    "exEn": "Could you confirm the downgrade and refund policy in writing before I board?",
+    "exVi": "Anh có thể xác nhận việc hạ hạng và chính sách hoàn tiền bằng văn bản trước khi tôi lên máy bay không?",
+    "alt": [
+     "Could you email me a confirmation?",
+     "I'd appreciate a written note of this."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "Nối 'confirm that in' thành /kənˈfɜːrm ðæt ɪn/."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "downgrade",
+    "vi": "hạ hạng, bị chuyển xuống hạng thấp",
+    "exEn": "The airline downgraded me without any notice.",
+    "exVi": "Hãng hạ hạng tôi mà không báo trước.",
+    "coll": [
+     "be downgraded",
+     "involuntary downgrade",
+     "seat downgrade"
+    ],
+    "mistakeVi": "Không nói 'down class'; từ đúng là 'downgrade'."
+   },
+   {
+    "w": "overbooked",
+    "vi": "bán quá chỗ",
+    "exEn": "The flight was overbooked, so several passengers were moved.",
+    "exVi": "Chuyến bay bán quá chỗ nên nhiều hành khách bị chuyển.",
+    "coll": [
+     "overbooked flight",
+     "get overbooked",
+     "oversold"
+    ],
+    "mistakeVi": "Không nói 'booked too many'; từ chuẩn 'overbooked' hoặc 'oversold'."
+   },
+   {
+    "w": "compensation",
+    "vi": "bồi thường",
+    "exEn": "I'm entitled to compensation under the airline's policy.",
+    "exVi": "Tôi có quyền được bồi thường theo chính sách của hãng.",
+    "coll": [
+     "claim compensation",
+     "receive compensation",
+     "fair compensation"
+    ],
+    "mistakeVi": "Không dùng 'pay back money'; 'compensation' trang trọng và đúng ngữ cảnh."
+   },
+   {
+    "w": "entitled to",
+    "vi": "có quyền được",
+    "exEn": "Passengers are entitled to a refund if the service is not provided.",
+    "exVi": "Hành khách có quyền được hoàn tiền nếu dịch vụ không được cung cấp.",
+    "coll": [
+     "be entitled to a refund",
+     "entitled to compensation",
+     "legally entitled"
+    ],
+    "mistakeVi": "Không nói 'have right to get'; dùng 'entitled to'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Quang đang làm thủ tục tại sân bay thì nhân viên Hazel báo ghế hạng thương gia của anh bị hạ.",
+   "chars": [
+    "Hazel",
+    "Quang"
+   ],
+   "lines": [
+    [
+     "Hazel",
+     "Mr. Quang, I'm afraid the flight is overbooked, and we've moved you to economy.",
+     "Anh Quang, tiếc là chuyến bay bán quá chỗ và chúng tôi đã chuyển anh xuống phổ thông."
+    ],
+    [
+     "Quang",
+     "I booked and paid for business class. I'd like to understand how this happened.",
+     "Tôi đã đặt và trả tiền hạng thương gia. Tôi muốn hiểu việc này xảy ra thế nào."
+    ],
+    [
+     "Hazel",
+     "I apologize. It was a system decision based on check-in times.",
+     "Tôi xin lỗi. Đó là quyết định của hệ thống dựa trên thời gian làm thủ tục."
+    ],
+    [
+     "Quang",
+     "I understand it wasn't your decision. What options can you offer me?",
+     "Tôi hiểu không phải quyết định của chị. Chị có thể đề xuất phương án nào?"
+    ],
+    [
+     "Hazel",
+     "We can put you on the next flight in business, departing in four hours.",
+     "Chúng tôi có thể xếp anh chuyến kế tiếp hạng thương gia, khởi hành sau bốn tiếng."
+    ],
+    [
+     "Quang",
+     "I have a meeting tomorrow morning, so I need to travel today. If I'm moved to economy, I'd expect a refund of the fare difference plus compensation.",
+     "Tôi có cuộc họp sáng mai nên phải đi hôm nay. Nếu bị chuyển xuống phổ thông, tôi mong được hoàn chênh lệch giá cùng bồi thường."
+    ],
+    [
+     "Hazel",
+     "I can process the refund and add a voucher for the lounge.",
+     "Tôi có thể xử lý hoàn tiền và tặng thêm voucher phòng chờ."
+    ],
+    [
+     "Quang",
+     "Thank you. Could you confirm that in writing before I board?",
+     "Cảm ơn chị. Chị có thể xác nhận bằng văn bản trước khi tôi lên máy bay không?"
+    ]
+   ],
+   "impt": [
+    "I booked and paid for business class.",
+    "What options can you offer me?",
+    "Could you confirm that in writing?"
+   ],
+   "alts": [
+    "You must give me money back -> I'd expect a refund of the fare difference",
+    "this is your mistake -> I understand it wasn't your decision"
+   ],
+   "notes": [
+    "Tách nhân viên khỏi quyết định của hãng để giữ họ về phía bạn.",
+    "Luôn đề nghị phương án cụ thể và xin văn bản xác nhận."
+   ]
+  },
+  "listen": {
+   "audio": "If I'm moved to economy, I'd expect a refund of the fare difference plus some compensation.",
+   "options": [
+    "The speaker requests a refund and compensation for the downgrade.",
+    "The speaker agrees to fly economy for free.",
+    "The speaker wants to upgrade to first class.",
+    "The speaker is canceling the trip."
+   ],
+   "why": "'I'd expect a refund of the fare difference plus compensation' là yêu cầu bồi thường."
+  },
+  "fill": {
+   "promptEn": "Passengers are _____ to a refund if the service is not provided.",
+   "audio": "Passengers are entitled to a refund if the service is not provided.",
+   "answer": "entitled",
+   "alt": [],
+   "why": "'Be entitled to' nghĩa là có quyền được."
+  },
+  "tr": {
+   "vi": "Nói với nhân viên: tôi đã trả tiền hạng thương gia, tôi mong được hoàn chênh lệch giá, và xin xác nhận bằng văn bản.",
+   "answer": "I paid for business class, so I'd expect a refund of the fare difference, and I'd like that confirmed in writing.",
+   "alts": [
+    "I booked business class; I'd like the fare difference refunded, and could you put it in writing?",
+    "I purchased a business fare, so I believe I'm entitled to a refund. Could you email me a confirmation?"
+   ],
+   "kw": [
+    [
+     "paid",
+     "booked",
+     "purchased",
+     "business"
+    ],
+    [
+     "refund",
+     "difference",
+     "entitled"
+    ],
+    [
+     "writing",
+     "email",
+     "confirm"
+    ]
+   ],
+   "viet": "I buy business class, you must return me money different and write paper.",
+   "why": "Cần cấu trúc lịch sự có dữ kiện, yêu cầu, và văn bản xác nhận."
+  },
+  "qa": {
+   "en": "Why is it better to stay calm and polite when complaining at an airport?",
+   "vi": "Vì sao nên bình tĩnh và lịch sự khi phàn nàn ở sân bay?",
+   "answer": "Because the staff member usually has discretion to help, and staying courteous makes them more willing to find a solution.",
+   "alts": [
+    "Being polite gets better results, since agents can often offer upgrades or vouchers.",
+    "Anger rarely helps; a calm, firm tone gets you further."
+   ],
+   "kw": [
+    [
+     "calm",
+     "polite",
+     "courteous",
+     "firm"
+    ],
+    [
+     "solution",
+     "help",
+     "results",
+     "willing"
+    ]
+   ],
+   "why": "Nhân viên có quyền linh hoạt; thái độ lịch sự giúp dễ có giải pháp."
+  },
+  "rp": {
+   "roleVi": "Bạn là hành khách bị hạ hạng",
+   "partnerVi": "Nhân viên quầy sân bay",
+   "objVi": "Nêu quyền lợi, hỏi phương án, yêu cầu hoàn tiền và văn bản",
+   "turns": [
+    {
+     "p": "I'm sorry, there's nothing I can do about the seat change.",
+     "pVi": "Xin lỗi, tôi không thể làm gì về việc đổi ghế.",
+     "goalVi": "Nhấn mạnh quyền lợi và hỏi phương án",
+     "sug": "I booked and paid for business class. What options can you offer me?",
+     "kw": [
+      "booked",
+      "paid",
+      "options"
+     ]
+    },
+    {
+     "p": "We can refund the difference in seven to ten days.",
+     "pVi": "Chúng tôi có thể hoàn chênh lệch trong bảy đến mười ngày.",
+     "goalVi": "Xin văn bản xác nhận",
+     "sug": "That works, provided you can confirm the refund amount in writing before I board.",
+     "kw": [
+      "confirm",
+      "writing",
+      "refund"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe how you would handle being downgraded on a business trip, step by step.",
+   "vi": "Mô tả từng bước bạn xử lý khi bị hạ hạng ghế trong chuyến công tác.",
+   "structure": [
+    "1. Nêu dữ kiện đã đặt và trả",
+    "2. Hỏi phương án",
+    "3. Nêu yêu cầu bồi thường",
+    "4. Xin văn bản xác nhận"
+   ],
+   "dur": 40,
+   "answer": "I'd stay calm and explain that I booked and paid for business class. I'd ask what options they can offer, such as the next flight. If I'm moved to economy, I'd expect a refund of the fare difference plus compensation. Finally, I'd ask them to confirm that in writing.",
+   "kw": [
+    [
+     "booked",
+     "paid",
+     "business"
+    ],
+    [
+     "options",
+     "alternative"
+    ],
+    [
+     "refund",
+     "compensation",
+     "writing"
+    ]
+   ],
+   "criteria": [
+    "Giọng bình tĩnh",
+    "Yêu cầu cụ thể",
+    "Có xác nhận bằng văn bản"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Giọng gay gắt",
+    "wrong": "This is your airline's fault! You are cheating customer!",
+    "right": "I understand it wasn't your decision, but I'd expect compensation.",
+    "natural": "I appreciate your help; I'd like to find a fair resolution.",
+    "why": "Buộc tội làm nhân viên phòng thủ; tách cá nhân khỏi chính sách hãng sẽ hiệu quả hơn."
+   },
+   {
+    "cat": "Từ vựng",
+    "wrong": "My ticket class is down.",
+    "right": "I was downgraded to economy.",
+    "natural": "I've been moved to economy against my booking.",
+    "why": "Dùng 'be downgraded' hoặc 'be moved' thay vì dịch từng từ."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "The flight was _____, so several passengers were moved to economy.",
+   "vocabOptions": [
+    "overbooked",
+    "canceled out",
+    "outbound",
+    "redirected up"
+   ],
+   "vocabWhy": "Overbooked nghĩa là bán nhiều vé hơn số ghế.",
+   "order": [
+    "I booked and paid",
+    "for business class,",
+    "so I'd expect",
+    "a refund of the difference"
+   ],
+   "orderWhy": "Nêu dữ kiện rồi yêu cầu qua 'so I'd expect...'.",
+   "mcqPrompt": "The agent says it's out of her hands. What do you say?",
+   "mcqOptions": [
+    "I understand it wasn't your decision. What options can you offer me?",
+    "Then I will shout until someone helps.",
+    "Fine, I will take the economy seat for nothing.",
+    "Call your manager a liar for me."
+   ],
+   "mcqWhy": "Đáp án đúng giữ thiện chí và chuyển sang giải pháp.",
+   "sit": {
+    "vi": "Nhân viên đề nghị voucher 50 đô. Bạn thấy chưa đủ và yêu cầu xem xét lại.",
+    "answer": "I appreciate the offer, but fifty dollars doesn't reflect the fare difference. Could you check whether a larger refund is possible?",
+    "alts": [
+     "That's a start, but I'd expect the full difference refunded.",
+     "Thank you, but it's below the fare difference; could you escalate this?"
+    ],
+    "kw": [
+     [
+      "appreciate",
+      "thank",
+      "start"
+     ],
+     [
+      "difference",
+      "larger",
+      "full",
+      "escalate"
+     ]
+    ],
+    "why": "Cảm ơn nhưng nêu lý do vì sao chưa đủ."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn bị hạ hạng ghế ở sân bay trước một cuộc họp quan trọng ngày mai.",
+   "en": "State your booking, ask for options, request a refund and compensation, and ask for written confirmation.",
+   "vi": "Nêu việc đã đặt vé, hỏi phương án, yêu cầu hoàn tiền và bồi thường, xin xác nhận văn bản.",
+   "dur": 40,
+   "checkpoints": [
+    "Nêu đã đặt và trả tiền",
+    "Hỏi phương án",
+    "Yêu cầu hoàn tiền và bồi thường",
+    "Xin văn bản xác nhận"
+   ],
+   "kw": [
+    [
+     "booked",
+     "paid",
+     "purchased"
+    ],
+    [
+     "options",
+     "alternative"
+    ],
+    [
+     "refund",
+     "compensation",
+     "writing"
+    ]
+   ],
+   "rec": [
+    "I booked and paid for business class.",
+    "What options can you offer me?",
+    "Could you confirm that in writing?"
+   ],
+   "sampleEn": "I booked and paid for business class, so I'd like to understand the change. What options can you offer me? I have a meeting tomorrow, so I need to fly today. If I'm moved to economy, I'd expect a refund of the fare difference plus compensation. Could you confirm that in writing?",
+   "sampleVi": "Tôi đã đặt và trả tiền hạng thương gia nên muốn hiểu việc thay đổi. Chị có thể đề xuất phương án nào? Tôi có họp ngày mai nên phải bay hôm nay. Nếu bị chuyển xuống phổ thông, tôi mong được hoàn chênh lệch giá cùng bồi thường. Chị xác nhận bằng văn bản được không?",
+   "criteria": [
+    "Dữ kiện rõ",
+    "Giọng cứng rắn lịch sự",
+    "Có yêu cầu cụ thể"
+   ]
+  }
+ }
+]

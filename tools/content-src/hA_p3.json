@@ -1,0 +1,869 @@
+[
+ {
+  "id": "PK_A33",
+  "topic": "OFFICE",
+  "titleEn": "Giving Tough Feedback to a Struggling Teammate",
+  "subtitleVi": "Góp ý khó cho thành viên đang làm chưa tốt",
+  "minutes": 11,
+  "objectivesVi": [
+   "Dùng khung SBI (tình huống, hành vi, tác động) để góp ý không phán xét",
+   "Thể hiện sự quan tâm trước khi nêu vấn đề",
+   "Cùng đặt kế hoạch cải thiện và thời hạn theo dõi"
+  ],
+  "realLifeVi": "Một thành viên mới trong nhóm bạn liên tục nộp việc trễ và sai sót nhỏ; bạn cần nói chuyện 1:1 thẳng thắn nhưng không làm họ mất động lực.",
+  "outcomeVi": "Bạn nêu được ba điều: bạn đã thấy gì, tác động ra sao, và hai bên sẽ làm gì trong 30 ngày tới.",
+  "warm": {
+   "situationVi": "Bạn là quản lý nhóm. Bạn đã hẹn cuộc họp 1:1 với Khoa, thành viên mới, vì chất lượng công việc của bạn ấy chưa đạt kỳ vọng.",
+   "qEn": "What makes a piece of feedback easy or hard to hear?",
+   "qVi": "Điều gì khiến lời góp ý dễ hay khó nghe?",
+   "aEn": "Feedback is easier to hear when it is specific, comes from someone who clearly cares, and is followed by support to improve.",
+   "aVi": "Lời góp ý dễ nghe hơn khi cụ thể, đến từ người thật sự quan tâm, và có hỗ trợ để cải thiện.",
+   "prompts": [
+    "I've noticed that...",
+    "The impact was...",
+    "How can I support you?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "I'd like to talk about something so we can set you up for success.",
+    "vi": "Tôi muốn nói về một việc để giúp bạn thành công hơn.",
+    "ctxVi": "Dùng để mở đầu góp ý khó với giọng xây dựng.",
+    "exEn": "I'd like to talk about something so we can set you up for success in this role.",
+    "exVi": "Tôi muốn nói về một việc để giúp bạn thành công trong vai trò này.",
+    "alt": [
+     "Can we have a candid conversation?",
+     "I want to share some observations to help you grow."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'candid' nhấn âm 1: KAN-did."
+   },
+   {
+    "en": "In the last two sprints, three deliverables came in late, which pushed back the release.",
+    "vi": "Trong hai sprint gần nhất, ba sản phẩm bàn giao bị trễ, khiến bản phát hành bị lùi.",
+    "ctxVi": "Dùng để nêu tình huống và tác động bằng sự việc, không đánh giá tính cách.",
+    "exEn": "In the last two sprints, three deliverables came in late, which pushed back the release.",
+    "exVi": "Trong hai sprint gần nhất, ba sản phẩm bị trễ, khiến bản phát hành lùi lại.",
+    "alt": [
+     "I've noticed that deadlines have slipped recently.",
+     "The pattern I'm seeing is..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'deliverables' nhấn âm 2: di-LIV-ờ-rờ-bồlz."
+   },
+   {
+    "en": "I'm not questioning your ability; I want to understand what's getting in the way.",
+    "vi": "Tôi không nghi ngờ năng lực của bạn; tôi muốn hiểu điều gì đang cản trở.",
+    "ctxVi": "Dùng để giảm phòng thủ và mở lời hỏi nguyên nhân.",
+    "exEn": "I'm not questioning your ability; I want to understand what's getting in the way.",
+    "exVi": "Tôi không nghi ngờ năng lực của bạn; tôi muốn hiểu điều gì đang cản trở.",
+    "alt": [
+     "Help me understand what's making this hard.",
+     "Is there anything blocking you?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'ability' nhấn âm 2: ờ-BIL-ờ-ti."
+   },
+   {
+    "en": "Let's agree on two or three concrete goals and check in again in thirty days.",
+    "vi": "Hãy thống nhất hai hoặc ba mục tiêu cụ thể và kiểm tra lại sau ba mươi ngày.",
+    "ctxVi": "Dùng để chốt kế hoạch cải thiện có thời hạn.",
+    "exEn": "Let's agree on two or three concrete goals and check in again in thirty days.",
+    "exVi": "Hãy thống nhất hai hoặc ba mục tiêu cụ thể và kiểm tra lại sau ba mươi ngày.",
+    "alt": [
+     "What would you like to focus on first?",
+     "Let's set a follow-up for the end of the month."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'concrete' nhấn âm 1: KON-krit."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "deliverable",
+    "vi": "sản phẩm bàn giao",
+    "exEn": "The main deliverable is due on Friday.",
+    "exVi": "Sản phẩm bàn giao chính đến hạn vào thứ Sáu.",
+    "coll": [
+     "key deliverable",
+     "meet a deliverable",
+     "project deliverables"
+    ],
+    "mistakeVi": "Hay dùng 'output' hoặc 'product'; 'deliverable' là biệt ngữ dự án chuẩn."
+   },
+   {
+    "w": "candid",
+    "vi": "thẳng thắn, chân thành",
+    "exEn": "I appreciate your candid feedback.",
+    "exVi": "Tôi trân trọng góp ý thẳng thắn của bạn.",
+    "coll": [
+     "a candid conversation",
+     "be candid",
+     "candid feedback"
+    ],
+    "mistakeVi": "Nhầm 'candid' với 'candy' do phát âm gần giống."
+   },
+   {
+    "w": "expectations",
+    "vi": "kỳ vọng",
+    "exEn": "Let's align on expectations for the next quarter.",
+    "exVi": "Hãy thống nhất kỳ vọng cho quý tới.",
+    "coll": [
+     "meet expectations",
+     "set expectations",
+     "exceed expectations"
+    ],
+    "mistakeVi": "Hay thêm 'the' sai chỗ: 'meet the expectation' thay vì 'meet expectations'."
+   },
+   {
+    "w": "performance review",
+    "vi": "đánh giá hiệu suất",
+    "exEn": "We'll discuss this again at the performance review.",
+    "exVi": "Chúng ta sẽ bàn lại tại buổi đánh giá hiệu suất.",
+    "coll": [
+     "annual performance review",
+     "a performance review meeting",
+     "prepare for a review"
+    ],
+    "mistakeVi": "Nhầm với 'performance' nghĩa biểu diễn; trong công sở là hiệu suất làm việc."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Phương (quản lý) góp ý 1:1 cho Khoa (thành viên mới) về việc trễ hạn.",
+   "chars": [
+    "Phuong",
+    "Khoa"
+   ],
+   "lines": [
+    [
+     "Phuong",
+     "Thanks for making time, Khoa. I'd like to talk about something so we can set you up for success.",
+     "Cảm ơn Khoa đã dành thời gian. Tôi muốn nói về một việc để giúp bạn thành công."
+    ],
+    [
+     "Khoa",
+     "Of course. Is something wrong?",
+     "Dạ. Có chuyện gì không ổn ạ?"
+    ],
+    [
+     "Phuong",
+     "In the last two sprints, three deliverables came in late, which pushed back the release.",
+     "Trong hai sprint gần nhất, ba sản phẩm bàn giao bị trễ, khiến bản phát hành lùi lại."
+    ],
+    [
+     "Khoa",
+     "I'm sorry. I didn't realize it was affecting the whole team.",
+     "Em xin lỗi. Em không nhận ra nó ảnh hưởng cả nhóm."
+    ],
+    [
+     "Phuong",
+     "I'm not questioning your ability. I want to understand what's getting in the way.",
+     "Tôi không nghi ngờ năng lực của bạn. Tôi muốn hiểu điều gì đang cản trở."
+    ],
+    [
+     "Khoa",
+     "Honestly, I'm afraid to ask questions, so I spend hours stuck on small things.",
+     "Thật ra em ngại hỏi nên mất hàng giờ vướng vào những việc nhỏ."
+    ],
+    [
+     "Phuong",
+     "That's useful to know. Questions are welcome here. What if we set a rule: stuck for more than an hour, you ping me?",
+     "Biết vậy rất hữu ích. Ở đây hoan nghênh câu hỏi. Nếu đặt quy tắc: kẹt quá một giờ thì bạn nhắn tôi thì sao?"
+    ],
+    [
+     "Khoa",
+     "That would help a lot. I'll try that.",
+     "Cách đó rất giúp ích. Em sẽ thử."
+    ],
+    [
+     "Phuong",
+     "Let's agree on two concrete goals and check in again in thirty days.",
+     "Hãy thống nhất hai mục tiêu cụ thể và kiểm tra lại sau ba mươi ngày."
+    ],
+    [
+     "Khoa",
+     "Thank you for being straight with me. I appreciate it.",
+     "Cảm ơn chị đã nói thẳng với em. Em trân trọng điều đó."
+    ]
+   ],
+   "impt": [
+    "In the last two sprints, ... came in late.",
+    "I'm not questioning your ability.",
+    "Let's check in again in thirty days."
+   ],
+   "alts": [
+    "You are lazy -> I've noticed that deadlines have slipped",
+    "You must improve -> What would help you get back on track?"
+   ],
+   "notes": [
+    "Nêu sự việc cụ thể, không dùng từ phán xét như 'lazy' hay 'careless'.",
+    "Hỏi nguyên nhân gốc thường lộ ra vấn đề không ngờ, như ngại hỏi."
+   ]
+  },
+  "listen": {
+   "audio": "The work itself is solid; what I'd like to see is more consistency in meeting our agreed deadlines.",
+   "options": [
+    "Quality is good, but deadlines need to be met more reliably.",
+    "The work is bad and deadlines are fine.",
+    "Everything is perfect and no change is needed.",
+    "The speaker wants to fire the employee."
+   ],
+   "why": "'solid' = chất lượng tốt; 'consistency in meeting deadlines' = đều đặn đúng hạn."
+  },
+  "fill": {
+   "promptEn": "I'm not questioning your ability; I want to understand what's getting in the _____.",
+   "audio": "I'm not questioning your ability; I want to understand what's getting in the way.",
+   "answer": "way",
+   "alt": [],
+   "why": "'get in the way' = cản trở."
+  },
+  "tr": {
+   "vi": "Hãy nói với nhân viên rằng hai sản phẩm bàn giao bị trễ, bạn không nghi ngờ năng lực, và muốn hiểu điều gì đang cản trở.",
+   "answer": "Two deliverables came in late. I'm not questioning your ability; I want to understand what's getting in the way.",
+   "alts": [
+    "Two deliverables slipped, and I'd like to understand what's blocking you, not question your ability.",
+    "I've noticed two late deliverables. Help me understand what's making this hard."
+   ],
+   "kw": [
+    [
+     "deliverable",
+     "late",
+     "slipped"
+    ],
+    [
+     "ability",
+     "not questioning",
+     "not doubting"
+    ],
+    [
+     "understand",
+     "getting in the way",
+     "blocking"
+    ]
+   ],
+   "viet": "You are late two time, you are not good, why you always late?",
+   "why": "Câu sai phán xét cá nhân; hãy nêu sự việc và mời họ giải thích."
+  },
+  "qa": {
+   "en": "Is my job at risk?",
+   "vi": "Công việc của em có gặp rủi ro không?",
+   "answer": "I'm not here to threaten you; I want to help you improve. If we both work on a plan, I'm confident we can turn this around.",
+   "alts": [
+    "Not at all right now. This is about setting you up for success.",
+    "This conversation is to support you, and we'll check in again in thirty days."
+   ],
+   "kw": [
+    [
+     "not",
+     "confident",
+     "support",
+     "help"
+    ],
+    [
+     "plan",
+     "check in",
+     "improve",
+     "turn this around"
+    ]
+   ],
+   "why": "Trấn an nhưng không hứa hẹn quá mức."
+  },
+  "rp": {
+   "roleVi": "Bạn là quản lý nhóm",
+   "partnerVi": "Nhân viên mới, ngại và phòng thủ",
+   "objVi": "Góp ý bằng sự việc, hỏi nguyên nhân, đặt kế hoạch",
+   "turns": [
+    {
+     "p": "I thought my work was fine. Is there a problem?",
+     "pVi": "Em tưởng công việc ổn. Có vấn đề gì không?",
+     "goalVi": "Nêu sự việc cụ thể và tác động",
+     "sug": "Your quality is solid, but in the last two sprints three deliverables came in late, which pushed back the release.",
+     "kw": [
+      "solid",
+      "late",
+      "release"
+     ]
+    },
+    {
+     "p": "I'm sorry. I don't know how to fix it.",
+     "pVi": "Em xin lỗi. Em không biết sửa thế nào.",
+     "goalVi": "Hỏi nguyên nhân và đặt mục tiêu",
+     "sug": "Help me understand what's getting in the way, and let's agree on two concrete goals for thirty days.",
+     "kw": [
+      "understand",
+      "goals",
+      "thirty"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Explain how you would give feedback to a teammate whose work is below expectations.",
+   "vi": "Giải thích bạn sẽ góp ý thế nào cho thành viên làm chưa đạt kỳ vọng.",
+   "structure": [
+    "1. Open with care",
+    "2. Describe the behavior and the impact",
+    "3. Ask about obstacles",
+    "4. Agree on goals and a follow-up"
+   ],
+   "dur": 45,
+   "answer": "I'd start by saying I want to set them up for success. Then I'd describe specific examples and their impact, without judging. I'd ask what's getting in the way, listen, and agree on two or three concrete goals with a check-in in thirty days.",
+   "kw": [
+    [
+     "specific",
+     "example",
+     "impact",
+     "behavior"
+    ],
+    [
+     "goals",
+     "check in",
+     "follow-up",
+     "plan"
+    ]
+   ],
+   "criteria": [
+    "Nêu sự việc, không phán xét",
+    "Hỏi nguyên nhân",
+    "Có kế hoạch và thời hạn"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Phán xét tính cách",
+    "wrong": "You are careless and you don't care about the team.",
+    "right": "I've noticed three late deliverables, which affected the team.",
+    "natural": "In the last two sprints, three deliverables came in late.",
+    "why": "Nêu hành vi quan sát được, không gán nhãn tính cách."
+   },
+   {
+    "cat": "Giọng đe dọa",
+    "wrong": "If you don't improve, I will fire you.",
+    "right": "I'd like to help you improve, and we'll check in again in thirty days.",
+    "natural": "Let's agree on goals and see where we are in a month.",
+    "why": "Đe dọa làm giảm động lực; hãy đưa kế hoạch hỗ trợ."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "The main _____ is due on Friday, so please flag any blockers early.",
+   "vocabOptions": [
+    "deliverable",
+    "deliver",
+    "delivery man",
+    "delivering"
+   ],
+   "vocabWhy": "'deliverable' là danh từ nghĩa sản phẩm bàn giao.",
+   "order": [
+    "I'm not questioning",
+    "your ability;",
+    "I want to understand",
+    "what's getting in the way"
+   ],
+   "orderWhy": "Câu mở để giảm phòng thủ trước khi hỏi nguyên nhân.",
+   "mcqPrompt": "Nhân viên im lặng sau khi nghe góp ý. Câu nào giúp họ mở lời?",
+   "mcqOptions": [
+    "How are you feeling about what I've shared? I'd like to hear your side.",
+    "Why don't you say anything?",
+    "Silence means you agree.",
+    "Fine, the meeting is over."
+   ],
+   "mcqWhy": "Mời họ chia sẻ cảm nhận, tạo an toàn tâm lý.",
+   "sit": {
+    "vi": "Nhân viên nói 'Em đã cố hết sức rồi.' Hãy ghi nhận và hỏi cách hỗ trợ.",
+    "answer": "I can see you're putting in effort, and I appreciate that. What kind of support would make the biggest difference?",
+    "alts": [
+     "I appreciate how hard you're trying. What's the biggest blocker right now?",
+     "Thank you for being honest. How can I help?"
+    ],
+    "kw": [
+     [
+      "effort",
+      "appreciate",
+      "trying"
+     ],
+     [
+      "support",
+      "help",
+      "blocker",
+      "difference"
+     ]
+    ],
+    "why": "Ghi nhận nỗ lực rồi hỏi hỗ trợ cụ thể."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn có cuộc họp 1:1 cuối tuần với một thành viên đang tụt hiệu suất.",
+   "en": "Give the feedback: open with care, describe the behavior and impact, and agree a plan.",
+   "vi": "Góp ý: mở đầu quan tâm, nêu hành vi và tác động, và thống nhất kế hoạch.",
+   "dur": 60,
+   "checkpoints": [
+    "Mở đầu với sự quan tâm",
+    "Nêu sự việc cụ thể và tác động",
+    "Hỏi điều gì đang cản trở",
+    "Thống nhất mục tiêu và ngày kiểm tra"
+   ],
+   "kw": [
+    [
+     "success",
+     "help",
+     "support"
+    ],
+    [
+     "late",
+     "deliverable",
+     "impact",
+     "pushed back"
+    ],
+    [
+     "goals",
+     "check in",
+     "thirty days"
+    ]
+   ],
+   "rec": [
+    "I'd like to talk about something so we can set you up for success.",
+    "I'm not questioning your ability.",
+    "Let's check in again in thirty days."
+   ],
+   "sampleEn": "I'd like to talk about something so we can set you up for success. In the last two sprints, three deliverables came in late, which pushed back the release. I'm not questioning your ability; I want to understand what's getting in the way. Let's agree on two concrete goals and check in again in thirty days.",
+   "sampleVi": "Tôi muốn nói về một việc để giúp bạn thành công. Trong hai sprint gần nhất, ba sản phẩm bàn giao bị trễ, khiến bản phát hành lùi lại. Tôi không nghi ngờ năng lực của bạn; tôi muốn hiểu điều gì đang cản trở. Hãy thống nhất hai mục tiêu cụ thể và kiểm tra lại sau ba mươi ngày.",
+   "criteria": [
+    "Nêu sự việc, không gán nhãn",
+    "Giọng quan tâm",
+    "Có kế hoạch theo dõi"
+   ]
+  }
+ },
+ {
+  "id": "PK_A34",
+  "topic": "TRAVEL",
+  "titleEn": "Answering Questions at Secondary Screening",
+  "subtitleVi": "Trả lời bình tĩnh khi bị hỏi thêm ở cửa nhập cảnh",
+  "minutes": 11,
+  "objectivesVi": [
+   "Trả lời ngắn, rõ, trung thực dưới áp lực khi bị hỏi dồn",
+   "Xin nhắc lại hoặc làm rõ câu hỏi một cách lịch sự",
+   "Cung cấp giấy tờ chứng minh mục đích chuyến đi"
+  ],
+  "realLifeVi": "Bạn đến sân bay ở nước ngoài để dự hội nghị, nhưng bị đưa sang phòng kiểm tra bổ sung để hỏi thêm về mục đích và nơi ở.",
+  "outcomeVi": "Bạn trả lời được câu hỏi về mục đích, thời gian ở, nơi ở, tài chính một cách bình tĩnh, và đưa ra giấy tờ khi được yêu cầu.",
+  "warm": {
+   "situationVi": "Bạn vừa hạ cánh ở Toronto. Nhân viên nhập cảnh nhìn hộ chiếu một lúc lâu rồi mời bạn sang một quầy khác.",
+   "qEn": "How do you stay calm when someone asks you many questions in a formal setting?",
+   "qVi": "Bạn giữ bình tĩnh thế nào khi bị hỏi nhiều câu trong bối cảnh trang trọng?",
+   "aEn": "I breathe slowly, answer only what is asked, and keep my documents ready. If I don't understand, I politely ask them to repeat.",
+   "aVi": "Mình thở chậm, chỉ trả lời điều được hỏi, và chuẩn bị sẵn giấy tờ. Nếu không hiểu, mình lịch sự xin họ nhắc lại.",
+   "prompts": [
+    "The purpose of my visit is...",
+    "I'll be staying at...",
+    "I have the documents here..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I'm here to attend a three-day conference, and I'm flying back on the twelfth.",
+    "vi": "Tôi đến để dự hội nghị ba ngày, và tôi bay về vào ngày mười hai.",
+    "ctxVi": "Dùng để nêu mục đích và thời gian ở bằng một câu gọn.",
+    "exEn": "I'm here to attend a three-day conference, and I'm flying back on the twelfth.",
+    "exVi": "Tôi đến dự hội nghị ba ngày, và bay về vào ngày mười hai.",
+    "alt": [
+     "The purpose of my visit is business.",
+     "I'm here for work, and I'll return on the twelfth."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'conference' nhấn âm 1: KON-fờ-rờns."
+   },
+   {
+    "en": "I'll be staying at the Maple Hotel; I have the confirmation right here.",
+    "vi": "Tôi sẽ ở khách sạn Maple; tôi có xác nhận đặt phòng ngay đây.",
+    "ctxVi": "Dùng khi trả lời về nơi ở và đưa giấy tờ.",
+    "exEn": "I'll be staying at the Maple Hotel; I have the confirmation right here.",
+    "exVi": "Tôi sẽ ở khách sạn Maple; tôi có xác nhận ngay đây.",
+    "alt": [
+     "Here is my booking, if you'd like to see it.",
+     "My accommodation is already paid."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'confirmation' nhấn âm 3: kon-fờ-MEI-shờn."
+   },
+   {
+    "en": "Sorry, could you repeat the question? I want to make sure I answer accurately.",
+    "vi": "Xin lỗi, anh có thể nhắc lại câu hỏi được không? Tôi muốn trả lời chính xác.",
+    "ctxVi": "Dùng khi nghe không rõ, tránh đoán bừa trong bối cảnh nghiêm túc.",
+    "exEn": "Sorry, could you repeat the question? I want to make sure I answer accurately.",
+    "exVi": "Xin lỗi, anh nhắc lại câu hỏi được không? Tôi muốn trả lời chính xác.",
+    "alt": [
+     "Could you rephrase that, please?",
+     "I didn't quite catch that; could you say it again?"
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'accurately' nhấn âm 1: AK-yờ-rờt-li."
+   },
+   {
+    "en": "My employer is covering the costs, and I also have a return ticket and sufficient funds.",
+    "vi": "Công ty tôi chi trả chi phí, và tôi cũng có vé khứ hồi và đủ tiền.",
+    "ctxVi": "Dùng để trả lời về tài chính và chứng minh sẽ về nước.",
+    "exEn": "My employer is covering the costs, and I also have a return ticket and sufficient funds.",
+    "exVi": "Công ty chi trả chi phí, và tôi cũng có vé khứ hồi và đủ tiền.",
+    "alt": [
+     "I have a return flight booked and enough funds for the trip.",
+     "The company is sponsoring my trip."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'sufficient' nhấn âm 2: sờ-FI-shờnt."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "purpose of visit",
+    "vi": "mục đích chuyến đi",
+    "exEn": "What is the purpose of your visit?",
+    "exVi": "Mục đích chuyến đi của anh là gì?",
+    "coll": [
+     "state the purpose of your visit",
+     "business or leisure",
+     "purpose of travel"
+    ],
+    "mistakeVi": "Hay trả lời 'I come to...' thay vì 'I'm here to...'."
+   },
+   {
+    "w": "return ticket",
+    "vi": "vé khứ hồi/ vé về",
+    "exEn": "Do you have a return ticket?",
+    "exVi": "Anh có vé về không?",
+    "coll": [
+     "a return flight",
+     "onward ticket",
+     "proof of return"
+    ],
+    "mistakeVi": "Hay nói 'back ticket'; đúng là 'return ticket' hoặc 'round-trip'."
+   },
+   {
+    "w": "itinerary",
+    "vi": "lịch trình chi tiết",
+    "exEn": "I can show you my itinerary on my phone.",
+    "exVi": "Tôi có thể cho anh xem lịch trình trên điện thoại.",
+    "coll": [
+     "a detailed itinerary",
+     "share the itinerary",
+     "travel itinerary"
+    ],
+    "mistakeVi": "Phát âm 'ai-TIN-ờ-re-ri', hay đọc 'i-ti-ne-ra-ri'."
+   },
+   {
+    "w": "accommodation",
+    "vi": "chỗ ở",
+    "exEn": "My accommodation is booked for five nights.",
+    "exVi": "Chỗ ở của tôi đã đặt cho năm đêm.",
+    "coll": [
+     "book accommodation",
+     "proof of accommodation",
+     "temporary accommodation"
+    ],
+    "mistakeVi": "Viết sai 'accomodation' (thiếu m); đúng là hai c, hai m."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Khôi (khách Việt dự hội nghị) trả lời nhân viên nhập cảnh Canada ở khu kiểm tra bổ sung.",
+   "chars": [
+    "Khoi",
+    "Officer"
+   ],
+   "lines": [
+    [
+     "Officer",
+     "Please take a seat, sir. I have a few more questions. What is the purpose of your visit?",
+     "Mời ông ngồi. Tôi có thêm vài câu hỏi. Mục đích chuyến đi của ông là gì?"
+    ],
+    [
+     "Khoi",
+     "I'm here to attend a three-day conference, and I'm flying back on the twelfth.",
+     "Tôi đến dự hội nghị ba ngày, và tôi bay về vào ngày mười hai."
+    ],
+    [
+     "Officer",
+     "Who is organizing the conference, and who is paying for your trip?",
+     "Ai tổ chức hội nghị, và ai chi trả cho chuyến đi của ông?"
+    ],
+    [
+     "Khoi",
+     "Sorry, could you repeat the first part? I want to make sure I answer accurately.",
+     "Xin lỗi, ông nhắc lại phần đầu được không? Tôi muốn trả lời chính xác."
+    ],
+    [
+     "Officer",
+     "Of course. Who organizes the event, and who covers your expenses?",
+     "Tất nhiên. Ai tổ chức sự kiện, và ai chi trả cho ông?"
+    ],
+    [
+     "Khoi",
+     "The Asia Tech Forum organizes it. My employer is covering the costs, and I also have a return ticket and sufficient funds.",
+     "Diễn đàn Asia Tech tổ chức. Công ty tôi chi trả chi phí, và tôi cũng có vé khứ hồi và đủ tiền."
+    ],
+    [
+     "Officer",
+     "Where will you be staying?",
+     "Ông sẽ ở đâu?"
+    ],
+    [
+     "Khoi",
+     "I'll be staying at the Maple Hotel; I have the confirmation right here, along with my itinerary.",
+     "Tôi sẽ ở khách sạn Maple; tôi có xác nhận ngay đây, cùng lịch trình."
+    ],
+    [
+     "Officer",
+     "Thank you. Everything looks in order. Enjoy your stay.",
+     "Cảm ơn ông. Mọi thứ có vẻ ổn. Chúc ông ở lại vui vẻ."
+    ]
+   ],
+   "impt": [
+    "I'm here to attend...",
+    "I have the confirmation right here.",
+    "Could you repeat the question?"
+   ],
+   "alts": [
+    "I come for meeting -> I'm here to attend a conference",
+    "I have no problem -> Everything is in order; here are my documents"
+   ],
+   "notes": [
+    "Trả lời ngắn và đúng trọng tâm; thêm thông tin thừa có thể gây nghi ngờ.",
+    "Xin nhắc lại là chuyện bình thường và tốt hơn đoán sai câu hỏi."
+   ]
+  },
+  "listen": {
+   "audio": "Do you have proof that you intend to leave the country before your visa expires?",
+   "options": [
+    "Can you show evidence that you will go home in time?",
+    "Do you want to extend your visa?",
+    "Where did you buy your visa?",
+    "Are you planning to work here?"
+   ],
+   "why": "'proof that you intend to leave' = bằng chứng sẽ rời đi, thường là vé về hoặc lịch trình."
+  },
+  "fill": {
+   "promptEn": "I'm here to _____ a three-day conference and I'm flying back on the twelfth.",
+   "audio": "I'm here to attend a three-day conference and I'm flying back on the twelfth.",
+   "answer": "attend",
+   "alt": [
+    "join",
+    "go to"
+   ],
+   "why": "'attend a conference' là collocation chuẩn."
+  },
+  "tr": {
+   "vi": "Hãy nói với nhân viên nhập cảnh rằng bạn đến dự hội nghị ba ngày, công ty chi trả, và bạn có vé khứ hồi.",
+   "answer": "I'm here to attend a three-day conference. My employer is covering the costs, and I have a return ticket.",
+   "alts": [
+    "I'm visiting for a three-day conference, paid for by my company, and I have a return flight.",
+    "The purpose of my visit is a three-day conference; my company pays, and I have a return ticket."
+   ],
+   "kw": [
+    [
+     "conference",
+     "attend",
+     "business"
+    ],
+    [
+     "employer",
+     "company",
+     "covering",
+     "paid"
+    ],
+    [
+     "return",
+     "ticket",
+     "flight"
+    ]
+   ],
+   "viet": "I come here for join meeting, my company pay money, I have ticket go back.",
+   "why": "Dùng 'I'm here to attend', 'my employer is covering'; tránh động từ 'come for join'."
+  },
+  "qa": {
+   "en": "Have you ever been refused entry to any country?",
+   "vi": "Ông đã bao giờ bị từ chối nhập cảnh vào nước nào chưa?",
+   "answer": "No, never. I have traveled to several countries for work and have always complied with the visa conditions.",
+   "alts": [
+    "No, I haven't. I have a clean travel record.",
+    "Never. I always follow the visa rules."
+   ],
+   "kw": [
+    [
+     "no",
+     "never",
+     "haven't"
+    ],
+    [
+     "complied",
+     "follow",
+     "record",
+     "visa"
+    ]
+   ],
+   "why": "Trả lời trung thực, ngắn, không cung cấp thêm thông tin không được hỏi."
+  },
+  "rp": {
+   "roleVi": "Bạn là khách dự hội nghị",
+   "partnerVi": "Nhân viên nhập cảnh nghiêm túc, hỏi dồn",
+   "objVi": "Trả lời mục đích, nơi ở, tài chính, đưa giấy tờ",
+   "turns": [
+    {
+     "p": "What exactly will you be doing here for five days?",
+     "pVi": "Chính xác ông sẽ làm gì ở đây trong năm ngày?",
+     "goalVi": "Nêu mục đích và lịch trình ngắn",
+     "sug": "I'm here to attend a conference for three days, and I'll spend the remaining days sightseeing before I fly back.",
+     "kw": [
+      "attend",
+      "conference",
+      "sightseeing"
+     ]
+    },
+    {
+     "p": "Can you show me proof of your accommodation and return ticket?",
+     "pVi": "Ông cho tôi xem bằng chứng chỗ ở và vé về được không?",
+     "goalVi": "Đưa giấy tờ lịch sự",
+     "sug": "Certainly. Here is my hotel confirmation and my return ticket for the twelfth.",
+     "kw": [
+      "confirmation",
+      "return",
+      "ticket"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe a trip abroad you took, including its purpose, where you stayed, and when you returned.",
+   "vi": "Mô tả một chuyến đi nước ngoài: mục đích, nơi ở, và ngày về.",
+   "structure": [
+    "1. Purpose of the trip",
+    "2. Dates and duration",
+    "3. Accommodation",
+    "4. Return arrangement"
+   ],
+   "dur": 45,
+   "answer": "I traveled to Singapore for a three-day conference. I stayed at a hotel near the venue, which my company had booked, and I flew back on the twelfth with a return ticket I had purchased in advance.",
+   "kw": [
+    [
+     "conference",
+     "trip",
+     "visit",
+     "purpose"
+    ],
+    [
+     "hotel",
+     "stay",
+     "accommodation"
+    ]
+   ],
+   "criteria": [
+    "Trả lời đủ ý, ngắn gọn",
+    "Dùng 'I'm here to' / 'I stayed at' đúng",
+    "Nói rõ ngày về"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Động từ sai",
+    "wrong": "I come here for join the meeting.",
+    "right": "I'm here to attend a conference.",
+    "natural": "I'm here for a three-day business conference.",
+    "why": "'for + V' sai; dùng 'to + V' hoặc 'for + danh từ'."
+   },
+   {
+    "cat": "Thừa thông tin",
+    "wrong": "I think maybe I want to work here a little if I can, I don't know.",
+    "right": "I'm here only for the conference and I'll return on the twelfth.",
+    "natural": "Just the conference, and I fly back on the twelfth.",
+    "why": "Trả lời mơ hồ gây nghi ngờ; hãy trả lời rõ, trung thực và ngắn."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I can show you my _____ on my phone, including the hotel and the conference schedule.",
+   "vocabOptions": [
+    "itinerary",
+    "journey list",
+    "travel line",
+    "plan paper"
+   ],
+   "vocabWhy": "'itinerary' là lịch trình chuyến đi.",
+   "order": [
+    "I'm here to attend",
+    "a three-day conference",
+    "and I'm flying back",
+    "on the twelfth"
+   ],
+   "orderWhy": "Câu nêu mục đích và ngày về.",
+   "mcqPrompt": "Nhân viên nói 'How much cash are you carrying?' Câu nào đúng cách?",
+   "mcqOptions": [
+    "About five hundred dollars, and I also have a credit card.",
+    "I don't know, maybe a lot.",
+    "None of your business.",
+    "Why do you ask?"
+   ],
+   "mcqWhy": "Trả lời trung thực, cụ thể, hợp tác.",
+   "sit": {
+    "vi": "Bạn nghe không rõ câu hỏi của nhân viên. Hãy xin nhắc lại lịch sự.",
+    "answer": "I'm sorry, I didn't quite catch that. Could you say it again, please?",
+    "alts": [
+     "Sorry, could you repeat the question? I want to answer accurately.",
+     "Pardon me, could you rephrase that?"
+    ],
+    "kw": [
+     [
+      "sorry",
+      "pardon",
+      "excuse"
+     ],
+     [
+      "repeat",
+      "again",
+      "rephrase",
+      "catch"
+     ]
+    ],
+    "why": "Xin nhắc lại khi không chắc là cách đúng, tránh đoán bừa."
+   }
+  },
+  "final": {
+   "scenarioVi": "Nhân viên nhập cảnh hỏi bạn về mục đích, chỗ ở và tài chính chỉ trong một phút.",
+   "en": "Answer as if at secondary screening: purpose, duration, accommodation, funds, and return plan.",
+   "vi": "Trả lời như đang ở khu kiểm tra bổ sung: mục đích, thời gian, chỗ ở, tài chính, kế hoạch về.",
+   "dur": 60,
+   "checkpoints": [
+    "Nêu mục đích chuyến đi",
+    "Nêu thời gian và ngày về",
+    "Nêu chỗ ở và đưa giấy tờ",
+    "Nêu ai chi trả và tiền dự phòng"
+   ],
+   "kw": [
+    [
+     "attend",
+     "visit",
+     "here to",
+     "purpose"
+    ],
+    [
+     "staying",
+     "hotel",
+     "accommodation"
+    ],
+    [
+     "return",
+     "back",
+     "flying"
+    ]
+   ],
+   "rec": [
+    "I'm here to attend...",
+    "I'll be staying at...",
+    "I have a return ticket and sufficient funds."
+   ],
+   "sampleEn": "I'm here to attend a three-day conference organized by the Asia Tech Forum. I'll be staying at the Maple Hotel; I have the confirmation right here. My employer is covering the costs, and I also have a return ticket for the twelfth and sufficient funds. I'm happy to show you my itinerary if you'd like.",
+   "sampleVi": "Tôi đến dự hội nghị ba ngày do Asia Tech Forum tổ chức. Tôi ở khách sạn Maple; tôi có xác nhận ngay đây. Công ty chi trả chi phí, và tôi có vé khứ hồi ngày mười hai và đủ tiền. Tôi sẵn sàng cho ông xem lịch trình nếu cần.",
+   "criteria": [
+    "Trả lời ngắn, trung thực",
+    "Có đưa giấy tờ",
+    "Giọng bình tĩnh, hợp tác"
+   ]
+  }
+ }
+]

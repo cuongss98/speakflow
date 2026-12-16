@@ -1,0 +1,527 @@
+[
+ {
+  "id": "nn_b06",
+  "topic": "BUSINESS",
+  "titleEn": "Trade Show Intro",
+  "titleVi": "Tự giới thiệu với khách tại hội chợ",
+  "tag": "Trực tiếp · Khách tham quan vội · Nhờ vả",
+  "partner": "Visitor (Ms. Clark)",
+  "minutes": 5,
+  "contextVi": "Bạn đứng ở gian hàng hội chợ, khách đi ngang rất vội. Bạn có khoảng 3 câu để giới thiệu công ty và xin danh thiếp. Mẹo: nói tên, công ty, sản phẩm, rồi hỏi một câu mở.",
+  "phrases": [
+   {
+    "en": "Hi, I'm Nam from Viet Tex Company.",
+    "vi": "Chào, tôi là Nam đến từ công ty Việt Tex.",
+    "noteVi": "'I'm… from…' là mẫu giới thiệu chuẩn.",
+    "tipVi": "'Company' đọc KUM-pə-ni, không đọc 'com-pa-ny'.",
+    "focus": [
+     "from",
+     "company"
+    ]
+   },
+   {
+    "en": "We make high-quality cotton shirts.",
+    "vi": "Chúng tôi sản xuất áo sơ mi cotton chất lượng cao.",
+    "noteVi": "Dùng 'make' hoặc 'produce'; tránh 'we do shirts'.",
+    "tipVi": "'Quality' đọc KWOL-ə-ti.",
+    "focus": [
+     "make",
+     "quality"
+    ]
+   },
+   {
+    "en": "May I have your business card?",
+    "vi": "Cho tôi xin danh thiếp của chị được không?",
+    "noteVi": "'Business card' là danh thiếp; 'May I' lịch sự.",
+    "tipVi": "'Business' đọc BIZ-nəs, bỏ âm giữa.",
+    "focus": [
+     "business",
+     "card"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello. What does your company do?",
+    "aiVi": "Xin chào. Công ty bạn làm gì?",
+    "you": "Hi, I'm Nam from Viet Tex Company. We make cotton shirts.",
+    "alt": "Nice to meet you. We produce shirts for export.",
+    "kw": [
+     "nam",
+     "company",
+     "make",
+     "cotton",
+     "shirts",
+     "export"
+    ],
+    "tipVi": "Đi thẳng vào sản phẩm khi khách vội."
+   },
+   {
+    "ai": "Interesting. Where do you sell them?",
+    "aiVi": "Thú vị đấy. Bạn bán ở đâu?",
+    "you": "We sell to Japan and Europe. The quality is very good.",
+    "alt": "Mostly Japan and Korea. Would you like to see a sample?",
+    "kw": [
+     "sell",
+     "japan",
+     "europe",
+     "quality",
+     "sample",
+     "korea"
+    ],
+    "tipVi": "Mời xem mẫu là cách giữ khách ở lại gian hàng."
+   },
+   {
+    "ai": "I like it. I have a meeting now.",
+    "aiVi": "Tôi thích đấy. Giờ tôi có cuộc họp rồi.",
+    "you": "No problem. May I have your business card?",
+    "alt": "Here is my card. Can I send you our catalog?",
+    "kw": [
+     "problem",
+     "card",
+     "business",
+     "catalog",
+     "send",
+     "may"
+    ],
+    "tipVi": "Xin danh thiếp bằng hai tay là phép lịch sự bạn mang theo từ văn hóa Á Đông."
+   }
+  ],
+  "freeEn": "Introduce yourself and your company to a visitor at a trade show in three short sentences.",
+  "freeVi": "Giới thiệu bản thân và công ty với khách tại hội chợ bằng ba câu ngắn trong 60 giây.",
+  "key": [
+   [
+    "I'm… from…",
+    "Tôi là… đến từ…"
+   ],
+   [
+    "We make…",
+    "Chúng tôi sản xuất…"
+   ],
+   [
+    "May I have your card?",
+    "Cho tôi xin danh thiếp?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b07",
+  "topic": "TRAVEL",
+  "titleEn": "Lost in the Old Quarter",
+  "titleVi": "Chỉ đường cho khách Tây ở phố cổ",
+  "tag": "Trực tiếp · Du khách thân thiện · Nhờ vả",
+  "partner": "Tourist (Emma)",
+  "minutes": 5,
+  "contextVi": "Một du khách nước ngoài bị lạc ở phố cổ Hà Nội và hỏi đường tới hồ Hoàn Kiếm. Bạn cần dùng trái/phải/đi thẳng và hướng dẫn băng qua đường giữa dòng xe máy. Mẹo: chia đường đi thành từng bước ngắn.",
+  "phrases": [
+   {
+    "en": "Go straight, then turn left.",
+    "vi": "Đi thẳng, rồi rẽ trái.",
+    "noteVi": "'Turn left' là rẽ trái; đừng nói 'go left' khi muốn rẽ.",
+    "tipVi": "'Straight' đọc /streɪt/, cụm 'str' nói liền.",
+    "focus": [
+     "straight",
+     "left"
+    ]
+   },
+   {
+    "en": "It's about five minutes on foot.",
+    "vi": "Đi bộ khoảng năm phút.",
+    "noteVi": "'On foot' tự nhiên hơn 'by walking'.",
+    "tipVi": "'Minutes' đọc MIN-its, hai âm tiết.",
+    "focus": [
+     "minutes",
+     "foot"
+    ]
+   },
+   {
+    "en": "Cross the street slowly. The motorbikes will go around you.",
+    "vi": "Băng qua đường thật chậm. Xe máy sẽ tránh bạn.",
+    "noteVi": "Mẹo văn hóa: đi chậm và đều; dùng 'motorbikes' thay vì 'motors'.",
+    "tipVi": "'Cross' kết thúc bằng /s/ rõ ràng.",
+    "focus": [
+     "cross",
+     "slowly"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Excuse me, how do I get to Hoan Kiem Lake?",
+    "aiVi": "Xin lỗi, tôi đến hồ Hoàn Kiếm bằng cách nào?",
+    "you": "Go straight, then turn left at the corner.",
+    "alt": "It's near. Walk straight and turn left.",
+    "kw": [
+     "straight",
+     "turn",
+     "left",
+     "corner",
+     "walk",
+     "near"
+    ],
+    "tipVi": "Dùng mốc dễ thấy như 'corner' giúp khách nhớ đường."
+   },
+   {
+    "ai": "Is it far from here?",
+    "aiVi": "Chỗ đó có xa không?",
+    "you": "No, it's about five minutes on foot.",
+    "alt": "Not far. Just a short walk.",
+    "kw": [
+     "five",
+     "minutes",
+     "foot",
+     "far",
+     "short",
+     "walk"
+    ],
+    "tipVi": "'Not far' là cách trả lời ngắn gọn, thân thiện."
+   },
+   {
+    "ai": "There are so many motorbikes. How do I cross?",
+    "aiVi": "Xe máy nhiều quá. Tôi qua đường thế nào?",
+    "you": "Walk slowly. Don't stop. The motorbikes will go around you.",
+    "alt": "Just cross slowly and keep walking.",
+    "kw": [
+     "walk",
+     "slowly",
+     "stop",
+     "motorbikes",
+     "cross",
+     "around"
+    ],
+    "tipVi": "Người Việt quen qua đường kiểu này, hãy nhắc khách 'don't run'."
+   }
+  ],
+  "freeEn": "A tourist asks you how to get to a famous place near you. Give simple directions.",
+  "freeVi": "Một du khách hỏi đường đến địa điểm nổi tiếng gần bạn. Hãy chỉ đường đơn giản trong 60 giây.",
+  "key": [
+   [
+    "Turn left at the corner.",
+    "Rẽ trái ở góc đường."
+   ],
+   [
+    "It's five minutes on foot.",
+    "Đi bộ năm phút."
+   ],
+   [
+    "Cross the street slowly.",
+    "Băng qua đường thật chậm."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b08",
+  "topic": "TRAVEL",
+  "titleEn": "Early Check-in",
+  "titleVi": "Nhận phòng sớm",
+  "tag": "Trực tiếp · Lễ tân bận · Nhờ vả",
+  "partner": "Hotel receptionist (Linh)",
+  "minutes": 5,
+  "contextVi": "Bạn đến khách sạn lúc 9 giờ sáng sau chuyến bay đêm nhưng giờ nhận phòng là 14 giờ. Bạn xin nhận sớm hoặc gửi hành lý. Nút thắt: nhờ mà không nài nỉ, và có phương án B là gửi hành lý.",
+  "phrases": [
+   {
+    "en": "I have a reservation under Minh.",
+    "vi": "Tôi có đặt phòng dưới tên Minh.",
+    "noteVi": "'Under + tên' là cách nói chuẩn khi check-in.",
+    "tipVi": "'Reservation' nhấn âm 'vay': rez-er-VAY-shən.",
+    "focus": [
+     "reservation",
+     "under"
+    ]
+   },
+   {
+    "en": "Is early check-in possible?",
+    "vi": "Tôi nhận phòng sớm được không?",
+    "noteVi": "Ngắn, lịch sự. Tránh 'Can I go in the room now?'.",
+    "tipVi": "'Possible' nhấn âm đầu: POS-ə-bəl.",
+    "focus": [
+     "early",
+     "possible"
+    ]
+   },
+   {
+    "en": "Could I leave my luggage here?",
+    "vi": "Tôi gửi hành lý ở đây được không?",
+    "noteVi": "'Luggage' không có dạng số nhiều 'luggages'.",
+    "tipVi": "'Luggage' đọc LUG-ij.",
+    "focus": [
+     "leave",
+     "luggage"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Good morning. How can I help you?",
+    "aiVi": "Chào buổi sáng. Tôi giúp gì được cho anh?",
+    "you": "Hi, I have a reservation under Minh. I arrived early.",
+    "alt": "Good morning. I booked a room under Minh.",
+    "kw": [
+     "reservation",
+     "minh",
+     "booked",
+     "room",
+     "arrived",
+     "early"
+    ],
+    "tipVi": "Nói tên đặt phòng trước để lễ tân tìm nhanh."
+   },
+   {
+    "ai": "Check-in is at two p.m. The room isn't ready.",
+    "aiVi": "Giờ nhận phòng là 2 giờ chiều. Phòng chưa sẵn sàng.",
+    "you": "I see. Is early check-in possible?",
+    "alt": "I'm very tired. Could you check if any room is ready?",
+    "kw": [
+     "early",
+     "possible",
+     "tired",
+     "ready",
+     "check",
+     "room"
+    ],
+    "tipVi": "Nêu lý do ngắn (tired) giúp lễ tân thông cảm hơn."
+   },
+   {
+    "ai": "Not yet, sorry. I can keep your bags.",
+    "aiVi": "Chưa được, xin lỗi anh. Tôi có thể giữ hành lý giúp anh.",
+    "you": "That would be great. Could I leave my luggage here?",
+    "alt": "Yes, please. When can I check in?",
+    "kw": [
+     "great",
+     "leave",
+     "luggage",
+     "bags",
+     "check",
+     "please"
+    ],
+    "tipVi": "'That would be great' đồng ý nhẹ nhàng, thân thiện."
+   }
+  ],
+  "freeEn": "You arrive at a hotel too early. Ask for early check-in or leave your luggage.",
+  "freeVi": "Bạn đến khách sạn quá sớm. Hãy xin nhận phòng sớm hoặc gửi hành lý trong 60 giây.",
+  "key": [
+   [
+    "I have a reservation under…",
+    "Tôi có đặt phòng dưới tên…"
+   ],
+   [
+    "Is early check-in possible?",
+    "Nhận phòng sớm được không?"
+   ],
+   [
+    "Could I leave my luggage here?",
+    "Tôi gửi hành lý ở đây được không?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b09",
+  "topic": "TRAVEL",
+  "titleEn": "Grab Stop Here",
+  "titleVi": "Bảo tài xế Grab dừng đúng chỗ",
+  "tag": "Trực tiếp · Tài xế gián tiếp · Nhờ vả",
+  "partner": "Grab driver (Mr. Hung)",
+  "minutes": 4,
+  "contextVi": "Tài xế Grab chạy quá điểm đến của bạn trong một con đường đông. Bạn cần nói 'Please stop here' và nhờ quay đầu. Mẹo: nói sớm và rõ, dùng 'Could you…' để lịch sự.",
+  "phrases": [
+   {
+    "en": "Could you stop here, please?",
+    "vi": "Anh dừng ở đây giúp tôi nhé?",
+    "noteVi": "'Stop here' ngắn gọn; thêm 'please' để nhẹ nhàng.",
+    "tipVi": "'Stop' đọc /stɒp/, cụm 'st' nói liền.",
+    "focus": [
+     "stop",
+     "here"
+    ]
+   },
+   {
+    "en": "Oh, we passed my place.",
+    "vi": "Ôi, mình đi quá nhà tôi rồi.",
+    "noteVi": "'Passed' là đi qua; tự nhiên hơn 'You went too far'.",
+    "tipVi": "'Passed' đọc /pæst/.",
+    "focus": [
+     "passed",
+     "place"
+    ]
+   },
+   {
+    "en": "Can you turn around, please?",
+    "vi": "Anh quay đầu giúp tôi nhé?",
+    "noteVi": "'Turn around' là quay đầu xe.",
+    "tipVi": "'Turn around' nối thành 'tur-nə-round'.",
+    "focus": [
+     "turn",
+     "around"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "I'm going to the end of the street, okay?",
+    "aiVi": "Tôi chạy tới cuối đường nhé?",
+    "you": "Sorry, could you stop here, please?",
+    "alt": "Please stop here. This is my place.",
+    "kw": [
+     "stop",
+     "here",
+     "please",
+     "sorry",
+     "could",
+     "place"
+    ],
+    "tipVi": "Nói ngay khi thấy sắp quá điểm."
+   },
+   {
+    "ai": "Oh, this is the wrong place?",
+    "aiVi": "Ồ, chỗ này sai à?",
+    "you": "No, but we passed my building. It's behind us.",
+    "alt": "We passed it. It's the blue building behind us.",
+    "kw": [
+     "passed",
+     "building",
+     "behind",
+     "blue",
+     "wrong",
+     "place"
+    ],
+    "tipVi": "Dùng 'behind us' để chỉ vị trí phía sau."
+   },
+   {
+    "ai": "Sorry. Do you want me to turn around?",
+    "aiVi": "Xin lỗi. Anh muốn tôi quay đầu không?",
+    "you": "Yes, please. Or I can walk. It's only fifty meters.",
+    "alt": "That's okay. I'll get out here and walk. Thanks!",
+    "kw": [
+     "turn",
+     "around",
+     "walk",
+     "meters",
+     "okay",
+     "thanks"
+    ],
+    "tipVi": "Đưa lựa chọn khác giúp tài xế khỏi khó xử khi đường đông."
+   }
+  ],
+  "freeEn": "Your driver goes past your destination. Tell him politely to stop or turn around.",
+  "freeVi": "Tài xế đi quá điểm đến. Hãy nói lịch sự để họ dừng hoặc quay đầu trong 60 giây.",
+  "key": [
+   [
+    "Could you stop here?",
+    "Anh dừng ở đây được không?"
+   ],
+   [
+    "We passed my place.",
+    "Mình đi quá chỗ tôi rồi."
+   ],
+   [
+    "Can you turn around?",
+    "Anh quay đầu được không?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b10",
+  "topic": "TRAVEL",
+  "titleEn": "Lost Phone at the Hotel",
+  "titleVi": "Báo mất điện thoại",
+  "tag": "Trực tiếp · Nhân viên khách sạn thân thiện · Nhờ vả",
+  "partner": "Hotel staff (Hoa)",
+  "minutes": 5,
+  "contextVi": "Bạn quên điện thoại ở nhà hàng của khách sạn và quay lại tìm. Bạn cần tả đồ vật (màu, hãng, ốp lưng) và để lại số liên lạc. Nút thắt: mô tả đồ vật đơn giản mà đủ rõ.",
+  "phrases": [
+   {
+    "en": "I think I left my phone here.",
+    "vi": "Tôi nghĩ mình để quên điện thoại ở đây.",
+    "noteVi": "'Left' = để quên. Đừng nói 'I forgot my phone' khi hỏi người khác.",
+    "tipVi": "'Left' đọc /left/, âm cuối 't' nhẹ.",
+    "focus": [
+     "left",
+     "phone"
+    ]
+   },
+   {
+    "en": "It's a black phone with a red case.",
+    "vi": "Đó là điện thoại màu đen, ốp lưng đỏ.",
+    "noteVi": "Màu + vật + 'with' + đặc điểm. Rất tự nhiên.",
+    "tipVi": "'Black' và 'case' đều có âm cuối rõ.",
+    "focus": [
+     "black",
+     "case"
+    ]
+   },
+   {
+    "en": "Please call me if you find it.",
+    "vi": "Nếu tìm thấy xin gọi cho tôi.",
+    "noteVi": "'Call me if…' ngắn gọn, thể hiện nhờ vả lịch sự.",
+    "tipVi": "'Call me' nối thành 'ko-mi'.",
+    "focus": [
+     "call",
+     "find"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello. Can I help you?",
+    "aiVi": "Xin chào. Tôi giúp gì được cho bạn?",
+    "you": "Yes, please. I think I left my phone in the restaurant.",
+    "alt": "Excuse me, I lost my phone. I had dinner here.",
+    "kw": [
+     "left",
+     "phone",
+     "restaurant",
+     "lost",
+     "dinner",
+     "please"
+    ],
+    "tipVi": "Nêu nơi bạn nghĩ đã để quên."
+   },
+   {
+    "ai": "What does it look like?",
+    "aiVi": "Điện thoại trông thế nào?",
+    "you": "It's a black phone with a red case.",
+    "alt": "It's a small black phone. The case is red.",
+    "kw": [
+     "black",
+     "phone",
+     "red",
+     "case",
+     "small",
+     "with"
+    ],
+    "tipVi": "Tả màu và đặc điểm dễ nhận ra."
+   },
+   {
+    "ai": "Let me check. Can I have your phone number?",
+    "aiVi": "Để tôi kiểm tra. Cho tôi số điện thoại của bạn được không?",
+    "you": "Sure. It's zero nine one, two three four, five six seven.",
+    "alt": "Yes. Please call me if you find it.",
+    "kw": [
+     "number",
+     "call",
+     "find",
+     "zero",
+     "nine",
+     "sure"
+    ],
+    "tipVi": "Đọc số điện thoại theo nhóm 3-3-3, chậm rãi."
+   }
+  ],
+  "freeEn": "You lost something at a hotel. Describe it and leave your phone number.",
+  "freeVi": "Bạn đánh mất đồ ở khách sạn. Hãy tả đồ vật và để lại số điện thoại trong 60 giây.",
+  "key": [
+   [
+    "I think I left my phone here.",
+    "Tôi nghĩ mình để quên điện thoại ở đây."
+   ],
+   [
+    "It's black with a red case.",
+    "Nó màu đen, ốp lưng đỏ."
+   ],
+   [
+    "Please call me if you find it.",
+    "Nếu tìm thấy xin gọi tôi."
+   ]
+  ]
+ }
+]

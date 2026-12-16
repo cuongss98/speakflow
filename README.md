@@ -19,3 +19,6 @@
 1. Cài **Android Studio** (tự động cài Android SDK 35 & Gradle).
 2. Mở thư mục `D:\dev\speakflow-android`.
 3. Chờ Gradle sync xong → nhấn **Run ▶** hoặc **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+
+## Gói tình huống mở rộng
+150 tình huống "Nói nhanh" và 150 bài "Học" (50 mỗi nhóm Cơ bản / Trung cấp / Nâng cao) nằm trong `assets/scenarios/` và `assets/academy/lessons_pack_*.json`. Nguồn spec ở `tools/content-src/`, dựng lại bằng `node tools/build-scenario-packs.js`. Xem mục 16 của `docs/SPEAKING_ACADEMY_DELIVERABLES.md`.

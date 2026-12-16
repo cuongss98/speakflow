@@ -1,0 +1,97 @@
+[
+{
+"id":"nn_i16","topic":"SOCIAL","titleEn":"Roommate Noise Complaint","titleVi":"Phàn nàn tiếng ồn với bạn cùng phòng",
+"tag":"Trực tiếp · Bạn cùng phòng thân thiện · Phàn nàn",
+"partner":"Roommate (Jake)","minutes":6,
+"contextVi":"Jake bạn cùng phòng người Mỹ hay mở nhạc to đến một giờ sáng trong khi bạn phải dậy sớm đi làm. Bạn ngại nói vì sợ mất tình bạn. Hãy chọn lúc bình tĩnh, nêu việc cụ thể, nói ảnh hưởng với bạn và đề xuất giờ yên tĩnh.",
+"phrases":[
+{"en":"Do you have a minute? There's something I'd like to talk about.","vi":"Bạn có rảnh chút không? Mình có chuyện muốn nói.","noteVi":"Xin phép trước giúp đối phương sẵn sàng nghe. Tránh bất ngờ \"You are too noisy!\".","tipVi":"\"Minute\" /ˈmɪnɪt/; nhấn \"something\".","focus":["minute","talk about"]},
+{"en":"The music has been pretty loud after midnight, and I'm having trouble sleeping.","vi":"Nhạc khá to sau nửa đêm và mình khó ngủ.","noteVi":"Nêu sự việc cụ thể và ảnh hưởng, không phán xét tính cách.","tipVi":"\"Midnight\" nhấn âm đầu: MID-night; \"trouble\" /ˈtrʌbl/.","focus":["loud","trouble sleeping"]},
+{"en":"Could we agree on quiet hours after eleven on weeknights?","vi":"Mình thống nhất giờ yên tĩnh sau mười một giờ các đêm trong tuần được không?","noteVi":"Đề xuất quy tắc chung để cả hai cùng tuân thủ.","tipVi":"\"Weeknights\" nhấn âm đầu; \"eleven\" nhấn âm 2.","focus":["quiet hours","weeknights"]}
+],
+"turns":[
+{"ai":"Hey! What's up? You look a bit serious.","aiVi":"Jake: Này! Có chuyện gì vậy? Trông bạn hơi nghiêm túc.","you":"Do you have a minute? There's something I'd like to talk about, nothing major.","alt":"Got a second? I wanted to chat about something small.","kw":["minute","talk","something","second","chat","nothing major","small"],"tipVi":"Trấn an \"nothing major\" để Jake bớt phòng thủ."},
+{"ai":"Sure. Is everything okay?","aiVi":"Được. Mọi chuyện ổn chứ?","you":"The music has been pretty loud after midnight, and I'm having trouble sleeping before work.","alt":"I've noticed the music is quite loud late at night, and it's keeping me awake.","kw":["music","loud","midnight","trouble","sleeping","work","awake"],"tipVi":"Nói việc cụ thể, không dùng \"always\" hay \"never\"."},
+{"ai":"Oh, I'm so sorry. I didn't realize. I'll turn it down.","aiVi":"Ồ xin lỗi nhé. Mình không nhận ra. Mình sẽ vặn nhỏ lại.","you":"Thanks, I appreciate that. Could we agree on quiet hours after eleven on weeknights?","alt":"No worries. Maybe headphones after eleven on weeknights would work for us both.","kw":["thanks","appreciate","quiet hours","eleven","weeknights","headphones","agree"],"tipVi":"Cảm ơn rồi chốt luôn một quy tắc rõ ràng."}
+],
+"freeEn":"Your roommate plays loud music late at night. Politely raise the issue and suggest a solution.",
+"freeVi":"Bạn cùng phòng mở nhạc to vào ban đêm. Hãy lịch sự nêu vấn đề và đề xuất giải pháp.",
+"key":[["Do you have a minute?","Bạn có rảnh chút không?"],["I'm having trouble sleeping.","Mình đang khó ngủ."],["Could we agree on quiet hours?","Mình thống nhất giờ yên tĩnh được không?"]]
+},
+{
+"id":"nn_i17","topic":"SOCIAL","titleEn":"Declining a Wedding Invitation","titleVi":"Từ chối thiệp cưới",
+"tag":"Nhắn tin · Đồng nghiệp thân thiện · Từ chối khéo",
+"partner":"Colleague (Linh)","minutes":5,
+"contextVi":"Linh mời bạn dự đám cưới vào Chủ nhật tuần sau, nhưng cùng ngày đó nhà bạn có tiệc mừng thọ ông bà. Người Việt coi trọng việc dự cưới nên từ chối khó. Hãy cảm ơn, nêu lý do ngắn gọn, chúc mừng và hẹn gặp bù.",
+"phrases":[
+{"en":"Thank you so much for inviting me. I'm really honored.","vi":"Cảm ơn bạn rất nhiều vì đã mời mình. Mình thật sự rất vinh dự.","noteVi":"Mở đầu bằng cảm ơn giúp từ chối nghe ấm áp.","tipVi":"\"Honored\" /ˈɒnəd/; chữ \"h\" câm.","focus":["inviting","honored"]},
+{"en":"Unfortunately, I have a family event that day and I won't be able to make it.","vi":"Tiếc là hôm đó nhà mình có việc gia đình nên mình không thể đến được.","noteVi":"\"Make it\" nghĩa là có mặt. Lý do ngắn là đủ, không cần giải thích dài.","tipVi":"\"Make it\" nối thành \"may-kit\"; nhấn \"unfortunately\".","focus":["unfortunately","make it"]},
+{"en":"Please send my warmest congratulations to you both. Let's celebrate together soon!","vi":"Gửi lời chúc mừng nồng ấm đến hai bạn. Mình sớm đi ăn mừng nhé!","noteVi":"Chúc mừng và hẹn gặp bù thể hiện bạn vẫn trân trọng.","tipVi":"\"Congratulations\" nhấn âm 3: con-grat-yu-LAY-shuns.","focus":["congratulations","celebrate"]}
+],
+"turns":[
+{"ai":"Hi! I'm getting married on the 20th. Would you like to come to the wedding?","aiVi":"Linh: Chào! Mình sẽ cưới vào ngày 20. Bạn đến dự đám cưới nhé?","you":"Congratulations, Linh! Thank you so much for inviting me. I'm really honored.","alt":"That's wonderful news! I'm so touched that you thought of me.","kw":["congratulations","thank","inviting","honored","wonderful","touched","news"],"tipVi":"Chúc mừng trước, trả lời sau."},
+{"ai":"It's on Sunday at six in the evening. Can you make it?","aiVi":"Chủ nhật lúc sáu giờ tối. Bạn đến được không?","you":"Unfortunately, I have a family event that day, so I won't be able to make it.","alt":"I'm so sorry, but we have my grandparents' birthday party that evening.","kw":["unfortunately","family","event","able","make it","sorry","grandparents"],"tipVi":"Nói \"won't be able to\" lịch sự hơn \"can't\"."},
+{"ai":"Oh, that's a shame. I understand, though.","aiVi":"Ồ, tiếc quá. Nhưng mình hiểu.","you":"Thank you for understanding. Please send my warmest wishes, and let's celebrate together soon!","alt":"I really appreciate it. I'll give you a gift at work, and let's have dinner soon.","kw":["understanding","wishes","celebrate","together","soon","gift","dinner"],"tipVi":"Hẹn gặp bù để tình bạn vẫn ấm."}
+],
+"freeEn":"You cannot attend a wedding. Decline warmly, give a short reason, and show you still care.",
+"freeVi":"Bạn không thể dự đám cưới. Hãy từ chối ấm áp, nêu lý do ngắn và cho thấy bạn vẫn quan tâm.",
+"key":[["Thank you so much for inviting me.","Cảm ơn bạn rất nhiều vì đã mời mình."],["I won't be able to make it.","Mình không thể đến được."],["Let's celebrate together soon!","Sớm ăn mừng cùng nhau nhé!"]]
+},
+{
+"id":"nn_i18","topic":"BUSINESS","titleEn":"Port Delay Update","titleVi":"Báo lô hàng chậm vì kẹt cảng",
+"tag":"Gọi điện · Đối tác nhập khẩu vội · Thương lượng",
+"partner":"Impatient importer (Mr. Carter)","minutes":7,
+"contextVi":"Lô gạo xuất sang Úc bị kẹt ở cảng Cát Lái do tắc nghẽn, dự kiến chậm năm ngày. Khách nhập khẩu đang vội vì kệ hàng sắp trống. Hãy báo tin sớm, giải thích nguyên nhân khách quan và thương lượng ngày giao mới cùng hỗ trợ thay thế.",
+"phrases":[
+{"en":"I'm calling about your shipment. Unfortunately, it's going to be about five days late.","vi":"Tôi gọi về lô hàng của ông. Rất tiếc là sẽ chậm khoảng năm ngày.","noteVi":"Vào thẳng vấn đề với người vội. \"Shipment\" dùng cho hàng vận chuyển.","tipVi":"\"Shipment\" /ˈʃɪpmənt/; nhấn \"late\".","focus":["shipment","late"]},
+{"en":"Heavy congestion at the port is the cause, and it's outside our control.","vi":"Nguyên nhân là tắc nghẽn nặng ở cảng, ngoài tầm kiểm soát của chúng tôi.","noteVi":"Nêu nguyên nhân khách quan. \"Congestion\" thường dùng cho cảng, giao thông.","tipVi":"\"Congestion\" /kənˈdʒestʃən/; nhấn âm 2.","focus":["congestion","control"]},
+{"en":"To make up for it, we can ship a partial batch by air at our cost.","vi":"Để bù lại, chúng tôi có thể gửi một phần lô bằng đường hàng không, chi phí do chúng tôi chịu.","noteVi":"Đưa phương án bù để giữ khách. \"Partial\" là một phần.","tipVi":"\"Partial\" nhấn âm đầu: PAR-shul.","focus":["partial","cost"]}
+],
+"turns":[
+{"ai":"Carter speaking. I'm in a hurry, so give me the short version. Is my rice on time?","aiVi":"Carter nghe. Tôi đang vội nên nói ngắn gọn. Gạo của tôi có đúng hạn không?","you":"I'll be brief. Unfortunately, your shipment is going to be about five days late.","alt":"Short answer: no. It's delayed by roughly five days, and I wanted to tell you right away.","kw":["brief","shipment","late","delayed","five days","unfortunately","tell"],"tipVi":"Câu trả lời đầu tiên phải là sự thật."},
+{"ai":"Five days! What on earth happened?","aiVi":"Năm ngày! Chuyện quái gì xảy ra vậy?","you":"Heavy congestion at the port. It's outside our control, but we're tracking it daily.","alt":"The port is badly backed up. We can't speed it up, but we're monitoring it closely.","kw":["congestion","port","control","tracking","daily","backed up","monitoring"],"tipVi":"Nêu nguyên nhân rồi nói bạn đang theo dõi để tạo tin cậy."},
+{"ai":"My shelves will be empty by then. What are you going to do about it?","aiVi":"Kệ hàng của tôi sẽ trống trước đó. Bạn định làm gì?","you":"To make up for it, we can ship a partial batch by air at our cost. Would that help?","alt":"We could air-freight two pallets at our expense, and the rest follows by sea. Does that work?","kw":["make up","partial","batch","air","cost","pallets","expense","help"],"tipVi":"Đề xuất có chi phí cụ thể thể hiện thiện chí."}
+],
+"freeEn":"You must tell a customer that their order will be late because of a port delay. Explain the cause and offer a fair solution.",
+"freeVi":"Bạn phải báo khách đơn hàng sẽ trễ vì kẹt cảng. Hãy giải thích nguyên nhân và đưa ra giải pháp hợp lý.",
+"key":[["Unfortunately, it's going to be late.","Rất tiếc là sẽ bị chậm."],["It's outside our control.","Việc đó ngoài tầm kiểm soát của chúng tôi."],["To make up for it, we can…","Để bù lại, chúng tôi có thể…"]]
+},
+{
+"id":"nn_i19","topic":"BUSINESS","titleEn":"Zalo Quote Follow-up","titleVi":"Nhắn Zalo xin giảm giá đơn hàng lớn",
+"tag":"Nhắn tin · Nhà cung cấp giao tiếp gián tiếp · Thương lượng",
+"partner":"Fabric supplier (Ms. Chen)","minutes":6,
+"contextVi":"Bạn nhập vải số lượng lớn từ nhà cung cấp Đài Loan qua Zalo. Báo giá hiện cao hơn ngân sách, mà chị Chen thường trả lời vòng vo như \"We will see\". Hãy nhắn tin lịch sự, nêu số lượng và cam kết đặt hàng thường xuyên để xin giảm giá, rồi hỏi rõ deadline trả lời.",
+"phrases":[
+{"en":"Thank you for the quote. We're keen to work with you, but the price is above our budget.","vi":"Cảm ơn chị đã gửi báo giá. Chúng tôi rất muốn hợp tác nhưng giá vượt ngân sách.","noteVi":"Bày tỏ thiện chí trước khi thương lượng. \"Quote\" là báo giá.","tipVi":"\"Quote\" /kwəʊt/; nhấn \"keen\" và \"budget\".","focus":["quote","budget"]},
+{"en":"If we order 5,000 meters per month, would you consider a better rate?","vi":"Nếu chúng tôi đặt 5.000 mét mỗi tháng, chị có cân nhắc giá tốt hơn không?","noteVi":"Dùng số lượng làm đòn bẩy. \"Would you consider\" lịch sự hơn \"Give me discount\".","tipVi":"\"Consider\" nhấn âm 2: con-SI-der.","focus":["consider","rate"]},
+{"en":"Could you let us know by Friday? We need to confirm with our team.","vi":"Chị cho chúng tôi biết trước thứ Sáu được không? Chúng tôi cần xác nhận với đội.","noteVi":"Hỏi rõ hạn trả lời để tránh \"We will see\" kéo dài.","tipVi":"\"Confirm\" nhấn âm 2; \"Friday\" /ˈfraɪdeɪ/.","focus":["let us know","confirm"]}
+],
+"turns":[
+{"ai":"Hello. Here is our price: six dollars per meter. It is a very good price.","aiVi":"Ms. Chen: Xin chào. Giá của chúng tôi là sáu đô một mét. Đây là mức giá rất tốt.","you":"Thank you for the quote. We're keen to work with you, but the price is above our budget.","alt":"Thanks for sending this. We'd love to proceed, but it's a bit higher than we planned.","kw":["quote","keen","budget","price","love","higher","planned"],"tipVi":"Nhắn ngắn, tránh viết như thư dài."},
+{"ai":"Our quality is high. It is difficult to lower the price.","aiVi":"Chất lượng của chúng tôi cao. Rất khó để giảm giá.","you":"We understand. If we order 5,000 meters per month, would you consider a better rate?","alt":"Of course. What if we commit to a monthly volume of 5,000 meters? Could the price improve?","kw":["understand","5,000","meters","month","consider","rate","volume","price"],"tipVi":"Đưa ra con số cam kết cụ thể."},
+{"ai":"We will see. I need to discuss it.","aiVi":"Chúng tôi sẽ xem xét. Tôi cần bàn lại.","you":"That sounds good. Could you let us know by Friday? We need to confirm with our team.","alt":"No problem. When do you think you can get back to us? We'd like to decide this week.","kw":["sounds good","let us know","friday","confirm","team","get back","week"],"tipVi":"Lịch sự nhưng cần mốc thời gian rõ ràng."}
+],
+"freeEn":"You want a lower price from a supplier. Thank them, explain your budget, offer a larger order, and ask when they can reply.",
+"freeVi":"Bạn muốn nhà cung cấp giảm giá. Hãy cảm ơn, nêu ngân sách, đề xuất đơn lớn hơn và hỏi khi nào họ trả lời được.",
+"key":[["The price is above our budget.","Giá vượt ngân sách của chúng tôi."],["Would you consider a better rate?","Chị có cân nhắc giá tốt hơn không?"],["Could you let us know by Friday?","Chị cho biết trước thứ Sáu được không?"]]
+},
+{
+"id":"nn_i20","topic":"OFFICE","titleEn":"Hybrid Schedule Request","titleVi":"Xin làm việc tại nhà hai ngày mỗi tuần",
+"tag":"Họp online · Sếp khó tính · Thương lượng",
+"partner":"Strict manager (Ms. Patel)","minutes":6,
+"contextVi":"Mỗi ngày bạn mất ba tiếng kẹt xe từ Thủ Đức vào quận 1. Bạn muốn xin làm tại nhà hai ngày mỗi tuần, nhưng sếp coi trọng việc có mặt ở văn phòng. Hãy nói lợi ích cho công việc, đề xuất thử một tháng và cam kết chỉ số kết quả.",
+"phrases":[
+{"en":"I'd like to propose working from home two days a week.","vi":"Tôi muốn đề xuất làm việc tại nhà hai ngày mỗi tuần.","noteVi":"\"Propose\" nghe chuyên nghiệp hơn \"I want\". Nêu rõ số ngày cụ thể.","tipVi":"\"Propose\" nhấn âm 2: pro-POSE.","focus":["propose","two days"]},
+{"en":"My commute takes three hours a day, and I could use that time to focus on deep work.","vi":"Việc đi lại mất ba tiếng mỗi ngày, và tôi có thể dùng thời gian đó để tập trung làm việc.","noteVi":"Chuyển lợi ích cá nhân thành lợi ích cho công ty. \"Commute\" là đi làm hằng ngày.","tipVi":"\"Commute\" /kəˈmjuːt/; nhấn âm 2.","focus":["commute","focus"]},
+{"en":"Could we try it for one month and review the results together?","vi":"Mình thử một tháng rồi cùng đánh giá kết quả được không?","noteVi":"Đề xuất thử nghiệm giúp sếp bớt rủi ro.","tipVi":"\"Review\" nhấn âm 2: re-VIEW.","focus":["trial","review"]}
+],
+"turns":[
+{"ai":"You asked for a few minutes. What's this about?","aiVi":"Ms. Patel: Bạn xin vài phút. Chuyện gì vậy?","you":"I'd like to propose working from home two days a week, if possible.","alt":"I wanted to discuss a hybrid schedule, with two days a week at home.","kw":["propose","working from home","two days","week","hybrid","schedule","discuss"],"tipVi":"Nói ngay đề xuất, không vòng vo."},
+{"ai":"I prefer having the team in the office. How would that help the company?","aiVi":"Tôi thích cả nhóm có mặt ở văn phòng. Điều đó giúp ích gì cho công ty?","you":"My commute takes three hours a day. I could use that time to focus and finish reports faster.","alt":"I lose about three hours commuting. At home, I'd get more done and be less tired.","kw":["commute","three hours","focus","reports","faster","tired","productive"],"tipVi":"Dẫn con số để thuyết phục người thực dụng."},
+{"ai":"I'm not convinced. What if the team can't reach you?","aiVi":"Tôi chưa tin. Nếu nhóm không liên lạc được bạn thì sao?","you":"I'll stay online during core hours and join all meetings. Could we try it for a month and review it?","alt":"I'll be reachable on Teams all day. Let's do a one-month trial and check the results together.","kw":["online","core hours","meetings","month","review","trial","reachable","results"],"tipVi":"Giải quyết đúng nỗi lo của sếp."}
+],
+"freeEn":"Ask your manager for a flexible work arrangement. Explain the benefit to the company and suggest a trial.",
+"freeVi":"Xin sếp cho sắp xếp làm việc linh hoạt. Hãy nói lợi ích cho công ty và đề xuất chạy thử.",
+"key":[["I'd like to propose working from home…","Tôi muốn đề xuất làm việc tại nhà…"],["My commute takes three hours a day.","Việc đi làm của tôi mất ba tiếng mỗi ngày."],["Could we try it for a month?","Mình thử một tháng được không?"]]
+}
+]
