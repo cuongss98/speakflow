@@ -1,0 +1,97 @@
+[
+{
+"id":"nn_i06","topic":"TRAVEL","titleEn":"Flight Cancelled","titleVi":"Chuyến bay bị hủy",
+"tag":"Khẩn cấp · Nhân viên quầy vội · Phàn nàn",
+"partner":"Overwhelmed airline agent (Linda)","minutes":6,
+"contextVi":"Chuyến bay về Hà Nội bị hủy, quầy hãng bay đông nghịt và nhân viên rất vội. Bạn có cuộc họp quan trọng sáng mai. Hãy giữ bình tĩnh, nói rõ vấn đề, yêu cầu đổi vé sớm nhất và hỏi về bồi thường hoặc chỗ ở.",
+"phrases":[
+{"en":"I understand it's a busy day, but my flight has been cancelled and I need to get to Hanoi tonight.","vi":"Tôi hiểu hôm nay quầy rất bận, nhưng chuyến bay của tôi bị hủy và tối nay tôi cần đến Hà Nội.","noteVi":"Thể hiện đồng cảm rồi vào việc chính giúp nhân viên hợp tác hơn. Tránh \"You must solve it now\".","tipVi":"Nhấn \"cancelled\" và \"tonight\"; \"has been\" đọc nhanh /əz bɪn/.","focus":["cancelled","tonight"]},
+{"en":"What's the earliest flight you can put me on?","vi":"Chuyến sớm nhất bạn xếp cho tôi là chuyến nào?","noteVi":"\"Put me on\" là cách nói chuẩn khi đổi chuyến. Tránh \"Give me another ticket\".","tipVi":"\"Earliest\" /ˈɜːliəst/; lên giọng cuối câu hỏi.","focus":["earliest","flight"]},
+{"en":"Is the airline able to cover a hotel or any compensation for the delay?","vi":"Hãng có hỗ trợ khách sạn hoặc bồi thường nào cho việc chậm trễ này không?","noteVi":"\"Cover\" nghĩa là chi trả. Hỏi \"Is the airline able to…\" lịch sự hơn \"You must pay\".","tipVi":"\"Compensation\" nhấn âm 3: com-pen-SAY-shun.","focus":["cover","compensation"]}
+],
+"turns":[
+{"ai":"Next, please. How can I help you?","aiVi":"Linda: Mời người tiếp theo. Tôi giúp gì được cho bạn?","you":"Hi, my flight to Hanoi was cancelled, and I need to be there tonight for an important meeting.","alt":"Hello, I've just heard flight 217 is cancelled. I have to get to Hanoi by tonight.","kw":["flight","cancelled","hanoi","tonight","meeting","important","need"],"tipVi":"Nói số chuyến bay và mục đích gọn trong một câu."},
+{"ai":"I'm sorry, all of today's flights are full. I can rebook you for tomorrow morning.","aiVi":"Xin lỗi, tất cả chuyến hôm nay đã hết chỗ. Tôi có thể đổi cho bạn sang sáng mai.","you":"I understand, but is there anything on the waiting list or with a partner airline tonight?","alt":"Tomorrow is too late for me. Could you check standby or another carrier?","kw":["waiting list","standby","partner","airline","tonight","carrier","check"],"tipVi":"Đưa ra lựa chọn cụ thể để nhân viên dễ tìm giải pháp."},
+{"ai":"I can put you on standby, but nothing is guaranteed. We can offer a meal voucher.","aiVi":"Tôi xếp bạn vào danh sách chờ được, nhưng không đảm bảo. Chúng tôi có phiếu ăn.","you":"Thank you. If I have to stay overnight, can the airline cover a hotel as well?","alt":"I appreciate that. Would the airline provide a hotel if I can't get on a flight?","kw":["hotel","cover","overnight","airline","provide","stay","compensation"],"tipVi":"Cảm ơn trước khi hỏi thêm quyền lợi."}
+],
+"freeEn":"Your flight is cancelled. Explain your situation to the airline staff and ask for a new flight and any support.",
+"freeVi":"Chuyến bay của bạn bị hủy. Hãy trình bày tình huống với nhân viên hãng bay và yêu cầu đổi chuyến cùng hỗ trợ khác.",
+"key":[["I need to get to… tonight.","Tôi cần đến… trong tối nay."],["What's the earliest flight you can put me on?","Chuyến sớm nhất bạn xếp cho tôi là chuyến nào?"],["Can the airline cover a hotel?","Hãng có chi trả khách sạn không?"]]
+},
+{
+"id":"nn_i07","topic":"TRAVEL","titleEn":"Hotel Room Is Not as Advertised","titleVi":"Phòng khách sạn không giống ảnh quảng cáo",
+"tag":"Trực tiếp · Lễ tân thân thiện · Phàn nàn",
+"partner":"Front desk clerk (Tuan)","minutes":6,
+"contextVi":"Bạn đặt phòng view biển ở Nha Trang nhưng cửa sổ lại nhìn ra bãi xe. Người Việt hay ngại làm phiền nên chịu đựng. Hãy nói rõ bạn đã đặt gì, so sánh với thực tế và đề nghị đổi phòng.",
+"phrases":[
+{"en":"I booked an ocean-view room, but this one faces the parking lot.","vi":"Tôi đã đặt phòng view biển nhưng phòng này nhìn ra bãi xe.","noteVi":"Nêu sự thật: đặt gì, nhận gì. \"Faces\" tự nhiên hơn \"looks to\".","tipVi":"\"Ocean-view\" nhấn \"O\" và \"view\"; \"parking lot\" nhấn \"park\".","focus":["booked","faces"]},
+{"en":"Would it be possible to move me to a room that matches my booking?","vi":"Có thể đổi cho tôi sang phòng đúng như đã đặt không?","noteVi":"\"Would it be possible\" lịch sự mà vẫn rõ yêu cầu.","tipVi":"\"Possible\" nhấn âm đầu: POS-si-ble.","focus":["possible","matches"]},
+{"en":"If there's nothing available tonight, could we arrange a discount for the difference?","vi":"Nếu tối nay không còn phòng, mình giảm giá phần chênh lệch được không?","noteVi":"Chuẩn bị phương án B để cuộc nói chuyện có lối thoát.","tipVi":"\"Arrange\" /əˈreɪndʒ/; nhấn \"discount\".","focus":["available","discount"]}
+],
+"turns":[
+{"ai":"Good evening. How is your room?","aiVi":"Tuan: Chào buổi tối. Phòng của anh/chị thế nào ạ?","you":"Hi. Actually, I booked an ocean-view room, but this one faces the parking lot.","alt":"Hello. There's a problem: my reservation says sea view, but the window overlooks the car park.","kw":["booked","ocean","view","parking","faces","reservation","window"],"tipVi":"Mở đầu bằng \"Actually\" để báo vấn đề nhẹ nhàng."},
+{"ai":"I'm so sorry. Let me check. Ocean-view rooms are fully booked tonight.","aiVi":"Tôi rất xin lỗi. Để tôi kiểm tra. Phòng view biển tối nay đã kín.","you":"I see. Would it be possible to move me tomorrow, once a room becomes available?","alt":"Okay. Could you move me to a sea-view room as soon as one opens up?","kw":["possible","move","tomorrow","available","room","opens up","sea"],"tipVi":"Đưa ra mốc thời gian thay thế thay vì chỉ phàn nàn."},
+{"ai":"We can do that tomorrow. Is that acceptable?","aiVi":"Chúng tôi làm được vào ngày mai. Như vậy có được không ạ?","you":"That's fine, but could we arrange a small discount for tonight, since it isn't what I paid for?","alt":"Okay, but I'd appreciate some compensation for tonight, like a free breakfast or a discount.","kw":["discount","tonight","paid","arrange","breakfast","compensation","fine"],"tipVi":"Chấp nhận phần hợp lý rồi mới xin thêm quyền lợi."}
+],
+"freeEn":"Your hotel room is not what you booked. Explain the problem and ask for a fair solution.",
+"freeVi":"Phòng khách sạn không đúng như bạn đã đặt. Hãy nêu vấn đề và đề nghị một giải pháp hợp lý.",
+"key":[["I booked… but this one…","Tôi đã đặt… nhưng phòng này…"],["Would it be possible to move me?","Có thể đổi phòng cho tôi không?"],["Could we arrange a discount?","Mình giảm giá được không?"]]
+},
+{
+"id":"nn_i08","topic":"TRAVEL","titleEn":"Overcharged at a Restaurant","titleVi":"Bị tính tiền sai ở nhà hàng",
+"tag":"Trực tiếp · Nhân viên vội · Phàn nàn",
+"partner":"Rushed waiter (Minh)","minutes":5,
+"contextVi":"Hóa đơn nhà hàng hải sản có hai đĩa mực mà nhóm bạn chưa gọi. Nhân viên đang rất bận. Hãy chỉ lỗi nhẹ nhàng, không buộc tội, và nhờ họ kiểm tra lại hóa đơn.",
+"phrases":[
+{"en":"Sorry, I think there might be a mistake on the bill.","vi":"Xin lỗi, hình như hóa đơn có nhầm lẫn.","noteVi":"\"I think there might be\" nhẹ hơn \"You made a mistake\". Dùng \"bill\" khi ở nhà hàng.","tipVi":"\"Mistake\" nhấn âm 2: mis-TAKE.","focus":["mistake","bill"]},
+{"en":"We didn't order the grilled squid. Could you double-check for us?","vi":"Chúng tôi không gọi mực nướng. Bạn kiểm tra lại giúp nhé?","noteVi":"\"Double-check\" tự nhiên và thân thiện hơn \"check again\".","tipVi":"\"Squid\" /skwɪd/ đọc tròn môi; nhấn \"order\".","focus":["order","double-check"]},
+{"en":"Thanks for sorting that out. Could I get the corrected bill, please?","vi":"Cảm ơn bạn đã xử lý. Cho tôi xin hóa đơn đã sửa nhé?","noteVi":"Cảm ơn và yêu cầu hóa đơn mới để có bằng chứng.","tipVi":"\"Sorting\" nhấn âm đầu; \"corrected\" nhấn âm 2.","focus":["sorting","corrected"]}
+],
+"turns":[
+{"ai":"Here's your bill. It's one million two hundred thousand. Cash or card?","aiVi":"Minh: Hóa đơn của anh/chị đây. Một triệu hai trăm nghìn. Tiền mặt hay thẻ ạ?","you":"Sorry, I think there might be a mistake. There are two squid dishes we didn't order.","alt":"Excuse me, could you look at this? I see two items we never ordered.","kw":["mistake","squid","order","bill","items","never","excuse"],"tipVi":"Chỉ vào dòng cụ thể trên hóa đơn cho nhanh."},
+{"ai":"Really? Table twelve ordered it, I think. Are you sure?","aiVi":"Thật à? Hình như bàn mười hai gọi. Anh/chị chắc không?","you":"Yes, I'm sure. We only had the crab, the rice and drinks. Could you double-check for us?","alt":"I'm positive. We ordered three dishes. Could you check the order slip, please?","kw":["sure","crab","rice","drinks","double-check","order slip","positive"],"tipVi":"Liệt kê món đã gọi để thuyết phục mà không gay gắt."},
+{"ai":"You're right. Sorry about that. I'll fix it now.","aiVi":"Anh/chị đúng rồi. Xin lỗi nhé. Tôi sửa ngay.","you":"No worries, thanks for sorting that out. Could I get the corrected bill, please?","alt":"That's okay. Could you print a new bill for us? Thanks.","kw":["worries","thanks","corrected","bill","print","sorting","okay"],"tipVi":"Đáp \"No worries\" giữ không khí thân thiện."}
+],
+"freeEn":"You find extra items on a restaurant bill. Politely point out the error and ask for a corrected bill.",
+"freeVi":"Bạn thấy món lạ trên hóa đơn nhà hàng. Hãy lịch sự chỉ ra lỗi và xin hóa đơn đã sửa.",
+"key":[["I think there might be a mistake.","Hình như có nhầm lẫn."],["We didn't order this.","Chúng tôi không gọi món này."],["Could you double-check for us?","Bạn kiểm tra lại giúp nhé?"]]
+},
+{
+"id":"nn_i09","topic":"TRAVEL","titleEn":"Tour Guide Misunderstanding","titleVi":"Hiểu lầm lịch trình tour",
+"tag":"Trực tiếp · Hướng dẫn viên giao tiếp gián tiếp · Giải thích hiểu lầm",
+"partner":"Tour guide (Hoa)","minutes":6,
+"contextVi":"Bạn tưởng tour Hạ Long đã gồm bữa trưa, nhưng hướng dẫn viên nói phải trả thêm. Điều quan trọng là xác nhận lại điều khoản bạn đã đọc, hỏi nhẹ nhàng thay vì tranh cãi, và chọn hướng giải quyết.",
+"phrases":[
+{"en":"I may have misunderstood, but I thought lunch was included in the price.","vi":"Có thể tôi hiểu nhầm, nhưng tôi tưởng bữa trưa đã gồm trong giá.","noteVi":"\"I may have misunderstood\" giữ thể diện cho cả hai. Tránh \"You lied to me\".","tipVi":"\"Misunderstood\" nhấn âm 3: mis-un-der-STOOD.","focus":["misunderstood","included"]},
+{"en":"The booking confirmation says \"full-day tour with lunch\". Could we check that together?","vi":"Xác nhận đặt tour ghi \"tour cả ngày kèm bữa trưa\". Mình cùng kiểm tra nhé?","noteVi":"Dẫn chứng bằng văn bản rồi mời cùng xem, không đối đầu.","tipVi":"Nhấn \"confirmation\" và \"check\".","focus":["confirmation","check"]},
+{"en":"What would be the best way to sort this out?","vi":"Cách giải quyết tốt nhất là gì?","noteVi":"Câu mở để đối phương đề xuất, hợp với người giao tiếp gián tiếp.","tipVi":"\"Sort this out\" nối âm: sor-this-out.","focus":["sort out","best way"]}
+],
+"turns":[
+{"ai":"Now we stop for lunch. It's eight dollars per person, payable here.","aiVi":"Hoa: Giờ chúng ta dừng ăn trưa. Tám đô mỗi người, thanh toán tại đây.","you":"Oh, I may have misunderstood. I thought lunch was included in the tour price.","alt":"Sorry, I was under the impression that lunch was already covered.","kw":["misunderstood","thought","lunch","included","price","impression","covered"],"tipVi":"Bắt đầu bằng \"I may have…\" để mềm hơn."},
+{"ai":"Hmm, that depends on the package. Some tours include lunch, some don't.","aiVi":"Hmm, tùy gói tour. Có tour gồm bữa trưa, có tour không.","you":"My booking confirmation says \"full-day tour with lunch\". Could we check that together?","alt":"I have the email here. It says lunch is included. Shall we look at it?","kw":["confirmation","booking","lunch","check","together","email","included"],"tipVi":"Đưa email/phiếu ra thay vì tranh luận bằng lời."},
+{"ai":"I see. Perhaps there was a mistake at the office. What would you like to do?","aiVi":"Tôi hiểu. Có lẽ văn phòng đã nhầm. Anh/chị muốn làm thế nào?","you":"I'd be happy to pay for today if the office can refund me later. Does that work?","alt":"Could you call the office to confirm? If not, I'll pay now and claim it back.","kw":["pay","refund","office","confirm","claim","later","work"],"tipVi":"Đề xuất giải pháp thực tế để buổi tour không bị phá hỏng."}
+],
+"freeEn":"You thought something was included in your tour, but the guide says it is not. Politely clarify and find a solution.",
+"freeVi":"Bạn tưởng một khoản đã gồm trong tour nhưng hướng dẫn viên nói không. Hãy lịch sự làm rõ và tìm giải pháp.",
+"key":[["I may have misunderstood, but I thought…","Có thể tôi hiểu nhầm, nhưng tôi tưởng…"],["It says… on my confirmation.","Xác nhận của tôi ghi là…"],["What would be the best way to sort this out?","Cách giải quyết tốt nhất là gì?"]]
+},
+{
+"id":"nn_i10","topic":"LOVE","titleEn":"Meeting the Foreign Partner's Parents","titleVi":"Gặp bố mẹ người yêu nước ngoài",
+"tag":"Trực tiếp · Bố mẹ thẳng tính · Nêu quan điểm",
+"partner":"Partner's father (Robert)","minutes":7,
+"contextVi":"Lần đầu ăn tối với bố mẹ người yêu ở Úc, bố bạn ấy hỏi thẳng về công việc và kế hoạch tương lai. Người Việt hay khiêm tốn quá mức như \"I'm just a small employee\". Hãy tự tin trình bày công việc và dự định, vẫn lịch sự.",
+"phrases":[
+{"en":"I work as a marketing manager at a logistics company in Ho Chi Minh City.","vi":"Tôi làm quản lý marketing cho một công ty logistics ở TP.HCM.","noteVi":"Nói chức danh và nơi làm rõ ràng. Tránh \"I'm just a normal worker\" nghe tự hạ thấp.","tipVi":"\"Logistics\" /ləˈdʒɪstɪks/; nhấn \"marketing\".","focus":["marketing manager","logistics"]},
+{"en":"I'm hoping to build my career there while we figure out our long-term plans together.","vi":"Tôi hy vọng phát triển sự nghiệp ở đó trong khi chúng tôi cùng tính kế hoạch lâu dài.","noteVi":"\"Figure out\" tự nhiên cho kế hoạch chưa chốt. Không cần hứa quá xa.","tipVi":"\"Figure out\" nối âm: fi-gyur-out.","focus":["career","long-term"]},
+{"en":"I really care about your daughter, and I want to make her happy.","vi":"Tôi thật lòng quan tâm con gái bác và muốn làm cô ấy hạnh phúc.","noteVi":"Nói thẳng tình cảm với bố mẹ là điều được trân trọng ở văn hóa phương Tây.","tipVi":"Nhấn \"really\" và \"happy\".","focus":["care about","happy"]}
+],
+"turns":[
+{"ai":"So, tell me, what do you do for a living?","aiVi":"Robert: Vậy cho bác hỏi, cháu làm nghề gì để kiếm sống?","you":"I work as a marketing manager at a logistics company in Ho Chi Minh City. I've been there six years.","alt":"I'm a marketing manager for a logistics firm in Saigon. I really enjoy it.","kw":["marketing","manager","logistics","company","years","work","enjoy"],"tipVi":"Thêm một chi tiết như số năm để câu giới thiệu đầy đặn."},
+{"ai":"And what are your plans? Will you move here, or will she move there?","aiVi":"Còn kế hoạch của cháu là gì? Cháu sẽ sang đây hay cô ấy sẽ về đó?","you":"We're still figuring that out together. I'm hoping to keep building my career while we decide.","alt":"We haven't decided yet. We're talking about options, and I'm open to both.","kw":["figuring","together","career","decide","options","open","plans"],"tipVi":"Trả lời thật, không cần hứa chắc khi chưa quyết."},
+{"ai":"Fair enough. I just want to know she'll be looked after.","aiVi":"Cũng phải. Bác chỉ muốn biết con bé sẽ được chăm sóc.","you":"I understand. I really care about your daughter, and I'll always treat her with respect.","alt":"Of course. She means a lot to me, and I'll do my best to support her.","kw":["care","daughter","respect","support","treat","means","best"],"tipVi":"Nhìn thẳng và nói chân thành là điểm cộng lớn."}
+],
+"freeEn":"Introduce yourself to your partner's parents. Talk about your job, your plans, and how you feel about their child.",
+"freeVi":"Hãy tự giới thiệu với bố mẹ người yêu. Nói về công việc, kế hoạch và tình cảm của bạn với con họ.",
+"key":[["I work as a… at…","Tôi làm… tại…"],["We're still figuring that out together.","Chúng tôi vẫn đang cùng tính chuyện đó."],["I really care about your daughter.","Tôi thật lòng quan tâm con gái bác."]]
+}
+]

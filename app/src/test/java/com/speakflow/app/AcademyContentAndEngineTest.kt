@@ -44,15 +44,15 @@ class AcademyContentAndEngineTest {
     fun curriculumIndexAndBundlesAreCompleteAndConsistent() {
         assertEquals("7 TOEIC-referenced speaking levels", 7, index.levels.size)
         assertEquals(SpeakingLevelId.entries.toList(), index.levels.map { it.id })
-        assertEquals("25 curriculum topics", 25, index.topics.size)
+        assertEquals("25 core topics + 6 scenario-pack topics", 31, index.topics.size)
         index.topics.forEach { topic ->
             assertTrue("${topic.id} has at least 1 lesson", topic.lessonIds.isNotEmpty())
         }
         assertEquals("all 5 pillars represented", AcademyPillarId.entries.toSet(), index.topics.map { it.pillarId }.toSet())
-        assertEquals("25 full lessons indexed", 25, index.lessons.size)
+        assertEquals("25 core lessons + 150 pack lessons indexed", 175, index.lessons.size)
 
         val bundled = allLessons
-        assertEquals("25 lessons across bundles", 25, bundled.size)
+        assertEquals("175 lessons across bundles", 175, bundled.size)
         assertEquals("unique lesson IDs", bundled.size, bundled.map { it.id }.toSet().size)
         assertEquals("index matches bundles", index.lessons.map { it.id }.toSet(), bundled.map { it.id }.toSet())
 
@@ -213,8 +213,12 @@ class AcademyContentAndEngineTest {
         assertTrue(recsSameGroup.any { it.kind == RecommendationKind.NEXT_LESSON })
 
         // Hoàn thành toàn bộ nhóm Cơ bản thì gợi ý lên nhóm Trung cấp
-        for (id in listOf("L2_U1_COLLEAGUES", "L2_U2_PLANS_FOOD", "L2_U3_TRAVEL_HOTELS")) {
-            val lesson = allLessons.first { it.id == id }
+        val remainingBasic = allLessons.filter {
+            it.levelId.group == com.speakflow.app.data.model.LevelGroup.BASIC &&
+                state.lessonRecords[it.id]?.status != LessonProgressStatus.COMPLETED
+        }
+        assertTrue("Basic group has many lessons left", remainingBasic.size > 50)
+        for (lesson in remainingBasic) {
             state = completeAcademyLesson(state, lesson, finalScore = 88, dimensionScore = dims, durationSec = 400L, todayEpochDay = day)
         }
         val recsLevelUp = AcademyRecommendationEngine.buildRecommendations(state, index, day)

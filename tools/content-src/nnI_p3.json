@@ -1,0 +1,97 @@
+[
+{
+"id":"nn_i11","topic":"LOVE","titleEn":"Long-Distance Doubts","titleVi":"Tâm sự về chuyện yêu xa",
+"tag":"Gọi điện · Người yêu mệt mỏi · Giải thích cảm xúc",
+"partner":"Tired partner (Emma)","minutes":6,
+"contextVi":"Bạn và Emma yêu xa giữa Đà Nẵng và Sydney, lệch múi giờ nên hay cãi nhau vì lỡ cuộc gọi. Emma nói cô ấy mệt. Hãy nói cảm xúc thật bằng câu \"I feel…\", lắng nghe và cùng tìm cách, đừng im lặng hay đổ lỗi.",
+"phrases":[
+{"en":"I know this has been really hard on you, and I want to hear how you feel.","vi":"Anh/em biết chuyện này rất khó cho em/anh, và muốn nghe cảm xúc của em/anh.","noteVi":"Mở đầu bằng sự thấu hiểu giúp người kia dám chia sẻ.","tipVi":"Nhấn \"hard\" và \"feel\"; \"has been\" nối nhanh.","focus":["hard","feel"]},
+{"en":"Honestly, I feel anxious when we miss calls, because I worry we're drifting apart.","vi":"Thật lòng, mình thấy lo khi lỡ cuộc gọi, vì sợ chúng ta xa nhau dần.","noteVi":"\"I feel…because…\" nói cảm xúc mà không buộc tội. Tránh \"You never call me\".","tipVi":"\"Anxious\" /ˈæŋkʃəs/; \"drifting\" nhấn âm đầu.","focus":["anxious","drifting apart"]},
+{"en":"What if we set a regular time each week that works for both of us?","vi":"Hay mình đặt giờ gọi cố định mỗi tuần phù hợp cả hai nhé?","noteVi":"\"What if we…\" là cách đề xuất mềm, cùng nhau giải quyết.","tipVi":"Nhấn \"regular\" và \"both\".","focus":["regular","works for both"]}
+],
+"turns":[
+{"ai":"I'm just tired, you know? The time difference, the missed calls… it's a lot.","aiVi":"Emma: Em chỉ thấy mệt thôi, anh hiểu không? Lệch múi giờ, lỡ cuộc gọi… nhiều quá.","you":"I know this has been really hard on you. I'm here, and I want to hear how you feel.","alt":"That sounds exhausting. Tell me more about what's been hardest.","kw":["hard","hear","feel","exhausting","here","tell me","listen"],"tipVi":"Lắng nghe trước, giải pháp sau."},
+{"ai":"Sometimes I wonder if this can really work.","aiVi":"Đôi khi em tự hỏi liệu chuyện này có thật sự ổn không.","you":"Honestly, I feel anxious when we miss calls too, because I worry we're drifting apart.","alt":"I have doubts sometimes as well. I feel scared of losing what we have.","kw":["honestly","feel","anxious","worry","drifting","doubts","scared"],"tipVi":"Thừa nhận cảm xúc của bản thân thay vì chỉ an ủi."},
+{"ai":"So what do we do?","aiVi":"Vậy mình làm gì đây?","you":"What if we set a regular time each week that works for both of us, and plan a visit soon?","alt":"How about a fixed call every Sunday, and we book a trip for the holidays?","kw":["regular","time","week","works","plan","visit","trip","call"],"tipVi":"Kết bằng kế hoạch cụ thể để cả hai thấy hy vọng."}
+],
+"freeEn":"Your partner feels tired of a long-distance relationship. Share your honest feelings, listen, and suggest a plan.",
+"freeVi":"Người yêu của bạn mệt mỏi vì yêu xa. Hãy chia sẻ cảm xúc thật, lắng nghe và đề xuất kế hoạch.",
+"key":[["I feel… because…","Mình cảm thấy… vì…"],["I want to hear how you feel.","Mình muốn nghe cảm xúc của bạn."],["What if we set a regular time?","Hay mình đặt một giờ cố định nhé?"]]
+},
+{
+"id":"nn_i12","topic":"FAMILY","titleEn":"Splitting Household Chores","titleVi":"Chia việc nhà với bạn đời",
+"tag":"Trực tiếp · Bạn đời bận rộn · Thương lượng",
+"partner":"Spouse (Alex)","minutes":6,
+"contextVi":"Sau giờ làm, bạn vừa nấu cơm vừa giặt đồ vừa dọn nhà còn Alex ngồi xem điện thoại. Bạn đã mệt nhưng ngại nói. Hãy nói cảm giác của mình bằng \"I feel…\" và đề xuất chia việc rõ ràng, không đổ lỗi.",
+"phrases":[
+{"en":"Can we talk about the housework? I've been feeling a bit overwhelmed lately.","vi":"Mình nói về việc nhà một chút được không? Dạo này em thấy hơi quá tải.","noteVi":"Mở đầu bằng câu hỏi xin phép và nói cảm xúc, không buộc tội.","tipVi":"\"Overwhelmed\" nhấn âm 2: o-ver-WHELMED.","focus":["housework","overwhelmed"]},
+{"en":"I feel like most of the cooking and laundry falls on me.","vi":"Em thấy phần lớn việc nấu ăn và giặt giũ đang đổ lên em.","noteVi":"\"Falls on me\" tự nhiên hơn \"I do everything\" (nghe trách móc).","tipVi":"\"Laundry\" /ˈlɔːndri/; nhấn \"most\" và \"falls\".","focus":["laundry","falls on"]},
+{"en":"How about we split it up so each of us has set days?","vi":"Hay mình chia ra để mỗi người có ngày cố định nhé?","noteVi":"\"How about we…\" đề xuất cùng nhau, không ra lệnh.","tipVi":"\"Split it up\" nối âm; nhấn \"set days\".","focus":["split","set days"]}
+],
+"turns":[
+{"ai":"Hey, what's up? You seem a bit quiet tonight.","aiVi":"Alex: Này, sao vậy? Tối nay em có vẻ trầm hơn.","you":"Can we talk about the housework? I've been feeling a bit overwhelmed lately.","alt":"There's something on my mind. It's about how we share chores.","kw":["housework","chores","overwhelmed","talk","lately","share","feeling"],"tipVi":"Chọn lúc cả hai đều rảnh, không nói giữa lúc cãi nhau."},
+{"ai":"Really? I thought we were doing okay. I just work late a lot.","aiVi":"Thật à? Anh tưởng ổn. Anh chỉ hay tăng ca thôi.","you":"I know you work hard. I just feel like most of the cooking and laundry falls on me.","alt":"I get that you're busy. But I feel like I'm doing the bulk of the housework.","kw":["work hard","feel","cooking","laundry","falls","bulk","busy"],"tipVi":"Công nhận nỗ lực của bạn đời trước khi nêu vấn đề."},
+{"ai":"Okay, I hear you. What do you suggest?","aiVi":"Được rồi, anh hiểu. Em đề xuất gì?","you":"How about we split it up? You take laundry and trash, I'll cook, and we alternate weekends.","alt":"Let's make a simple schedule: you do dishes and laundry, I'll handle dinner.","kw":["split","laundry","trash","cook","alternate","schedule","dishes"],"tipVi":"Giao việc cụ thể thay vì nói \"giúp em với\"."}
+],
+"freeEn":"Your partner does not share the housework. Express how you feel and propose a fair way to divide it.",
+"freeVi":"Bạn đời không chia sẻ việc nhà. Hãy nói cảm xúc của bạn và đề xuất cách chia công bằng.",
+"key":[["I've been feeling a bit overwhelmed.","Dạo này mình thấy hơi quá tải."],["I feel like most of it falls on me.","Mình thấy phần lớn đổ lên mình."],["How about we split it up?","Hay mình chia ra nhé?"]]
+},
+{
+"id":"nn_i13","topic":"FAMILY","titleEn":"Mother-in-Law's Advice","titleVi":"Mẹ chồng góp ý cách nuôi con",
+"tag":"Trực tiếp · Mẹ chồng bảo thủ · Từ chối khéo",
+"partner":"Mother-in-law (Mrs. Lan)","minutes":6,
+"contextVi":"Mẹ chồng cho rằng con phải đắp thêm chăn và cho ăn dặm sớm. Bạn đọc tài liệu khác và có ý riêng. Hãy cảm ơn sự quan tâm, giải thích quyết định của vợ chồng và giữ quan hệ ba thế hệ êm ấm.",
+"phrases":[
+{"en":"Thank you, Mom. I really appreciate you looking out for the baby.","vi":"Con cảm ơn mẹ. Con rất trân trọng việc mẹ lo cho bé.","noteVi":"Luôn ghi nhận thiện ý trước khi bất đồng.","tipVi":"\"Appreciate\" nhấn âm 2: a-PREE-shi-ate.","focus":["appreciate","looking out"]},
+{"en":"The doctor suggested we wait until six months, so we're going to stick with that for now.","vi":"Bác sĩ khuyên nên đợi đến sáu tháng, nên hiện giờ vợ chồng con sẽ theo lời đó.","noteVi":"Viện dẫn bác sĩ giúp từ chối mà không đối đầu với người lớn.","tipVi":"\"Suggested\" /səˈdʒestɪd/; nhấn \"six months\".","focus":["suggested","stick with"]},
+{"en":"I'd love your help with other things, like cooking and sharing stories with him.","vi":"Con rất muốn mẹ giúp những việc khác, như nấu ăn và kể chuyện cho bé.","noteVi":"Giao cho người lớn một vai trò tích cực thay vì chỉ từ chối.","tipVi":"\"Sharing\" /ˈʃeərɪŋ/; nhấn \"love\" và \"help\".","focus":["cooking","stories"]}
+],
+"turns":[
+{"ai":"The baby looks cold. In my day, we kept babies wrapped warm and started solid food early.","aiVi":"Mrs. Lan: Bé trông lạnh quá. Thời mẹ, mình quấn con ấm và cho ăn dặm sớm.","you":"Thank you, Mom. I really appreciate you looking out for him.","alt":"I know you care a lot, Mom, and I'm grateful for it.","kw":["thank","appreciate","care","grateful","looking out","mom","baby"],"tipVi":"Câu đầu luôn là lời cảm ơn."},
+{"ai":"But I raised three children and they were all healthy.","aiVi":"Nhưng mẹ nuôi ba đứa con và đứa nào cũng khỏe mạnh.","you":"You did a wonderful job. The doctor suggested we wait until six months, so we'll stick with that.","alt":"I know, and we're grateful. The pediatrician told us to start solids at six months.","kw":["doctor","suggested","six months","stick","pediatrician","solids","wonderful"],"tipVi":"Khen công nuôi con của mẹ rồi mới nói quyết định."},
+{"ai":"Well, doctors don't know everything.","aiVi":"Ừ, bác sĩ đâu biết hết mọi thứ.","you":"I understand. I'd love your help with other things, like cooking soup for us and telling him stories.","alt":"Of course. Maybe you could teach him songs and cook his first family dishes later.","kw":["help","cooking","soup","stories","songs","love","teach"],"tipVi":"Nhẹ nhàng chuyển sang vai trò mẹ có thể đóng góp."}
+],
+"freeEn":"A relative gives advice you do not plan to follow. Thank them, explain your choice, and suggest another way they can help.",
+"freeVi":"Một người thân góp ý nhưng bạn không định làm theo. Hãy cảm ơn, giải thích lựa chọn và gợi ý cách khác để họ giúp đỡ.",
+"key":[["I really appreciate you looking out for…","Con rất trân trọng việc mẹ lo cho…"],["The doctor suggested we…","Bác sĩ khuyên chúng con…"],["I'd love your help with…","Con rất muốn mẹ giúp việc…"]]
+},
+{
+"id":"nn_i14","topic":"BUSINESS","titleEn":"Tet Gift Dilemma","titleVi":"Khách nước ngoài tặng quà Tết",
+"tag":"Trực tiếp · Đối tác thân thiện · Từ chối khéo",
+"partner":"Foreign client (Mr. Kim)","minutes":6,
+"contextVi":"Trước Tết, khách hàng Hàn Quốc tặng bạn một hộp trà và chai rượu đắt tiền. Quy định công ty chỉ cho nhận quà dưới một mức giá nhất định. Hãy cảm ơn chân thành, giải thích quy định và đề nghị cách thay thế như chia quà cho cả nhóm.",
+"phrases":[
+{"en":"That's incredibly kind of you, but I'm afraid company policy limits the gifts I can accept.","vi":"Anh thật chu đáo, nhưng tiếc là quy định công ty giới hạn quà tôi được nhận.","noteVi":"\"I'm afraid\" mở đầu từ chối rất mềm. Tránh \"I can't take it\" khô cứng.","tipVi":"\"Incredibly\" nhấn âm 2; \"policy\" nhấn âm đầu: POL-i-cy.","focus":["policy","accept"]},
+{"en":"Please don't take it the wrong way. I truly appreciate the thought.","vi":"Xin đừng hiểu lầm. Tôi thực sự trân trọng tấm lòng.","noteVi":"Nhấn mạnh thiện cảm để khách không phật lòng.","tipVi":"\"Wrong way\" nối nhẹ; nhấn \"truly\" và \"thought\".","focus":["wrong way","thought"]},
+{"en":"Would it be okay if I shared the tea with the whole team instead?","vi":"Tôi chia trà cho cả nhóm thay vì giữ riêng được không?","noteVi":"Đưa ra lối thoát giúp cả hai giữ thể diện, hợp văn hóa tặng quà dịp Tết.","tipVi":"\"Shared\" /ʃeəd/; nhấn \"whole team\".","focus":["shared","team"]}
+],
+"turns":[
+{"ai":"Happy New Year! This is a small gift for you, a box of tea and a bottle of whiskey.","aiVi":"Mr. Kim: Chúc mừng năm mới! Một món quà nhỏ cho bạn, hộp trà và chai whisky.","you":"Happy New Year! That's incredibly kind of you, but I'm afraid company policy limits what I can accept.","alt":"How thoughtful! Unfortunately, our rules don't allow me to accept expensive gifts.","kw":["kind","policy","afraid","accept","rules","gifts","thoughtful"],"tipVi":"Cảm ơn trước, nêu quy định sau."},
+{"ai":"Oh, it's just a small token. In Korea it's normal to give gifts.","aiVi":"Ồ, chỉ là chút quà nhỏ thôi. Ở Hàn Quốc tặng quà là bình thường.","you":"I understand, and please don't take it the wrong way. I truly appreciate the thought.","alt":"I know it's a custom, and I really value your kindness. It's just our policy.","kw":["understand","wrong way","appreciate","thought","custom","value","policy"],"tipVi":"Tôn trọng văn hóa của khách, tránh giảng giải."},
+{"ai":"What should we do then? I don't want to take it back.","aiVi":"Vậy chúng ta làm sao đây? Tôi không muốn mang về.","you":"Would it be okay if I shared the tea with the whole team and thanked you on behalf of everyone?","alt":"How about I put the tea in our office pantry for everyone? I'll tell them it's from you.","kw":["shared","tea","team","pantry","thank","everyone","behalf"],"tipVi":"Giải pháp chia sẻ giúp mọi người cùng vui."}
+],
+"freeEn":"A client offers you an expensive gift at Tet, but company rules say you cannot accept it. Decline warmly and offer an alternative.",
+"freeVi":"Khách tặng bạn món quà đắt tiền dịp Tết nhưng quy định công ty không cho nhận. Hãy từ chối ấm áp và đề xuất cách khác.",
+"key":[["That's incredibly kind of you, but…","Anh thật chu đáo, nhưng…"],["Company policy limits…","Quy định công ty giới hạn…"],["Would it be okay if I shared it with the team?","Tôi chia cho cả nhóm được không?"]]
+},
+{
+"id":"nn_i15","topic":"SOCIAL","titleEn":"Don't Take It Personally","titleVi":"Giải thích thói quen hỏi tuổi, hỏi lương",
+"tag":"Trực tiếp · Đồng nghiệp nước ngoài khó chịu · Giải thích văn hóa",
+"partner":"Foreign colleague (Chris)","minutes":6,
+"contextVi":"Chris, đồng nghiệp mới người Anh, bực vì chị Thu ở bàn bên hỏi tuổi, lương và đã có gia đình chưa. Bạn cần giải thích rằng ở Việt Nam đó là cách thể hiện quan tâm và xác định cách xưng hô, đồng thời gợi ý cách từ chối nếu anh không muốn trả lời.",
+"phrases":[
+{"en":"I get why it felt awkward. In Vietnam, those questions are a way of showing interest.","vi":"Mình hiểu vì sao bạn thấy ngại. Ở Việt Nam, những câu hỏi đó là cách thể hiện sự quan tâm.","noteVi":"Công nhận cảm xúc trước rồi giải thích. \"Awkward\" là từ rất đúng cho tình huống này.","tipVi":"\"Awkward\" /ˈɔːkwəd/; nhấn âm đầu.","focus":["awkward","interest"]},
+{"en":"Age also tells us how to address each other, like using \"anh\" or \"chi\".","vi":"Tuổi còn cho biết cách xưng hô với nhau, như dùng \"anh\" hay \"chị\".","noteVi":"Giải thích lý do thực tế giúp người nước ngoài thấy hợp lý.","tipVi":"\"Address\" nhấn âm 2 khi là động từ: a-DRESS.","focus":["address","age"]},
+{"en":"If you'd rather not answer, just smile and say \"That's private, but thanks for asking.\"","vi":"Nếu bạn không muốn trả lời, cứ cười và nói \"Cái này riêng tư, nhưng cảm ơn đã hỏi.\"","noteVi":"Cho bạn câu mẫu để từ chối lịch sự nên họ bớt căng thẳng.","tipVi":"\"Private\" /ˈpraɪvət/; nhấn \"rather not\".","focus":["rather not","private"]}
+],
+"turns":[
+{"ai":"A colleague asked how old I am and how much I earn. Is that normal here?","aiVi":"Chris: Một đồng nghiệp hỏi tôi bao nhiêu tuổi và lương bao nhiêu. Ở đây vậy là bình thường à?","you":"I get why it felt awkward. In Vietnam, those questions are usually a way of showing interest.","alt":"I understand it was a bit shocking. Here, people ask to show they care.","kw":["awkward","vietnam","questions","interest","care","shocking","normal"],"tipVi":"Không bao giờ nói \"bạn nhạy cảm quá\"."},
+{"ai":"But why do they need to know my age?","aiVi":"Nhưng tại sao họ cần biết tuổi của tôi?","you":"Age tells us how to address each other, like using \"anh\" or \"chi\". It isn't meant to judge you.","alt":"We use age to choose the right pronouns. It's about respect, not judgment.","kw":["age","address","pronouns","respect","judge","anh","chi"],"tipVi":"Dùng ví dụ cụ thể về cách xưng hô để dễ hiểu."},
+{"ai":"I see. What if I don't want to answer?","aiVi":"Tôi hiểu rồi. Nếu tôi không muốn trả lời thì sao?","you":"Just smile and say \"That's private, but thanks for asking.\" Most people won't be offended.","alt":"You can politely say you'd rather not share. They'll understand, I promise.","kw":["smile","private","thanks","offended","rather not","share","polite"],"tipVi":"Cho người nghe một câu dùng được ngay."}
+],
+"freeEn":"Explain a cultural habit in your country that a foreigner finds uncomfortable. Show understanding and give a tip.",
+"freeVi":"Giải thích một thói quen văn hóa ở nước bạn khiến người nước ngoài khó chịu. Hãy thể hiện sự thông cảm và đưa ra một lời khuyên.",
+"key":[["I get why it felt awkward.","Mình hiểu vì sao bạn thấy ngại."],["It's a way of showing interest.","Đó là cách thể hiện sự quan tâm."],["You can just say, \"That's private.\"","Bạn cứ nói \"Cái này riêng tư\"."]]
+}
+]

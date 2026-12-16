@@ -13,7 +13,8 @@ import com.speakflow.app.data.model.SpeakingScenario
  */
 object CurriculumRepository {
 
-    val scenarios: List<SpeakingScenario> = listOf(
+    /** Tình huống viết sẵn trong code. Gói tình huống mở rộng nạp từ assets (xem [ScenarioPackRepository]). */
+    private val builtInScenarios: List<SpeakingScenario> = listOf(
         // ==================== DAILY LIFE ====================
         SpeakingScenario(
             id = "daily_coffee",
@@ -1402,6 +1403,17 @@ object CurriculumRepository {
             sampleKeywords = listOf("weekend", "coffee", "movie", "busy", "relax", "friends", "travel", "food")
         )
     )
+
+    @Volatile
+    private var packScenarios: List<SpeakingScenario> = emptyList()
+
+    /** Danh sách đầy đủ: tình huống có sẵn + gói mở rộng (đã nạp ở SpeakFlowApp). */
+    val scenarios: List<SpeakingScenario>
+        get() = builtInScenarios + packScenarios
+
+    fun installPack(pack: List<SpeakingScenario>) {
+        packScenarios = pack
+    }
 
     fun findById(id: String): SpeakingScenario? = scenarios.find { it.id == id }
 }

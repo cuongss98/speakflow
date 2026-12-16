@@ -1,0 +1,527 @@
+[
+ {
+  "id": "nn_b31",
+  "topic": "BUSINESS",
+  "titleEn": "Late Delivery Apology",
+  "titleVi": "Xin lỗi khách vì giao hàng trễ",
+  "tag": "Gọi điện · Khách khó tính · Phàn nàn",
+  "partner": "Angry customer (Mr. Brown)",
+  "minutes": 5,
+  "contextVi": "Khách nước ngoài gọi vì đơn hàng đã trễ ba ngày. Bạn là nhân viên bán hàng, cần xin lỗi, báo ngày giao mới. Đừng chỉ nói \"Sorry\" nhiều lần, hãy kèm hành động cụ thể.",
+  "phrases": [
+   {
+    "en": "I'm very sorry for the delay.",
+    "vi": "Tôi rất xin lỗi vì sự chậm trễ.",
+    "noteVi": "\"delay\" là danh từ chuẩn cho việc trễ.",
+    "tipVi": "\"delay\" nhấn âm 2 /dɪˈleɪ/.",
+    "focus": [
+     "sorry",
+     "delay"
+    ]
+   },
+   {
+    "en": "Your order will arrive on Friday.",
+    "vi": "Đơn hàng của bạn sẽ đến vào thứ Sáu.",
+    "noteVi": "Dùng \"will arrive\" cho ngày giao cụ thể.",
+    "tipVi": "\"arrive\" nhấn âm 2 /əˈraɪv/.",
+    "focus": [
+     "order",
+     "arrive"
+    ]
+   },
+   {
+    "en": "I'll check it right now.",
+    "vi": "Tôi sẽ kiểm tra ngay bây giờ.",
+    "noteVi": "\"right now\" nghe có hành động.",
+    "tipVi": "\"check it\" nối thành \"che-kit\".",
+    "focus": [
+     "check",
+     "now"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "My order is three days late!",
+    "aiVi": "Đơn của tôi trễ ba ngày rồi!",
+    "you": "I'm very sorry for the delay. I'll check it right now.",
+    "alt": "I apologize, sir. Let me look into it.",
+    "kw": [
+     "sorry",
+     "delay",
+     "check",
+     "apologize",
+     "look",
+     "now"
+    ],
+    "tipVi": "Xin lỗi và hành động trong cùng một câu."
+   },
+   {
+    "ai": "When will I get it?",
+    "aiVi": "Khi nào tôi nhận được hàng?",
+    "you": "Your order will arrive on Friday morning.",
+    "alt": "It should be there by Friday.",
+    "kw": [
+     "friday",
+     "arrive",
+     "morning",
+     "order",
+     "should",
+     "will"
+    ],
+    "tipVi": "\"should be\" nghe mềm hơn khi chưa chắc."
+   },
+   {
+    "ai": "Okay, but this must not happen again.",
+    "aiVi": "Được, nhưng không được để chuyện này lặp lại.",
+    "you": "I understand. I'll give you a small discount.",
+    "alt": "You're right. I'll make it up to you.",
+    "kw": [
+     "understand",
+     "discount",
+     "right",
+     "again",
+     "sorry",
+     "give"
+    ],
+    "tipVi": "Đền bù nhỏ giúp giữ khách."
+   }
+  ],
+  "freeEn": "What would you say to a customer when your delivery is late?",
+  "freeVi": "Bạn sẽ nói gì với khách khi giao hàng trễ?",
+  "key": [
+   [
+    "I'm very sorry for the delay.",
+    "Tôi rất xin lỗi vì chậm trễ."
+   ],
+   [
+    "Your order will arrive on Friday.",
+    "Đơn hàng sẽ đến vào thứ Sáu."
+   ],
+   [
+    "I'll check it right now.",
+    "Tôi sẽ kiểm tra ngay."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b32",
+  "topic": "BUSINESS",
+  "titleEn": "Wrong Size on Zalo",
+  "titleVi": "Nhắn Zalo báo đối tác giao sai size hàng",
+  "tag": "Nhắn tin · Đối tác giao tiếp gián tiếp · Phàn nàn",
+  "partner": "Polite partner (Ken, Japan)",
+  "minutes": 5,
+  "contextVi": "Lô áo thun nhận về bị sai size: bạn đặt size M nhưng nhận size L. Ken luôn lịch sự và nói vòng. Hãy nhắn rõ vấn đề, đính kèm ảnh, đề nghị đổi hàng. Nhắn ngắn, mỗi tin một ý.",
+  "phrases": [
+   {
+    "en": "Hi Ken, there is a problem with our order.",
+    "vi": "Chào Ken, đơn hàng của chúng ta có vấn đề.",
+    "noteVi": "\"a problem with\" là cách mở đầu rõ ràng mà vẫn nhẹ.",
+    "tipVi": "\"problem\" đọc /ˈprɑːbləm/.",
+    "focus": [
+     "problem",
+     "order"
+    ]
+   },
+   {
+    "en": "We ordered size M, but we got size L.",
+    "vi": "Chúng tôi đặt size M nhưng nhận size L.",
+    "noteVi": "Dùng \"got\" thay vì \"received\" khi nhắn tin.",
+    "tipVi": "\"but we\" nối thành \"bə-twi\".",
+    "focus": [
+     "ordered",
+     "size"
+    ]
+   },
+   {
+    "en": "Could you send the right size, please?",
+    "vi": "Bạn gửi đúng size giúp chúng tôi được không?",
+    "noteVi": "\"the right size\" = đúng size, rất tự nhiên.",
+    "tipVi": "\"right size\" nhấn \"right\".",
+    "focus": [
+     "right",
+     "send"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello! How are you? Is everything OK?",
+    "aiVi": "Xin chào! Bạn khỏe không? Mọi thứ ổn chứ?",
+    "you": "Hi Ken, we have a problem with the order.",
+    "alt": "Hello Ken. I need to check one thing about our order.",
+    "kw": [
+     "problem",
+     "order",
+     "check",
+     "hello",
+     "thing",
+     "have"
+    ],
+    "tipVi": "Với đối tác Nhật, mở đầu nhẹ nhàng rồi vào việc."
+   },
+   {
+    "ai": "I see. Maybe there was a small mistake?",
+    "aiVi": "Tôi hiểu. Có lẽ có sai sót nhỏ?",
+    "you": "Yes, we ordered size M, but we got size L.",
+    "alt": "Yes, the boxes say L. Here is a photo.",
+    "kw": [
+     "size",
+     "ordered",
+     "got",
+     "photo",
+     "yes",
+     "boxes"
+    ],
+    "tipVi": "Gửi ảnh giúp nói rõ hơn nhiều từ."
+   },
+   {
+    "ai": "I am very sorry. What do you prefer?",
+    "aiVi": "Tôi rất xin lỗi. Bạn muốn giải pháp nào?",
+    "you": "Please send the right size. We need it soon.",
+    "alt": "Could you exchange them this week?",
+    "kw": [
+     "send",
+     "right",
+     "exchange",
+     "soon",
+     "week",
+     "need"
+    ],
+    "tipVi": "Nêu mong muốn cụ thể và thời hạn."
+   }
+  ],
+  "freeEn": "Tell me about a time you received the wrong product.",
+  "freeVi": "Kể về một lần bạn nhận nhầm sản phẩm. Bạn đã làm gì?",
+  "key": [
+   [
+    "There is a problem with our order.",
+    "Đơn hàng của chúng tôi có vấn đề."
+   ],
+   [
+    "We ordered size M.",
+    "Chúng tôi đặt size M."
+   ],
+   [
+    "Could you send the right size?",
+    "Bạn gửi đúng size được không?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b33",
+  "topic": "BUSINESS",
+  "titleEn": "Bulk Order Discount",
+  "titleVi": "Xin giảm giá khi mua số lượng lớn",
+  "tag": "Trực tiếp · Đối tác thân thiện · Thương lượng",
+  "partner": "Friendly shop owner (Ms. Lan)",
+  "minutes": 5,
+  "contextVi": "Bạn mua 200 cái ly cho quán cà phê và hỏi chủ cửa hàng có giảm giá không. Ở Việt Nam hay nói \"bớt đi chị\", còn tiếng Anh nên hỏi \"Can you give me a discount?\" kèm lý do số lượng.",
+  "phrases": [
+   {
+    "en": "I want to buy two hundred cups.",
+    "vi": "Tôi muốn mua hai trăm cái ly.",
+    "noteVi": "Nói số lượng rõ ngay từ đầu.",
+    "tipVi": "\"two hundred\" nối nhẹ, \"hundred\" không đọc \"hun-dờ-rét\".",
+    "focus": [
+     "hundred",
+     "cups"
+    ]
+   },
+   {
+    "en": "Can you give me a discount?",
+    "vi": "Chị giảm giá cho tôi được không?",
+    "noteVi": "\"give me a discount\" tự nhiên hơn \"reduce price\".",
+    "tipVi": "\"discount\" nhấn âm 1 /ˈdɪs/.",
+    "focus": [
+     "discount",
+     "give"
+    ]
+   },
+   {
+    "en": "What is your best price?",
+    "vi": "Giá tốt nhất của chị là bao nhiêu?",
+    "noteVi": "\"best price\" là câu mặc cả quen thuộc.",
+    "tipVi": "\"best price\" nối: \"bes-prais\".",
+    "focus": [
+     "best",
+     "price"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello! How many cups do you need?",
+    "aiVi": "Xin chào! Bạn cần bao nhiêu cái ly?",
+    "you": "I need two hundred cups. What is your best price?",
+    "alt": "About two hundred. What's the price for that?",
+    "kw": [
+     "hundred",
+     "cups",
+     "price",
+     "best",
+     "need",
+     "about"
+    ],
+    "tipVi": "Nói số lượng trước khi hỏi giá."
+   },
+   {
+    "ai": "Each cup is ten thousand dong.",
+    "aiVi": "Mỗi cái mười nghìn đồng.",
+    "you": "That's good. Can you give me a discount?",
+    "alt": "It's a big order. Can you do nine thousand?",
+    "kw": [
+     "discount",
+     "order",
+     "nine",
+     "good",
+     "thousand",
+     "big"
+    ],
+    "tipVi": "Nhấn mạnh \"big order\" để có lý do giảm."
+   },
+   {
+    "ai": "OK, nine thousand five hundred each.",
+    "aiVi": "Được, chín nghìn rưỡi mỗi cái.",
+    "you": "Great, thank you. I'll take two hundred.",
+    "alt": "Deal! Please pack them for me.",
+    "kw": [
+     "thank",
+     "take",
+     "deal",
+     "great",
+     "pack",
+     "two hundred"
+    ],
+    "tipVi": "\"Deal!\" là cách chốt giao dịch gọn."
+   }
+  ],
+  "freeEn": "How do you ask for a lower price when you buy a lot?",
+  "freeVi": "Khi mua nhiều, bạn xin giảm giá như thế nào?",
+  "key": [
+   [
+    "I need two hundred cups.",
+    "Tôi cần hai trăm cái ly."
+   ],
+   [
+    "Can you give me a discount?",
+    "Chị giảm giá cho tôi được không?"
+   ],
+   [
+    "What is your best price?",
+    "Giá tốt nhất là bao nhiêu?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b34",
+  "topic": "TRAVEL",
+  "titleEn": "Overweight Luggage",
+  "titleVi": "Hành lý quá cân ở quầy check-in",
+  "tag": "Trực tiếp · Nhân viên vội · Thương lượng",
+  "partner": "Hurried airline staff (Ms. Kim)",
+  "minutes": 5,
+  "contextVi": "Vali của bạn nặng 25 ký, quy định chỉ 23 ký. Hàng người đang dài phía sau, nhân viên rất vội. Bạn có thể lấy bớt đồ sang túi xách tay thay vì trả thêm tiền. Hãy hỏi gọn.",
+  "phrases": [
+   {
+    "en": "Is my bag too heavy?",
+    "vi": "Hành lý của tôi có quá nặng không?",
+    "noteVi": "\"too heavy\" thay cho \"very heavy\" khi vượt giới hạn.",
+    "tipVi": "\"heavy\" /ˈhevi/, không đọc \"hê-vi\" quá dài.",
+    "focus": [
+     "heavy",
+     "bag"
+    ]
+   },
+   {
+    "en": "Can I take some things out?",
+    "vi": "Tôi lấy bớt một ít đồ ra được không?",
+    "noteVi": "\"take out\" = lấy ra, rất hay dùng.",
+    "tipVi": "\"take some\" nối \"tay-ksəm\".",
+    "focus": [
+     "take",
+     "things"
+    ]
+   },
+   {
+    "en": "How much is the extra fee?",
+    "vi": "Phí phụ thêm là bao nhiêu?",
+    "noteVi": "\"extra fee\" là cách gọi phụ phí.",
+    "tipVi": "\"extra\" nhấn âm đầu /ˈekstrə/.",
+    "focus": [
+     "extra",
+     "fee"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Your bag is twenty-five kilos. The limit is twenty-three.",
+    "aiVi": "Vali của bạn nặng 25 ký. Giới hạn là 23.",
+    "you": "Oh, sorry. Can I take some things out?",
+    "alt": "Oh no. Can I move some clothes to my hand bag?",
+    "kw": [
+     "take",
+     "out",
+     "move",
+     "clothes",
+     "sorry",
+     "hand"
+    ],
+    "tipVi": "Đề xuất giải pháp ngay, không đứng im."
+   },
+   {
+    "ai": "Yes, but please be quick.",
+    "aiVi": "Được, nhưng làm nhanh nhé.",
+    "you": "Sure. How much is the extra fee if I don't?",
+    "alt": "OK. What is the fee for two extra kilos?",
+    "kw": [
+     "fee",
+     "extra",
+     "much",
+     "kilos",
+     "sure",
+     "if"
+    ],
+    "tipVi": "Hỏi phí để so sánh các lựa chọn."
+   },
+   {
+    "ai": "It's fifty dollars. Or reduce the weight.",
+    "aiVi": "Là 50 đô. Hoặc giảm cân nặng.",
+    "you": "I'll take out two kilos. Thank you!",
+    "alt": "I'll move my shoes. Thanks for your help.",
+    "kw": [
+     "take",
+     "kilos",
+     "move",
+     "thank",
+     "shoes",
+     "help"
+    ],
+    "tipVi": "Cảm ơn cho dù kết quả không như ý."
+   }
+  ],
+  "freeEn": "What do you always pack when you travel? Is your bag heavy?",
+  "freeVi": "Bạn luôn mang gì khi đi du lịch? Vali của bạn có nặng không?",
+  "key": [
+   [
+    "Is my bag too heavy?",
+    "Hành lý của tôi có quá nặng không?"
+   ],
+   [
+    "Can I take some things out?",
+    "Tôi lấy bớt đồ ra được không?"
+   ],
+   [
+    "How much is the extra fee?",
+    "Phụ phí là bao nhiêu?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b35",
+  "topic": "TRAVEL",
+  "titleEn": "No Chili, Please",
+  "titleVi": "Gọi món không cay ở quán ăn địa phương",
+  "tag": "Trực tiếp · Nhân viên thân thiện · Nhờ vả",
+  "partner": "Friendly waiter (Hung)",
+  "minutes": 5,
+  "contextVi": "Bạn du lịch Hội An, gọi mì Quảng nhưng không ăn được cay. Hãy gọi món, nói rõ \"không ớt\" và xin thêm nước. Người phục vụ nói ít tiếng Anh nên nói chậm, câu ngắn.",
+  "phrases": [
+   {
+    "en": "I'd like the noodle soup, please.",
+    "vi": "Cho tôi món mì nước.",
+    "noteVi": "\"I'd like\" lịch sự hơn \"Give me\".",
+    "tipVi": "\"noodle soup\" nhấn \"noo\" và \"soup\".",
+    "focus": [
+     "noodle",
+     "soup"
+    ]
+   },
+   {
+    "en": "No chili, please. I can't eat spicy food.",
+    "vi": "Không ớt nhé. Tôi không ăn cay được.",
+    "noteVi": "\"spicy food\" = đồ ăn cay.",
+    "tipVi": "\"chili\" đọc /ˈtʃɪli/.",
+    "focus": [
+     "chili",
+     "spicy"
+    ]
+   },
+   {
+    "en": "Could I have some more water?",
+    "vi": "Cho tôi thêm ít nước được không?",
+    "noteVi": "\"Could I have...\" là mẫu gọi thêm cơ bản.",
+    "tipVi": "\"have some\" nối \"hæ-vsəm\".",
+    "focus": [
+     "water",
+     "more"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Welcome! What would you like?",
+    "aiVi": "Chào mừng! Bạn muốn dùng gì?",
+    "you": "I'd like the noodle soup, please.",
+    "alt": "Can I have one Quang noodles?",
+    "kw": [
+     "noodle",
+     "soup",
+     "please",
+     "like",
+     "have",
+     "quang"
+    ],
+    "tipVi": "Chỉ vào thực đơn nếu không chắc phát âm."
+   },
+   {
+    "ai": "Do you want it spicy?",
+    "aiVi": "Bạn có muốn cay không?",
+    "you": "No chili, please. I can't eat spicy food.",
+    "alt": "Not spicy, please. Just a little pepper.",
+    "kw": [
+     "chili",
+     "spicy",
+     "no",
+     "pepper",
+     "eat",
+     "little"
+    ],
+    "tipVi": "Nói \"no chili\" rõ ràng để tránh bị bỏ ớt."
+   },
+   {
+    "ai": "No problem. Anything to drink?",
+    "aiVi": "Không sao. Bạn uống gì không?",
+    "you": "A glass of water, please. Thank you!",
+    "alt": "Iced tea, please. And more water.",
+    "kw": [
+     "water",
+     "tea",
+     "glass",
+     "please",
+     "thank",
+     "iced"
+    ],
+    "tipVi": "\"a glass of\" dùng với nước."
+   }
+  ],
+  "freeEn": "What food do you like? Is it spicy or sweet?",
+  "freeVi": "Bạn thích món gì? Món đó cay hay ngọt?",
+  "key": [
+   [
+    "I'd like the noodle soup.",
+    "Cho tôi món mì nước."
+   ],
+   [
+    "No chili, please.",
+    "Làm ơn không ớt."
+   ],
+   [
+    "Could I have some more water?",
+    "Cho tôi thêm ít nước được không?"
+   ]
+  ]
+ }
+]

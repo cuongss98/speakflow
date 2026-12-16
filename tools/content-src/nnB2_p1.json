@@ -1,0 +1,527 @@
+[
+ {
+  "id": "nn_b26",
+  "topic": "OFFICE",
+  "titleEn": "You're on Mute",
+  "titleVi": "Nhắc đồng nghiệp đang tắt mic khi họp online",
+  "tag": "Họp online · Đồng nghiệp thân thiện · Nhờ vả",
+  "partner": "Friendly colleague (Linh)",
+  "minutes": 5,
+  "contextVi": "Họp Zoom, Linh nói mãi mà cả phòng không nghe gì. Bạn cần nhắc cô ấy bật mic bằng câu ngắn, nhẹ nhàng. Người Việt hay im lặng chờ, hãy mạnh dạn nói \"You're on mute\" nhé.",
+  "phrases": [
+   {
+    "en": "Linh, you're on mute.",
+    "vi": "Linh ơi, bạn đang tắt mic.",
+    "noteVi": "Người bản xứ nói \"on mute\", không nói \"your mic is closed\".",
+    "tipVi": "Nối \"you're on\" thành \"yoo-ron\".",
+    "focus": [
+     "mute",
+     "you're"
+    ]
+   },
+   {
+    "en": "We can't hear you.",
+    "vi": "Bọn mình không nghe thấy bạn.",
+    "noteVi": "Ngắn gọn, không cần xin lỗi dài dòng.",
+    "tipVi": "\"can't\" nhấn mạnh, nguyên âm dài /æ/ kiểu Mỹ.",
+    "focus": [
+     "hear",
+     "can't"
+    ]
+   },
+   {
+    "en": "Could you try again, please?",
+    "vi": "Bạn thử lại được không?",
+    "noteVi": "Dùng \"try again\" thay vì \"do again\" (Vietlish).",
+    "tipVi": "\"try again\" đọc nối: \"tri-ə-gen\".",
+    "focus": [
+     "try",
+     "again"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Can everyone hear me now?",
+    "aiVi": "Mọi người nghe tôi rõ chưa?",
+    "you": "Sorry, we can't hear you. You're on mute.",
+    "alt": "Linh, I think your mic is off.",
+    "kw": [
+     "mute",
+     "hear",
+     "mic",
+     "sorry",
+     "can't",
+     "off"
+    ],
+    "tipVi": "Thêm \"I think\" cho nhẹ nhàng hơn."
+   },
+   {
+    "ai": "Oh, thanks! How about now?",
+    "aiVi": "Ồ cảm ơn! Giờ thì sao?",
+    "you": "Yes, now we can hear you clearly.",
+    "alt": "Yes, loud and clear!",
+    "kw": [
+     "yes",
+     "hear",
+     "clear",
+     "now",
+     "loud",
+     "good"
+    ],
+    "tipVi": "\"Loud and clear\" là cách nói quen thuộc khi họp."
+   },
+   {
+    "ai": "Great. Please tell me if it cuts out again.",
+    "aiVi": "Tốt. Nếu mất tiếng lại thì báo tôi nhé.",
+    "you": "Sure, I will tell you in the chat.",
+    "alt": "No problem, I'll message you.",
+    "kw": [
+     "sure",
+     "chat",
+     "tell",
+     "message",
+     "problem",
+     "will"
+    ],
+    "tipVi": "\"in the chat\" = trong khung chat của buổi họp."
+   }
+  ],
+  "freeEn": "Tell me about a time something went wrong in an online meeting. What did you do?",
+  "freeVi": "Kể về một lần họp online gặp trục trặc (mic, mạng...). Bạn đã xử lý thế nào?",
+  "key": [
+   [
+    "You're on mute.",
+    "Bạn đang tắt mic."
+   ],
+   [
+    "We can't hear you.",
+    "Bọn mình không nghe thấy bạn."
+   ],
+   [
+    "Loud and clear!",
+    "Nghe rất rõ!"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b27",
+  "topic": "OFFICE",
+  "titleEn": "Sick Day Message",
+  "titleVi": "Nhắn tin xin nghỉ ốm với sếp đang bận",
+  "tag": "Nhắn tin · Sếp vội · Nhờ vả",
+  "partner": "Busy boss (Mr. David)",
+  "minutes": 5,
+  "contextVi": "Sáng nay bạn sốt, không đi làm được. Sếp nước ngoài rất bận, chỉ đọc tin nhắn ngắn. Hãy nói rõ ba ý: bạn ốm, nghỉ hôm nay, ai sẽ lo việc gấp. Tránh viết \"I am tired so I rest\".",
+  "phrases": [
+   {
+    "en": "Hi David, I'm sick today.",
+    "vi": "Chào David, hôm nay tôi bị ốm.",
+    "noteVi": "\"I'm sick\" tự nhiên hơn \"I have sickness\".",
+    "tipVi": "\"sick\" đọc /sɪk/, đừng thêm âm cuối nặng.",
+    "focus": [
+     "sick",
+     "today"
+    ]
+   },
+   {
+    "en": "I have a fever, so I can't come in.",
+    "vi": "Tôi bị sốt nên không đi làm được.",
+    "noteVi": "\"come in\" = đến chỗ làm, tự nhiên hơn \"go to work\".",
+    "tipVi": "\"can't come\" nối nhau, nhấn \"can't\".",
+    "focus": [
+     "fever",
+     "come"
+    ]
+   },
+   {
+    "en": "Can I take a sick day?",
+    "vi": "Tôi xin nghỉ ốm một ngày được không?",
+    "noteVi": "\"take a sick day\" là cụm chuẩn.",
+    "tipVi": "\"take a\" nối thành \"tay-kə\".",
+    "focus": [
+     "take",
+     "sick"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Oh no. What's wrong?",
+    "aiVi": "Ôi không. Bạn bị sao vậy?",
+    "you": "I have a fever and a headache.",
+    "alt": "I caught a cold and I feel awful.",
+    "kw": [
+     "fever",
+     "headache",
+     "cold",
+     "sick",
+     "feel",
+     "have"
+    ],
+    "tipVi": "Dùng \"I have a...\" cho triệu chứng."
+   },
+   {
+    "ai": "OK, take care. Is anything urgent today?",
+    "aiVi": "Được, giữ sức khỏe. Hôm nay có gì gấp không?",
+    "you": "Only the report. Mai can send it for me.",
+    "alt": "Nothing urgent, but Mai knows about the report.",
+    "kw": [
+     "report",
+     "mai",
+     "urgent",
+     "send",
+     "nothing",
+     "only"
+    ],
+    "tipVi": "Nêu rõ người thay thế để sếp yên tâm."
+   },
+   {
+    "ai": "Fine. Rest and see a doctor.",
+    "aiVi": "Được. Nghỉ ngơi và đi khám nhé.",
+    "you": "Thank you. I'll update you tomorrow.",
+    "alt": "Thanks, I'll let you know how I feel.",
+    "kw": [
+     "thank",
+     "tomorrow",
+     "update",
+     "doctor",
+     "know",
+     "rest"
+    ],
+    "tipVi": "\"update you\" là cụm rất hay dùng ở công sở."
+   }
+  ],
+  "freeEn": "What do you do when you feel sick but have work to finish?",
+  "freeVi": "Khi bạn bị ốm mà vẫn còn việc phải làm, bạn sẽ làm gì?",
+  "key": [
+   [
+    "I'm sick today.",
+    "Hôm nay tôi bị ốm."
+   ],
+   [
+    "I can't come in.",
+    "Tôi không đi làm được."
+   ],
+   [
+    "I'll update you tomorrow.",
+    "Ngày mai tôi sẽ báo lại."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b28",
+  "topic": "OFFICE",
+  "titleEn": "Meeting Room Mix-up",
+  "titleVi": "Phòng họp bị đặt trùng giờ",
+  "tag": "Trực tiếp · Đồng nghiệp khó tính · Thương lượng",
+  "partner": "Strict colleague (Peter)",
+  "minutes": 5,
+  "contextVi": "Bạn đặt phòng họp lúc 10h nhưng Peter đang ngồi trong đó và nói phòng là của anh ấy. Hãy kiểm tra lịch, đề xuất giải pháp, đừng cãi. Người Việt hay nhường nhịn im lặng, thử nói rõ nhu cầu của mình.",
+  "phrases": [
+   {
+    "en": "Excuse me, I booked this room at ten.",
+    "vi": "Xin lỗi, tôi đã đặt phòng này lúc 10 giờ.",
+    "noteVi": "\"Book\" = đặt trước. Mở đầu \"Excuse me\" để lịch sự.",
+    "tipVi": "\"booked\" đọc /bʊkt/, âm cuối là /t/.",
+    "focus": [
+     "booked",
+     "ten"
+    ]
+   },
+   {
+    "en": "Let's check the calendar.",
+    "vi": "Mình xem lại lịch nhé.",
+    "noteVi": "Cách giảm căng thẳng: dựa vào dữ liệu.",
+    "tipVi": "\"check the\" nối nhẹ, \"calendar\" nhấn âm 1.",
+    "focus": [
+     "check",
+     "calendar"
+    ]
+   },
+   {
+    "en": "Could we share the room?",
+    "vi": "Chúng ta dùng chung phòng được không?",
+    "noteVi": "\"Could we...?\" là gợi ý, không áp đặt.",
+    "tipVi": "\"Could we\" đọc \"cu-dwi\".",
+    "focus": [
+     "share",
+     "room"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "This room is mine until eleven.",
+    "aiVi": "Phòng này của tôi đến 11 giờ.",
+    "you": "Sorry, but I booked it at ten. Let's check the calendar.",
+    "alt": "I think there is a mistake. Can we look together?",
+    "kw": [
+     "booked",
+     "calendar",
+     "check",
+     "sorry",
+     "mistake",
+     "ten"
+    ],
+    "tipVi": "\"Sorry, but\" giúp phản đối mà vẫn lịch sự."
+   },
+   {
+    "ai": "Hmm, it shows both of us. I need the room too.",
+    "aiVi": "Hmm, lịch hiện cả hai chúng ta. Tôi cũng cần phòng.",
+    "you": "How long do you need? My meeting is short.",
+    "alt": "Could you move to the small room?",
+    "kw": [
+     "long",
+     "need",
+     "meeting",
+     "short",
+     "move",
+     "small"
+    ],
+    "tipVi": "Hỏi thời lượng để tìm giải pháp."
+   },
+   {
+    "ai": "Thirty minutes. Then it's yours.",
+    "aiVi": "30 phút. Sau đó là của bạn.",
+    "you": "OK, I'll wait outside. Thank you.",
+    "alt": "Fine. I'll start my meeting at ten thirty.",
+    "kw": [
+     "wait",
+     "thank",
+     "fine",
+     "thirty",
+     "start",
+     "outside"
+    ],
+    "tipVi": "Chấp nhận gọn gàng và cảm ơn."
+   }
+  ],
+  "freeEn": "What would you do if someone took the room you booked?",
+  "freeVi": "Bạn sẽ làm gì nếu ai đó dùng mất phòng bạn đã đặt?",
+  "key": [
+   [
+    "I booked this room at ten.",
+    "Tôi đã đặt phòng này lúc 10 giờ."
+   ],
+   [
+    "Let's check the calendar.",
+    "Mình xem lại lịch nhé."
+   ],
+   [
+    "Could we share the room?",
+    "Chúng ta dùng chung phòng được không?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b29",
+  "topic": "OFFICE",
+  "titleEn": "Feeling Dizzy at Work",
+  "titleVi": "Báo đồng nghiệp khi thấy chóng mặt ở văn phòng",
+  "tag": "Khẩn cấp · Đồng nghiệp thân thiện · Nhờ vả",
+  "partner": "Kind colleague (Anna)",
+  "minutes": 5,
+  "contextVi": "Đang làm việc, bạn đột nhiên thấy chóng mặt và muốn ngồi xuống. Trong lúc khẩn cấp, hãy dùng câu thật ngắn: bạn thấy gì, cần gì. Đừng ngại nhờ giúp, đồng nghiệp sẽ rất sẵn lòng.",
+  "phrases": [
+   {
+    "en": "Anna, I feel dizzy.",
+    "vi": "Anna, tôi thấy chóng mặt.",
+    "noteVi": "\"I feel + tính từ\" cho cảm giác cơ thể.",
+    "tipVi": "\"dizzy\" đọc /ˈdɪzi/, nhấn âm đầu.",
+    "focus": [
+     "dizzy",
+     "feel"
+    ]
+   },
+   {
+    "en": "Could you get me some water?",
+    "vi": "Bạn lấy giúp tôi chút nước được không?",
+    "noteVi": "\"get me\" tự nhiên hơn \"bring for me\".",
+    "tipVi": "\"get me\" nối thành \"ge-mi\".",
+    "focus": [
+     "water",
+     "get"
+    ]
+   },
+   {
+    "en": "I need to sit down.",
+    "vi": "Tôi cần ngồi xuống.",
+    "noteVi": "Dùng \"need to\" khi cấp bách.",
+    "tipVi": "\"need to\" nối thành \"nee-tə\".",
+    "focus": [
+     "need",
+     "sit"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Are you OK? You look pale.",
+    "aiVi": "Bạn ổn không? Mặt bạn xanh quá.",
+    "you": "No, I feel dizzy. I need to sit down.",
+    "alt": "Not really. My head is spinning.",
+    "kw": [
+     "dizzy",
+     "sit",
+     "feel",
+     "head",
+     "spinning",
+     "no"
+    ],
+    "tipVi": "\"My head is spinning\" cũng rất tự nhiên."
+   },
+   {
+    "ai": "Sit here. Do you want some water?",
+    "aiVi": "Ngồi đây đi. Bạn muốn uống nước không?",
+    "you": "Yes, please. Could you get me some water?",
+    "alt": "Yes, thank you. Just a little water.",
+    "kw": [
+     "water",
+     "please",
+     "yes",
+     "thank",
+     "get",
+     "little"
+    ],
+    "tipVi": "Luôn thêm \"please\" khi nhờ vả."
+   },
+   {
+    "ai": "Should I call the nurse?",
+    "aiVi": "Tôi gọi y tá nhé?",
+    "you": "Yes, please call the nurse. Thank you.",
+    "alt": "Yes, I think that's a good idea.",
+    "kw": [
+     "nurse",
+     "call",
+     "yes",
+     "please",
+     "thank",
+     "idea"
+    ],
+    "tipVi": "Đồng ý rõ ràng, đừng chỉ gật đầu."
+   }
+  ],
+  "freeEn": "What do you do when you feel unwell at work?",
+  "freeVi": "Khi thấy không khỏe ở chỗ làm, bạn thường làm gì?",
+  "key": [
+   [
+    "I feel dizzy.",
+    "Tôi thấy chóng mặt."
+   ],
+   [
+    "Could you get me some water?",
+    "Bạn lấy giúp tôi chút nước được không?"
+   ],
+   [
+    "Please call the nurse.",
+    "Làm ơn gọi y tá."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b30",
+  "topic": "BUSINESS",
+  "titleEn": "Price Inquiry by Phone",
+  "titleVi": "Gọi điện hỏi báo giá nhà cung cấp",
+  "tag": "Gọi điện · Đối tác vội · Nhờ vả",
+  "partner": "Busy supplier (Ms. Chen)",
+  "minutes": 5,
+  "contextVi": "Bạn gọi cho nhà cung cấp bao bì để hỏi giá 1.000 hộp giấy. Bà Chen đang vội nên chỉ có một phút. Hãy nói số lượng, hỏi giá, xin báo giá qua email. Đọc số rõ từng chữ.",
+  "phrases": [
+   {
+    "en": "Hello, I'd like a price for boxes.",
+    "vi": "Xin chào, tôi muốn hỏi giá hộp.",
+    "noteVi": "\"I'd like\" lịch sự hơn \"I want\".",
+    "tipVi": "\"I'd like a\" nối: \"ai-dlai-kə\".",
+    "focus": [
+     "price",
+     "boxes"
+    ]
+   },
+   {
+    "en": "I need one thousand boxes.",
+    "vi": "Tôi cần một nghìn hộp.",
+    "noteVi": "Số lượng nói rõ để tránh nhầm.",
+    "tipVi": "\"thousand\" nhấn âm đầu /ˈθaʊ/.",
+    "focus": [
+     "thousand",
+     "need"
+    ]
+   },
+   {
+    "en": "Could you send it by email?",
+    "vi": "Bạn gửi qua email được không?",
+    "noteVi": "\"by email\" thay vì \"through email\".",
+    "tipVi": "\"send it\" nối thành \"sen-dit\".",
+    "focus": [
+     "send",
+     "email"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello, this is Chen. How can I help?",
+    "aiVi": "Xin chào, Chen đây. Tôi giúp gì được?",
+    "you": "Hello, I'd like a price for boxes, please.",
+    "alt": "Hi, I'm calling about your paper boxes.",
+    "kw": [
+     "price",
+     "boxes",
+     "calling",
+     "like",
+     "please",
+     "hello"
+    ],
+    "tipVi": "Nêu mục đích ngay câu đầu."
+   },
+   {
+    "ai": "Sure. What size and how many?",
+    "aiVi": "Được. Kích thước nào và bao nhiêu cái?",
+    "you": "Small size, thirty centimeters. One thousand boxes.",
+    "alt": "Thirty by twenty centimeters, one thousand pieces.",
+    "kw": [
+     "thousand",
+     "small",
+     "size",
+     "centimeters",
+     "boxes",
+     "pieces"
+    ],
+    "tipVi": "Nói số rõ: \"thirty\" khác \"thirteen\"."
+   },
+   {
+    "ai": "OK. I'm busy now. Email me your details.",
+    "aiVi": "Được. Giờ tôi bận. Gửi chi tiết qua email cho tôi.",
+    "you": "Of course. Could you send the price by email?",
+    "alt": "No problem. I'll email you today.",
+    "kw": [
+     "email",
+     "price",
+     "course",
+     "send",
+     "today",
+     "problem"
+    ],
+    "tipVi": "Xác nhận bước tiếp theo trước khi cúp máy."
+   }
+  ],
+  "freeEn": "Describe something your company buys. How do you ask for a price?",
+  "freeVi": "Mô tả một thứ công ty bạn hay mua. Bạn hỏi giá như thế nào?",
+  "key": [
+   [
+    "I'd like a price for…",
+    "Tôi muốn hỏi giá…"
+   ],
+   [
+    "I need one thousand boxes.",
+    "Tôi cần một nghìn hộp."
+   ],
+   [
+    "Could you send it by email?",
+    "Bạn gửi qua email được không?"
+   ]
+  ]
+ }
+]

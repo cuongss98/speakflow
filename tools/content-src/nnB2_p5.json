@@ -1,0 +1,62 @@
+[
+{"id":"nn_b46","topic":"FAMILY","titleEn":"Grandpa Fell Down","titleVi":"Gọi cấp cứu khi ông ngã ở nhà","tag":"Khẩn cấp · Điều phối viên vội · Nhờ vả","partner":"Emergency operator","minutes":5,
+"contextVi":"Ông của bạn vừa ngã trong nhà tắm, không đứng dậy được. Bạn gọi cấp cứu, nói chậm, rõ: ai bị gì, ở đâu. Điều phối viên sẽ hỏi nhanh. Đọc địa chỉ từng phần và đừng cúp máy.",
+"phrases":[
+{"en":"Please help! My grandfather fell down.","vi":"Làm ơn giúp! Ông tôi bị ngã.","noteVi":"\"fell down\" là quá khứ của \"fall down\".","tipVi":"\"grandfather\" /ˈɡrænfɑːðər/.","focus":["help","fell"]},
+{"en":"He can't stand up. He's in pain.","vi":"Ông không đứng dậy được. Ông đang đau.","noteVi":"\"in pain\" = đang đau.","tipVi":"\"can't stand\" nhấn \"can't\".","focus":["stand","pain"]},
+{"en":"We are at 25 Lang Street, Hanoi.","vi":"Chúng tôi ở số 25 phố Láng, Hà Nội.","noteVi":"Nói địa chỉ chậm, từng số.","tipVi":"\"twenty-five\" nhấn âm 1.","focus":["street","Hanoi"]}],
+"turns":[
+{"ai":"Emergency. What's the problem?","aiVi":"Cấp cứu đây. Có chuyện gì?","you":"Please help! My grandfather fell down.","alt":"Hello, my grandfather fell in the bathroom.","kw":["help","grandfather","fell","bathroom","please","down"],"tipVi":"Nói người bị gì ngay câu đầu."},
+{"ai":"Is he awake? Is he in pain?","aiVi":"Ông còn tỉnh không? Ông có đau không?","you":"Yes, he's awake. He can't stand up.","alt":"Yes, but his leg hurts a lot.","kw":["awake","stand","leg","hurts","yes","pain"],"tipVi":"Trả lời Yes/No trước rồi thêm chi tiết."},
+{"ai":"What's your address? An ambulance is coming.","aiVi":"Địa chỉ của bạn là gì? Xe cấp cứu đang đến.","you":"We are at 25 Lang Street, Hanoi. Please hurry!","alt":"It's 25 Lang Street. Please come fast.","kw":["street","hanoi","hurry","fast","come","twenty"],"tipVi":"Thuộc lòng địa chỉ bằng tiếng Anh."}],
+"freeEn":"Say your home address in English. Then say your phone number.","freeVi":"Nói địa chỉ nhà của bạn bằng tiếng Anh, rồi nói số điện thoại.",
+"key":[["My grandfather fell down.","Ông tôi bị ngã."],["He can't stand up.","Ông không đứng dậy được."],["Please hurry!","Làm ơn nhanh lên!"]]},
+{"id":"nn_b47","topic":"FAMILY","titleEn":"Sick Child Note","titleVi":"Báo cô giáo trường quốc tế khi con bị ốm","tag":"Trực tiếp · Giáo viên thân thiện · Nhờ vả","partner":"Friendly teacher (Ms. Rose)","minutes":5,
+"contextVi":"Sáng nay con bạn bị sốt nhẹ. Bạn đưa con đến trường và nói chuyện với cô giáo người nước ngoài. Hãy báo tình trạng con, xin cho con nghỉ hôm nay, hỏi bài tập cần làm. Nói chậm và lịch sự.",
+"phrases":[
+{"en":"My son has a fever today.","vi":"Hôm nay con trai tôi bị sốt.","noteVi":"\"has a fever\" tự nhiên hơn \"is hot\".","tipVi":"\"fever\" /ˈfiːvər/.","focus":["son","fever"]},
+{"en":"He needs to stay home and rest.","vi":"Cháu cần ở nhà nghỉ ngơi.","noteVi":"\"stay home\" không có \"at\".","tipVi":"\"needs to\" nối \"nee-dztə\".","focus":["stay","rest"]},
+{"en":"Is there any homework he should do?","vi":"Cháu có bài tập nào phải làm không?","noteVi":"\"should do\" hỏi việc cần làm.","tipVi":"\"homework\" nhấn âm 1.","focus":["homework","should"]}],
+"turns":[
+{"ai":"Good morning! Is everything OK?","aiVi":"Chào buổi sáng! Mọi thứ ổn chứ?","you":"Good morning. My son has a fever today.","alt":"Hello, Ms. Rose. My son is sick.","kw":["son","fever","sick","morning","hello","today"],"tipVi":"Nói thẳng vấn đề."},
+{"ai":"Oh, I'm sorry. Will he come to school?","aiVi":"Ôi, tôi rất tiếc. Cháu có đến trường không?","you":"No, he needs to stay home and rest.","alt":"Not today. He'll stay home for two days.","kw":["stay","home","rest","days","needs","no"],"tipVi":"Nói rõ số ngày nghỉ nếu biết."},
+{"ai":"No problem. I'll send his homework by email.","aiVi":"Không sao. Tôi sẽ gửi bài tập qua email.","you":"Thank you, Ms. Rose. I'll tell him to rest.","alt":"Thanks a lot. I appreciate your help.","kw":["thank","email","rest","appreciate","help","tell"],"tipVi":"\"I appreciate\" là cách cảm ơn trang trọng hơn."}],
+"freeEn":"What do you do when your child or a family member is sick?","freeVi":"Khi con hoặc người thân bị ốm, bạn thường làm gì?",
+"key":[["My son has a fever.","Con trai tôi bị sốt."],["He needs to stay home.","Cháu cần ở nhà."],["Is there any homework?","Có bài tập nào không?"]]},
+{"id":"nn_b48","topic":"FAMILY","titleEn":"Playdate Plan","titleVi":"Nhắn tin hẹn cho hai đứa trẻ chơi cùng nhau","tag":"Nhắn tin · Phụ huynh thân thiện · Nhờ vả","partner":"Friendly parent (Sophie)","minutes":5,
+"contextVi":"Con bạn và con Sophie học cùng lớp, bạn muốn hẹn hai bé chơi với nhau chiều Chủ nhật. Hãy hỏi ý Sophie, nêu địa điểm và giờ, nhắc nếu bé có dị ứng. Tin nhắn nên ngắn và thân thiện.",
+"phrases":[
+{"en":"Hi Sophie, would your daughter like to play?","vi":"Chào Sophie, con gái chị có muốn chơi không?","noteVi":"\"would like to\" lịch sự khi rủ.","tipVi":"\"daughter\" đọc /ˈdɔːtər/, \"gh\" câm.","focus":["daughter","play"]},
+{"en":"We can meet at the park on Sunday.","vi":"Mình gặp ở công viên vào Chủ nhật nhé.","noteVi":"\"meet at the park\" nêu địa điểm rõ.","tipVi":"\"meet at\" nối \"mee-tət\".","focus":["park","Sunday"]},
+{"en":"My son is allergic to peanuts.","vi":"Con trai tôi dị ứng đậu phộng.","noteVi":"\"allergic to\" luôn đi với \"to\".","tipVi":"\"allergic\" /əˈlɜːrdʒɪk/.","focus":["allergic","peanuts"]}],
+"turns":[
+{"ai":"Hi! Nice to hear from you.","aiVi":"Chào chị! Rất vui nhận được tin.","you":"Hi Sophie, would your daughter like to play on Sunday?","alt":"Hello! Our kids are friends. Can they play together?","kw":["daughter","play","sunday","kids","together","would"],"tipVi":"Nêu mục đích ngay."},
+{"ai":"Sure! Where and when?","aiVi":"Được chứ! Ở đâu và khi nào?","you":"We can meet at the park at four o'clock.","alt":"How about my house at four?","kw":["park","four","house","meet","how","about"],"tipVi":"Đưa địa điểm và giờ cụ thể."},
+{"ai":"Sounds good. Any food rules?","aiVi":"Nghe hay đó. Có quy định về đồ ăn không?","you":"Yes, my son is allergic to peanuts.","alt":"Please, no peanuts. He has an allergy.","kw":["allergic","peanuts","allergy","yes","no","please"],"tipVi":"Nói rõ vấn đề an toàn, đừng ngại."}],
+"freeEn":"Tell me about your child or a friend's child. What do they like to play?","freeVi":"Kể về con bạn hoặc con của bạn bè. Các bé thích chơi gì?",
+"key":[["Would she like to play?","Bé có muốn chơi không?"],["We can meet at the park.","Mình gặp ở công viên nhé."],["He is allergic to peanuts.","Cháu dị ứng đậu phộng."]]},
+{"id":"nn_b49","topic":"FAMILY","titleEn":"Leaking Pipe","titleVi":"Gọi thợ sửa ống nước bị rò","tag":"Gọi điện · Thợ vội · Nhờ vả","partner":"Busy plumber (Mr. Tam)","minutes":5,
+"contextVi":"Ống nước dưới bồn rửa nhà bạn bị rò, nước chảy ra sàn. Bạn gọi thợ nhưng anh ấy đang bận ở nơi khác. Hãy tả vấn đề, nói địa chỉ, hỏi anh ấy đến lúc nào. Nếu thợ nói nhanh, hãy nhờ nói chậm lại.",
+"phrases":[
+{"en":"Hello, my pipe is leaking.","vi":"Alo, ống nước nhà tôi bị rò.","noteVi":"\"leaking\" là từ chuẩn cho rò rỉ.","tipVi":"\"leaking\" /ˈliːkɪŋ/.","focus":["pipe","leaking"]},
+{"en":"Can you come today, please?","vi":"Hôm nay anh đến được không?","noteVi":"\"come\" dùng khi mời người đến nhà mình.","tipVi":"\"can you\" nối \"kə-nyu\".","focus":["come","today"]},
+{"en":"Sorry, could you speak more slowly?","vi":"Xin lỗi, anh nói chậm hơn được không?","noteVi":"\"more slowly\" lịch sự khi nghe không kịp.","tipVi":"\"slowly\" /ˈsloʊli/.","focus":["speak","slowly"]}],
+"turns":[
+{"ai":"Hello, Tam speaking.","aiVi":"Alo, Tâm nghe đây.","you":"Hello, my pipe is leaking under the sink.","alt":"Hi, water is coming out of my kitchen pipe.","kw":["pipe","leaking","sink","water","kitchen","under"],"tipVi":"Nói vấn đề và vị trí ngay."},
+{"ai":"I see. Where do you live?","aiVi":"Tôi hiểu. Bạn ở đâu?","you":"I live at 12 Alley 5, Cau Giay District.","alt":"It's apartment 1203, Sunrise Building.","kw":["live","alley","district","apartment","building","twelve"],"tipVi":"Cho địa chỉ kèm mốc dễ nhớ."},
+{"ai":"I can come at five. Is that OK?","aiVi":"Tôi đến lúc 5 giờ được. Có ổn không?","you":"Yes, five is OK. Please come soon.","alt":"Okay, thank you. Can you come earlier?","kw":["five","soon","earlier","thank","yes","come"],"tipVi":"Hỏi sớm hơn nếu việc gấp."}],
+"freeEn":"What home problems do you fix yourself? Who do you call?","freeVi":"Bạn tự sửa những hỏng hóc nào trong nhà? Bạn gọi ai khi cần?",
+"key":[["My pipe is leaking.","Ống nước nhà tôi bị rò."],["Can you come today?","Hôm nay anh đến được không?"],["Could you speak more slowly?","Anh nói chậm hơn được không?"]]},
+{"id":"nn_b50","topic":"FAMILY","titleEn":"Why So Many Questions?","titleVi":"Giải thích với bạn Tây vì sao họ hàng hỏi nhiều chuyện riêng dịp Tết","tag":"Trực tiếp · Bạn nước ngoài thắc mắc · Giải thích hiểu lầm văn hóa","partner":"Curious friend (Ryan)","minutes":5,
+"contextVi":"Ryan đi Tết cùng bạn và ngạc nhiên vì bác dì hỏi \"Có người yêu chưa? Lương bao nhiêu?\". Hãy giải thích bằng câu đơn giản: họ hỏi vì quan tâm, không có ý xấu. Dùng \"In Vietnam, ...\".",
+"phrases":[
+{"en":"In Vietnam, relatives ask many questions.","vi":"Ở Việt Nam, họ hàng hay hỏi nhiều chuyện.","noteVi":"\"In Vietnam, ...\" mở đầu giải thích văn hóa.","tipVi":"\"relatives\" /ˈrelətɪvz/.","focus":["relatives","questions"]},
+{"en":"They ask because they care.","vi":"Họ hỏi vì họ quan tâm.","noteVi":"\"care\" ngắn gọn thay cho \"pay attention\".","tipVi":"\"because they\" nối nhẹ.","focus":["ask","care"]},
+{"en":"You can just smile and change the topic.","vi":"Bạn cứ cười và đổi chủ đề.","noteVi":"\"change the topic\" = đổi chủ đề.","tipVi":"\"topic\" nhấn âm 1 /ˈtɑːpɪk/.","focus":["smile","topic"]}],
+"turns":[
+{"ai":"Why did your aunt ask about my salary?","aiVi":"Sao dì bạn hỏi lương của mình vậy?","you":"In Vietnam, relatives ask many questions.","alt":"Sorry about that. It's normal here.","kw":["vietnam","relatives","questions","normal","sorry","ask"],"tipVi":"Xin lỗi nhẹ rồi giải thích."},
+{"ai":"It felt a little rude.","aiVi":"Mình thấy hơi bất lịch sự.","you":"I understand. They ask because they care.","alt":"They don't mean to be rude. They want to show interest.","kw":["understand","care","rude","mean","interest","show"],"tipVi":"Hiểu cảm giác của bạn trước khi giải thích."},
+{"ai":"So what should I say?","aiVi":"Vậy mình nên nói gì?","you":"You can just smile and change the topic.","alt":"Say something short, then ask about their family.","kw":["smile","change","topic","short","family","just"],"tipVi":"Đưa một giải pháp thực tế."}],
+"freeEn":"What is one Vietnamese custom foreigners often find surprising? Explain it.","freeVi":"Một phong tục Việt Nam khiến người nước ngoài ngạc nhiên là gì? Hãy giải thích.",
+"key":[["In Vietnam, relatives ask a lot.","Ở Việt Nam, họ hàng hỏi rất nhiều."],["They ask because they care.","Họ hỏi vì quan tâm."],["Just smile and change the topic.","Cứ cười và đổi chủ đề."]]}
+]

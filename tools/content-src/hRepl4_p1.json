@@ -1,0 +1,445 @@
+[
+ {
+  "id": "PK_A32",
+  "topic": "OFFICE",
+  "titleEn": "Onboarding a Difficult New Hire",
+  "subtitleVi": "Dẫn dắt nhân sự mới khó gần mà vẫn giữ được thiện chí",
+  "minutes": 11,
+  "objectivesVi": [
+   "Đặt kỳ vọng rõ ràng mà không nghe như ra lệnh",
+   "Hỏi để hiểu lý do của sự im lặng hoặc thái độ phòng thủ",
+   "Chốt kế hoạch 30 ngày và cách phản hồi qua lại"
+  ],
+  "realLifeVi": "Một bạn mới vào team hay im lặng trong họp, trả lời cộc lốc và bỏ qua quy trình; bạn là trưởng nhóm và phải làm buổi 1-1 đầu tiên với bạn ấy.",
+  "outcomeVi": "Bạn mở được cuộc trò chuyện thẳng thắn, nêu kỳ vọng rõ ràng và thống nhất kế hoạch 30 ngày trong khoảng 1 phút.",
+  "warm": {
+   "situationVi": "Bạn là trưởng nhóm. Nhân viên mới vào tuần thứ hai nhưng chưa tham gia họp nhóm và ít trả lời tin nhắn.",
+   "qEn": "How do you start a first one-on-one with a new hire who seems guarded?",
+   "qVi": "Bạn mở đầu buổi 1-1 đầu tiên với nhân sự mới có vẻ dè dặt thế nào?",
+   "aEn": "I'd start by asking how things feel so far, and then be upfront about what the team needs from each of us.",
+   "aVi": "Tôi sẽ hỏi bạn ấy cảm thấy thế nào, rồi nói thẳng team cần gì từ mỗi người.",
+   "prompts": [
+    "How are things going so far?",
+    "I want to make sure you have what you need.",
+    "Here's what I'm hoping we can agree on."
+   ]
+  },
+  "expr": [
+   {
+    "en": "I want to make sure you have what you need to succeed.",
+    "vi": "Tôi muốn chắc rằng bạn có đủ những gì cần để làm tốt.",
+    "ctxVi": "Mở đầu để người nghe thấy bạn đứng về phía họ, không phải kiểm tra.",
+    "exEn": "I want to make sure you have what you need to succeed here, so tell me where it feels bumpy.",
+    "exVi": "Tôi muốn chắc bạn có đủ thứ cần thiết, nên hãy nói chỗ nào đang vướng.",
+    "alt": [
+     "I'm here to help you get up to speed.",
+     "My goal is to set you up well."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'succeed', kéo dài âm /iː/ ở âm tiết thứ hai."
+   },
+   {
+    "en": "Let me be upfront about what I'm expecting.",
+    "vi": "Để tôi nói thẳng về những gì tôi kỳ vọng.",
+    "ctxVi": "Báo trước rằng bạn sắp nói điều trực diện nhưng không có ý trách.",
+    "exEn": "Let me be upfront about what I'm expecting: updates in the team channel every Friday.",
+    "exVi": "Tôi nói thẳng kỳ vọng: cập nhật trong kênh nhóm mỗi thứ Sáu.",
+    "alt": [
+     "I'd like to be transparent about expectations.",
+     "Here's what I need from you."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'upfront' nhấn âm đầu: UP-front."
+   },
+   {
+    "en": "I've noticed that..., and I'm curious what's behind it.",
+    "vi": "Tôi để ý thấy..., và tôi tò mò điều gì đứng sau đó.",
+    "ctxVi": "Nêu quan sát cụ thể rồi hỏi lý do thay vì kết luận về tính cách.",
+    "exEn": "I've noticed that you've been quiet in stand-ups, and I'm curious what's behind it.",
+    "exVi": "Tôi để ý bạn khá im lặng trong buổi stand-up, tôi tò mò vì sao.",
+    "alt": [
+     "I've picked up on...; help me understand.",
+     "Something I've observed is..."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Hạ giọng ở cuối 'behind it' để nghe chân thành, không chất vấn."
+   },
+   {
+    "en": "Let's agree on what the first thirty days should look like.",
+    "vi": "Hãy thống nhất ba mươi ngày đầu nên như thế nào.",
+    "ctxVi": "Chốt kế hoạch chung để cả hai cùng chịu trách nhiệm.",
+    "exEn": "Let's agree on what the first thirty days should look like, and check in every Friday.",
+    "exVi": "Hãy thống nhất 30 ngày đầu và gặp lại mỗi thứ Sáu.",
+    "alt": [
+     "Shall we map out the first month together?",
+     "Can we align on a thirty-day plan?"
+    ],
+    "reg": "FORMAL",
+    "tipVi": "Nối 'agree on' thành 'a-gree-on' liền hơi."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "onboarding",
+    "vi": "quá trình đón và hướng dẫn nhân sự mới",
+    "exEn": "Our onboarding takes about six weeks for engineers.",
+    "exVi": "Quá trình onboarding của chúng tôi mất khoảng sáu tuần với kỹ sư.",
+    "coll": [
+     "onboarding process",
+     "smooth onboarding",
+     "onboarding checklist"
+    ],
+    "mistakeVi": "Đọc 'ON-board-ing', nhấn âm đầu; là danh từ không đếm được nên không thêm 's'."
+   },
+   {
+    "w": "get up to speed",
+    "vi": "bắt kịp công việc",
+    "exEn": "It usually takes new hires a month to get up to speed.",
+    "exVi": "Nhân sự mới thường mất một tháng để bắt kịp.",
+    "coll": [
+     "get up to speed on",
+     "bring someone up to speed",
+     "up to speed quickly"
+    ],
+    "mistakeVi": "Người Việt hay nói 'catch up the work'; đúng là 'get up to speed on the work'."
+   },
+   {
+    "w": "guarded",
+    "vi": "dè dặt, giữ kẽ",
+    "exEn": "She seemed guarded in her first few meetings.",
+    "exVi": "Cô ấy có vẻ dè dặt trong vài cuộc họp đầu.",
+    "coll": [
+     "come across as guarded",
+     "a guarded response",
+     "remain guarded"
+    ],
+    "mistakeVi": "Đừng nhầm với 'protected'; 'guarded' nói về thái độ, nhấn âm đầu GAR-ded."
+   },
+   {
+    "w": "expectation",
+    "vi": "kỳ vọng",
+    "exEn": "Let's be clear on expectations from day one.",
+    "exVi": "Hãy rõ ràng về kỳ vọng ngay từ ngày đầu.",
+    "coll": [
+     "set expectations",
+     "meet expectations",
+     "manage expectations"
+    ],
+    "mistakeVi": "Hay nói 'hope' thay cho 'expectation'; với công việc, 'expectation' rõ trách nhiệm hơn."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Trưởng nhóm Linh gặp Quân, nhân viên mới tuần thứ hai, hay im lặng và bỏ qua quy trình.",
+   "chars": [
+    "Linh",
+    "Quan"
+   ],
+   "lines": [
+    [
+     "Linh",
+     "Thanks for making time. I want to make sure you have what you need to succeed here.",
+     "Cảm ơn bạn đã dành thời gian. Tôi muốn chắc bạn có đủ những gì cần để làm tốt ở đây."
+    ],
+    [
+     "Quan",
+     "I'm fine. I can figure things out myself.",
+     "Tôi ổn. Tôi tự xoay xở được."
+    ],
+    [
+     "Linh",
+     "I appreciate that. I've noticed that you've been quiet in stand-ups, and I'm curious what's behind it.",
+     "Tôi trân trọng điều đó. Tôi để ý bạn khá im lặng trong stand-up, và tôi tò mò vì sao."
+    ],
+    [
+     "Quan",
+     "Honestly, the process here is different from my last company. I don't want to slow people down.",
+     "Thật ra quy trình ở đây khác công ty cũ. Tôi không muốn làm chậm mọi người."
+    ],
+    [
+     "Linh",
+     "That's helpful to know. Let me be upfront about what I'm expecting: a short update in the channel every Friday.",
+     "Biết vậy rất hữu ích. Tôi nói thẳng kỳ vọng: một cập nhật ngắn trong kênh mỗi thứ Sáu."
+    ],
+    [
+     "Quan",
+     "Okay. And if I disagree with how something is done?",
+     "Được. Còn nếu tôi không đồng ý cách làm thì sao?"
+    ],
+    [
+     "Linh",
+     "Raise it with me. Pushback is welcome, as long as we hear it early. Let's agree on what the first thirty days should look like.",
+     "Cứ nói với tôi. Phản biện được hoan nghênh, miễn là nói sớm. Hãy thống nhất 30 ngày đầu."
+    ],
+    [
+     "Quan",
+     "That works. I'd like a buddy for the deployment steps.",
+     "Được. Tôi muốn có người kèm cho các bước triển khai."
+    ]
+   ],
+   "impt": [
+    "I want to make sure you have what you need to succeed.",
+    "Let me be upfront about what I'm expecting.",
+    "I've noticed that..., and I'm curious what's behind it."
+   ],
+   "alts": [
+    "Why are you so quiet? -> I'm curious what's behind it",
+    "You must follow the process -> Let me be upfront about what I'm expecting"
+   ],
+   "notes": [
+    "Nêu quan sát cụ thể rồi hỏi lý do, đừng gán nhãn tính cách như 'you're negative'.",
+    "Cho người mới một lối ra: hỏi họ cần gì trước khi nêu yêu cầu."
+   ]
+  },
+  "listen": {
+   "audio": "I've noticed you've been quiet in stand-ups, and I'm curious what's behind it. Is there anything making it harder to speak up?",
+   "options": [
+    "The manager noticed the new hire is quiet and asks why in a non-judgmental way.",
+    "The manager is angry that the new hire skips stand-ups.",
+    "The manager wants the new hire to talk louder.",
+    "The manager thinks the stand-ups should be cancelled."
+   ],
+   "why": "Người nói nêu quan sát và hỏi nguyên nhân với giọng tò mò, không trách móc."
+  },
+  "fill": {
+   "promptEn": "Let me be _____ about what I'm expecting from you this month.",
+   "audio": "Let me be upfront about what I'm expecting from you this month.",
+   "answer": "upfront",
+   "alt": [
+    "frank",
+    "transparent"
+   ],
+   "why": "'be upfront about' nghĩa là nói thẳng, rõ ràng ngay từ đầu."
+  },
+  "tr": {
+   "vi": "Nói với nhân viên mới rằng bạn để ý bạn ấy ít phát biểu trong họp và muốn hiểu lý do.",
+   "answer": "I've noticed you haven't spoken much in meetings, and I'm curious what's behind it.",
+   "alts": [
+    "I've picked up that you've been quiet in meetings; help me understand why.",
+    "I noticed you rarely speak up in meetings. Is something holding you back?"
+   ],
+   "kw": [
+    [
+     "noticed",
+     "picked up",
+     "observed"
+    ],
+    [
+     "quiet",
+     "speak",
+     "spoken"
+    ],
+    [
+     "curious",
+     "understand",
+     "why",
+     "behind"
+    ]
+   ],
+   "viet": "Why you don't talk in meeting? You have problem with team?",
+   "why": "Nêu quan sát + hỏi mở thay vì chất vấn kiểu 'You have problem?'."
+  },
+  "qa": {
+   "en": "What do you expect from me in the first month, and how will you give me feedback?",
+   "vi": "Tháng đầu anh/chị kỳ vọng gì ở tôi và sẽ phản hồi cho tôi thế nào?",
+   "answer": "I'm expecting you to learn the process and share a short update every Friday. I'll give feedback in our weekly one-on-one, and you can raise concerns anytime.",
+   "alts": [
+    "Mainly, get up to speed and keep us posted weekly. We'll check in every Friday.",
+    "Learn the workflow, flag blockers early, and we'll review progress weekly."
+   ],
+   "kw": [
+    [
+     "expect",
+     "need",
+     "hope"
+    ],
+    [
+     "update",
+     "check in",
+     "feedback",
+     "weekly",
+     "friday"
+    ],
+    [
+     "learn",
+     "speed",
+     "process",
+     "blocker"
+    ]
+   ],
+   "why": "Trả lời cụ thể về kỳ vọng và nhịp phản hồi để người mới yên tâm."
+  },
+  "rp": {
+   "roleVi": "Trưởng nhóm tiếp nhân viên mới",
+   "partnerVi": "Nhân viên mới dè dặt",
+   "objVi": "Hỏi lý do, nêu kỳ vọng, chốt kế hoạch",
+   "turns": [
+    {
+     "p": "I'm fine. I don't really need a lot of help.",
+     "pVi": "Tôi ổn. Tôi không cần nhiều hỗ trợ.",
+     "goalVi": "Ghi nhận rồi hỏi nhẹ về sự im lặng",
+     "sug": "Good to hear. I've noticed you've been quiet in meetings, and I'm curious what's behind it.",
+     "kw": [
+      "noticed",
+      "quiet",
+      "curious"
+     ]
+    },
+    {
+     "p": "I just don't like speaking up when I'm not sure yet.",
+     "pVi": "Tôi chỉ không thích phát biểu khi chưa chắc.",
+     "goalVi": "Nêu kỳ vọng và đề nghị cách cập nhật",
+     "sug": "That makes sense. Let me be upfront: a short written update every Friday is fine to start.",
+     "kw": [
+      "upfront",
+      "update",
+      "friday"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Describe how you would run the first one-on-one with a guarded new hire.",
+   "vi": "Mô tả cách bạn tiến hành buổi 1-1 đầu tiên với nhân sự mới dè dặt.",
+   "structure": [
+    "1. Mở đầu thiện chí",
+    "2. Nêu quan sát, hỏi lý do",
+    "3. Nêu kỳ vọng",
+    "4. Chốt kế hoạch 30 ngày"
+   ],
+   "dur": 45,
+   "answer": "I'd begin by saying I want to make sure you have what you need to succeed. Then I'd say I've noticed you've been quiet, and I'm curious what's behind it. I'd be upfront about what I'm expecting, like a short Friday update. Finally, we'd agree on what the first thirty days should look like.",
+   "kw": [
+    [
+     "succeed",
+     "need",
+     "help"
+    ],
+    [
+     "noticed",
+     "curious",
+     "behind"
+    ],
+    [
+     "upfront",
+     "expect"
+    ],
+    [
+     "thirty",
+     "agree",
+     "plan"
+    ]
+   ],
+   "criteria": [
+    "Mở đầu ấm áp",
+    "Quan sát cụ thể, không phán xét",
+    "Kỳ vọng rõ ràng"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Giọng chất vấn",
+    "wrong": "Why you never talk in meeting? This is a bad attitude.",
+    "right": "Why don't you talk in meetings? That is a bad attitude.",
+    "natural": "I've noticed you've been quiet in meetings, and I'm curious what's behind it.",
+    "why": "Tránh gán nhãn 'bad attitude'; nêu quan sát rồi hỏi để hiểu."
+   },
+   {
+    "cat": "Dùng 'must' quá cứng",
+    "wrong": "You must follow all rules. No exception.",
+    "right": "You have to follow all the rules.",
+    "natural": "Let me be upfront about what I'm expecting, and tell me if anything is unclear.",
+    "why": "Kỳ vọng nêu kèm lời mời phản hồi giúp người mới bớt phòng thủ."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "It usually takes a new hire a month to get _____ to speed.",
+   "vocabOptions": [
+    "up",
+    "on",
+    "in",
+    "over"
+   ],
+   "vocabWhy": "Cụm cố định 'get up to speed' nghĩa là bắt kịp công việc.",
+   "order": [
+    "Let me be upfront",
+    "about what",
+    "I'm expecting",
+    "from you this month"
+   ],
+   "orderWhy": "Mẫu 'Let me be upfront about what I'm expecting'.",
+   "mcqPrompt": "Which opening best invites a guarded new hire to talk?",
+   "mcqOptions": [
+    "I've noticed you've been quiet, and I'm curious what's behind it.",
+    "You are too quiet. Fix it.",
+    "Why do you always ignore the process?",
+    "Everyone else speaks in meetings, so you should too."
+   ],
+   "mcqWhy": "Đáp án đúng nêu quan sát và tò mò, không kết luận hay so sánh với người khác.",
+   "sit": {
+    "vi": "Nhân viên mới nói 'Tôi tự làm được' khi bạn đề nghị hỗ trợ. Bạn đáp thế nào?",
+    "answer": "I appreciate that. I'd still like to check in weekly so you have what you need to succeed.",
+    "alts": [
+     "Good to hear. Let's still touch base every Friday, just in case.",
+     "That's great. I'll leave the door open if anything comes up."
+    ],
+    "kw": [
+     [
+      "appreciate",
+      "great",
+      "good"
+     ],
+     [
+      "check in",
+      "touch base",
+      "weekly",
+      "friday"
+     ]
+    ],
+    "why": "Trân trọng sự tự lập nhưng vẫn giữ nhịp theo dõi."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn là trưởng nhóm, đây là buổi 1-1 đầu tiên với nhân viên mới ít nói và hay bỏ qua quy trình.",
+   "en": "Open the conversation, ask about the quiet behavior, state expectations and propose a thirty-day plan.",
+   "vi": "Mở đầu cuộc trò chuyện, hỏi về sự im lặng, nêu kỳ vọng và đề xuất kế hoạch 30 ngày.",
+   "dur": 45,
+   "checkpoints": [
+    "Mở đầu thiện chí",
+    "Nêu quan sát và hỏi lý do",
+    "Nêu kỳ vọng thẳng thắn",
+    "Đề xuất kế hoạch 30 ngày"
+   ],
+   "kw": [
+    [
+     "succeed",
+     "need"
+    ],
+    [
+     "noticed",
+     "curious"
+    ],
+    [
+     "upfront",
+     "expect"
+    ],
+    [
+     "thirty",
+     "plan",
+     "agree"
+    ]
+   ],
+   "rec": [
+    "I want to make sure you have what you need to succeed.",
+    "I've noticed..., and I'm curious what's behind it.",
+    "Let's agree on what the first thirty days should look like."
+   ],
+   "sampleEn": "Thanks for making time. I want to make sure you have what you need to succeed. I've noticed you've been quiet in stand-ups, and I'm curious what's behind it. Let me be upfront about what I'm expecting: a short update every Friday. Let's agree on what the first thirty days should look like.",
+   "sampleVi": "Cảm ơn bạn đã dành thời gian. Tôi muốn chắc bạn có đủ những gì cần để làm tốt. Tôi để ý bạn khá im lặng trong stand-up, tôi tò mò vì sao. Tôi nói thẳng kỳ vọng: cập nhật ngắn mỗi thứ Sáu. Hãy thống nhất 30 ngày đầu.",
+   "criteria": [
+    "Giọng ấm nhưng rõ ràng",
+    "Quan sát không phán xét",
+    "Kế hoạch cụ thể"
+   ]
+  }
+ }
+]

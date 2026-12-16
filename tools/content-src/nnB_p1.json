@@ -1,0 +1,527 @@
+[
+ {
+  "id": "nn_b01",
+  "topic": "OFFICE",
+  "titleEn": "Printer Help",
+  "titleVi": "Nhờ đồng nghiệp chỉ cách dùng máy in",
+  "tag": "Trực tiếp · Đồng nghiệp thân thiện · Nhờ vả",
+  "partner": "Friendly colleague (Mai)",
+  "minutes": 4,
+  "contextVi": "Bạn cần in hợp đồng gấp nhưng máy in báo lỗi. Nút thắt là mở lời nhờ giúp mà không nói cộc lốc kiểu 'Help me'. Mẹo: mở đầu bằng 'Sorry to bother you' rồi hỏi bằng 'could you…'.",
+  "phrases": [
+   {
+    "en": "Sorry to bother you, could you help me?",
+    "vi": "Xin lỗi làm phiền, bạn giúp mình được không?",
+    "noteVi": "'Sorry to bother you' giúp lời nhờ nhẹ nhàng; tránh nói 'Help me!' nghe như ra lệnh.",
+    "tipVi": "Nối 'bother you' thành 'bó-đờ-ria'; nhấn mạnh 'help'.",
+    "focus": [
+     "bother",
+     "help"
+    ]
+   },
+   {
+    "en": "The printer shows an error.",
+    "vi": "Máy in báo lỗi.",
+    "noteVi": "Người Việt hay nói 'The printer is error' – sai. Dùng 'shows an error' hoặc 'is not working'.",
+    "tipVi": "Nhấn âm đầu của 'printer' (PRIN-ter), âm cuối nhẹ.",
+    "focus": [
+     "printer",
+     "error"
+    ]
+   },
+   {
+    "en": "Oh, I see. Thanks a lot!",
+    "vi": "À, mình hiểu rồi. Cảm ơn bạn nhiều!",
+    "noteVi": "'I see' cho thấy bạn đã hiểu, tự nhiên hơn chỉ nói 'Yes yes'.",
+    "tipVi": "'Thanks a lot' nối thành 'thanks-ə-lot', xuống giọng ở cuối.",
+    "focus": [
+     "see",
+     "thanks"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hi! You look worried. What's wrong?",
+    "aiVi": "Chào! Trông bạn lo lắng quá. Có chuyện gì vậy?",
+    "you": "Sorry to bother you. The printer shows an error.",
+    "alt": "Hi Mai, I can't print my contract. Could you help me?",
+    "kw": [
+     "printer",
+     "error",
+     "print",
+     "help",
+     "sorry",
+     "contract"
+    ],
+    "tipVi": "Nêu vấn đề ngay sau lời xin lỗi để người nghe hiểu nhanh."
+   },
+   {
+    "ai": "Let me see. Is there paper in the tray?",
+    "aiVi": "Để mình xem. Trong khay có giấy không?",
+    "you": "I think so, but I'm not sure. Could you show me?",
+    "alt": "Yes, there is. Can you check it for me?",
+    "kw": [
+     "paper",
+     "show",
+     "check",
+     "sure",
+     "think",
+     "tray"
+    ],
+    "tipVi": "'I'm not sure' là cách thừa nhận không biết rất tự nhiên."
+   },
+   {
+    "ai": "There was a paper jam. I fixed it. Try again!",
+    "aiVi": "Bị kẹt giấy. Mình sửa rồi. Thử lại đi!",
+    "you": "It works now. Thanks a lot, Mai!",
+    "alt": "Great, thank you so much. I owe you a coffee!",
+    "kw": [
+     "works",
+     "thanks",
+     "thank",
+     "coffee",
+     "great",
+     "owe"
+    ],
+    "tipVi": "Thêm 'I owe you a coffee' để cảm ơn thân tình, rất hợp văn hóa công sở."
+   }
+  ],
+  "freeEn": "Tell a colleague about a problem with office equipment and ask for help politely.",
+  "freeVi": "Kể với đồng nghiệp về một sự cố thiết bị văn phòng (máy in, máy chiếu...) và nhờ họ giúp một cách lịch sự trong 60 giây.",
+  "key": [
+   [
+    "Could you show me how to…?",
+    "Bạn chỉ mình cách… được không?"
+   ],
+   [
+    "It shows an error.",
+    "Nó báo lỗi."
+   ],
+   [
+    "I owe you a coffee.",
+    "Mình nợ bạn ly cà phê nhé."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b02",
+  "topic": "OFFICE",
+  "titleEn": "Late for Stand-up",
+  "titleVi": "Xin lỗi vì vào họp sáng trễ",
+  "tag": "Họp online · Sếp vội · Giải thích hiểu lầm",
+  "partner": "Busy manager (Daniel)",
+  "minutes": 4,
+  "contextVi": "Bạn kẹt xe và vào họp stand-up trễ 10 phút. Sếp đang vội nên bạn cần xin lỗi ngắn gọn, nêu lý do một câu rồi vào việc luôn. Đừng xin lỗi dài dòng kiểu 'I'm so so sorry…' lặp lại nhiều lần.",
+  "phrases": [
+   {
+    "en": "Sorry I'm late. There was heavy traffic.",
+    "vi": "Xin lỗi mình đến trễ. Kẹt xe quá.",
+    "noteVi": "Xin lỗi + lý do trong một câu. Tránh 'The traffic jam is very terrible'.",
+    "tipVi": "'Traffic' nhấn âm đầu TRA-fic, đừng đọc 'tra-phích'.",
+    "focus": [
+     "late",
+     "traffic"
+    ]
+   },
+   {
+    "en": "Can you tell me what I missed?",
+    "vi": "Bạn cho mình biết mình đã bỏ lỡ gì được không?",
+    "noteVi": "Tự nhiên hơn 'What did you talk before?'. 'Missed' = bỏ lỡ.",
+    "tipVi": "'What I missed' nối thành 'wha-tai-missd'.",
+    "focus": [
+     "tell",
+     "missed"
+    ]
+   },
+   {
+    "en": "It won't happen again.",
+    "vi": "Sẽ không có lần sau đâu ạ.",
+    "noteVi": "Câu cam kết ngắn gọn, đủ lịch sự trong môi trường công sở.",
+    "tipVi": "'Won't' đọc /woʊnt/, kéo dài âm 'ô'.",
+    "focus": [
+     "happen",
+     "again"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Morning. We started ten minutes ago.",
+    "aiVi": "Chào buổi sáng. Chúng tôi bắt đầu 10 phút trước rồi.",
+    "you": "Sorry I'm late. There was heavy traffic.",
+    "alt": "I apologize. The road was blocked this morning.",
+    "kw": [
+     "sorry",
+     "late",
+     "traffic",
+     "apologize",
+     "road",
+     "heavy"
+    ],
+    "tipVi": "Lý do ngắn gọn, không kể lể."
+   },
+   {
+    "ai": "Okay. Please be on time next time.",
+    "aiVi": "Được rồi. Lần sau nhớ đúng giờ nhé.",
+    "you": "Yes, I will. It won't happen again.",
+    "alt": "Understood. I'll leave home earlier.",
+    "kw": [
+     "will",
+     "again",
+     "happen",
+     "earlier",
+     "understood",
+     "leave"
+    ],
+    "tipVi": "Đưa ra hành động cụ thể ('leave earlier') thể hiện sự chuyên nghiệp."
+   },
+   {
+    "ai": "We talked about the new report. Any questions?",
+    "aiVi": "Chúng tôi đã bàn về báo cáo mới. Bạn có câu hỏi gì không?",
+    "you": "Can you tell me what I missed?",
+    "alt": "Could you send me the notes after the meeting?",
+    "kw": [
+     "tell",
+     "missed",
+     "notes",
+     "send",
+     "report",
+     "meeting"
+    ],
+    "tipVi": "Hỏi lại ngay giúp bạn bắt kịp mà không làm gián đoạn cuộc họp."
+   }
+  ],
+  "freeEn": "Tell your manager you were late for a meeting. Say sorry, give a short reason, and ask what you missed.",
+  "freeVi": "Nói với sếp rằng bạn vào họp trễ: xin lỗi, nêu lý do ngắn và hỏi mình đã bỏ lỡ gì.",
+  "key": [
+   [
+    "Sorry I'm late.",
+    "Xin lỗi mình đến trễ."
+   ],
+   [
+    "There was heavy traffic.",
+    "Hôm nay kẹt xe nặng."
+   ],
+   [
+    "What did I miss?",
+    "Mình đã bỏ lỡ gì vậy?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b03",
+  "topic": "OFFICE",
+  "titleEn": "Lunch Order for the Team",
+  "titleVi": "Đặt cơm trưa cho cả nhóm",
+  "tag": "Gọi điện · Nhân viên quán vội · Nhờ vả",
+  "partner": "Restaurant staff (Lan)",
+  "minutes": 5,
+  "contextVi": "Bạn gọi điện đặt cơm cho cả nhóm, trong đó có đồng nghiệp nước ngoài ăn chay. Nút thắt: giải thích 'không thịt, không nước mắm' bằng từ đơn giản. Người Việt hay quên rằng nước mắm cũng là sản phẩm từ cá.",
+  "phrases": [
+   {
+    "en": "I'd like to order lunch for ten people.",
+    "vi": "Tôi muốn đặt cơm trưa cho mười người.",
+    "noteVi": "'I'd like to…' lịch sự hơn 'I want…'.",
+    "tipVi": "'I'd like' đọc nhanh thành 'aid-like'.",
+    "focus": [
+     "order",
+     "people"
+    ]
+   },
+   {
+    "en": "One person is vegetarian. No meat, please.",
+    "vi": "Có một người ăn chay. Không thịt nhé.",
+    "noteVi": "'Vegetarian' = ăn chay; đừng nói 'eat vegetable'.",
+    "tipVi": "'Vegetarian' nhấn âm 'ter': ve-jə-TER-ee-ən.",
+    "focus": [
+     "vegetarian",
+     "meat"
+    ]
+   },
+   {
+    "en": "No fish sauce, please. Is that okay?",
+    "vi": "Không nước mắm nhé. Được không ạ?",
+    "noteVi": "Nước mắm = fish sauce. Thêm 'Is that okay?' để xác nhận.",
+    "tipVi": "'Fish sauce' ghép thành 'fi-sháo-s'; âm 'sh' tròn môi.",
+    "focus": [
+     "fish",
+     "sauce"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello, Bep Nha restaurant. What can I get you?",
+    "aiVi": "Alô, quán Bếp Nhà đây. Anh/chị muốn đặt gì ạ?",
+    "you": "I'd like to order lunch for ten people, please.",
+    "alt": "Hi, can I order ten lunch boxes for 12 o'clock?",
+    "kw": [
+     "order",
+     "lunch",
+     "ten",
+     "people",
+     "boxes",
+     "please"
+    ],
+    "tipVi": "Nói số lượng ngay từ đầu để quán chuẩn bị."
+   },
+   {
+    "ai": "Sure. Any special requests?",
+    "aiVi": "Được ạ. Có yêu cầu đặc biệt nào không?",
+    "you": "One person is vegetarian. No meat, no fish sauce, please.",
+    "alt": "One of us doesn't eat meat or fish sauce.",
+    "kw": [
+     "vegetarian",
+     "meat",
+     "fish",
+     "sauce",
+     "no",
+     "eat"
+    ],
+    "tipVi": "Nhắc rõ 'fish sauce' vì nhiều người nghĩ đồ chay vẫn dùng nước mắm."
+   },
+   {
+    "ai": "No problem. We can make tofu with vegetables. Is that fine?",
+    "aiVi": "Không sao. Chúng tôi làm đậu hũ với rau. Vậy được không?",
+    "you": "That sounds great. Please deliver it at twelve.",
+    "alt": "Perfect, thank you. Can you send it by noon?",
+    "kw": [
+     "great",
+     "deliver",
+     "twelve",
+     "noon",
+     "perfect",
+     "thank"
+    ],
+    "tipVi": "'That sounds great' là cách đồng ý tự nhiên."
+   }
+  ],
+  "freeEn": "Call a restaurant to order lunch for your team. Tell them about one special food request.",
+  "freeVi": "Gọi điện đặt cơm trưa cho nhóm và nêu một yêu cầu ăn uống đặc biệt trong 60 giây.",
+  "key": [
+   [
+    "I'd like to order…",
+    "Tôi muốn đặt…"
+   ],
+   [
+    "No meat, please.",
+    "Không thịt nhé."
+   ],
+   [
+    "Please deliver it at twelve.",
+    "Vui lòng giao lúc 12 giờ."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b04",
+  "topic": "OFFICE",
+  "titleEn": "Day Off for Family Anniversary",
+  "titleVi": "Xin nghỉ phép dự đám giỗ",
+  "tag": "Trực tiếp · Sếp nước ngoài thân thiện · Giải thích hiểu lầm văn hóa",
+  "partner": "Foreign boss (Mr. Smith)",
+  "minutes": 5,
+  "contextVi": "Bạn xin nghỉ một ngày để dự đám giỗ của ông bà. Sếp nước ngoài chưa biết 'giỗ' là gì. Nút thắt: giải thích bằng từ đơn giản như 'a day to remember a family member who passed away'. Đừng dịch từng chữ 'death day'.",
+  "phrases": [
+   {
+    "en": "Could I take a day off next Friday?",
+    "vi": "Tôi xin nghỉ một ngày thứ Sáu tuần sau được không?",
+    "noteVi": "'Take a day off' là cụm chuẩn; tránh 'ask for leave'.",
+    "tipVi": "'Day off' nối thành 'dei-off'.",
+    "focus": [
+     "take",
+     "off"
+    ]
+   },
+   {
+    "en": "We remember my grandfather on that day.",
+    "vi": "Hôm đó gia đình tôi tưởng nhớ ông nội.",
+    "noteVi": "Giải thích giỗ đơn giản: 'remember' thay vì 'death anniversary' cứng nhắc.",
+    "tipVi": "'Grandfather' đọc GRAND-fa-ther, âm 'th' đặt lưỡi giữa răng.",
+    "focus": [
+     "remember",
+     "grandfather"
+    ]
+   },
+   {
+    "en": "The whole family gets together for a meal.",
+    "vi": "Cả nhà tụ họp ăn một bữa.",
+    "noteVi": "'Gets together' tự nhiên hơn 'gather together'.",
+    "tipVi": "'Gets together' nối 'get-sto-ge-ther'.",
+    "focus": [
+     "family",
+     "together"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hi. What can I do for you?",
+    "aiVi": "Chào. Tôi giúp gì được cho bạn?",
+    "you": "Could I take a day off next Friday, please?",
+    "alt": "I'd like to ask for a day off next Friday.",
+    "kw": [
+     "day",
+     "off",
+     "friday",
+     "take",
+     "could",
+     "please"
+    ],
+    "tipVi": "Nêu ngày cụ thể ngay từ câu đầu."
+   },
+   {
+    "ai": "Of course. Is something special happening?",
+    "aiVi": "Dĩ nhiên rồi. Có chuyện gì đặc biệt à?",
+    "you": "Yes. It's a family day to remember my grandfather.",
+    "alt": "We remember my grandfather who passed away.",
+    "kw": [
+     "family",
+     "remember",
+     "grandfather",
+     "passed",
+     "away",
+     "day"
+    ],
+    "tipVi": "'Passed away' là cách nói nhẹ nhàng về người đã mất."
+   },
+   {
+    "ai": "I'm sorry. How do you celebrate it?",
+    "aiVi": "Tôi rất tiếc. Gia đình bạn thường làm gì vào ngày đó?",
+    "you": "We cook his favorite food and the whole family gets together.",
+    "alt": "We make a big meal and light incense.",
+    "kw": [
+     "cook",
+     "food",
+     "family",
+     "together",
+     "meal",
+     "incense"
+    ],
+    "tipVi": "'Incense' = nhang; từ này hay dùng để giải thích tục thờ cúng."
+   }
+  ],
+  "freeEn": "Ask your boss for a day off for a family event. Explain the event in simple words.",
+  "freeVi": "Xin sếp nghỉ một ngày cho sự kiện gia đình và giải thích sự kiện đó bằng từ đơn giản trong 60 giây.",
+  "key": [
+   [
+    "Could I take a day off?",
+    "Tôi xin nghỉ một ngày được không?"
+   ],
+   [
+    "We remember my grandfather.",
+    "Chúng tôi tưởng nhớ ông nội."
+   ],
+   [
+    "The whole family gets together.",
+    "Cả gia đình tụ họp."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b05",
+  "topic": "BUSINESS",
+  "titleEn": "Wrong Number",
+  "titleVi": "Khách gọi nhầm số",
+  "tag": "Gọi điện · Khách vội · Giải thích hiểu lầm",
+  "partner": "Impatient caller (Mr. Brown)",
+  "minutes": 4,
+  "contextVi": "Một khách nước ngoài gọi vào công ty bạn nhưng muốn gặp bộ phận khác. Bạn cần nghe số máy lẻ, xin họ chờ rồi chuyển máy. Nút thắt: nghe số qua điện thoại và nói 'Please hold' đúng cách.",
+  "phrases": [
+   {
+    "en": "I'm sorry, you have the wrong number.",
+    "vi": "Xin lỗi, anh gọi nhầm số rồi.",
+    "noteVi": "Nói nhẹ nhàng, thêm 'I'm sorry'. Đừng nói 'You are wrong'.",
+    "tipVi": "'Wrong' đọc /rɒŋ/, âm 'w' câm.",
+    "focus": [
+     "wrong",
+     "number"
+    ]
+   },
+   {
+    "en": "Which extension do you need?",
+    "vi": "Anh cần máy lẻ số mấy?",
+    "noteVi": "'Extension' = số máy lẻ. Tự nhiên hơn 'Which number inside?'.",
+    "tipVi": "'Extension' nhấn âm thứ hai: ex-TEN-shən.",
+    "focus": [
+     "extension",
+     "need"
+    ]
+   },
+   {
+    "en": "Please hold. I'll transfer you.",
+    "vi": "Vui lòng giữ máy. Tôi sẽ chuyển máy cho anh.",
+    "noteVi": "'Hold' = giữ máy; 'transfer' = chuyển máy.",
+    "tipVi": "'Transfer' nhấn âm đầu: TRANS-fer.",
+    "focus": [
+     "hold",
+     "transfer"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hello? Is this the sales department?",
+    "aiVi": "Alô? Đây có phải phòng kinh doanh không?",
+    "you": "I'm sorry, this is the main office. Which extension do you need?",
+    "alt": "Sorry, you have the wrong number. Who do you want to talk to?",
+    "kw": [
+     "sorry",
+     "main",
+     "office",
+     "extension",
+     "wrong",
+     "number"
+    ],
+    "tipVi": "Giải thích ngắn đây là đâu rồi hỏi tiếp."
+   },
+   {
+    "ai": "Extension two one four, please.",
+    "aiVi": "Máy lẻ hai một bốn, làm ơn.",
+    "you": "Two one four. Is that correct?",
+    "alt": "Let me repeat: two-one-four. Right?",
+    "kw": [
+     "two",
+     "one",
+     "four",
+     "correct",
+     "repeat",
+     "right"
+    ],
+    "tipVi": "Đọc lại số để xác nhận là thói quen tốt khi nói điện thoại."
+   },
+   {
+    "ai": "Yes, that's right. Thank you.",
+    "aiVi": "Vâng, đúng rồi. Cảm ơn bạn.",
+    "you": "Please hold. I'll transfer you now.",
+    "alt": "One moment, please. I'm connecting you.",
+    "kw": [
+     "hold",
+     "transfer",
+     "moment",
+     "connecting",
+     "please",
+     "now"
+    ],
+    "tipVi": "'One moment, please' là cách nói lịch sự thay cho 'Wait'."
+   }
+  ],
+  "freeEn": "You get a call from the wrong department. Help the caller and transfer the call politely.",
+  "freeVi": "Nhận cuộc gọi nhầm bộ phận, hãy hỏi số máy lẻ và chuyển máy lịch sự trong 60 giây.",
+  "key": [
+   [
+    "You have the wrong number.",
+    "Anh gọi nhầm số rồi."
+   ],
+   [
+    "Which extension do you need?",
+    "Anh cần máy lẻ nào?"
+   ],
+   [
+    "Please hold.",
+    "Vui lòng giữ máy."
+   ]
+  ]
+ }
+]

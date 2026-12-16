@@ -1,0 +1,1632 @@
+[
+ {
+  "id": "PK_B22",
+  "topic": "LOVE",
+  "titleEn": "Planning a Date Night",
+  "subtitleVi": "Cùng nhau chọn giờ, chỗ và việc làm tối nay",
+  "minutes": 7,
+  "objectivesVi": [
+   "Đề xuất một kế hoạch hẹn hò bằng câu ngắn",
+   "Hỏi ý kiến người yêu về giờ giấc và địa điểm",
+   "Đồng ý hoặc đổi kế hoạch nhẹ nhàng"
+  ],
+  "realLifeVi": "Tối thứ Sáu bạn muốn rủ người yêu đi chơi nhưng chưa biết đi đâu.",
+  "outcomeVi": "Nói được một kế hoạch hẹn hò gồm: làm gì, ở đâu, mấy giờ, và hỏi ý người kia.",
+  "warm": {
+   "situationVi": "Bạn và Lan đều rảnh tối thứ Sáu. Bạn nhắn hỏi Lan muốn làm gì.",
+   "qEn": "What do you want to do on Friday night?",
+   "qVi": "Tối thứ Sáu bạn muốn làm gì?",
+   "aEn": "Let's see a movie. Then we can eat dinner.",
+   "aVi": "Mình đi xem phim đi. Sau đó mình ăn tối.",
+   "prompts": [
+    "Let's...",
+    "How about...",
+    "What do you think?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "What do you feel like doing tonight?",
+    "vi": "Tối nay bạn muốn làm gì?",
+    "ctxVi": "Mở đầu để hỏi sở thích của người yêu.",
+    "exEn": "What do you feel like doing on Saturday?",
+    "exVi": "Thứ Bảy bạn muốn làm gì?",
+    "alt": [
+     "What would you like to do tonight?",
+     "Any ideas for tonight?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'feel like' đọc nối: 'fee-like'."
+   },
+   {
+    "en": "How about dinner and a movie?",
+    "vi": "Ăn tối rồi xem phim thì sao?",
+    "ctxVi": "Đưa ra một gợi ý cụ thể.",
+    "exEn": "How about dinner by the lake?",
+    "exVi": "Ăn tối bên hồ thì sao?",
+    "alt": [
+     "Why don't we have dinner and see a movie?",
+     "What about dinner and a movie?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Lên giọng ở cuối câu hỏi."
+   },
+   {
+    "en": "What time works for you?",
+    "vi": "Mấy giờ thì bạn tiện?",
+    "ctxVi": "Hỏi giờ hẹn.",
+    "exEn": "What time works for you, seven or eight?",
+    "exVi": "Mấy giờ bạn tiện, bảy hay tám giờ?",
+    "alt": [
+     "What time is good for you?",
+     "Is seven OK?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'works for' nối âm 'wơks-fơ'."
+   },
+   {
+    "en": "That sounds great. I'll book a table.",
+    "vi": "Nghe hay đó. Mình sẽ đặt bàn.",
+    "ctxVi": "Đồng ý và nhận phần việc.",
+    "exEn": "That sounds great. I'll book it now.",
+    "exVi": "Nghe hay đó. Mình đặt ngay.",
+    "alt": [
+     "Great idea. I'll make a reservation.",
+     "Sounds good. I'll reserve a table."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "Nhấn 'great' và 'book'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "date night",
+    "vi": "buổi tối hẹn hò",
+    "exEn": "Friday is our date night.",
+    "exVi": "Thứ Sáu là buổi tối hẹn hò của tụi mình.",
+    "coll": [
+     "plan a date night",
+     "have a date night",
+     "romantic date night"
+    ],
+    "mistakeVi": "Đừng nói 'date night' là 'night date'; thứ tự là date night."
+   },
+   {
+    "w": "book a table",
+    "vi": "đặt bàn",
+    "exEn": "I'll book a table for two.",
+    "exVi": "Mình sẽ đặt bàn cho hai người.",
+    "coll": [
+     "book a table for two",
+     "book a table online",
+     "book ahead"
+    ],
+    "mistakeVi": "Hay nói 'order a table'; đúng là 'book a table'."
+   },
+   {
+    "w": "pick",
+    "vi": "chọn",
+    "exEn": "You pick the restaurant.",
+    "exVi": "Bạn chọn nhà hàng nhé.",
+    "coll": [
+     "pick a place",
+     "pick a movie",
+     "pick a time"
+    ],
+    "mistakeVi": "Đọc /pɪk/ ngắn, không đọc 'pích-kơ'."
+   },
+   {
+    "w": "cozy",
+    "vi": "ấm cúng",
+    "exEn": "It's a cozy little cafe.",
+    "exVi": "Đó là một quán cà phê nhỏ ấm cúng.",
+    "coll": [
+     "cozy cafe",
+     "cozy place",
+     "cozy evening"
+    ],
+    "mistakeVi": "Đọc 'cô-di', không đọc 'cô-zi' kéo dài."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Minh và Lan nhắn tin chọn kế hoạch tối thứ Sáu.",
+   "chars": [
+    "Minh",
+    "Lan"
+   ],
+   "lines": [
+    [
+     "Minh",
+     "What do you feel like doing on Friday?",
+     "Thứ Sáu em muốn làm gì?"
+    ],
+    [
+     "Lan",
+     "I'm not sure. Any ideas?",
+     "Em chưa biết. Anh có ý gì không?"
+    ],
+    [
+     "Minh",
+     "How about dinner and a movie?",
+     "Ăn tối rồi xem phim thì sao?"
+    ],
+    [
+     "Lan",
+     "That sounds nice. What time?",
+     "Nghe hay đó. Mấy giờ?"
+    ],
+    [
+     "Minh",
+     "What time works for you?",
+     "Em tiện mấy giờ?"
+    ],
+    [
+     "Lan",
+     "Seven is good for me.",
+     "Bảy giờ là ổn với em."
+    ],
+    [
+     "Minh",
+     "Great. I'll book a table.",
+     "Tuyệt. Anh sẽ đặt bàn."
+    ],
+    [
+     "Lan",
+     "Thanks! I can't wait.",
+     "Cảm ơn anh! Em rất mong."
+    ]
+   ],
+   "impt": [
+    "What do you feel like doing?",
+    "How about dinner and a movie?",
+    "What time works for you?"
+   ],
+   "alts": [
+    "How about -> Why don't we",
+    "What time works for you? -> What time is good?"
+   ],
+   "notes": [
+    "Người bản xứ thường gợi ý rồi hỏi lại ngay để người kia dễ chọn.",
+    "'I can't wait' là cách nói háo hức rất tự nhiên."
+   ]
+  },
+  "listen": {
+   "audio": "Let's have dinner at seven. I'll book a table.",
+   "options": [
+    "The speaker will book a table for dinner at seven.",
+    "The speaker wants to see a movie at seven.",
+    "The speaker asks you to book a table.",
+    "The speaker cannot come at seven."
+   ],
+   "why": "Người nói rủ ăn tối lúc bảy giờ và tự nhận việc đặt bàn."
+  },
+  "fill": {
+   "promptEn": "What time _____ for you?",
+   "audio": "What time works for you?",
+   "answer": "works",
+   "alt": [],
+   "why": "Cụm cố định là 'works for you', không phải 'is work for you'."
+  },
+  "tr": {
+   "vi": "Bạn rủ người yêu ăn tối rồi xem phim và hỏi giờ nào tiện.",
+   "answer": "How about dinner and a movie? What time works for you?",
+   "alts": [
+    "Let's have dinner and see a movie. What time is good for you?",
+    "Why don't we do dinner and a movie? What time works?"
+   ],
+   "kw": [
+    [
+     "dinner"
+    ],
+    [
+     "movie"
+    ],
+    [
+     "time"
+    ]
+   ],
+   "viet": "We go eat dinner and watch film, you free what time?",
+   "why": "Dùng 'How about...' để gợi ý và 'What time works for you?' để hỏi giờ."
+  },
+  "qa": {
+   "en": "What do you feel like doing tonight?",
+   "vi": "Tối nay bạn muốn làm gì?",
+   "answer": "I feel like staying in and cooking together.",
+   "alts": [
+    "Let's see a movie.",
+    "I'd like a quiet dinner."
+   ],
+   "kw": [
+    [
+     "feel",
+     "let's",
+     "like",
+     "how about"
+    ],
+    [
+     "dinner",
+     "movie",
+     "cook",
+     "walk",
+     "cafe"
+    ]
+   ],
+   "why": "Trả lời bằng 'I feel like + V-ing' hoặc 'Let's + V' đều tự nhiên."
+  },
+  "rp": {
+   "roleVi": "Bạn là người muốn lên kế hoạch hẹn hò",
+   "partnerVi": "Người yêu của bạn",
+   "objVi": "Chọn việc làm và giờ hẹn",
+   "turns": [
+    {
+     "p": "I'm free tonight. What should we do?",
+     "pVi": "Tối nay em rảnh. Mình làm gì đây?",
+     "goalVi": "Gợi ý một hoạt động",
+     "sug": "How about dinner and a movie?",
+     "kw": [
+      "how about",
+      "dinner",
+      "movie"
+     ]
+    },
+    {
+     "p": "Sounds good. What time?",
+     "pVi": "Nghe hay đó. Mấy giờ?",
+     "goalVi": "Hỏi giờ người kia tiện",
+     "sug": "What time works for you? Seven?",
+     "kw": [
+      "time",
+      "works",
+      "seven"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Plan a date night with your partner.",
+   "vi": "Lên kế hoạch buổi hẹn hò với người yêu.",
+   "structure": [
+    "1. Gợi ý việc làm",
+    "2. Nói địa điểm",
+    "3. Hỏi giờ",
+    "4. Chốt kế hoạch"
+   ],
+   "dur": 30,
+   "answer": "How about dinner at a cozy cafe? Then we can see a movie. What time works for you? I'll book a table.",
+   "kw": [
+    [
+     "how about",
+     "let's"
+    ],
+    [
+     "dinner",
+     "movie",
+     "cafe"
+    ],
+    [
+     "time"
+    ]
+   ],
+   "criteria": [
+    "Có gợi ý cụ thể",
+    "Hỏi ý người kia",
+    "Chốt giờ và địa điểm"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Dịch từng từ",
+    "wrong": "Tonight we go eat and watch film, OK?",
+    "right": "Let's have dinner and see a movie tonight.",
+    "natural": "How about dinner and a movie tonight?",
+    "why": "Tiếng Anh dùng 'Let's' hoặc 'How about' để rủ; 'see a movie' thay vì 'watch film'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I'll _____ a table for two.",
+   "vocabOptions": [
+    "book",
+    "order",
+    "make",
+    "put"
+   ],
+   "vocabWhy": "Cụm đúng là 'book a table'.",
+   "order": [
+    "How about",
+    "dinner",
+    "and a movie",
+    "tonight?"
+   ],
+   "orderWhy": "Mẫu 'How about + danh từ' để gợi ý.",
+   "mcqPrompt": "Bạn muốn hỏi người yêu mấy giờ tiện. Câu nào đúng?",
+   "mcqOptions": [
+    "What time works for you?",
+    "What time you are free?",
+    "When time is okay you?",
+    "What hour you want?"
+   ],
+   "mcqWhy": "'What time works for you?' là câu chuẩn, ngắn gọn.",
+   "sit": {
+    "vi": "Bạn muốn rủ người yêu đi xem phim tối mai.",
+    "answer": "How about a movie tomorrow night? What time works for you?",
+    "alts": [
+     "Let's see a movie tomorrow night. Is seven OK?",
+     "Do you want to see a movie tomorrow night?"
+    ],
+    "kw": [
+     [
+      "how about",
+      "let's",
+      "want"
+     ],
+     [
+      "movie"
+     ],
+     [
+      "tomorrow"
+     ]
+    ],
+    "why": "Có gợi ý, thời gian và hỏi ý người kia."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn nhắn cho người yêu để lên kế hoạch tối thứ Bảy.",
+   "en": "Plan Saturday night with your partner.",
+   "vi": "Lên kế hoạch tối thứ Bảy với người yêu.",
+   "dur": 30,
+   "checkpoints": [
+    "Hỏi người yêu muốn làm gì",
+    "Gợi ý một kế hoạch",
+    "Hỏi giờ tiện",
+    "Nhận phần việc như đặt bàn"
+   ],
+   "kw": [
+    [
+     "feel like",
+     "want",
+     "how about"
+    ],
+    [
+     "dinner",
+     "movie",
+     "cafe"
+    ],
+    [
+     "time",
+     "seven",
+     "eight"
+    ]
+   ],
+   "rec": [
+    "What do you feel like doing?",
+    "How about dinner and a movie?",
+    "What time works for you?"
+   ],
+   "sampleEn": "What do you feel like doing on Saturday? How about dinner and a movie? What time works for you? I'll book a table.",
+   "sampleVi": "Thứ Bảy em muốn làm gì? Ăn tối rồi xem phim thì sao? Em tiện mấy giờ? Anh sẽ đặt bàn.",
+   "criteria": [
+    "Có đủ 4 ý",
+    "Câu ngắn, rõ",
+    "Giọng thân mật"
+   ]
+  }
+ },
+ {
+  "id": "PK_B26",
+  "topic": "OFFICE",
+  "titleEn": "Introducing a Colleague to a Visitor",
+  "subtitleVi": "Giới thiệu đồng nghiệp với khách đến công ty",
+  "minutes": 7,
+  "objectivesVi": [
+   "Giới thiệu hai người với nhau bằng câu ngắn",
+   "Nói vai trò của đồng nghiệp trong 1 câu",
+   "Mở đầu cuộc trò chuyện nhỏ với khách"
+  ],
+  "realLifeVi": "Một khách đến công ty và bạn cần giới thiệu anh ấy với đồng nghiệp phụ trách.",
+  "outcomeVi": "Giới thiệu được hai người: tên, vai trò, và một câu mở chuyện.",
+  "warm": {
+   "situationVi": "Khách tên Mr. Ford vừa đến văn phòng. Bạn dẫn anh đến gặp chị Hoa.",
+   "qEn": "How do you introduce two people?",
+   "qVi": "Bạn giới thiệu hai người thế nào?",
+   "aEn": "Mr. Ford, this is Hoa. She works in sales.",
+   "aVi": "Anh Ford, đây là Hoa. Chị ấy làm bên kinh doanh.",
+   "prompts": [
+    "This is...",
+    "She works in...",
+    "Nice to meet you."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Mr. Ford, I'd like you to meet Hoa.",
+    "vi": "Anh Ford, tôi xin giới thiệu chị Hoa.",
+    "ctxVi": "Giới thiệu lịch sự với khách.",
+    "exEn": "Mr. Ford, I'd like you to meet my manager.",
+    "exVi": "Anh Ford, tôi xin giới thiệu sếp của tôi.",
+    "alt": [
+     "Mr. Ford, this is Hoa.",
+     "Let me introduce you to Hoa."
+    ],
+    "reg": "FORMAL",
+    "tipVi": "'I'd like you' nối âm: 'ai-d lai-kiu'."
+   },
+   {
+    "en": "She works in sales.",
+    "vi": "Chị ấy làm bên kinh doanh.",
+    "ctxVi": "Nói vai trò ngắn gọn.",
+    "exEn": "He works in finance.",
+    "exVi": "Anh ấy làm bên tài chính.",
+    "alt": [
+     "She's in the sales team.",
+     "She handles sales."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Đọc rõ âm 's' cuối ở 'works' và 'sales'."
+   },
+   {
+    "en": "Hoa, this is Mr. Ford from Delta.",
+    "vi": "Hoa, đây là anh Ford ở công ty Delta.",
+    "ctxVi": "Giới thiệu khách cho đồng nghiệp.",
+    "exEn": "Hoa, this is Anna from our supplier.",
+    "exVi": "Hoa, đây là Anna bên nhà cung cấp.",
+    "alt": [
+     "Hoa, meet Mr. Ford from Delta.",
+     "Hoa, Mr. Ford is from Delta."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn tên người, không nhấn 'this is'."
+   },
+   {
+    "en": "Nice to meet you. Welcome!",
+    "vi": "Rất vui được gặp. Chào mừng!",
+    "ctxVi": "Chào sau khi được giới thiệu.",
+    "exEn": "Nice to meet you. How was your trip?",
+    "exVi": "Rất vui được gặp. Chuyến đi thế nào?",
+    "alt": [
+     "Pleased to meet you.",
+     "Good to meet you."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Nice to' đọc 'nai-tu', âm 't' nhẹ."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "introduce",
+    "vi": "giới thiệu",
+    "exEn": "Let me introduce my colleague.",
+    "exVi": "Để tôi giới thiệu đồng nghiệp của tôi.",
+    "coll": [
+     "introduce someone to",
+     "introduce myself",
+     "let me introduce"
+    ],
+    "mistakeVi": "Đừng nói 'introduce to you my colleague'; nói 'introduce you to my colleague'."
+   },
+   {
+    "w": "visitor",
+    "vi": "khách đến thăm",
+    "exEn": "We have a visitor today.",
+    "exVi": "Hôm nay chúng tôi có khách.",
+    "coll": [
+     "visitor badge",
+     "welcome a visitor",
+     "visitor from Japan"
+    ],
+    "mistakeVi": "Đọc 'vi-zi-tơ', nhấn âm đầu."
+   },
+   {
+    "w": "in charge of",
+    "vi": "phụ trách",
+    "exEn": "Hoa is in charge of sales.",
+    "exVi": "Hoa phụ trách kinh doanh.",
+    "coll": [
+     "in charge of sales",
+     "in charge of the project",
+     "who is in charge"
+    ],
+    "mistakeVi": "Hay nói 'charge for'; đúng là 'in charge of'."
+   },
+   {
+    "w": "team",
+    "vi": "nhóm, đội",
+    "exEn": "She's on the sales team.",
+    "exVi": "Chị ấy thuộc nhóm kinh doanh.",
+    "coll": [
+     "on the team",
+     "team leader",
+     "join the team"
+    ],
+    "mistakeVi": "Đọc /tiːm/ dài, không đọc 'tim' ngắn."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Nam dẫn khách Mr. Ford đến gặp Hoa ở văn phòng.",
+   "chars": [
+    "Nam",
+    "Hoa"
+   ],
+   "lines": [
+    [
+     "Nam",
+     "Hoa, this is Mr. Ford from Delta.",
+     "Hoa, đây là anh Ford ở Delta."
+    ],
+    [
+     "Hoa",
+     "Nice to meet you, Mr. Ford.",
+     "Rất vui được gặp anh Ford."
+    ],
+    [
+     "Nam",
+     "Mr. Ford, I'd like you to meet Hoa.",
+     "Anh Ford, xin giới thiệu chị Hoa."
+    ],
+    [
+     "Nam",
+     "She works in sales.",
+     "Chị ấy làm bên kinh doanh."
+    ],
+    [
+     "Hoa",
+     "Welcome to our office!",
+     "Chào mừng anh đến văn phòng chúng tôi!"
+    ],
+    [
+     "Nam",
+     "Mr. Ford is here for the meeting.",
+     "Anh Ford đến để họp."
+    ],
+    [
+     "Hoa",
+     "Great. How was your trip?",
+     "Tuyệt. Chuyến đi của anh thế nào?"
+    ],
+    [
+     "Nam",
+     "I'll leave you two to talk.",
+     "Tôi để hai người nói chuyện nhé."
+    ]
+   ],
+   "impt": [
+    "I'd like you to meet Hoa.",
+    "She works in sales.",
+    "Nice to meet you. Welcome!"
+   ],
+   "alts": [
+    "I'd like you to meet -> This is",
+    "works in -> is in charge of"
+   ],
+   "notes": [
+    "Người Việt hay giới thiệu theo thứ bậc; tiếng Anh thường giới thiệu người 'thấp hơn' cho người 'cao hơn' trước.",
+    "Thêm 1 câu về công việc giúp hai người dễ bắt chuyện."
+   ]
+  },
+  "listen": {
+   "audio": "Mr. Ford, this is Hoa. She is in charge of sales.",
+   "options": [
+    "Hoa is in charge of sales.",
+    "Mr. Ford is in charge of sales.",
+    "Hoa works for Mr. Ford.",
+    "Mr. Ford wants to meet the sales team."
+   ],
+   "why": "Câu nói rõ Hoa phụ trách kinh doanh."
+  },
+  "fill": {
+   "promptEn": "Mr. Ford, I'd like you to _____ Hoa.",
+   "audio": "Mr. Ford, I'd like you to meet Hoa.",
+   "answer": "meet",
+   "alt": [],
+   "why": "Mẫu cố định là 'I'd like you to meet + tên'."
+  },
+  "tr": {
+   "vi": "Bạn giới thiệu chị Hoa, làm bên kinh doanh, với khách tên Ford.",
+   "answer": "Mr. Ford, this is Hoa. She works in sales.",
+   "alts": [
+    "Mr. Ford, I'd like you to meet Hoa. She's in sales.",
+    "Let me introduce Hoa. She works in sales."
+   ],
+   "kw": [
+    [
+     "ford"
+    ],
+    [
+     "hoa"
+    ],
+    [
+     "sales"
+    ]
+   ],
+   "viet": "Mr. Ford, I introduce to you Hoa, she work sales.",
+   "why": "Dùng 'this is' hoặc 'I'd like you to meet' và 'She works in...' (nhớ thêm -s)."
+  },
+  "qa": {
+   "en": "What do you say after you meet someone new?",
+   "vi": "Bạn nói gì sau khi gặp người mới?",
+   "answer": "Nice to meet you.",
+   "alts": [
+    "Pleased to meet you.",
+    "Good to meet you. Welcome!"
+   ],
+   "kw": [
+    [
+     "nice",
+     "pleased",
+     "good"
+    ],
+    [
+     "meet"
+    ]
+   ],
+   "why": "'Nice to meet you' là câu chào chuẩn."
+  },
+  "rp": {
+   "roleVi": "Bạn là người đón khách ở văn phòng",
+   "partnerVi": "Khách đến công ty",
+   "objVi": "Giới thiệu khách với đồng nghiệp",
+   "turns": [
+    {
+     "p": "Hello, I'm Ford from Delta. I have a meeting at ten.",
+     "pVi": "Chào, tôi là Ford ở Delta. Tôi có cuộc họp lúc mười giờ.",
+     "goalVi": "Chào khách và nói bạn sẽ dẫn đi gặp chị Hoa",
+     "sug": "Welcome, Mr. Ford. I'll take you to Hoa.",
+     "kw": [
+      "welcome",
+      "hoa",
+      "take"
+     ]
+    },
+    {
+     "p": "Thank you. What does she do?",
+     "pVi": "Cảm ơn. Chị ấy làm gì vậy?",
+     "goalVi": "Nói vai trò của chị Hoa",
+     "sug": "She works in sales.",
+     "kw": [
+      "works",
+      "sales",
+      "she"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Introduce a colleague to a visitor.",
+   "vi": "Giới thiệu một đồng nghiệp với khách.",
+   "structure": [
+    "1. Nói tên khách",
+    "2. Nói tên đồng nghiệp",
+    "3. Nói vai trò",
+    "4. Chào mừng"
+   ],
+   "dur": 30,
+   "answer": "Mr. Ford, I'd like you to meet Hoa. She works in sales. Hoa, this is Mr. Ford from Delta. Welcome to our office!",
+   "kw": [
+    [
+     "meet",
+     "this is"
+    ],
+    [
+     "works",
+     "sales"
+    ],
+    [
+     "welcome"
+    ]
+   ],
+   "criteria": [
+    "Nêu đủ tên hai người",
+    "Có vai trò",
+    "Giọng lịch sự"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Trật tự từ",
+    "wrong": "I introduce to you my colleague Hoa.",
+    "right": "I'd like you to meet my colleague Hoa.",
+    "natural": "This is my colleague, Hoa.",
+    "why": "Tiếng Anh nói 'introduce + người + to + người'; cách đơn giản nhất là 'This is...'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Hoa is _____ of the sales team.",
+   "vocabOptions": [
+    "in charge",
+    "charged",
+    "in charging",
+    "charge in"
+   ],
+   "vocabWhy": "Cụm đúng là 'in charge of'.",
+   "order": [
+    "Mr. Ford,",
+    "I'd like you",
+    "to meet",
+    "Hoa."
+   ],
+   "orderWhy": "Mẫu 'I'd like you to meet + tên'.",
+   "mcqPrompt": "Bạn nghe 'Nice to meet you.' Bạn đáp thế nào?",
+   "mcqOptions": [
+    "Nice to meet you too.",
+    "Yes, I am meet you.",
+    "Thank you, goodbye.",
+    "I meet you also nice."
+   ],
+   "mcqWhy": "Đáp lại bằng 'Nice to meet you too.'",
+   "sit": {
+    "vi": "Bạn giới thiệu anh Tom ở phòng IT với một khách tên Lisa.",
+    "answer": "Lisa, this is Tom. He works in IT.",
+    "alts": [
+     "Lisa, I'd like you to meet Tom. He's in IT.",
+     "Lisa, meet Tom. He works in IT."
+    ],
+    "kw": [
+     [
+      "lisa"
+     ],
+     [
+      "tom"
+     ],
+     [
+      "it"
+     ]
+    ],
+    "why": "Có tên hai người và vai trò."
+   }
+  },
+  "final": {
+   "scenarioVi": "Khách tên Anna đến công ty. Bạn giới thiệu cô với sếp Minh.",
+   "en": "Introduce your manager Minh to a visitor named Anna.",
+   "vi": "Giới thiệu sếp Minh với khách tên Anna.",
+   "dur": 30,
+   "checkpoints": [
+    "Chào khách",
+    "Giới thiệu sếp",
+    "Nói vai trò của sếp",
+    "Nói câu chào mừng"
+   ],
+   "kw": [
+    [
+     "welcome",
+     "hello"
+    ],
+    [
+     "meet",
+     "this is"
+    ],
+    [
+     "manager",
+     "works",
+     "charge"
+    ]
+   ],
+   "rec": [
+    "I'd like you to meet ...",
+    "He is in charge of ...",
+    "Nice to meet you. Welcome!"
+   ],
+   "sampleEn": "Welcome, Anna. I'd like you to meet Minh. He's our manager. Minh, this is Anna. Nice to meet you!",
+   "sampleVi": "Chào mừng chị Anna. Tôi xin giới thiệu anh Minh, quản lý của chúng tôi. Minh, đây là Anna. Rất vui được gặp!",
+   "criteria": [
+    "Có tên và vai trò",
+    "Câu ngắn, rõ",
+    "Thái độ thân thiện"
+   ]
+  }
+ },
+ {
+  "id": "PK_B27",
+  "topic": "OFFICE",
+  "titleEn": "Asking to Borrow Something at Work",
+  "subtitleVi": "Mượn đồ của đồng nghiệp lịch sự, gọn",
+  "minutes": 7,
+  "objectivesVi": [
+   "Mượn đồ bằng câu hỏi ngắn lịch sự",
+   "Nói thời gian cần mượn",
+   "Hứa trả và cảm ơn"
+  ],
+  "realLifeVi": "Bạn cần sạc laptop nhưng quên mang, và đồng nghiệp bên cạnh có một cái dư.",
+  "outcomeVi": "Nói được: mượn gì, mượn bao lâu, hứa trả, cảm ơn.",
+  "warm": {
+   "situationVi": "Pin laptop của bạn sắp hết. Đồng nghiệp tên Ben ngồi cạnh có sạc.",
+   "qEn": "What do you say to borrow a charger?",
+   "qVi": "Bạn nói gì để mượn cái sạc?",
+   "aEn": "Can I borrow your charger? I'll give it back soon.",
+   "aVi": "Mình mượn sạc của bạn được không? Mình sẽ trả sớm.",
+   "prompts": [
+    "Can I borrow...?",
+    "Just for...",
+    "Thanks so much."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Can I borrow your charger?",
+    "vi": "Mình mượn sạc của bạn được không?",
+    "ctxVi": "Câu mượn đồ thông dụng.",
+    "exEn": "Can I borrow your pen?",
+    "exVi": "Mình mượn bút của bạn được không?",
+    "alt": [
+     "Could I borrow your charger?",
+     "Do you mind if I borrow your charger?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'borrow' đọc 'bo-rô', nhấn âm đầu."
+   },
+   {
+    "en": "Just for ten minutes.",
+    "vi": "Chỉ mười phút thôi.",
+    "ctxVi": "Nói thời gian cần mượn.",
+    "exEn": "Just for an hour.",
+    "exVi": "Chỉ một tiếng thôi.",
+    "alt": [
+     "Only for a few minutes.",
+     "I'll need it for ten minutes."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'ten', đọc 'ten-mi-nịts'."
+   },
+   {
+    "en": "I'll bring it back right after.",
+    "vi": "Mình sẽ trả ngay sau đó.",
+    "ctxVi": "Hứa trả đồ.",
+    "exEn": "I'll bring it back after lunch.",
+    "exVi": "Mình sẽ trả sau bữa trưa.",
+    "alt": [
+     "I'll give it back soon.",
+     "I'll return it today."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'bring it' nối âm 'bring-it'."
+   },
+   {
+    "en": "Thanks a lot. You're a lifesaver!",
+    "vi": "Cảm ơn nhiều. Bạn cứu mình rồi!",
+    "ctxVi": "Cảm ơn sau khi được cho mượn.",
+    "exEn": "Thanks a lot. You saved me.",
+    "exVi": "Cảm ơn nhiều. Bạn đã cứu mình.",
+    "alt": [
+     "Thanks so much.",
+     "Thank you. That helps a lot."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'a lot' đọc nối: 'ơ-lốt'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "borrow",
+    "vi": "mượn (của người khác)",
+    "exEn": "Can I borrow a stapler?",
+    "exVi": "Mình mượn cái dập ghim được không?",
+    "coll": [
+     "borrow a pen",
+     "borrow a charger",
+     "borrow for a day"
+    ],
+    "mistakeVi": "Hay nhầm 'borrow' với 'lend'; 'I borrow from you', 'you lend to me'."
+   },
+   {
+    "w": "lend",
+    "vi": "cho mượn",
+    "exEn": "Could you lend me your pen?",
+    "exVi": "Bạn cho mình mượn bút được không?",
+    "coll": [
+     "lend me",
+     "lend a hand",
+     "lend a charger"
+    ],
+    "mistakeVi": "Đừng nói 'Can I lend your pen?'; đúng là 'Can I borrow...?'."
+   },
+   {
+    "w": "charger",
+    "vi": "cục sạc",
+    "exEn": "My charger is at home.",
+    "exVi": "Sạc của mình để ở nhà.",
+    "coll": [
+     "phone charger",
+     "laptop charger",
+     "spare charger"
+    ],
+    "mistakeVi": "Đọc 'chác-giơ', không đọc 'sạc-giơ'."
+   },
+   {
+    "w": "return",
+    "vi": "trả lại",
+    "exEn": "I'll return it tomorrow.",
+    "exVi": "Mình sẽ trả vào ngày mai.",
+    "coll": [
+     "return it",
+     "return on time",
+     "return by Friday"
+    ],
+    "mistakeVi": "Nhấn âm sau: 'ri-TƠN', không nhấn âm đầu."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Linh mượn sạc laptop của Ben.",
+   "chars": [
+    "Linh",
+    "Ben"
+   ],
+   "lines": [
+    [
+     "Linh",
+     "Hi Ben. Can I borrow your charger?",
+     "Chào Ben. Mình mượn sạc của bạn được không?"
+    ],
+    [
+     "Ben",
+     "Sure. Is your battery low?",
+     "Được chứ. Pin bạn yếu à?"
+    ],
+    [
+     "Linh",
+     "Yes, it's almost dead.",
+     "Ừ, gần hết rồi."
+    ],
+    [
+     "Ben",
+     "No problem. Here you go.",
+     "Không sao. Đây nhé."
+    ],
+    [
+     "Linh",
+     "Just for ten minutes, OK?",
+     "Chỉ mười phút thôi nhé?"
+    ],
+    [
+     "Ben",
+     "Take your time. I'm not using it.",
+     "Cứ thong thả. Mình không dùng."
+    ],
+    [
+     "Linh",
+     "Thanks a lot. I'll bring it back soon.",
+     "Cảm ơn nhiều. Mình sẽ trả sớm."
+    ],
+    [
+     "Ben",
+     "Sounds good.",
+     "Được rồi."
+    ]
+   ],
+   "impt": [
+    "Can I borrow your charger?",
+    "Just for ten minutes.",
+    "I'll bring it back soon."
+   ],
+   "alts": [
+    "Can I borrow -> Do you mind if I borrow",
+    "Thanks a lot -> Thanks so much"
+   ],
+   "notes": [
+    "Người bản xứ thường nói thời gian mượn để người kia yên tâm.",
+    "'Here you go' là cách đưa đồ rất tự nhiên."
+   ]
+  },
+  "listen": {
+   "audio": "Can I borrow your pen? I'll give it back after the meeting.",
+   "options": [
+    "The speaker will return the pen after the meeting.",
+    "The speaker will lend you a pen.",
+    "The speaker lost the pen in the meeting.",
+    "The speaker wants to keep the pen."
+   ],
+   "why": "Người nói mượn bút và hứa trả sau cuộc họp."
+  },
+  "fill": {
+   "promptEn": "Can I _____ your charger?",
+   "audio": "Can I borrow your charger?",
+   "answer": "borrow",
+   "alt": [],
+   "why": "Mình là người nhận đồ nên dùng 'borrow', không dùng 'lend'."
+  },
+  "tr": {
+   "vi": "Bạn mượn máy tính bỏ túi của đồng nghiệp trong mười phút.",
+   "answer": "Can I borrow your calculator for ten minutes?",
+   "alts": [
+    "Could I borrow your calculator? Just for ten minutes.",
+    "Do you mind if I borrow your calculator for a bit?"
+   ],
+   "kw": [
+    [
+     "borrow"
+    ],
+    [
+     "calculator"
+    ],
+    [
+     "ten",
+     "minutes",
+     "bit"
+    ]
+   ],
+   "viet": "Can I lend your calculator ten minute?",
+   "why": "Dùng 'borrow' khi mượn và thêm 'for ten minutes'."
+  },
+  "qa": {
+   "en": "What do you say when you give something back?",
+   "vi": "Bạn nói gì khi trả đồ lại?",
+   "answer": "Here you go. Thanks a lot.",
+   "alts": [
+    "Thanks. Here it is.",
+    "Thank you. It really helped."
+   ],
+   "kw": [
+    [
+     "here",
+     "thanks",
+     "thank"
+    ],
+    [
+     "thanks",
+     "helped",
+     "lot"
+    ]
+   ],
+   "why": "Đưa đồ và cảm ơn là đủ."
+  },
+  "rp": {
+   "roleVi": "Bạn là người cần mượn đồ",
+   "partnerVi": "Đồng nghiệp ngồi cạnh",
+   "objVi": "Mượn đồ và hứa trả",
+   "turns": [
+    {
+     "p": "Hi, what's up?",
+     "pVi": "Chào, có chuyện gì vậy?",
+     "goalVi": "Hỏi mượn cái sạc",
+     "sug": "Can I borrow your charger?",
+     "kw": [
+      "can",
+      "borrow",
+      "charger"
+     ]
+    },
+    {
+     "p": "Sure. How long do you need it?",
+     "pVi": "Được. Bạn cần bao lâu?",
+     "goalVi": "Nói thời gian và hứa trả",
+     "sug": "Just for ten minutes. I'll bring it back.",
+     "kw": [
+      "ten",
+      "minutes",
+      "back"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Ask a colleague to borrow something.",
+   "vi": "Nhờ đồng nghiệp cho mượn một món đồ.",
+   "structure": [
+    "1. Hỏi mượn",
+    "2. Nói cần bao lâu",
+    "3. Hứa trả",
+    "4. Cảm ơn"
+   ],
+   "dur": 30,
+   "answer": "Hi Ben, can I borrow your charger? Just for ten minutes. I'll bring it back right after. Thanks a lot!",
+   "kw": [
+    [
+     "borrow"
+    ],
+    [
+     "minutes",
+     "hour",
+     "bit"
+    ],
+    [
+     "thanks",
+     "thank"
+    ]
+   ],
+   "criteria": [
+    "Dùng đúng 'borrow'",
+    "Có thời gian",
+    "Có lời cảm ơn"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Nhầm borrow/lend",
+    "wrong": "Can you borrow me your pen?",
+    "right": "Can I borrow your pen?",
+    "natural": "Could I borrow your pen for a minute?",
+    "why": "'Borrow' là mượn vào mình; 'lend' là cho mượn. Không nói 'borrow me'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Could you _____ me your pen?",
+   "vocabOptions": [
+    "lend",
+    "borrow",
+    "take",
+    "get"
+   ],
+   "vocabWhy": "'Lend me' là nhờ người khác cho mình mượn.",
+   "order": [
+    "Can I",
+    "borrow",
+    "your charger",
+    "for ten minutes?"
+   ],
+   "orderWhy": "Mẫu 'Can I borrow + đồ + for + thời gian'.",
+   "mcqPrompt": "Bạn muốn mượn cái dập ghim. Câu nào đúng?",
+   "mcqOptions": [
+    "Can I borrow your stapler?",
+    "Can I lend your stapler?",
+    "Can you borrow me a stapler?",
+    "I borrow to you stapler?"
+   ],
+   "mcqWhy": "'Can I borrow + đồ?' là mẫu chuẩn.",
+   "sit": {
+    "vi": "Bạn mượn cây bút của đồng nghiệp rồi hứa trả sau cuộc họp.",
+    "answer": "Can I borrow your pen? I'll give it back after the meeting.",
+    "alts": [
+     "Could I borrow your pen? I'll return it after the meeting.",
+     "Can I borrow your pen for the meeting?"
+    ],
+    "kw": [
+     [
+      "borrow"
+     ],
+     [
+      "pen"
+     ],
+     [
+      "back",
+      "return",
+      "after"
+     ]
+    ],
+    "why": "Có đồ mượn và lời hứa trả."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn cần mượn tai nghe của đồng nghiệp cho một cuộc gọi online.",
+   "en": "Ask a colleague to borrow a headset for a call.",
+   "vi": "Nhờ đồng nghiệp cho mượn tai nghe cho một cuộc gọi.",
+   "dur": 30,
+   "checkpoints": [
+    "Hỏi mượn",
+    "Nói lý do ngắn",
+    "Nói thời gian",
+    "Hứa trả và cảm ơn"
+   ],
+   "kw": [
+    [
+     "borrow"
+    ],
+    [
+     "call",
+     "meeting"
+    ],
+    [
+     "back",
+     "return"
+    ]
+   ],
+   "rec": [
+    "Can I borrow your headset?",
+    "Just for a call.",
+    "I'll bring it back soon."
+   ],
+   "sampleEn": "Hi Ben, can I borrow your headset? I have a call at two. Just for thirty minutes. I'll bring it back right after. Thanks!",
+   "sampleVi": "Chào Ben, mình mượn tai nghe của bạn được không? Mình có cuộc gọi lúc hai giờ, chỉ ba mươi phút thôi. Mình sẽ trả ngay sau đó. Cảm ơn nhé!",
+   "criteria": [
+    "Đủ 4 ý",
+    "Dùng 'borrow'",
+    "Giọng lịch sự"
+   ]
+  }
+ },
+ {
+  "id": "PK_B28",
+  "topic": "OFFICE",
+  "titleEn": "Thanking a Colleague for Help",
+  "subtitleVi": "Cảm ơn đồng nghiệp đã giúp, chân thành và gọn",
+  "minutes": 7,
+  "objectivesVi": [
+   "Cảm ơn và nói rõ họ đã giúp gì",
+   "Nói việc đó có ích thế nào",
+   "Đáp lại khi người khác cảm ơn mình"
+  ],
+  "realLifeVi": "Đồng nghiệp ở lại giúp bạn sửa báo cáo trước giờ nộp và bạn muốn cảm ơn.",
+  "outcomeVi": "Nói được lời cảm ơn cụ thể gồm: cảm ơn, họ đã giúp gì, kết quả tốt.",
+  "warm": {
+   "situationVi": "Hoa giúp bạn kiểm tra báo cáo lúc 6 giờ chiều. Báo cáo đã nộp xong.",
+   "qEn": "How do you thank Hoa?",
+   "qVi": "Bạn cảm ơn Hoa thế nào?",
+   "aEn": "Thanks for helping me with the report.",
+   "aVi": "Cảm ơn bạn đã giúp mình làm báo cáo.",
+   "prompts": [
+    "Thanks for...",
+    "It really helped.",
+    "I owe you one."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Thanks for helping me with the report.",
+    "vi": "Cảm ơn bạn đã giúp mình làm báo cáo.",
+    "ctxVi": "Cảm ơn và nói rõ việc đã giúp.",
+    "exEn": "Thanks for helping me with the slides.",
+    "exVi": "Cảm ơn bạn đã giúp mình làm slide.",
+    "alt": [
+     "Thank you for your help with the report.",
+     "Thanks for your help today."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Thanks for' nối âm 'thanks-fơ'; dùng V-ing sau 'for'."
+   },
+   {
+    "en": "It really helped a lot.",
+    "vi": "Việc đó giúp mình rất nhiều.",
+    "ctxVi": "Nói việc giúp có ích.",
+    "exEn": "Your tips really helped a lot.",
+    "exVi": "Lời khuyên của bạn giúp mình rất nhiều.",
+    "alt": [
+     "That was a big help.",
+     "That really saved me."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "Nhấn 'really' và 'lot'."
+   },
+   {
+    "en": "I couldn't have done it without you.",
+    "vi": "Không có bạn thì mình không làm được.",
+    "ctxVi": "Cảm ơn sâu sắc hơn.",
+    "exEn": "I couldn't have finished without you.",
+    "exVi": "Không có bạn thì mình không xong được.",
+    "alt": [
+     "I really owe you one.",
+     "You made it so much easier."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'couldn't have' đọc 'cúd-nơ-tơv'."
+   },
+   {
+    "en": "No problem. Happy to help!",
+    "vi": "Không có gì. Mình vui lòng giúp!",
+    "ctxVi": "Đáp lại khi được cảm ơn.",
+    "exEn": "No problem. Anytime!",
+    "exVi": "Không có gì. Lúc nào cũng được!",
+    "alt": [
+     "Anytime.",
+     "You're welcome. Glad it worked."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'Happy to' đọc 'hæ-pi-tu', âm 'p' nhẹ."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "appreciate",
+    "vi": "trân trọng, biết ơn",
+    "exEn": "I appreciate your help.",
+    "exVi": "Tôi rất biết ơn sự giúp đỡ của bạn.",
+    "coll": [
+     "appreciate your help",
+     "really appreciate",
+     "appreciate it"
+    ],
+    "mistakeVi": "Nói 'I appreciate your help', không nói 'I appreciate you' trong công việc."
+   },
+   {
+    "w": "owe",
+    "vi": "nợ (ơn)",
+    "exEn": "I owe you one.",
+    "exVi": "Mình nợ bạn một lần.",
+    "coll": [
+     "owe you one",
+     "owe you lunch",
+     "owe you a coffee"
+    ],
+    "mistakeVi": "Đọc /oʊ/ như 'ô', không đọc 'ơ-ê'."
+   },
+   {
+    "w": "favor",
+    "vi": "việc nhờ vả, ơn huệ",
+    "exEn": "Thanks for the favor.",
+    "exVi": "Cảm ơn bạn đã giúp mình việc đó.",
+    "coll": [
+     "do me a favor",
+     "return the favor",
+     "small favor"
+    ],
+    "mistakeVi": "Đọc 'fêy-vơ', không đọc 'fa-vo'."
+   },
+   {
+    "w": "deadline",
+    "vi": "hạn chót",
+    "exEn": "We met the deadline.",
+    "exVi": "Chúng ta đã kịp hạn chót.",
+    "coll": [
+     "meet a deadline",
+     "tight deadline",
+     "miss the deadline"
+    ],
+    "mistakeVi": "Đọc 'đét-lai', không đọc 'đét-lin'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Nam cảm ơn Hoa sau khi cả hai làm xong báo cáo.",
+   "chars": [
+    "Nam",
+    "Hoa"
+   ],
+   "lines": [
+    [
+     "Nam",
+     "Hoa, thanks for helping me with the report.",
+     "Hoa, cảm ơn bạn đã giúp mình làm báo cáo."
+    ],
+    [
+     "Hoa",
+     "No problem. Is it done?",
+     "Không có gì. Xong chưa?"
+    ],
+    [
+     "Nam",
+     "Yes, I sent it just now.",
+     "Rồi, mình vừa gửi xong."
+    ],
+    [
+     "Hoa",
+     "Great. I'm glad it worked out.",
+     "Tuyệt. Mình mừng là ổn rồi."
+    ],
+    [
+     "Nam",
+     "I couldn't have done it without you.",
+     "Không có bạn thì mình không làm được."
+    ],
+    [
+     "Hoa",
+     "Anytime. We make a good team.",
+     "Lúc nào cũng được. Tụi mình là một đội tốt."
+    ],
+    [
+     "Nam",
+     "Let me buy you a coffee tomorrow.",
+     "Mai để mình mời bạn cà phê nhé."
+    ],
+    [
+     "Hoa",
+     "Sure, thanks!",
+     "Được, cảm ơn nhé!"
+    ]
+   ],
+   "impt": [
+    "Thanks for helping me with the report.",
+    "I couldn't have done it without you.",
+    "Let me buy you a coffee."
+   ],
+   "alts": [
+    "Thanks for -> I appreciate",
+    "No problem -> Happy to help"
+   ],
+   "notes": [
+    "Nói cụ thể việc được giúp làm lời cảm ơn thật lòng hơn.",
+    "Mời cà phê là cách cảm ơn rất hợp văn hóa công sở Việt."
+   ]
+  },
+  "listen": {
+   "audio": "Thanks for helping me with the slides. It really helped a lot.",
+   "options": [
+    "The speaker thanks someone for help with the slides.",
+    "The speaker asks for help with the slides.",
+    "The speaker will make the slides tomorrow.",
+    "The speaker did not like the slides."
+   ],
+   "why": "Người nói cảm ơn vì được giúp làm slide."
+  },
+  "fill": {
+   "promptEn": "Thanks for _____ me with the report.",
+   "audio": "Thanks for helping me with the report.",
+   "answer": "helping",
+   "alt": [],
+   "why": "Sau giới từ 'for' dùng V-ing: helping."
+  },
+  "tr": {
+   "vi": "Bạn cảm ơn đồng nghiệp đã giúp bạn làm slide.",
+   "answer": "Thanks for helping me with the slides.",
+   "alts": [
+    "Thank you for your help with the slides.",
+    "Thanks a lot for helping me with the slides."
+   ],
+   "kw": [
+    [
+     "thanks",
+     "thank"
+    ],
+    [
+     "help"
+    ],
+    [
+     "slides"
+    ]
+   ],
+   "viet": "Thanks you because you help me do slide.",
+   "why": "Dùng 'Thanks for + V-ing'; không dùng 'thanks you because'."
+  },
+  "qa": {
+   "en": "What do you say when someone thanks you?",
+   "vi": "Bạn nói gì khi người khác cảm ơn mình?",
+   "answer": "No problem. Happy to help!",
+   "alts": [
+    "Anytime.",
+    "You're welcome."
+   ],
+   "kw": [
+    [
+     "problem",
+     "anytime",
+     "welcome",
+     "happy"
+    ],
+    [
+     "no",
+     "welcome",
+     "anytime",
+     "help"
+    ]
+   ],
+   "why": "Đáp ngắn gọn, thân thiện."
+  },
+  "rp": {
+   "roleVi": "Bạn là người được giúp",
+   "partnerVi": "Đồng nghiệp đã giúp bạn",
+   "objVi": "Cảm ơn cụ thể và đáp lại",
+   "turns": [
+    {
+     "p": "Hi, did you finish the report?",
+     "pVi": "Chào, bạn làm xong báo cáo chưa?",
+     "goalVi": "Nói xong rồi và cảm ơn",
+     "sug": "Yes, thanks for helping me with it.",
+     "kw": [
+      "yes",
+      "thanks",
+      "helping"
+     ]
+    },
+    {
+     "p": "No problem. Glad I could help!",
+     "pVi": "Không có gì. Mừng là giúp được!",
+     "goalVi": "Nói việc đó có ích",
+     "sug": "It really helped a lot. I owe you one.",
+     "kw": [
+      "helped",
+      "lot",
+      "owe"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Thank a colleague who helped you.",
+   "vi": "Cảm ơn một đồng nghiệp đã giúp bạn.",
+   "structure": [
+    "1. Cảm ơn",
+    "2. Nói họ giúp gì",
+    "3. Nói kết quả",
+    "4. Đề nghị đáp lễ"
+   ],
+   "dur": 30,
+   "answer": "Hoa, thanks for helping me with the report. It really helped a lot. I couldn't have done it without you. Let me buy you a coffee.",
+   "kw": [
+    [
+     "thanks",
+     "thank"
+    ],
+    [
+     "help"
+    ],
+    [
+     "coffee",
+     "owe",
+     "without"
+    ]
+   ],
+   "criteria": [
+    "Nói rõ việc được giúp",
+    "Có lời cảm ơn thật lòng",
+    "Câu ngắn, rõ"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Dịch từng từ",
+    "wrong": "Thank you very much, you are so kind to help me.",
+    "right": "Thanks for helping me.",
+    "natural": "Thanks so much for helping me with this.",
+    "why": "Tiếng Anh công sở ưu tiên 'Thanks for + V-ing' ngắn gọn và cụ thể."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "I really _____ your help.",
+   "vocabOptions": [
+    "appreciate",
+    "appreciated to",
+    "am appreciate",
+    "thank to"
+   ],
+   "vocabWhy": "'I appreciate + danh từ' là mẫu đúng.",
+   "order": [
+    "I couldn't",
+    "have done it",
+    "without",
+    "you."
+   ],
+   "orderWhy": "Mẫu 'I couldn't have done it without you'.",
+   "mcqPrompt": "Đồng nghiệp nói 'Thanks for your help!' Bạn đáp thế nào?",
+   "mcqOptions": [
+    "No problem. Happy to help!",
+    "You are welcome for me.",
+    "Yes, I help you.",
+    "Not at all, thank you too."
+   ],
+   "mcqWhy": "'No problem. Happy to help!' là cách đáp tự nhiên.",
+   "sit": {
+    "vi": "Đồng nghiệp giúp bạn sửa lỗi bảng tính. Hãy cảm ơn.",
+    "answer": "Thanks for fixing my spreadsheet. It really helped a lot.",
+    "alts": [
+     "Thank you for helping me with the spreadsheet.",
+     "I appreciate your help with the spreadsheet."
+    ],
+    "kw": [
+     [
+      "thanks",
+      "thank",
+      "appreciate"
+     ],
+     [
+      "spreadsheet",
+      "fixing",
+      "help"
+     ]
+    ],
+    "why": "Có lời cảm ơn và việc được giúp."
+   }
+  },
+  "final": {
+   "scenarioVi": "Anna giúp bạn chuẩn bị cho buổi thuyết trình. Bạn cảm ơn cô ấy.",
+   "en": "Thank Anna for helping you prepare for a presentation.",
+   "vi": "Cảm ơn Anna đã giúp bạn chuẩn bị thuyết trình.",
+   "dur": 30,
+   "checkpoints": [
+    "Cảm ơn Anna",
+    "Nói cô ấy đã giúp gì",
+    "Nói kết quả tốt",
+    "Đề nghị đáp lễ"
+   ],
+   "kw": [
+    [
+     "thanks",
+     "thank"
+    ],
+    [
+     "presentation",
+     "help"
+    ],
+    [
+     "coffee",
+     "owe",
+     "without"
+    ]
+   ],
+   "rec": [
+    "Thanks for helping me with ...",
+    "It really helped a lot.",
+    "I owe you one."
+   ],
+   "sampleEn": "Anna, thanks for helping me with the presentation. It really helped a lot. I couldn't have done it without you. Let me buy you lunch.",
+   "sampleVi": "Anna, cảm ơn chị đã giúp em chuẩn bị bài thuyết trình. Nó giúp ích rất nhiều. Không có chị em không làm được. Để em mời chị bữa trưa nhé.",
+   "criteria": [
+    "Đủ 4 ý",
+    "Cụ thể và chân thành",
+    "Giọng thân thiện"
+   ]
+  }
+ }
+]

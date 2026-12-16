@@ -1,0 +1,529 @@
+[
+ {
+  "id": "nn_b36",
+  "topic": "TRAVEL",
+  "titleEn": "Stomachache at Night",
+  "titleVi": "Gọi lễ tân xin giúp khi đau bụng lúc nửa đêm",
+  "tag": "Khẩn cấp · Nhân viên thân thiện · Nhờ vả",
+  "partner": "Night receptionist (Tuan)",
+  "minutes": 5,
+  "contextVi": "Nửa đêm bạn đau bụng ở khách sạn, một mình. Hãy gọi xuống lễ tân, nói bạn đau ở đâu và nhờ gọi bác sĩ hoặc mua thuốc. Khi khẩn cấp, nói chậm, từng ý một.",
+  "phrases": [
+   {
+    "en": "Hello, this is room 405.",
+    "vi": "Xin chào, đây là phòng 405.",
+    "noteVi": "Luôn nói số phòng đầu tiên khi gọi lễ tân.",
+    "tipVi": "\"four-oh-five\", đọc từng số.",
+    "focus": [
+     "room",
+     "four"
+    ]
+   },
+   {
+    "en": "I have a stomachache.",
+    "vi": "Tôi bị đau bụng.",
+    "noteVi": "\"have a stomachache\" là cụm chuẩn, không nói \"my stomach pain\".",
+    "tipVi": "\"stomachache\" đọc /ˈstʌməkeɪk/.",
+    "focus": [
+     "stomachache",
+     "have"
+    ]
+   },
+   {
+    "en": "Could you call a doctor, please?",
+    "vi": "Bạn gọi bác sĩ giúp tôi được không?",
+    "noteVi": "Dùng \"please\" cả khi gấp.",
+    "tipVi": "\"call a\" nối thành \"co-lə\".",
+    "focus": [
+     "call",
+     "doctor"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Front desk. How can I help you?",
+    "aiVi": "Lễ tân đây. Tôi giúp gì được?",
+    "you": "Hello, this is room 405. I have a stomachache.",
+    "alt": "Hi, room 405. My stomach really hurts.",
+    "kw": [
+     "room",
+     "stomachache",
+     "stomach",
+     "hurts",
+     "have",
+     "hello"
+    ],
+    "tipVi": "Nói số phòng trước, triệu chứng sau."
+   },
+   {
+    "ai": "I'm sorry to hear that. Is it serious?",
+    "aiVi": "Tôi rất tiếc. Có nghiêm trọng không?",
+    "you": "Yes, it hurts a lot. Could you call a doctor?",
+    "alt": "I think so. I need a doctor, please.",
+    "kw": [
+     "hurts",
+     "doctor",
+     "call",
+     "lot",
+     "need",
+     "yes"
+    ],
+    "tipVi": "\"a lot\" cho mức độ đau nhiều."
+   },
+   {
+    "ai": "Of course. The doctor will come in twenty minutes.",
+    "aiVi": "Dĩ nhiên. Bác sĩ sẽ đến sau 20 phút.",
+    "you": "Thank you very much. I'll wait in my room.",
+    "alt": "Thanks. Please knock on my door.",
+    "kw": [
+     "thank",
+     "wait",
+     "room",
+     "knock",
+     "door",
+     "much"
+    ],
+    "tipVi": "Báo mình ở đâu để họ tìm dễ."
+   }
+  ],
+  "freeEn": "What would you do if you got sick on holiday?",
+  "freeVi": "Bạn sẽ làm gì nếu bị ốm khi đi du lịch?",
+  "key": [
+   [
+    "I have a stomachache.",
+    "Tôi bị đau bụng."
+   ],
+   [
+    "Could you call a doctor?",
+    "Bạn gọi bác sĩ giúp tôi được không?"
+   ],
+   [
+    "I'll wait in my room.",
+    "Tôi sẽ đợi trong phòng."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b37",
+  "topic": "TRAVEL",
+  "titleEn": "Which Platform?",
+  "titleVi": "Hỏi nhân viên ga tàu về sân ga",
+  "tag": "Trực tiếp · Nhân viên vội · Nhờ vả",
+  "partner": "Busy station staff (Mr. Hoa)",
+  "minutes": 5,
+  "contextVi": "Bạn đi tàu Hà Nội - Ninh Bình, còn 10 phút là tàu chạy mà chưa biết sân ga nào. Nhân viên ga rất vội. Hãy hỏi gọn, xác nhận lại để chắc chắn. Chỉ cần 3 câu ngắn.",
+  "phrases": [
+   {
+    "en": "Excuse me, which platform is this train?",
+    "vi": "Xin lỗi, tàu này ở sân ga nào?",
+    "noteVi": "\"platform\" là sân ga (không phải \"station yard\").",
+    "tipVi": "\"platform\" nhấn âm 1 /ˈplæt/.",
+    "focus": [
+     "platform",
+     "train"
+    ]
+   },
+   {
+    "en": "Is this the train to Ninh Binh?",
+    "vi": "Đây có phải tàu đi Ninh Bình không?",
+    "noteVi": "\"the train to + nơi đến\" là mẫu hỏi quen thuộc.",
+    "tipVi": "\"train to\" nối nhẹ \"trein-tə\".",
+    "focus": [
+     "train",
+     "Ninh Binh"
+    ]
+   },
+   {
+    "en": "What time does it leave?",
+    "vi": "Mấy giờ tàu chạy?",
+    "noteVi": "\"leave\" = rời đi, tự nhiên hơn \"go out\".",
+    "tipVi": "\"leave\" kéo dài /liːv/.",
+    "focus": [
+     "time",
+     "leave"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Yes? Quick, please. I'm busy.",
+    "aiVi": "Vâng? Nhanh nhé, tôi đang bận.",
+    "you": "Excuse me. Is this the train to Ninh Binh?",
+    "alt": "Sorry. Which platform for Ninh Binh?",
+    "kw": [
+     "train",
+     "ninh binh",
+     "platform",
+     "excuse",
+     "which",
+     "sorry"
+    ],
+    "tipVi": "Nói tên điểm đến thật rõ."
+   },
+   {
+    "ai": "No, platform three. Go that way.",
+    "aiVi": "Không, sân ga số ba. Đi lối đó.",
+    "you": "Platform three. What time does it leave?",
+    "alt": "Thank you. When does it leave?",
+    "kw": [
+     "platform",
+     "three",
+     "time",
+     "leave",
+     "when",
+     "thank"
+    ],
+    "tipVi": "Lặp lại để chắc chắn bạn nghe đúng."
+   },
+   {
+    "ai": "In ten minutes. Hurry!",
+    "aiVi": "10 phút nữa. Nhanh lên!",
+    "you": "Thank you! I'll run.",
+    "alt": "Thanks a lot! Platform three, got it.",
+    "kw": [
+     "thank",
+     "run",
+     "got",
+     "three",
+     "lot",
+     "hurry"
+    ],
+    "tipVi": "\"got it\" = đã hiểu."
+   }
+  ],
+  "freeEn": "Tell me about a trip by train or bus. Was it easy?",
+  "freeVi": "Kể về một chuyến đi bằng tàu hoặc xe buýt. Có dễ đi không?",
+  "key": [
+   [
+    "Which platform is this train?",
+    "Tàu này ở sân ga nào?"
+   ],
+   [
+    "Is this the train to…?",
+    "Đây có phải tàu đi… không?"
+   ],
+   [
+    "What time does it leave?",
+    "Mấy giờ tàu chạy?"
+   ]
+  ]
+ },
+ {
+  "id": "nn_b38",
+  "topic": "SOCIAL",
+  "titleEn": "Can't Make the Party",
+  "titleVi": "Nhắn từ chối lời mời sinh nhật của bạn",
+  "tag": "Nhắn tin · Bạn thân thiện · Từ chối khéo",
+  "partner": "Friendly friend (Sara)",
+  "minutes": 5,
+  "contextVi": "Sara mời bạn đến tiệc sinh nhật tối thứ Bảy nhưng bạn đã có lịch về quê. Hãy nhắn từ chối ấm áp, chúc mừng, rồi đề nghị gặp lại. Tránh chỉ viết \"I can't\" mà không cảm ơn.",
+  "phrases": [
+   {
+    "en": "Thanks for inviting me, Sara!",
+    "vi": "Cảm ơn Sara đã mời mình!",
+    "noteVi": "Cảm ơn trước khi từ chối là cách lịch sự.",
+    "tipVi": "\"inviting me\" nối \"in-vai-ting-mi\".",
+    "focus": [
+     "thanks",
+     "inviting"
+    ]
+   },
+   {
+    "en": "Sorry, I can't make it on Saturday.",
+    "vi": "Xin lỗi, thứ Bảy mình không đến được.",
+    "noteVi": "\"can't make it\" là cụm rất tự nhiên.",
+    "tipVi": "\"make it\" nối thành \"mei-kit\".",
+    "focus": [
+     "make",
+     "Saturday"
+    ]
+   },
+   {
+    "en": "Let's meet next week instead.",
+    "vi": "Tuần sau mình gặp nhau nhé.",
+    "noteVi": "\"instead\" = thay vào đó.",
+    "tipVi": "\"instead\" nhấn âm 2 /ɪnˈstɛd/.",
+    "focus": [
+     "meet",
+     "instead"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Are you coming to my party on Saturday?",
+    "aiVi": "Bạn đến tiệc của mình thứ Bảy chứ?",
+    "you": "Thanks for inviting me! Sorry, I can't make it.",
+    "alt": "Thank you so much! I'm busy that night.",
+    "kw": [
+     "thanks",
+     "sorry",
+     "make",
+     "busy",
+     "invite",
+     "night"
+    ],
+    "tipVi": "Cảm ơn trước, từ chối sau."
+   },
+   {
+    "ai": "Oh no! Why not?",
+    "aiVi": "Ôi không! Sao vậy?",
+    "you": "I'm going to my hometown that weekend.",
+    "alt": "I have a family trip on Saturday.",
+    "kw": [
+     "hometown",
+     "weekend",
+     "family",
+     "trip",
+     "going",
+     "saturday"
+    ],
+    "tipVi": "Một lý do ngắn là đủ."
+   },
+   {
+    "ai": "That's OK. Let's celebrate later!",
+    "aiVi": "Không sao. Mình ăn mừng sau nhé!",
+    "you": "Yes! Happy birthday. Let's meet next week.",
+    "alt": "Sure! Coffee on me next week.",
+    "kw": [
+     "birthday",
+     "meet",
+     "week",
+     "coffee",
+     "happy",
+     "sure"
+    ],
+    "tipVi": "Luôn chúc mừng dù không đến."
+   }
+  ],
+  "freeEn": "How do you say no to an invitation politely?",
+  "freeVi": "Bạn từ chối lời mời một cách lịch sự như thế nào?",
+  "key": [
+   [
+    "Thanks for inviting me!",
+    "Cảm ơn đã mời mình!"
+   ],
+   [
+    "I can't make it.",
+    "Mình không đến được."
+   ],
+   [
+    "Let's meet next week instead.",
+    "Tuần sau mình gặp nhé."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b39",
+  "topic": "SOCIAL",
+  "titleEn": "A Friend of a Friend",
+  "titleVi": "Làm quen bạn của bạn ở quán cà phê",
+  "tag": "Trực tiếp · Người lạ thân thiện · Giới thiệu bản thân",
+  "partner": "Friendly stranger (Jake)",
+  "minutes": 5,
+  "contextVi": "Bạn gặp Jake, bạn của bạn mình, ở quán cà phê. Cả hai hơi ngại. Hãy chào, nói tên, hỏi anh ấy làm gì, kể một sở thích. Hỏi ngược lại \"And you?\" để cuộc nói không bị ngắt.",
+  "phrases": [
+   {
+    "en": "Nice to meet you, Jake.",
+    "vi": "Rất vui được gặp anh, Jake.",
+    "noteVi": "Đi kèm bắt tay hoặc gật đầu.",
+    "tipVi": "\"meet you\" nối \"mee-tyu\".",
+    "focus": [
+     "nice",
+     "meet"
+    ]
+   },
+   {
+    "en": "I work in marketing. What about you?",
+    "vi": "Mình làm marketing. Còn bạn?",
+    "noteVi": "\"What about you?\" nối tiếp câu chuyện.",
+    "tipVi": "\"work in\" nối \"wer-kin\".",
+    "focus": [
+     "work",
+     "about"
+    ]
+   },
+   {
+    "en": "I like playing badminton on weekends.",
+    "vi": "Mình thích chơi cầu lông cuối tuần.",
+    "noteVi": "\"like + V-ing\" cho sở thích.",
+    "tipVi": "\"badminton\" /ˈbædmɪntən/.",
+    "focus": [
+     "like",
+     "badminton"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hi, I'm Jake. Nice to meet you.",
+    "aiVi": "Chào, mình là Jake. Rất vui được gặp bạn.",
+    "you": "Nice to meet you, Jake. I'm Minh.",
+    "alt": "Hi Jake! Nice to meet you. I'm Minh.",
+    "kw": [
+     "nice",
+     "meet",
+     "minh",
+     "hi",
+     "hello",
+     "jake"
+    ],
+    "tipVi": "Nói tên chậm, rõ."
+   },
+   {
+    "ai": "What do you do, Minh?",
+    "aiVi": "Bạn làm nghề gì, Minh?",
+    "you": "I work in marketing. What about you?",
+    "alt": "I'm a designer. And you?",
+    "kw": [
+     "work",
+     "marketing",
+     "designer",
+     "about",
+     "and",
+     "you"
+    ],
+    "tipVi": "Luôn hỏi ngược lại."
+   },
+   {
+    "ai": "I'm a teacher. What do you do for fun?",
+    "aiVi": "Mình là giáo viên. Bạn làm gì để giải trí?",
+    "you": "I like playing badminton on weekends.",
+    "alt": "I enjoy watching movies at home.",
+    "kw": [
+     "like",
+     "playing",
+     "badminton",
+     "enjoy",
+     "weekends",
+     "movies"
+    ],
+    "tipVi": "Nêu sở thích để người kia nói tiếp."
+   }
+  ],
+  "freeEn": "Introduce yourself in one minute. Say your job and hobbies.",
+  "freeVi": "Tự giới thiệu trong một phút: nghề nghiệp và sở thích.",
+  "key": [
+   [
+    "Nice to meet you.",
+    "Rất vui được gặp bạn."
+   ],
+   [
+    "What about you?",
+    "Còn bạn thì sao?"
+   ],
+   [
+    "I like playing badminton.",
+    "Mình thích chơi cầu lông."
+   ]
+  ]
+ },
+ {
+  "id": "nn_b40",
+  "topic": "SOCIAL",
+  "titleEn": "Sharing a Table",
+  "titleVi": "Xin ngồi chung bàn ở quán đông khách",
+  "tag": "Trực tiếp · Người lạ vội · Nhờ vả",
+  "partner": "Busy stranger at a crowded cafe",
+  "minutes": 5,
+  "contextVi": "Quán cà phê giờ trưa chật kín, chỉ còn một ghế cạnh một người nước ngoài đang ăn. Bạn cần xin ngồi chung bàn bằng câu ngắn, lịch sự, không nói cộc lốc kiểu \"Sit here?\".",
+  "phrases": [
+   {
+    "en": "Excuse me, is this seat taken?",
+    "vi": "Xin lỗi, chỗ này có ai ngồi chưa ạ?",
+    "noteVi": "Câu hỏi chuẩn khi xin ngồi; tránh \"Can I sit here?\" nghe hơi sỗ với người lạ.",
+    "tipVi": "Nối \"is this\" thành /ɪzðɪs/ và lên giọng ở cuối câu hỏi.",
+    "focus": [
+     "excuse",
+     "seat",
+     "taken"
+    ]
+   },
+   {
+    "en": "Do you mind if I share the table?",
+    "vi": "Bạn có phiền nếu mình ngồi chung bàn không?",
+    "noteVi": "\"Do you mind if...\" mềm và lịch sự; trả lời \"No, go ahead\" nghĩa là được.",
+    "tipVi": "Nhấn nhẹ \"mind\" và \"share\", đừng đọc \"if I\" rời nhau.",
+    "focus": [
+     "mind",
+     "share",
+     "table"
+    ]
+   },
+   {
+    "en": "Thanks so much. I'll be quick.",
+    "vi": "Cảm ơn bạn nhiều. Mình sẽ ngồi nhanh thôi.",
+    "noteVi": "Nói \"I'll be quick\" giúp người lạ yên tâm và thể hiện sự tôn trọng.",
+    "tipVi": "Âm /k/ cuối \"quick\" bật nhẹ, không thêm âm \"ờ\".",
+    "focus": [
+     "thanks",
+     "quick"
+    ]
+   }
+  ],
+  "turns": [
+   {
+    "ai": "Hi! Can I help you?",
+    "aiVi": "Chào bạn! Mình giúp gì được không?",
+    "you": "Excuse me, is this seat taken?",
+    "alt": "Sorry to bother you, is anyone sitting here?",
+    "kw": [
+     "excuse",
+     "seat",
+     "taken",
+     "sorry",
+     "anyone",
+     "sitting"
+    ],
+    "tipVi": "Bắt đầu bằng \"Excuse me\" trước khi hỏi người lạ."
+   },
+   {
+    "ai": "No, it's free. The cafe is really packed today.",
+    "aiVi": "Chưa có ai, trống đấy. Hôm nay quán đông thật.",
+    "you": "Thank you! Do you mind if I share the table?",
+    "alt": "Great, thanks. Is it okay if I sit here for a bit?",
+    "kw": [
+     "thank",
+     "mind",
+     "share",
+     "table",
+     "okay",
+     "sit"
+    ],
+    "tipVi": "Cảm ơn trước rồi mới hỏi thêm sẽ lịch sự hơn."
+   },
+   {
+    "ai": "Sure, go ahead. Are you waiting for someone?",
+    "aiVi": "Được chứ, cứ ngồi. Bạn đang đợi ai à?",
+    "you": "No, just having a quick lunch. I'll be quick.",
+    "alt": "Not really, I'm just grabbing lunch before work.",
+    "kw": [
+     "lunch",
+     "quick",
+     "work",
+     "grabbing",
+     "just",
+     "no"
+    ],
+    "tipVi": "\"Just grabbing lunch\" là cách nói đời thường của người bản xứ."
+   }
+  ],
+  "freeEn": "Describe a crowded place you like (a cafe, a market) and how you usually find a seat or ask for space politely.",
+  "freeVi": "Kể về một nơi đông đúc bạn hay đến (quán cà phê, chợ) và cách bạn xin chỗ ngồi hoặc xin nhường lối lịch sự.",
+  "key": [
+   [
+    "Is this seat taken?",
+    "Chỗ này có ai ngồi chưa?"
+   ],
+   [
+    "Do you mind if I...?",
+    "Bạn có phiền nếu mình...?"
+   ],
+   [
+    "Go ahead.",
+    "Cứ tự nhiên."
+   ]
+  ]
+ }
+]

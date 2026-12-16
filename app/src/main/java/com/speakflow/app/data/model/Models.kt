@@ -8,14 +8,28 @@ enum class ScenarioCategory(val labelVi: String, val labelEn: String) {
     WORKPLACE("Công sở", "Workplace"),
     TECH_IT("Công nghệ IT", "Tech & IT"),
     PROCUREMENT("Thu mua", "Procurement"),
+    BUSINESS("Kinh doanh", "Business"),
+    TRAVEL("Du lịch", "Travel"),
+    SOCIAL("Giao tiếp xã hội", "Social"),
+    LOVE("Tình yêu", "Love"),
+    FAMILY("Gia đình", "Family"),
     CUSTOM("Cá nhân", "Custom")
 }
 
 @Serializable
 enum class DifficultyLevel(val label: String) {
+    A2_BASIC("A2 · Cơ bản"),
     B1_CONVERSATIONAL("B1 · Giao tiếp"),
     B2_FLUENT("B2 · Lưu loát"),
-    C1_EXECUTIVE("C1 · Chuyên nghiệp")
+    C1_EXECUTIVE("C1 · Chuyên nghiệp");
+
+    /** Nhóm trình độ hiển thị cho người học (Cơ bản / Trung cấp / Nâng cao). */
+    val group: LevelGroup
+        get() = when (this) {
+            A2_BASIC -> LevelGroup.BASIC
+            B1_CONVERSATIONAL, B2_FLUENT -> LevelGroup.MID
+            C1_EXECUTIVE -> LevelGroup.ADVANCED
+        }
 }
 
 enum class PracticeMode(val titleVi: String, val subtitleVi: String) {

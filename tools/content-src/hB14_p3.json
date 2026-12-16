@@ -1,0 +1,812 @@
+[
+ {
+  "id": "PK_B20",
+  "topic": "SOCIAL",
+  "titleEn": "Confirming Plans by Text",
+  "subtitleVi": "Nhắn tin xác nhận giờ và nơi gặp",
+  "minutes": 7,
+  "objectivesVi": [
+   "Xác nhận giờ và địa điểm gặp",
+   "Hỏi lại khi chưa rõ",
+   "Báo đổi kế hoạch ngắn gọn"
+  ],
+  "realLifeVi": "Bạn hẹn bạn nước ngoài đi ăn trưa qua Zalo và cần chốt giờ, nơi gặp.",
+  "outcomeVi": "Nhắn được 4 tin ngắn để xác nhận và đổi kế hoạch.",
+  "warm": {
+   "situationVi": "Bạn nhắn tin hẹn bạn Sam đi ăn trưa vào thứ Bảy.",
+   "qEn": "How do you confirm a plan by text?",
+   "qVi": "Bạn xác nhận kế hoạch qua tin nhắn thế nào?",
+   "aEn": "Are we still on for Saturday at 12?",
+   "aVi": "Thứ Bảy 12 giờ vẫn giữ nhé?",
+   "prompts": [
+    "Are we still on for...?",
+    "See you at...",
+    "Can we meet at...?"
+   ]
+  },
+  "expr": [
+   {
+    "en": "Are we still on for Saturday?",
+    "vi": "Thứ Bảy mình vẫn gặp chứ?",
+    "ctxVi": "Hỏi lại xem kế hoạch còn giữ không.",
+    "exEn": "Are we still on for lunch?",
+    "exVi": "Mình vẫn ăn trưa chứ?",
+    "alt": [
+     "Are we still meeting Saturday?",
+     "Is Saturday still OK?"
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'still on' nối nhanh: 'stin-ón'."
+   },
+   {
+    "en": "Let's meet at 12 in front of the cafe.",
+    "vi": "Mình gặp lúc 12 giờ trước quán cà phê nhé.",
+    "ctxVi": "Chốt giờ và nơi.",
+    "exEn": "Let's meet at 7 at the station.",
+    "exVi": "Mình gặp lúc 7 giờ ở ga nhé.",
+    "alt": [
+     "How about 12 at the cafe?",
+     "Can we meet at 12 at the cafe?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Let's' đọc 'lét-s', có âm s."
+   },
+   {
+    "en": "Sorry, I'm running 10 minutes late.",
+    "vi": "Xin lỗi, mình sẽ trễ 10 phút.",
+    "ctxVi": "Báo trễ nhanh.",
+    "exEn": "Sorry, I'll be 15 minutes late.",
+    "exVi": "Xin lỗi, mình sẽ trễ 15 phút.",
+    "alt": [
+     "I'll be there in 10 minutes.",
+     "Running a bit late. Sorry!"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'running' có âm 'ing' cuối rõ."
+   },
+   {
+    "en": "Can we move it to Sunday?",
+    "vi": "Mình dời sang Chủ nhật được không?",
+    "ctxVi": "Xin đổi lịch.",
+    "exEn": "Can we move it to next week?",
+    "exVi": "Mình dời sang tuần sau được không?",
+    "alt": [
+     "Could we do Sunday instead?",
+     "Is Sunday OK for you?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'move it' nối: 'mu-vit'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "confirm",
+    "vi": "xác nhận",
+    "exEn": "Can you confirm the time?",
+    "exVi": "Bạn xác nhận giờ được không?",
+    "coll": [
+     "confirm a time",
+     "confirm by text",
+     "please confirm"
+    ],
+    "mistakeVi": "Nhấn âm 2: cơn-FƠM."
+   },
+   {
+    "w": "reschedule",
+    "vi": "dời lịch",
+    "exEn": "Can we reschedule?",
+    "exVi": "Mình dời lịch được không?",
+    "coll": [
+     "reschedule a meeting",
+     "need to reschedule",
+     "reschedule for"
+    ],
+    "mistakeVi": "Đọc 'ri-SKÉ-giu-l'; Anh-Mỹ 'ri-SKE-du-l'."
+   },
+   {
+    "w": "on my way",
+    "vi": "đang trên đường",
+    "exEn": "I'm on my way.",
+    "exVi": "Mình đang trên đường.",
+    "coll": [
+     "on my way",
+     "on the way",
+     "be on my way"
+    ],
+    "mistakeVi": "Không nói 'I am going on road'; nói 'on my way'."
+   },
+   {
+    "w": "in front of",
+    "vi": "phía trước",
+    "exEn": "I'm in front of the cafe.",
+    "exVi": "Mình đang ở trước quán cà phê.",
+    "coll": [
+     "in front of the door",
+     "in front of the station",
+     "wait in front of"
+    ],
+    "mistakeVi": "Đừng nói 'in the front of'; đúng là 'in front of'."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Linh nhắn tin xác nhận bữa trưa thứ Bảy với bạn Sam.",
+   "chars": [
+    "Linh",
+    "Sam"
+   ],
+   "lines": [
+    [
+     "Linh",
+     "Hi Sam! Are we still on for Saturday?",
+     "Chào Sam! Thứ Bảy mình vẫn gặp chứ?"
+    ],
+    [
+     "Sam",
+     "Yes! What time?",
+     "Có chứ! Mấy giờ vậy?"
+    ],
+    [
+     "Linh",
+     "Let's meet at 12 in front of the cafe.",
+     "Mình gặp lúc 12 giờ trước quán cà phê nhé."
+    ],
+    [
+     "Sam",
+     "Sounds good. See you then!",
+     "Nghe ổn đó. Hẹn gặp!"
+    ],
+    [
+     "Sam",
+     "Sorry, I'm running 10 minutes late.",
+     "Xin lỗi, mình sẽ trễ 10 phút."
+    ],
+    [
+     "Linh",
+     "No problem. I'll wait inside.",
+     "Không sao. Mình đợi trong quán."
+    ],
+    [
+     "Sam",
+     "Thanks! I'm on my way.",
+     "Cảm ơn! Mình đang trên đường."
+    ],
+    [
+     "Linh",
+     "Great. See you soon!",
+     "Tuyệt. Hẹn sớm gặp!"
+    ]
+   ],
+   "impt": [
+    "Are we still on for Saturday?",
+    "Let's meet at 12 in front of the cafe.",
+    "Sorry, I'm running 10 minutes late."
+   ],
+   "alts": [
+    "Sounds good -> Works for me",
+    "See you then -> See you soon"
+   ],
+   "notes": [
+    "Tin nhắn ngắn: giờ, nơi, một câu thân thiện.",
+    "Báo trễ ngay khi biết, đừng im lặng."
+   ]
+  },
+  "listen": {
+   "audio": "Sorry, I'm running late. I'll be there in ten minutes.",
+   "options": [
+    "The speaker will arrive in 10 minutes.",
+    "The speaker cancelled the plan.",
+    "The speaker is already there.",
+    "The speaker will arrive in 20 minutes."
+   ],
+   "why": "'Running late... in ten minutes' nghĩa là sẽ đến trong 10 phút nữa."
+  },
+  "fill": {
+   "promptEn": "Are we still _____ for Saturday?",
+   "audio": "Are we still on for Saturday?",
+   "answer": "on",
+   "alt": [],
+   "why": "'still on' nghĩa là kế hoạch vẫn giữ."
+  },
+  "tr": {
+   "vi": "Bạn nhắn báo sẽ trễ 15 phút.",
+   "answer": "Sorry, I'm running 15 minutes late.",
+   "alts": [
+    "Sorry, I'll be 15 minutes late.",
+    "Running late. I'll be there in 15 minutes."
+   ],
+   "kw": [
+    [
+     "sorry"
+    ],
+    [
+     "late"
+    ],
+    [
+     "15",
+     "fifteen"
+    ]
+   ],
+   "viet": "Sorry, I late 15 minutes.",
+   "why": "Dùng 'running late' hoặc 'I'll be late'."
+  },
+  "qa": {
+   "en": "How do you ask to change a plan?",
+   "vi": "Bạn xin đổi kế hoạch thế nào?",
+   "answer": "Can we move it to Sunday?",
+   "alts": [
+    "Could we do Sunday instead?",
+    "Can we reschedule?"
+   ],
+   "kw": [
+    [
+     "can",
+     "could"
+    ],
+    [
+     "move",
+     "reschedule",
+     "instead"
+    ]
+   ],
+   "why": "'Can we move it to...' là câu thông dụng."
+  },
+  "rp": {
+   "roleVi": "Bạn nhắn tin hẹn bạn đi ăn",
+   "partnerVi": "Bạn Sam",
+   "objVi": "Chốt giờ và nơi gặp",
+   "turns": [
+    {
+     "p": "Hey! Are we still on for Saturday?",
+     "pVi": "Này! Thứ Bảy mình vẫn gặp chứ?",
+     "goalVi": "Xác nhận và đề nghị giờ",
+     "sug": "Yes! Let's meet at 12.",
+     "kw": [
+      "yes",
+      "meet",
+      "12"
+     ]
+    },
+    {
+     "p": "Where should we meet?",
+     "pVi": "Mình gặp ở đâu?",
+     "goalVi": "Đề nghị địa điểm",
+     "sug": "In front of the cafe, please.",
+     "kw": [
+      "front",
+      "cafe",
+      "please"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Send a short message to confirm lunch with a friend.",
+   "vi": "Nhắn tin ngắn xác nhận bữa trưa với bạn.",
+   "structure": [
+    "1. Chào bạn",
+    "2. Xác nhận ngày",
+    "3. Chốt giờ và nơi",
+    "4. Kết thân thiện"
+   ],
+   "dur": 30,
+   "answer": "Hi Sam! Are we still on for Saturday? Let's meet at 12 in front of the cafe. See you then!",
+   "kw": [
+    [
+     "still on",
+     "saturday"
+    ],
+    [
+     "meet"
+    ],
+    [
+     "see you"
+    ]
+   ],
+   "criteria": [
+    "Có ngày, giờ, nơi",
+    "Câu ngắn",
+    "Thân thiện"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Dịch từng từ",
+    "wrong": "Saturday we still go eat lunch or not?",
+    "right": "Are we still on for lunch on Saturday?",
+    "natural": "Are we still on for Saturday?",
+    "why": "Tiếng Anh dùng cấu trúc câu hỏi 'Are we still on for...?'."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Can we _____ the meeting to Sunday?",
+   "vocabOptions": [
+    "move",
+    "go",
+    "do",
+    "make"
+   ],
+   "vocabWhy": "'move... to' nghĩa là dời sang.",
+   "order": [
+    "Let's",
+    "meet at 12",
+    "in front of",
+    "the cafe."
+   ],
+   "orderWhy": "Câu chốt giờ và nơi gặp.",
+   "mcqPrompt": "Bạn sắp đến nơi. Tin nhắn nào đúng?",
+   "mcqOptions": [
+    "I'm on my way.",
+    "I am going on road.",
+    "I go on the way.",
+    "I on way now."
+   ],
+   "mcqWhy": "'I'm on my way' là câu chuẩn.",
+   "sit": {
+    "vi": "Bạn có việc đột xuất và xin dời sang ngày mai.",
+    "answer": "Sorry, something came up. Can we move it to tomorrow?",
+    "alts": [
+     "Sorry, I have a problem. Can we do tomorrow?",
+     "Sorry, I can't today. Is tomorrow OK?"
+    ],
+    "kw": [
+     [
+      "sorry"
+     ],
+     [
+      "tomorrow"
+     ],
+     [
+      "move",
+      "do",
+      "ok"
+     ]
+    ],
+    "why": "Xin lỗi, nêu đề nghị đổi ngày."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn nhắn xác nhận cà phê chiều mai với bạn nước ngoài, sau đó báo trễ.",
+   "en": "Confirm the plan and say you are running late.",
+   "vi": "Xác nhận kế hoạch rồi báo mình sẽ trễ.",
+   "dur": 30,
+   "checkpoints": [
+    "Xác nhận kế hoạch",
+    "Chốt giờ",
+    "Chốt nơi",
+    "Báo trễ lịch sự"
+   ],
+   "kw": [
+    [
+     "still on",
+     "confirm"
+    ],
+    [
+     "meet",
+     "at"
+    ],
+    [
+     "late"
+    ]
+   ],
+   "rec": [
+    "Are we still on for ...?",
+    "Let's meet at ...",
+    "Sorry, I'm running late."
+   ],
+   "sampleEn": "Hi Sam! Are we still on for tomorrow? Let's meet at 4 in front of the cafe. Sorry, I'm running 10 minutes late. See you soon!",
+   "sampleVi": "Chào Sam! Ngày mai mình vẫn gặp chứ? Mình gặp lúc 4 giờ trước quán cà phê nhé. Xin lỗi, mình sẽ trễ 10 phút. Hẹn sớm gặp!",
+   "criteria": [
+    "Đủ giờ, nơi",
+    "Báo trễ rõ",
+    "Giọng thân thiện"
+   ]
+  }
+ },
+ {
+  "id": "PK_B21",
+  "topic": "LOVE",
+  "titleEn": "Asking Someone Out",
+  "subtitleVi": "Rủ người mình thích đi hẹn hò",
+  "minutes": 7,
+  "objectivesVi": [
+   "Rủ đi chơi bằng câu nhẹ nhàng",
+   "Đề xuất ngày giờ cụ thể",
+   "Đáp lại khi họ đồng ý hoặc từ chối"
+  ],
+  "realLifeVi": "Bạn đã nói chuyện vài lần với một người bạn nước ngoài và muốn rủ đi ăn tối.",
+  "outcomeVi": "Rủ đi hẹn hò bằng 3 câu tự nhiên, không quá căng thẳng.",
+  "warm": {
+   "situationVi": "Bạn gặp Alex ở lớp yoga nhiều lần và muốn rủ Alex đi ăn.",
+   "qEn": "How do you invite someone for dinner?",
+   "qVi": "Bạn rủ ai đó đi ăn tối thế nào?",
+   "aEn": "Would you like to have dinner with me?",
+   "aVi": "Bạn có muốn ăn tối với mình không?",
+   "prompts": [
+    "Would you like to...?",
+    "Are you free on...?",
+    "I'd love to take you to..."
+   ]
+  },
+  "expr": [
+   {
+    "en": "Are you free on Friday night?",
+    "vi": "Tối thứ Sáu bạn rảnh không?",
+    "ctxVi": "Hỏi lịch trước khi rủ.",
+    "exEn": "Are you free this weekend?",
+    "exVi": "Cuối tuần này bạn rảnh không?",
+    "alt": [
+     "Do you have plans on Friday?",
+     "Are you busy on Friday?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'free' đọc 'phri', không đọc 'phi'."
+   },
+   {
+    "en": "Would you like to have dinner with me?",
+    "vi": "Bạn có muốn ăn tối với mình không?",
+    "ctxVi": "Lời rủ trực tiếp, lịch sự.",
+    "exEn": "Would you like to get coffee with me?",
+    "exVi": "Bạn có muốn uống cà phê với mình không?",
+    "alt": [
+     "Do you want to have dinner?",
+     "Would you like to go out sometime?"
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'Would you' nối: 'wút-chu'."
+   },
+   {
+    "en": "I know a nice place nearby.",
+    "vi": "Mình biết một chỗ hay ở gần đây.",
+    "ctxVi": "Đưa ra gợi ý địa điểm.",
+    "exEn": "I know a nice Vietnamese restaurant.",
+    "exVi": "Mình biết một quán Việt ngon.",
+    "alt": [
+     "There's a good place near here.",
+     "I have a place in mind."
+    ],
+    "reg": "NEUTRAL",
+    "tipVi": "'nice place' nối nhẹ giữa 'c' và 'p'."
+   },
+   {
+    "en": "No worries. Maybe another time.",
+    "vi": "Không sao. Có thể lần khác.",
+    "ctxVi": "Đáp lại khi bị từ chối nhẹ nhàng.",
+    "exEn": "No worries. Maybe another time!",
+    "exVi": "Không sao đâu. Để lần khác nhé!",
+    "alt": [
+     "That's OK.",
+     "No problem at all."
+    ],
+    "reg": "INFORMAL",
+    "tipVi": "'worries' đọc 'WƠ-ri-z'."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "free",
+    "vi": "rảnh",
+    "exEn": "Are you free tonight?",
+    "exVi": "Tối nay bạn rảnh không?",
+    "coll": [
+     "free time",
+     "free tonight",
+     "feel free"
+    ],
+    "mistakeVi": "Đừng nói 'Are you have time?'; dùng 'Are you free?'."
+   },
+   {
+    "w": "date",
+    "vi": "buổi hẹn hò",
+    "exEn": "It's our first date.",
+    "exVi": "Đây là buổi hẹn đầu tiên của chúng ta.",
+    "coll": [
+     "first date",
+     "go on a date",
+     "date night"
+    ],
+    "mistakeVi": "'date' vừa là ngày, vừa là hẹn hò; hiểu theo ngữ cảnh."
+   },
+   {
+    "w": "treat",
+    "vi": "mời, chiêu đãi",
+    "exEn": "Dinner is my treat.",
+    "exVi": "Bữa tối mình mời.",
+    "coll": [
+     "my treat",
+     "treat you",
+     "a nice treat"
+    ],
+    "mistakeVi": "Đọc 'tri-t', không đọc 'tờ-rít'."
+   },
+   {
+    "w": "sometime",
+    "vi": "một lúc nào đó",
+    "exEn": "Let's go out sometime.",
+    "exVi": "Lúc nào đó mình đi chơi nhé.",
+    "coll": [
+     "sometime soon",
+     "sometime this week",
+     "maybe sometime"
+    ],
+    "mistakeVi": "'sometime' viết liền; 'some time' nghĩa khác."
+   }
+  ],
+  "dlg": {
+   "ctxVi": "Nam rủ Alex đi ăn tối sau buổi tập yoga.",
+   "chars": [
+    "Nam",
+    "Alex"
+   ],
+   "lines": [
+    [
+     "Nam",
+     "Hi Alex. Great class today!",
+     "Chào Alex. Hôm nay lớp tập hay quá!"
+    ],
+    [
+     "Alex",
+     "Yes, it was fun.",
+     "Ừ, vui thật."
+    ],
+    [
+     "Nam",
+     "Are you free on Friday night?",
+     "Tối thứ Sáu bạn rảnh không?"
+    ],
+    [
+     "Alex",
+     "I think so. Why?",
+     "Mình nghĩ là rảnh. Có chuyện gì vậy?"
+    ],
+    [
+     "Nam",
+     "Would you like to have dinner with me?",
+     "Bạn có muốn ăn tối với mình không?"
+    ],
+    [
+     "Alex",
+     "I'd love to!",
+     "Mình rất muốn!"
+    ],
+    [
+     "Nam",
+     "Great. I know a nice place nearby.",
+     "Tuyệt. Mình biết một chỗ hay ở gần đây."
+    ],
+    [
+     "Alex",
+     "Sounds perfect. See you Friday.",
+     "Nghe tuyệt. Hẹn thứ Sáu."
+    ]
+   ],
+   "impt": [
+    "Are you free on Friday night?",
+    "Would you like to have dinner with me?",
+    "I know a nice place nearby."
+   ],
+   "alts": [
+    "I'd love to -> That sounds great",
+    "No worries -> That's OK"
+   ],
+   "notes": [
+    "Hỏi lịch trước, rồi mới rủ, nghe tự nhiên hơn.",
+    "Nếu họ từ chối, đáp nhẹ nhàng và giữ không khí thoải mái."
+   ]
+  },
+  "listen": {
+   "audio": "Would you like to have dinner with me on Friday?",
+   "options": [
+    "An invitation to dinner on Friday.",
+    "A question about Friday's weather.",
+    "A request to cancel dinner.",
+    "A question about the price of dinner."
+   ],
+   "why": "Người nói đang rủ đi ăn tối vào thứ Sáu."
+  },
+  "fill": {
+   "promptEn": "_____ you free on Friday night?",
+   "audio": "Are you free on Friday night?",
+   "answer": "Are",
+   "alt": [
+    "are"
+   ],
+   "why": "'Are you free...?' là câu hỏi rảnh hay không."
+  },
+  "tr": {
+   "vi": "Bạn rủ Alex đi uống cà phê cuối tuần.",
+   "answer": "Would you like to get coffee with me this weekend?",
+   "alts": [
+    "Do you want to get coffee this weekend?",
+    "Are you free this weekend? Let's get coffee."
+   ],
+   "kw": [
+    [
+     "coffee"
+    ],
+    [
+     "weekend"
+    ],
+    [
+     "would",
+     "do you",
+     "are you"
+    ]
+   ],
+   "viet": "You want go drink coffee with me weekend?",
+   "why": "'Would you like to...' lịch sự và dễ nghe."
+  },
+  "qa": {
+   "en": "How do you reply if someone says no politely?",
+   "vi": "Bạn đáp thế nào khi họ từ chối nhẹ nhàng?",
+   "answer": "No worries. Maybe another time.",
+   "alts": [
+    "That's OK. Maybe next time.",
+    "No problem at all."
+   ],
+   "kw": [
+    [
+     "no worries",
+     "ok",
+     "no problem"
+    ],
+    [
+     "another time",
+     "next time",
+     "at all"
+    ]
+   ],
+   "why": "Đáp nhẹ nhàng giữ quan hệ tốt."
+  },
+  "rp": {
+   "roleVi": "Bạn muốn rủ Alex đi ăn tối",
+   "partnerVi": "Alex thân thiện",
+   "objVi": "Rủ đi ăn và chốt ngày",
+   "turns": [
+    {
+     "p": "Hi! Nice to see you again.",
+     "pVi": "Chào! Rất vui gặp lại bạn.",
+     "goalVi": "Hỏi lịch rảnh",
+     "sug": "Hi! Are you free on Friday night?",
+     "kw": [
+      "free",
+      "friday",
+      "night"
+     ]
+    },
+    {
+     "p": "I think so. Why?",
+     "pVi": "Mình nghĩ là rảnh. Có chuyện gì không?",
+     "goalVi": "Rủ đi ăn tối",
+     "sug": "Would you like to have dinner with me?",
+     "kw": [
+      "would",
+      "dinner",
+      "me"
+     ]
+    }
+   ]
+  },
+  "free": {
+   "en": "Invite someone you like to dinner.",
+   "vi": "Rủ người bạn thích đi ăn tối.",
+   "structure": [
+    "1. Chào và nói chuyện nhỏ",
+    "2. Hỏi lịch rảnh",
+    "3. Rủ đi ăn",
+    "4. Gợi ý địa điểm"
+   ],
+   "dur": 30,
+   "answer": "Hi Alex! Are you free on Friday night? Would you like to have dinner with me? I know a nice place nearby.",
+   "kw": [
+    [
+     "free"
+    ],
+    [
+     "dinner",
+     "coffee"
+    ],
+    [
+     "would",
+     "like"
+    ]
+   ],
+   "criteria": [
+    "Rủ nhẹ nhàng",
+    "Có ngày cụ thể",
+    "Có gợi ý địa điểm"
+   ]
+  },
+  "mist": [
+   {
+    "cat": "Quá thẳng",
+    "wrong": "You go eat with me, okay?",
+    "right": "Would you like to eat with me?",
+    "natural": "Would you like to have dinner with me?",
+    "why": "'Would you like to...' lịch sự, không ép buộc."
+   }
+  ],
+  "qr": {
+   "vocabPrompt": "Dinner is my _____. I'll pay.",
+   "vocabOptions": [
+    "treat",
+    "gift",
+    "free",
+    "present"
+   ],
+   "vocabWhy": "'my treat' nghĩa là mình mời.",
+   "order": [
+    "Would you like",
+    "to have dinner",
+    "with me",
+    "on Friday?"
+   ],
+   "orderWhy": "Câu rủ đi ăn đầy đủ.",
+   "mcqPrompt": "Bạn muốn hỏi người ta có rảnh không. Câu nào đúng?",
+   "mcqOptions": [
+    "Are you free on Friday?",
+    "Do you have free Friday?",
+    "You are free Friday?",
+    "Friday you free is?"
+   ],
+   "mcqWhy": "'Are you free on...?' là câu chuẩn.",
+   "sit": {
+    "vi": "Alex nói bận. Bạn đáp lại nhẹ nhàng.",
+    "answer": "No worries. Maybe another time.",
+    "alts": [
+     "That's OK. Maybe next time.",
+     "No problem. Let me know."
+    ],
+    "kw": [
+     [
+      "no worries",
+      "ok",
+      "no problem"
+     ],
+     [
+      "another",
+      "next",
+      "let me know"
+     ]
+    ],
+    "why": "Đáp nhẹ nhàng, không gây áp lực."
+   }
+  },
+  "final": {
+   "scenarioVi": "Bạn muốn rủ một người bạn nước ngoài đi ăn tối thứ Bảy.",
+   "en": "Invite your friend to dinner on Saturday.",
+   "vi": "Rủ bạn nước ngoài đi ăn tối thứ Bảy.",
+   "dur": 30,
+   "checkpoints": [
+    "Chào hỏi",
+    "Hỏi có rảnh không",
+    "Rủ đi ăn",
+    "Chốt địa điểm hoặc giờ"
+   ],
+   "kw": [
+    [
+     "free"
+    ],
+    [
+     "dinner"
+    ],
+    [
+     "place",
+     "time",
+     "at"
+    ]
+   ],
+   "rec": [
+    "Are you free on ...?",
+    "Would you like to ...?",
+    "I know a nice place."
+   ],
+   "sampleEn": "Hi Alex! Are you free on Saturday night? Would you like to have dinner with me? I know a nice place nearby. How about 7 o'clock?",
+   "sampleVi": "Chào Alex! Tối thứ Bảy bạn rảnh không? Bạn có muốn ăn tối với mình không? Mình biết một chỗ hay gần đây. 7 giờ được không?",
+   "criteria": [
+    "Nhẹ nhàng",
+    "Có ngày giờ",
+    "Tự tin"
+   ]
+  }
+ }
+]

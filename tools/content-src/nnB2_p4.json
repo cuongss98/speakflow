@@ -1,0 +1,62 @@
+[
+{"id":"nn_b41","topic":"SOCIAL","titleEn":"Booking a Haircut","titleVi":"Gọi điện đặt lịch cắt tóc","tag":"Gọi điện · Nhân viên vội · Nhờ vả","partner":"Busy receptionist (Ms. Thu)","minutes":5,
+"contextVi":"Bạn gọi salon để đặt lịch cắt tóc vào chiều thứ Sáu. Nhân viên đang vội nên hỏi nhanh. Chuẩn bị sẵn tên, giờ, dịch vụ. Nếu nghe không rõ, đừng im lặng, hãy nói \"Could you repeat that?\".",
+"phrases":[
+{"en":"Hello, I'd like to book a haircut.","vi":"Xin chào, tôi muốn đặt lịch cắt tóc.","noteVi":"\"book\" dùng cho đặt lịch hẹn.","tipVi":"\"I'd like to\" nối \"ai-dlai-ktə\".","focus":["book","haircut"]},
+{"en":"Do you have time on Friday afternoon?","vi":"Chiều thứ Sáu còn lịch trống không?","noteVi":"\"Do you have time\" hỏi lịch trống.","tipVi":"\"Friday\" /ˈfraɪdeɪ/, nhấn âm đầu.","focus":["time","Friday"]},
+{"en":"Sorry, could you repeat that?","vi":"Xin lỗi, bạn nhắc lại được không?","noteVi":"Mẫu cứu nguy khi nghe chưa rõ.","tipVi":"\"repeat\" nhấn âm 2 /rɪˈpiːt/.","focus":["repeat","sorry"]}],
+"turns":[
+{"ai":"Good morning, Style Hair. Can I help you?","aiVi":"Chào buổi sáng, Style Hair đây. Tôi giúp gì được?","you":"Hello, I'd like to book a haircut, please.","alt":"Hi, can I make an appointment?","kw":["book","haircut","appointment","like","please","hello"],"tipVi":"Nêu mục đích ngay."},
+{"ai":"Sure. Friday at three or four?","aiVi":"Được. Thứ Sáu lúc ba hay bốn giờ?","you":"Three o'clock, please. My name is Minh.","alt":"Four is better for me. I'm Minh.","kw":["three","four","name","minh","please","better"],"tipVi":"Nói tên khi đặt lịch."},
+{"ai":"Okay, Minh, three o'clock on Friday. See you!","aiVi":"Được, Minh, ba giờ thứ Sáu. Hẹn gặp!","you":"Thank you. See you on Friday!","alt":"Great, thanks! Bye.","kw":["thank","friday","see","great","bye","thanks"],"tipVi":"Nhắc lại giờ để xác nhận."}],
+"freeEn":"How often do you get a haircut? Where do you go?","freeVi":"Bạn cắt tóc bao lâu một lần? Bạn thường đi đâu?",
+"key":[["I'd like to book a haircut.","Tôi muốn đặt lịch cắt tóc."],["Do you have time on Friday?","Thứ Sáu còn lịch trống không?"],["Could you repeat that?","Bạn nhắc lại được không?"]]},
+{"id":"nn_b42","topic":"LOVE","titleEn":"Movie Night Invitation","titleVi":"Nhắn rủ người mình thích đi xem phim","tag":"Nhắn tin · Đối phương gián tiếp · Nhờ vả","partner":"Shy crush (Emma)","minutes":5,
+"contextVi":"Bạn thích Emma, một người bạn nước ngoài, và muốn rủ cô ấy đi xem phim. Emma hay trả lời vòng như \"Maybe\". Hãy rủ nhẹ, cho lựa chọn giờ, để cô ấy dễ nói có hoặc không.",
+"phrases":[
+{"en":"Hi Emma, are you free on Saturday?","vi":"Chào Emma, thứ Bảy bạn rảnh không?","noteVi":"\"Are you free\" nhẹ nhàng hơn \"Do you have time\".","tipVi":"\"free\" kéo dài /friː/.","focus":["free","Saturday"]},
+{"en":"Would you like to see a movie?","vi":"Bạn có muốn đi xem phim không?","noteVi":"\"Would you like to\" lịch sự, đúng để rủ.","tipVi":"\"would you\" nối \"wu-dʒu\".","focus":["movie","like"]},
+{"en":"No pressure, just let me know.","vi":"Không áp lực đâu, cứ báo mình nhé.","noteVi":"\"No pressure\" giúp đối phương thoải mái.","tipVi":"\"pressure\" /ˈpreʃər/.","focus":["pressure","know"]}],
+"turns":[
+{"ai":"Hey! What's up?","aiVi":"Chào! Có gì không?","you":"Hi Emma, are you free on Saturday?","alt":"Hey! Do you have any plans this weekend?","kw":["free","saturday","plans","weekend","hi","hey"],"tipVi":"Hỏi lịch trước khi rủ."},
+{"ai":"Maybe. Why?","aiVi":"Có thể. Sao vậy?","you":"Would you like to see a movie with me?","alt":"I'd love to watch a movie together.","kw":["movie","see","watch","together","like","love"],"tipVi":"Nói rõ rủ đi đâu, tránh mơ hồ."},
+{"ai":"Sounds nice. What time?","aiVi":"Nghe hay đó. Mấy giờ?","you":"How about seven? No pressure, just let me know.","alt":"Seven o'clock? Or you can choose.","kw":["seven","pressure","know","choose","time","how"],"tipVi":"Đưa giờ cụ thể giúp cô ấy dễ quyết định."}],
+"freeEn":"How do you invite someone to do something fun?","freeVi":"Bạn rủ ai đó đi chơi như thế nào?",
+"key":[["Are you free on Saturday?","Thứ Bảy bạn rảnh không?"],["Would you like to see a movie?","Bạn muốn đi xem phim không?"],["No pressure.","Không áp lực đâu."]]},
+{"id":"nn_b43","topic":"LOVE","titleEn":"Why No Reply?","titleVi":"Giải thích khi người yêu giận vì không trả lời tin nhắn","tag":"Nhắn tin · Người yêu khó tính · Giải thích hiểu lầm văn hóa","partner":"Upset partner (Chris)","minutes":5,
+"contextVi":"Chris giận vì bạn đọc tin nhắn mà không trả lời cả buổi. Ở Việt Nam, đang bận thì mặc định nhắn lại sau, nhưng người nước ngoài có thể thấy bị bỏ rơi. Hãy xin lỗi, giải thích ngắn, hứa nhắn sớm.",
+"phrases":[
+{"en":"I'm sorry I didn't reply.","vi":"Anh xin lỗi vì không trả lời.","noteVi":"\"reply\" = trả lời tin nhắn.","tipVi":"\"reply\" nhấn âm 2 /rɪˈplaɪ/.","focus":["sorry","reply"]},
+{"en":"I was busy at work all day.","vi":"Cả ngày anh bận việc ở chỗ làm.","noteVi":"Dùng \"was busy\" thì quá khứ.","tipVi":"\"was busy\" nối \"wəz-bi-zi\".","focus":["busy","work"]},
+{"en":"I'll message you more next time.","vi":"Lần sau anh sẽ nhắn nhiều hơn.","noteVi":"\"message\" làm động từ rất tự nhiên.","tipVi":"\"message\" /ˈmesɪdʒ/.","focus":["message","next"]}],
+"turns":[
+{"ai":"You read my message and didn't answer.","aiVi":"Anh đọc tin em rồi mà không trả lời.","you":"I'm sorry I didn't reply. I was busy at work.","alt":"You're right. I was in a meeting all day.","kw":["sorry","reply","busy","work","meeting","right"],"tipVi":"Xin lỗi trước, giải thích sau."},
+{"ai":"I felt ignored.","aiVi":"Em cảm thấy bị bỏ rơi.","you":"I understand. It was not about you.","alt":"I didn't mean to hurt you.","kw":["understand","hurt","mean","about","feel","you"],"tipVi":"Công nhận cảm xúc người kia."},
+{"ai":"Please just tell me when you're busy.","aiVi":"Chỉ cần báo em khi anh bận.","you":"OK, I promise. I'll message you more.","alt":"Good idea. I'll send a quick text.","kw":["promise","message","text","quick","idea","tell"],"tipVi":"Hứa một hành động nhỏ, cụ thể."}],
+"freeEn":"How often do you text your partner or friends? Is it important to you?","freeVi":"Bạn nhắn tin cho người yêu hoặc bạn bè thường xuyên không? Điều đó có quan trọng với bạn không?",
+"key":[["I'm sorry I didn't reply.","Xin lỗi vì không trả lời."],["I was busy at work.","Anh bận việc ở chỗ làm."],["I'll message you more.","Anh sẽ nhắn nhiều hơn."]]},
+{"id":"nn_b44","topic":"LOVE","titleEn":"Time Zone Date","titleVi":"Hẹn giờ gọi video với người yêu ở khác múi giờ","tag":"Họp online · Người yêu thân thiện · Thương lượng","partner":"Loving partner (Liam, UK)","minutes":5,
+"contextVi":"Liam ở Anh, chậm hơn bạn 6 tiếng. Bạn muốn gọi video tối nay nhưng giờ của hai người lệch nhau. Hãy hỏi giờ rảnh, nói giờ của bạn, thống nhất một giờ chung. Nhớ nói \"my time\" và \"your time\".",
+"phrases":[
+{"en":"What time is good for you?","vi":"Mấy giờ thì tiện với anh?","noteVi":"\"good for you\" = thuận tiện cho bạn.","tipVi":"\"good for\" nối \"gu-dfə\".","focus":["time","good"]},
+{"en":"It's nine p.m. my time.","vi":"Bên em là 9 giờ tối.","noteVi":"\"my time\" = giờ ở chỗ mình.","tipVi":"\"nine\" /naɪn/ tròn môi.","focus":["nine","time"]},
+{"en":"Let's talk at three p.m. your time.","vi":"Mình nói chuyện lúc 3 giờ chiều giờ bên anh nhé.","noteVi":"\"your time\" = giờ bên bạn.","tipVi":"\"three\" cắn nhẹ lưỡi /θriː/.","focus":["talk","three"]}],
+"turns":[
+{"ai":"Hi love! Want to call tonight?","aiVi":"Chào em yêu! Tối nay gọi nhau nhé?","you":"Yes! What time is good for you?","alt":"Yes, I'd love to. When are you free?","kw":["yes","time","good","free","love","when"],"tipVi":"Hỏi giờ của họ trước."},
+{"ai":"I'm free at three p.m. my time.","aiVi":"Anh rảnh lúc 3 giờ chiều giờ bên anh.","you":"That's nine p.m. my time. Perfect!","alt":"That's late for me, but OK.","kw":["nine","perfect","late","time","fine","that's"],"tipVi":"Đổi giờ ra giờ của mình để chắc chắn."},
+{"ai":"Great. I'll send the link.","aiVi":"Tuyệt. Anh gửi đường link nhé.","you":"Okay, I'll be online. See you soon!","alt":"Thanks, I'll wait for your message.","kw":["online","soon","link","wait","message","thanks"],"tipVi":"Kết thúc bằng lời hẹn."}],
+"freeEn":"Tell me about talking with someone far away. What do you talk about?","freeVi":"Kể về việc nói chuyện với người ở xa. Bạn thường nói về điều gì?",
+"key":[["What time is good for you?","Mấy giờ thì tiện với bạn?"],["It's nine p.m. my time.","Bên mình là 9 giờ tối."],["I'll be online.","Mình sẽ online."]]},
+{"id":"nn_b45","topic":"LOVE","titleEn":"First Date Small Talk","titleVi":"Trò chuyện lần hẹn hò đầu tiên","tag":"Trực tiếp · Người hẹn thân thiện · Giao tiếp làm quen","partner":"Friendly date (Nina)","minutes":5,
+"contextVi":"Buổi hẹn đầu ở quán cà phê, bạn hơi hồi hộp. Đừng chỉ nói \"Yes/No\". Hãy khen nhẹ, hỏi về sở thích và kể một chút về bạn. Câu hỏi mở như \"What do you like to do?\" làm cuộc nói trôi chảy.",
+"phrases":[
+{"en":"You look nice today.","vi":"Hôm nay bạn trông thật đẹp.","noteVi":"Lời khen nhẹ nhàng, không quá đà.","tipVi":"\"look nice\" nối nhẹ.","focus":["look","nice"]},
+{"en":"What do you like to do on weekends?","vi":"Cuối tuần bạn thích làm gì?","noteVi":"Câu hỏi mở bắt đầu bằng \"What\".","tipVi":"\"like to\" nối \"lai-ktə\".","focus":["weekends","like"]},
+{"en":"That sounds fun. Tell me more!","vi":"Nghe vui đó. Kể thêm đi!","noteVi":"Phản hồi tích cực khuyến khích đối phương.","tipVi":"\"tell me\" nối \"te-lmi\".","focus":["fun","more"]}],
+"turns":[
+{"ai":"Hi! Sorry, am I late?","aiVi":"Chào! Xin lỗi, mình đến trễ à?","you":"No, I just got here. You look nice today.","alt":"Not at all. I'm happy to see you.","kw":["no","just","here","nice","happy","see"],"tipVi":"Giúp đối phương thoải mái ngay từ đầu."},
+{"ai":"Thanks! So, what do you do for fun?","aiVi":"Cảm ơn! Vậy bạn làm gì để vui?","you":"I like cooking and cycling. What about you?","alt":"I enjoy hiking. And you?","kw":["like","cooking","cycling","enjoy","hiking","about"],"tipVi":"Trả lời rồi hỏi lại."},
+{"ai":"I love painting. I paint every Sunday.","aiVi":"Mình thích vẽ. Mình vẽ mỗi Chủ nhật.","you":"That sounds fun. Tell me more!","alt":"Wow, cool! What do you paint?","kw":["sounds","fun","tell","more","cool","paint"],"tipVi":"Tò mò thật lòng là điểm cộng."}],
+"freeEn":"Describe your perfect weekend in one minute.","freeVi":"Mô tả cuối tuần hoàn hảo của bạn trong một phút.",
+"key":[["You look nice today.","Hôm nay bạn trông thật đẹp."],["What do you like to do?","Bạn thích làm gì?"],["Tell me more!","Kể thêm đi!"]]}
+]
