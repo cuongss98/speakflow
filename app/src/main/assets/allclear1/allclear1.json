@@ -1,0 +1,1123 @@
+{
+ "schema": 1,
+ "title": "All Clear 1",
+ "units": [
+  {
+   "unit": 1,
+   "topic": "What's Wrong?",
+   "lessons": [
+    {
+     "lesson": 1,
+     "title": "Lesson 1: What's Wrong?",
+     "tracks": [
+      {
+       "id": "L1.FL",
+       "cd": 1,
+       "track": 1,
+       "unit": 1,
+       "lesson": 1,
+       "page": 2,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L1_FL.ogg",
+       "durationMs": 165552,
+       "turns": [
+        {
+         "speaker": "Andrea",
+         "text": "What's wrong, Eric?"
+        },
+        {
+         "speaker": "Eric",
+         "text": "I'm really nervous. I'm always this way on the first day of school."
+        },
+        {
+         "speaker": "Andrea",
+         "text": "You're not the only one. It's hard for me, too. I'm glad we're taking this class together."
+        },
+        {
+         "speaker": "Eric",
+         "text": "Do you know anything about the teacher?"
+        },
+        {
+         "speaker": "Andrea",
+         "text": "Uh-huh, a little. Someone told me she gives a lot of homework, and you have to talk a lot in class."
+        },
+        {
+         "speaker": "Eric",
+         "text": "Oh, no! I'm afraid of talking in front of a lot of people."
+        },
+        {
+         "speaker": "Andrea",
+         "text": "Oh, don't worry. Everyone's afraid at the beginning, but after you get to know the people and make friends..."
+        },
+        {
+         "speaker": "Eric",
+         "text": "It doesn't get better for me. I'm shy. I have trouble looking at people when I talk, and my hands shake."
+        },
+        {
+         "speaker": "Andrea",
+         "text": "Look the teacher's here. Let's talk after class."
+        }
+       ],
+       "speakers": [
+        "Andrea",
+        "Eric"
+       ]
+      },
+      {
+       "id": "L1.LC",
+       "cd": 1,
+       "track": 2,
+       "unit": 1,
+       "lesson": 1,
+       "page": 9,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L1_LC.ogg",
+       "durationMs": 70852,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "Hi. Where are you from?"
+        },
+        {
+         "speaker": "B",
+         "text": "Japan. How about you?"
+        },
+        {
+         "speaker": "A",
+         "text": "I'm from Mexico."
+        },
+        {
+         "speaker": "B",
+         "text": "When did you come to the United States?"
+        },
+        {
+         "speaker": "A",
+         "text": "Oh, about a month ago. And you?"
+        },
+        {
+         "speaker": "B",
+         "text": "About six months ago."
+        },
+        {
+         "speaker": "A",
+         "text": "Do you like it here?"
+        },
+        {
+         "speaker": "B",
+         "text": "Now I do. But I didn't like it at the beginning."
+        },
+        {
+         "speaker": "A",
+         "text": "Why not?"
+        },
+        {
+         "speaker": "B",
+         "text": "Hmm well, I didn't understand anything. Everyone was speaking very fast."
+        },
+        {
+         "speaker": "A",
+         "text": "I know what you mean. Uh... You know, I don't know your name..."
+        },
+        {
+         "speaker": "B",
+         "text": "It's Rika. What's your name?"
+        },
+        {
+         "speaker": "A",
+         "text": "Jose. It's nice to meet you."
+        },
+        {
+         "speaker": "B",
+         "text": "Nice to meet you, too."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "L1.DI",
+       "cd": 1,
+       "track": 5,
+       "unit": 1,
+       "lesson": 1,
+       "page": 14,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L1_DI.ogg",
+       "durationMs": 253569,
+       "turns": [
+        {
+         "text": "Eric is a student."
+        },
+        {
+         "text": "He is very nervous on the first day of class."
+        },
+        {
+         "text": "He is afraid of talking in front of people."
+        },
+        {
+         "text": "His friend Andy tells him, \"Don't worry.\""
+        },
+        {
+         "text": "She says he will get to know people in the class and make friends."
+        },
+        {
+         "text": "After class Eric feels better, but Andy is nervous."
+        },
+        {
+         "text": "She is afraid of having a lot of homework."
+        },
+        {
+         "text": "Eric tells Andy that he will help her."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "topic": "Who's This?",
+   "lessons": [
+    {
+     "lesson": 2,
+     "title": "Lesson 2: Who's This?",
+     "tracks": [
+      {
+       "id": "L2.FL",
+       "cd": 1,
+       "track": 6,
+       "unit": 2,
+       "lesson": 2,
+       "page": 20,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L2_FL.ogg",
+       "durationMs": 132673,
+       "turns": [
+        {
+         "speaker": "Anna",
+         "text": "Hello."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Hi, Sara."
+        },
+        {
+         "speaker": "Anna",
+         "text": "Who's this?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "It's Alex."
+        },
+        {
+         "speaker": "Anna",
+         "text": "Oh, hi, Alex. This is Anna. Hold on a minute and I'll get Sara Sara, it's for you"
+        },
+        {
+         "speaker": "Sara",
+         "text": "I'll be right there Alex? Hi!"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Hi, Sara. Want to go to the movies Friday night?"
+        },
+        {
+         "speaker": "Sara",
+         "text": "I'm really sorry, but I can't make it Friday night How about Saturday?"
+        },
+        {
+         "speaker": "Alex",
+         "text": "Sure. Why don't I pick you up at 7:00?"
+        },
+        {
+         "speaker": "Sara",
+         "text": "That sounds great. Oh, Alex, I'm sorry. My parents are calling me for dinner and I have to get off. See you Saturday."
+        },
+        {
+         "speaker": "Alex",
+         "text": "Great. See you. Bye."
+        }
+       ],
+       "speakers": [
+        "Anna",
+        "Alex",
+        "Sara"
+       ]
+      },
+      {
+       "id": "L2.DI",
+       "cd": 1,
+       "track": 10,
+       "unit": 2,
+       "lesson": 2,
+       "page": 31,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L2_DI.ogg",
+       "durationMs": 343572,
+       "turns": [
+        {
+         "text": "When Alex calls his friend Sara, her sister Anna answers the phone."
+        },
+        {
+         "text": "Anna asks, \"Who's this?\" and Alex says, \"It's Alex.\""
+        },
+        {
+         "text": "Anna tells her sister, \"It's for you!\" and Sara comes to the phone."
+        },
+        {
+         "text": "Alex invites Sara to go to the movies on Friday night."
+        },
+        {
+         "text": "Sara can't make it on Friday, but Saturday is good."
+        },
+        {
+         "text": "But they don't go to the movies."
+        },
+        {
+         "text": "They go to dinner and it's great."
+        },
+        {
+         "text": "They want to go to the same restaurant again, but Sara wants to drive there."
+        },
+        {
+         "text": "She also wants to pay."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "topic": "Let's Go Away for the Weekend!",
+   "lessons": [
+    {
+     "lesson": 3,
+     "title": "Lesson 3: Let's Go Away for the Weekend!",
+     "tracks": [
+      {
+       "id": "L3.FL",
+       "cd": 1,
+       "track": 11,
+       "unit": 3,
+       "lesson": 3,
+       "page": 40,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L3_FL.ogg",
+       "durationMs": 162164,
+       "turns": [
+        {
+         "speaker": "Peter",
+         "text": "You know, we have a three-day weekend next month. Do you want Culture Note to go away."
+        },
+        {
+         "speaker": "Alice",
+         "text": "That's a great idea! Where do you want to go? Many holidays in the U.S.A. are on Fridays or Mondays"
+        },
+        {
+         "speaker": "Peter",
+         "text": "To the beach. so we can have \"three—day"
+        },
+        {
+         "speaker": "Alice",
+         "text": "The beach in the winter? weekends. \" Is it the same in"
+        },
+        {
+         "speaker": "Peter",
+         "text": "We don't have to go swimming. We can take walks on the beach. your native country?"
+        },
+        {
+         "speaker": "Alice",
+         "text": "But what else can we do?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "Oh, there are plenty of things to do. We can read, go to the movies. I need to relax, don't you."
+        },
+        {
+         "speaker": "Alice",
+         "text": "I sure do. You're right. The beach is a good idea. And it won't be crowded. Do you think we need to make a reservation anywhere?"
+        },
+        {
+         "speaker": "Peter",
+         "text": "No, I don't think so. There are lots of places to stay. And they'll be cheaper now than they are in the summer."
+        }
+       ],
+       "speakers": [
+        "Peter",
+        "Alice"
+       ]
+      },
+      {
+       "id": "L3.LC",
+       "cd": 1,
+       "track": 12,
+       "unit": 3,
+       "lesson": 3,
+       "page": 48,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L3_LC.ogg",
+       "durationMs": 59253,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "Ruby's Place. May I help you?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yes. I'd like to make a reservation for two for Saturday night."
+        },
+        {
+         "speaker": "A",
+         "text": "What time?"
+        },
+        {
+         "speaker": "B",
+         "text": "Eight o'clock?"
+        },
+        {
+         "speaker": "A",
+         "text": "OK. And your name please?"
+        },
+        {
+         "speaker": "B",
+         "text": "Healy. H-E-A-L-Y."
+        },
+        {
+         "speaker": "A",
+         "text": "OK. That will be Saturday night at 8:00 for two."
+        },
+        {
+         "speaker": "B",
+         "text": "Right. And can I reserve a table by the window? It's our wedding anniversary and"
+        },
+        {
+         "speaker": "A",
+         "text": "No problem."
+        },
+        {
+         "speaker": "B",
+         "text": "Thanks a lot. See you on Saturday."
+        },
+        {
+         "speaker": "A",
+         "text": "Bye."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "L3.DI",
+       "cd": 1,
+       "track": 15,
+       "unit": 3,
+       "lesson": 3,
+       "page": 52,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L3_DI.ogg",
+       "durationMs": 195872,
+       "turns": [
+        {
+         "text": "Alice and Peter go away for the weekend."
+        },
+        {
+         "text": "They go to the beach."
+        },
+        {
+         "text": "It is winter, so they can't go swimming."
+        },
+        {
+         "text": "But they take walks on the beach and they get plenty of fresh air."
+        },
+        {
+         "text": "On Friday night they go dancing, and on Sunday they go ice skating."
+        },
+        {
+         "text": "They have a good time and are very happy."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "topic": "Wake Up!",
+   "lessons": [
+    {
+     "lesson": 4,
+     "title": "Lesson 4: Wake Up!",
+     "tracks": [
+      {
+       "id": "L4.FL",
+       "cd": 1,
+       "track": 16,
+       "unit": 4,
+       "lesson": 4,
+       "page": 58,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L4_FL.ogg",
+       "durationMs": 138352,
+       "turns": [
+        {
+         "speaker": "Mike",
+         "text": "Wake up, Tom! Don't you have to go to the airport?"
+        },
+        {
+         "speaker": "Tom",
+         "text": "Yeah, I'll get up in five minutes. I don't want to get out of bed it's so early."
+        },
+        {
+         "speaker": "Mike",
+         "text": "Well, l'rn going back to sleep. I hope you won't miss your plane. Have a good trip."
+        },
+        {
+         "speaker": "Tom",
+         "text": "Thanks. (Tom's thoughts—Oh, why did I go to bed so late last night? It's so hard to get up, and it's so cold and dark. But I need to get up now and take a shower. What time is it 'P 6 o'clock? Oh, no! I'm late. I don't have time for a shower. I have to get dressed and get to the airport right away.)"
+        }
+       ],
+       "speakers": [
+        "Mike",
+        "Tom"
+       ]
+      },
+      {
+       "id": "L4.DI",
+       "cd": 1,
+       "track": 20,
+       "unit": 4,
+       "lesson": 4,
+       "page": 71,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L4_DI.ogg",
+       "durationMs": 228164,
+       "turns": [
+        {
+         "text": "Tom has to wake up early to go to the airport."
+        },
+        {
+         "text": "But when his roommate wakes him up, he doesn't want to get up."
+        },
+        {
+         "text": "The room is very cold and dark, and he wants to go back to sleep."
+        },
+        {
+         "text": "Tom gets up, but he doesn't have time to take a shower."
+        },
+        {
+         "text": "He gets dressed quickly and goes to the airport."
+        },
+        {
+         "text": "He's lucky because he doesn't miss his plane."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "topic": "Are You Ready to Order?",
+   "lessons": [
+    {
+     "lesson": 5,
+     "title": "Lesson 5: Are You Ready to Order?",
+     "tracks": [
+      {
+       "id": "L5.FL",
+       "cd": 1,
+       "track": 21,
+       "unit": 5,
+       "lesson": 5,
+       "page": 82,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L5_FL.ogg",
+       "durationMs": 213374,
+       "turns": [
+        {
+         "speaker": "Sister",
+         "text": "Oh, it's so nice to eat out and have time together. What a great birthday present!"
+        },
+        {
+         "speaker": "Brother",
+         "text": "I'm glad you like it. I'm always happy to treat you to lunch. And I was thinking, you know, we never really have time to just sit and talk."
+        },
+        {
+         "speaker": "Sister",
+         "text": "I know. And now we have two hours! And this is a really nice place."
+        },
+        {
+         "speaker": "Brother",
+         "text": "Yeah, I come here once in a while."
+        },
+        {
+         "speaker": "Sister",
+         "text": "So, what are you going to have?"
+        },
+        {
+         "speaker": "Brother",
+         "text": "Um... I'm not sure yet. But you order whatever you want. It's your birthday."
+        },
+        {
+         "speaker": "Sister",
+         "text": "Whatever I want? OK. But please don't sing Happy Birthday when we have dessert. If you do, I'll go under the table."
+        },
+        {
+         "speaker": "Brother",
+         "text": "You'll never change. Always so shy."
+        },
+        {
+         "speaker": "Sister",
+         "text": "Well, that's me. Anyway, I think I'll have the chicken Caesar salad. What are you going to have?"
+        },
+        {
+         "speaker": "Brother",
+         "text": "The salad sounds good. But I'm going to have soup too because I'm really hungry."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Hi, are you ready to order?"
+        },
+        {
+         "speaker": "Brother",
+         "text": "Yes, we are."
+        },
+        {
+         "speaker": "Sister",
+         "text": "I would like the chicken Caesar salad."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Anything to drink?"
+        },
+        {
+         "speaker": "Sister",
+         "text": "Just water for now."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "And how about you."
+        },
+        {
+         "speaker": "Brother",
+         "text": "I'll have the same, but I'd also like the vegetable soup."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Will that be all?"
+        },
+        {
+         "speaker": "Brother",
+         "text": "Uh—huh. That's all for now."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "OK. I'll be right back with your soup."
+        },
+        {
+         "speaker": "Brother",
+         "text": "Thanks."
+        }
+       ],
+       "speakers": [
+        "Sister",
+        "Brother",
+        "Waitress"
+       ]
+      },
+      {
+       "id": "L5.DI",
+       "cd": 1,
+       "track": 25,
+       "unit": 5,
+       "lesson": 5,
+       "page": 92,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L5_DI.ogg",
+       "durationMs": 264252,
+       "turns": [
+        {
+         "speaker": "Waitress",
+         "text": "Are you ready to order?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes. What kind of soup do you have?"
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Today we have really good chicken soup."
+        },
+        {
+         "speaker": "Customer",
+         "text": "That sounds good. I'd like a cup of soup and a turkey sandwich."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Would you like anything to drink?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, I think I'll have some hot tea."
+        },
+        {
+         "speaker": "Waitress",
+         "text": "Will that be all?"
+        },
+        {
+         "speaker": "Customer",
+         "text": "Yes, for now. Thanks."
+        }
+       ],
+       "speakers": [
+        "Waitress",
+        "Customer"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "topic": "My Leg Is Killing Me!",
+   "lessons": [
+    {
+     "lesson": 6,
+     "title": "Lesson 6: My Leg Is Killing Me!",
+     "tracks": [
+      {
+       "id": "L6.FL",
+       "cd": 2,
+       "track": 1,
+       "unit": 6,
+       "lesson": 6,
+       "page": 100,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L6_FL.ogg",
+       "durationMs": 176452,
+       "turns": [
+        {
+         "speaker": "Mike",
+         "text": "Ow. My leg is killing me. Culture Note"
+        },
+        {
+         "speaker": "Judy",
+         "text": "What happened? In the United States, the"
+        },
+        {
+         "speaker": "Mike",
+         "text": "I was coming down the stairs too fast and I fell down. phone number to call in an"
+        },
+        {
+         "speaker": "Judy",
+         "text": "Do you think your leg is broken? emergency is 911. What is"
+        },
+        {
+         "speaker": "Mike",
+         "text": "I don't know, but it hurts a lot. the emergency number in your native country?"
+        },
+        {
+         "speaker": "Judy",
+         "text": "Maybe you need to go to the emergency room."
+        },
+        {
+         "speaker": "Mike",
+         "text": "No, let's wait a few minutes and see if it gets better."
+        },
+        {
+         "speaker": "Judy",
+         "text": "OK. But can I get you anything?"
+        },
+        {
+         "speaker": "Mike",
+         "text": "Hmm... Maybe some ice."
+        },
+        {
+         "speaker": "Judy",
+         "text": "OK. I'll be right back... OK, here. Can you move your leg?"
+        },
+        {
+         "speaker": "Mike",
+         "text": "I think so. But look — it's getting swollen."
+        },
+        {
+         "speaker": "Judy",
+         "text": "Listen Mike. I'm calling an ambulance right away. Stay put and don't move."
+        }
+       ],
+       "speakers": [
+        "Mike",
+        "Judy"
+       ]
+      },
+      {
+       "id": "L6.DI",
+       "cd": 2,
+       "track": 5,
+       "unit": 6,
+       "lesson": 6,
+       "page": 111,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L6_DI.ogg",
+       "durationMs": 233452,
+       "turns": [
+        {
+         "text": "Mike is standing at the top of the stairs."
+        },
+        {
+         "text": "He is reading something."
+        },
+        {
+         "text": "Then he falls down the stairs."
+        },
+        {
+         "text": "His leg hurts a lot."
+        },
+        {
+         "text": "He tells his wife Judy that his leg is killing him."
+        },
+        {
+         "text": "Judy gets ice for him and then she takes him to the hospital."
+        },
+        {
+         "text": "The doctor says that Mike's leg is broken."
+        },
+        {
+         "text": "Mike isn't happy because he has to stay put."
+        },
+        {
+         "text": "He can't go to work for a few days."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "topic": "Shopping for Jeans",
+   "lessons": [
+    {
+     "lesson": 7,
+     "title": "Lesson 7: Shopping for Jeans",
+     "tracks": [
+      {
+       "id": "L7.FL",
+       "cd": 2,
+       "track": 6,
+       "unit": 7,
+       "lesson": 7,
+       "page": 120,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L7_FL.ogg",
+       "durationMs": 207970,
+       "turns": [
+        {
+         "speaker": "Salesperson",
+         "text": "Can I help you?"
+        },
+        {
+         "speaker": "Lynn",
+         "text": "Thanks, we're just looking."
+        },
+        {
+         "speaker": "Salesperson",
+         "text": "Well, let me know if there's anything I can do for you."
+        },
+        {
+         "speaker": "Jim",
+         "text": "What do you think of these jeans?"
+        },
+        {
+         "speaker": "Lynn",
+         "text": "They're really nice. How much are they?"
+        },
+        {
+         "speaker": "Jim",
+         "text": "Hmm. there's no price tag. Where's the salesperson? I'm going to ask her... Oh, there she is. Excuse me, how much are these jeans?"
+        },
+        {
+         "speaker": "Salesperson",
+         "text": "I'll be with you in a minute OK. Let's see. They were $29, but I think today they're 30 percent off. Yes, that's right. They're about $20. That's a good price for these jeans."
+        },
+        {
+         "speaker": "Jim",
+         "text": "Can I try them on?"
+        },
+        {
+         "speaker": "Salesperson",
+         "text": "Sure. The hitting rooms are right over there. Just go on in."
+        },
+        {
+         "speaker": "Jim",
+         "text": "Thanks a lot."
+        },
+        {
+         "speaker": "Jim",
+         "text": "Passt. Lynn, how do they look?"
+        },
+        {
+         "speaker": "Lynn",
+         "text": "Oh, Jim! They're too big. I'll get you a smaller size... Wait a minute... Here, try these."
+        },
+        {
+         "speaker": "Jim",
+         "text": "I think these are better. How do they look?"
+        },
+        {
+         "speaker": "Lynn",
+         "text": "They're perfect."
+        },
+        {
+         "speaker": "Salesperson",
+         "text": "Oh, they look very nice on you."
+        },
+        {
+         "speaker": "Jim",
+         "text": "Great. I'll take them."
+        }
+       ],
+       "speakers": [
+        "Salesperson",
+        "Lynn",
+        "Jim"
+       ]
+      },
+      {
+       "id": "L7.DI",
+       "cd": 2,
+       "track": 10,
+       "unit": 7,
+       "lesson": 7,
+       "page": 129,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L7_DI.ogg",
+       "durationMs": 308764,
+       "turns": [
+        {
+         "text": "Lynn and Jim go shopping together for jeans."
+        },
+        {
+         "text": "Jim asks Lynn, \"What do you think of these jeans?\""
+        },
+        {
+         "text": "She likes them, but she asks, \"How much are they?\""
+        },
+        {
+         "text": "They are about $20."
+        },
+        {
+         "text": "Jim tries them on."
+        },
+        {
+         "text": "When Lynn sees Jim, she laughs because the jeans are very, very big."
+        },
+        {
+         "text": "She gets a different size for Jim and these jeans look very nice on him."
+        },
+        {
+         "text": "Jim tells the salesperson, \"I'll take them."
+        },
+        {
+         "text": "\""
+        },
+        {
+         "text": "Then they go shopping for a wedding gown for Lynn."
+        },
+        {
+         "text": "They are going to get married very soon."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "topic": "Who's Cooking Tonight?",
+   "lessons": [
+    {
+     "lesson": 8,
+     "title": "Lesson 8: Who's Cooking Tonight?",
+     "tracks": [
+      {
+       "id": "L8.FL",
+       "cd": 2,
+       "track": 11,
+       "unit": 8,
+       "lesson": 8,
+       "page": 138,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L8_FL.ogg",
+       "durationMs": 214364,
+       "turns": [
+        {
+         "speaker": "Husband",
+         "text": "HellO."
+        },
+        {
+         "speaker": "Wife",
+         "text": "Honey? It's me..."
+        },
+        {
+         "speaker": "Husband",
+         "text": "Where are you?"
+        },
+        {
+         "speaker": "Wife",
+         "text": "At the station. I missed my train so I'm going to be late."
+        },
+        {
+         "speaker": "Husband",
+         "text": "Oh, that's too bad. Will you get back in time to pick up the kids?"
+        },
+        {
+         "speaker": "Wife",
+         "text": "I don't think so. Can you get them?"
+        },
+        {
+         "speaker": "Husband",
+         "text": "No problem."
+        },
+        {
+         "speaker": "Wife",
+         "text": "Make sure they start their homework."
+        },
+        {
+         "speaker": "Husband",
+         "text": "Don't worry. What time do you think you'll be home?"
+        },
+        {
+         "speaker": "Wife",
+         "text": "Probably in about an hour. How was your day?"
+        },
+        {
+         "speaker": "Husband",
+         "text": "Well, I worked for a few hours at the computer, and then I got sleepy, so I took a nap."
+        },
+        {
+         "speaker": "Wife",
+         "text": "You took a nap! You're so lucky you work at home. I can't take a nap in the office, you know."
+        },
+        {
+         "speaker": "Husband",
+         "text": "But I also did the laundry and the dishes. You can't do those things at the office."
+        },
+        {
+         "speaker": "Wife",
+         "text": "Well, that's true. Hey, what's for dinner?"
+        },
+        {
+         "speaker": "Husband",
+         "text": "Chicken. It'll be ready when you get home."
+        },
+        {
+         "speaker": "Wife",
+         "text": "I can't wait. I love your chicken."
+        },
+        {
+         "speaker": "Husband",
+         "text": "And I loveyou. See you around 6:30?"
+        },
+        {
+         "speaker": "Wife",
+         "text": "I hope so. See ya."
+        }
+       ],
+       "speakers": [
+        "Husband",
+        "Wife"
+       ]
+      },
+      {
+       "id": "L8.DI",
+       "cd": 2,
+       "track": 15,
+       "unit": 8,
+       "lesson": 8,
+       "page": 146,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L8_DI.ogg",
+       "durationMs": 218751,
+       "turns": [
+        {
+         "text": "A woman is coming home late from work because she missed her train."
+        },
+        {
+         "text": "She has a cell phone, so she calls her husband and tells him she is late."
+        },
+        {
+         "text": "He will pick up the kids and have a chicken dinner ready when she gets home."
+        },
+        {
+         "text": "The wife thinks her husband is lucky because he works at home and he can take naps when he gets sleepy."
+        },
+        {
+         "text": "He says that he does the laundry and the dishes because he is home."
+        },
+        {
+         "text": "They have an interesting life."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

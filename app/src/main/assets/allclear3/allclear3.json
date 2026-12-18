@@ -1,0 +1,1303 @@
+{
+ "schema": 1,
+ "title": "All Clear 3",
+ "units": [
+  {
+   "unit": 1,
+   "topic": "At a Party—Taking the Initiative",
+   "lessons": [
+    {
+     "lesson": 1,
+     "title": "Lesson 1: At a Party—Taking the Initiative",
+     "tracks": [
+      {
+       "id": "L1.FL",
+       "cd": 1,
+       "track": 1,
+       "unit": 1,
+       "lesson": 1,
+       "page": 2,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L1_FL.ogg",
+       "durationMs": 236752,
+       "turns": [
+        {
+         "speaker": "Al",
+         "text": "What's eating you?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "What do you mean? I'm fine."
+        },
+        {
+         "speaker": "Al",
+         "text": "No, you aren't. Come on, whatever it is, get it off your chest."
+        },
+        {
+         "speaker": "Bill",
+         "text": "well.. see that woman over there? Her name's Elizabeth. I've been trying to find a way to meet her for months, and now, here she is. But I don't have the guts to walk over there."
+        },
+        {
+         "speaker": "Al",
+         "text": "Come on, Bill! This is your chance. Just give it a shot. What do you have to lose?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "She wouldn't be caught dead with me."
+        },
+        {
+         "speaker": "Al",
+         "text": "Why do you say that?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "Oh, let's just skip it, OK? I don't know why I even told you."
+        },
+        {
+         "speaker": "Al",
+         "text": "How do you know her, anyway?"
+        },
+        {
+         "speaker": "Bill",
+         "text": "We work in the same building."
+        },
+        {
+         "speaker": "Al",
+         "text": "Well, I think you should just bite the bullet, go over there, and start a conversation."
+        },
+        {
+         "speaker": "Bill",
+         "text": "Maybe later."
+        },
+        {
+         "speaker": "Al",
+         "text": "Why put it off? Who knows? You two might hit it off."
+        },
+        {
+         "speaker": "Bill",
+         "text": "That'll be the day."
+        },
+        {
+         "speaker": "Al",
+         "text": "Why are you so negative all of a sudden? I've never seen you like this."
+        },
+        {
+         "speaker": "Bill",
+         "text": "Maybe you're right. I should just take the initiative and walk over there. But what should I say?"
+        },
+        {
+         "speaker": "Al",
+         "text": "Now you're talking. Just introduce yourself and start talking about the party or mention that you've seen her at work. She's bound to recognize you, too."
+        },
+        {
+         "speaker": "Bill",
+         "text": "Well, maybe. Oh... you're probably right. If I pass up this chance, I'll never forgive myself. Well, here I go. Wish me luck!"
+        }
+       ],
+       "speakers": [
+        "Al",
+        "Bill"
+       ]
+      },
+      {
+       "id": "L1.LC",
+       "cd": 1,
+       "track": 2,
+       "unit": 1,
+       "lesson": 1,
+       "page": 6,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L1_LC.ogg",
+       "durationMs": 71451,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "Are you going to do it?"
+        },
+        {
+         "speaker": "B",
+         "text": "Well, I'm still not sure. I don't know if I should."
+        },
+        {
+         "speaker": "A",
+         "text": "What are you waiting for? You've saved enough money and your family thinks it's a great idea."
+        },
+        {
+         "speaker": "B",
+         "text": "But what if it's not successful? Then I'll lose all that money!"
+        },
+        {
+         "speaker": "A",
+         "text": "Come on. You'll be fine. You know what you're doing. You've been planning this for years, you've taken a lot of classes, this is something you've always wanted to do. Give it a shot!"
+        },
+        {
+         "speaker": "B",
+         "text": "Well, I guess it's the right thing to do. I really don't like working in an office, and I love cooking and being around people. Maybe I should name the restaurant after you!"
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "L1.DI",
+       "cd": 1,
+       "track": 5,
+       "unit": 1,
+       "lesson": 1,
+       "page": 16,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L1_DI.ogg",
+       "durationMs": 180753,
+       "turns": [
+        {
+         "text": "Two guys, Al and Bill, were at a party."
+        },
+        {
+         "text": "Al noticed that something was bothering Bill, so he asked him what was eating him."
+        },
+        {
+         "text": "At first, Bill didn't want to say anything, but then he admitted that there was a woman he wanted to talk to, but he didn't have the guts to start a conversation."
+        },
+        {
+         "text": "He said the woman wouldn't want to be caught dead with him, but Al kept telling him to take the initiative and walk over to her."
+        },
+        {
+         "text": "Finally Bill realized that if he passed up this chance, he'd never forgive himself."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "topic": "Kids' Behavior in Public—The Bottom Line",
+   "lessons": [
+    {
+     "lesson": 2,
+     "title": "Lesson 2: Kids' Behavior in Public—The Bottom Line",
+     "tracks": [
+      {
+       "id": "L2.DI",
+       "cd": 1,
+       "track": 10,
+       "unit": 2,
+       "lesson": 2,
+       "page": 33,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L2_DI.ogg",
+       "durationMs": 211773,
+       "turns": [
+        {
+         "text": "One evening at a restaurant, a man and woman were shocked by a child's behavior."
+        },
+        {
+         "text": "The little boy was out of control, running around, while his parents didn't have a clue that he was causing trouble."
+        },
+        {
+         "text": "They were just enjoying their dinner."
+        },
+        {
+         "text": "The other couple was upset because they had gone through the trouble of getting a babysitter for their own kids."
+        },
+        {
+         "text": "They just wanted an evening out so they could relax and have dinner in peace."
+        },
+        {
+         "text": "They were also upset because the restaurant was noisy and it was taking forever to get their food."
+        },
+        {
+         "text": "They told the waitress that the bottom line was that parents had to keep their kids under control and teach them how to behave in public."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "topic": "In Class—Bored to Death or on the Edge of Your Seat?",
+   "lessons": [
+    {
+     "lesson": 3,
+     "title": "Lesson 3: In Class—Bored to Death or on the Edge of Your Seat?",
+     "tracks": [
+      {
+       "id": "L3.FL",
+       "cd": 1,
+       "track": 11,
+       "unit": 3,
+       "lesson": 3,
+       "page": 41,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L3_FL.ogg",
+       "durationMs": 264370,
+       "turns": [
+        {
+         "speaker": "Jan",
+         "text": "Mmm. This coffee is really strong."
+        },
+        {
+         "speaker": "Steve",
+         "text": "I like it that way."
+        },
+        {
+         "speaker": "Jan",
+         "text": "So do I. All during my last class I was thinking about coming here and could almost taste the coffee."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Sounds like it wasn't too exciting."
+        },
+        {
+         "speaker": "Jan",
+         "text": "I was bored to death. I'm in that class only because it's a requirement, so I have to stick it out. The problem is, the professor doesn't know how to spark our interest. She just walks in and lectures. There's no discussion. STEVE What a drag! Don't people ask questions?"
+        },
+        {
+         "speaker": "Jan",
+         "text": "Oh, yeah, once in a blue moon. But I always see an awful lot of people doodling, * and I can tell their minds are wondering. Do you have any classes like that?"
+        },
+        {
+         "speaker": "Steve",
+         "text": "I have only one big lecture class—world history—and the professor's the best. It's so interesting, I'm always on the edge of my seat. And when we have discussions, the room is filled with electricity."
+        },
+        {
+         "speaker": "Jan",
+         "text": "I'm jealous. Too bad I already took world history."
+        },
+        {
+         "speaker": "Steve",
+         "text": "You know, one day it dawned on rue that I was lucky to be in her class because I found myself thinking a lot about what she said. Did you ever have a teacher like that? *Drawing Pictures in their notebooks."
+        },
+        {
+         "speaker": "Jan",
+         "text": "I'd have to think about it. I don't know."
+        },
+        {
+         "speaker": "Steve",
+         "text": "You should come with me to class sometime, just to see what I mean."
+        },
+        {
+         "speaker": "Jan",
+         "text": "Sounds like you're in love with her, Steve."
+        },
+        {
+         "speaker": "Steve",
+         "text": "Very funny. She could be my grandmother. Anyway, I guess what it really comes down to is her enthusiasm for the subject. She just loves history. I remember at the beginning of the semester, I was fooling around a lot and not taking anything in school very seriously. I bombed the first history test, but then I buckled down because I started really enjoying school, especially her class."
+        },
+        {
+         "speaker": "Jan",
+         "text": "You've got me really curious about this teacher. I think I'll take you up on your idea to visit your class. When does it meet?"
+        }
+       ],
+       "speakers": [
+        "Jan",
+        "Steve"
+       ]
+      },
+      {
+       "id": "L3.LC",
+       "cd": 1,
+       "track": 12,
+       "unit": 3,
+       "lesson": 3,
+       "page": 0,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L3_LC.ogg",
+       "durationMs": 82374,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "I'm sorry, but I really can't go to the party."
+        },
+        {
+         "speaker": "B",
+         "text": "But it'll be so much fun. You work too much and really need a break."
+        },
+        {
+         "speaker": "A",
+         "text": "I know, but I'm kind of tired. I think I'd like a quiet weekend."
+        },
+        {
+         "speaker": "B",
+         "text": "That doesn't sound like you. Come on, tell me the real reason why you won't go"
+        },
+        {
+         "speaker": "A",
+         "text": "Well, the truth is, I don't know how to dance. It's really embarrassing."
+        },
+        {
+         "speaker": "B",
+         "text": "Is that it? Is that really why you won't go? I can't believe it!"
+        },
+        {
+         "speaker": "A",
+         "text": "Are you laughing at me?"
+        },
+        {
+         "speaker": "B",
+         "text": "Not at all! But I still want you to come to the party with me. Listen, why don't I come over on Saturday afternoon and teach you how to dance."
+        },
+        {
+         "speaker": "A",
+         "text": "No one will see?"
+        },
+        {
+         "speaker": "B",
+         "text": "I promise. No one will even know."
+        },
+        {
+         "speaker": "A",
+         "text": "Hmm. Well... OK. I think I'll take you up on that. It's about time that I learn."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "L3.DI",
+       "cd": 1,
+       "track": 15,
+       "unit": 3,
+       "lesson": 3,
+       "page": 54,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L3_DI.ogg",
+       "durationMs": 217552,
+       "turns": [
+        {
+         "text": "After class, Jan and Steve were talking at a cafe."
+        },
+        {
+         "text": "Jan was telling him how bored to death she was in one of her classes."
+        },
+        {
+         "text": "She explained that she would stick it out because the class was required, but complained that the professor didn't know how to spark studentsa interest."
+        },
+        {
+         "text": "Steve listened to her, and then told her about an exciting history class that he was taking."
+        },
+        {
+         "text": "It was so exciting, in fact, that he was always on the edge of his seat."
+        },
+        {
+         "text": "He admitted that at the beginning of the semester he had been fooling around a lot and even bombed a test."
+        },
+        {
+         "text": "But he finally buckled down and worked hard, and found that he was really enjoying his class."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "topic": "On the Streets—Living from Hand to Mouth",
+   "lessons": [
+    {
+     "lesson": 4,
+     "title": "Lesson 4: On the Streets—Living from Hand to Mouth",
+     "tracks": [
+      {
+       "id": "L4.FL",
+       "cd": 1,
+       "track": 16,
+       "unit": 4,
+       "lesson": 4,
+       "page": 58,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L4_FL.ogg",
+       "durationMs": 373174,
+       "turns": [
+        {
+         "speaker": "Homeless Man",
+         "text": "Hello, young man! What brings you to this neck of the woods?"
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Actually, I was wondering if I could interview you for my newspaper."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "Me? About what?"
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Well, we're doing a series of articles on the homeless, and I..."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "And you want to know what happened to me, what I live on, what it's like to live from hand to mouth"
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Uh, yeah. I do want to know. Would you be willing to tell me your story?"
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "You got about three hours?"
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Whatever we need."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "Well then, go ahead and sit down."
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Thanks. Um, let's see, well, first I'd like to ask you..."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "No questions. Just listen. You think I grew up poor, don't you? That I don't have an education. But you're dead wrong. I have a college degree. I worked for a big company. My parents would turn over in their grades if they could see me now."
+        },
+        {
+         "speaker": "Reporter",
+         "text": "But how"
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "I said, no questions. Just sit still and listen. In the beginning, I got up at 5:00 A.M. every day and was at work by 7:00. And I stayed at the office till 8:00 in the evening. Thirteen hours! That was the only way I could keep up with all the work. It just never let up. I never saw my family very much because when I got home, I usually went straight to bed. Well, I guess I was doing a pretty good job because I kept moving up the ladder. I became a manager and got more money, but I also had to work even more hours, and weekends, too. You can imagine that my wife never stopped complaining. She told me I was getting burned out and had no time for a life."
+        },
+        {
+         "speaker": "Reporter",
+         "text": "That must've been really hard to hear."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "Yeah, my marriage was at stage, so I went to my boss and asked for a vacation. He told me to wait three more months. He needed me there. So nothing changed. Day in and day out, I worked and worked. Eventually my wife left. And guess what? The company closed down a year later! The economy was bad and I couldn't find another job. Over time, I lost everything. Hey, how many hours do you work a day?"
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "Too many, I'm sure. I just hope you know what you're doing!"
+        },
+        {
+         "speaker": "Reporter",
+         "text": "Things could change for you, you know. You could start over. After all, you're educated."
+        },
+        {
+         "speaker": "Homeless Man",
+         "text": "That's wishful thinking, young man."
+        }
+       ],
+       "speakers": [
+        "Homeless Man",
+        "Reporter"
+       ]
+      },
+      {
+       "id": "L4.LC",
+       "cd": 1,
+       "track": 17,
+       "unit": 4,
+       "lesson": 4,
+       "page": 0,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L4_LC.ogg",
+       "durationMs": 63970,
+       "turns": [
+        {
+         "speaker": "Joe",
+         "text": "Hey, Ruth! I hear you just got another promotion. Congratulations!"
+        },
+        {
+         "speaker": "Ruth",
+         "text": "Thanks Joe."
+        },
+        {
+         "speaker": "Joe",
+         "text": "How do you do it?"
+        },
+        {
+         "speaker": "Ruth",
+         "text": "Do what?"
+        },
+        {
+         "speaker": "Joe",
+         "text": "Keep moving up the ladder? You haven't been here that long."
+        },
+        {
+         "speaker": "Ruth",
+         "text": "Well, I guess I work a lot. Actually, it feels like I work all the time. I usually work late, and on weekends I take work home."
+        },
+        {
+         "speaker": "Joe",
+         "text": "Sounds like you're a workaholic. Be careful or you might burn out!"
+        },
+        {
+         "speaker": "Ruth",
+         "text": "I know, but I have plans to keep moving up in this company. You know there aren't many women at the top. And I have the time now because I don't have a family yet."
+        },
+        {
+         "speaker": "Joe",
+         "text": "So, what's going to happen when you have a family?"
+        },
+        {
+         "speaker": "Ruth",
+         "text": "That's an interesting question, my friend. What do YOU think?"
+        }
+       ],
+       "speakers": [
+        "Joe",
+        "Ruth"
+       ]
+      },
+      {
+       "id": "L4.DI",
+       "cd": 1,
+       "track": 20,
+       "unit": 4,
+       "lesson": 4,
+       "page": 70,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L4_DI.ogg",
+       "durationMs": 181170,
+       "turns": [
+        {
+         "text": "In an interview with a reporter, a homeless man revealed a great deal about his past."
+        },
+        {
+         "text": "He admitted that if his parents knew that he was living on the streets, they would roll over in their grades."
+        },
+        {
+         "text": "The reporter was surprised to learn that the man had a college degree, and that he had once worked for a big company."
+        },
+        {
+         "text": "Although he had some trouble keeping up with all the work that they gave him, he kept moving up the ladder."
+        },
+        {
+         "text": "The problem was, however, that he was getting burned out and had no time for his family."
+        },
+        {
+         "text": "Eventually his wife left him, and then the company he had worked so hard for closed down."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "topic": "Winning the Lottery—He's Got It Made",
+   "lessons": [
+    {
+     "lesson": 5,
+     "title": "Lesson 5: Winning the Lottery—He's Got It Made",
+     "tracks": [
+      {
+       "id": "L5.FL",
+       "cd": 1,
+       "track": 21,
+       "unit": 5,
+       "lesson": 5,
+       "page": 76,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L5_FL.ogg",
+       "durationMs": 241375,
+       "turns": [
+        {
+         "speaker": "Jennie",
+         "text": "What's gotten into Michael? What's he doing?"
+        },
+        {
+         "speaker": "Pete",
+         "text": "I haven't the slightest idea. Look, he's coming over to us."
+        },
+        {
+         "speaker": "Michael",
+         "text": "And these are for you."
+        },
+        {
+         "speaker": "Jennie",
+         "text": "What's the occasion?"
+        },
+        {
+         "speaker": "Michael",
+         "text": "You haven't heard? I won the lottery yesterday. Ten million dollars!"
+        },
+        {
+         "speaker": "Jennie",
+         "text": "Ten million dollars? Come on. That's unheard of! Are you sure?"
+        },
+        {
+         "speaker": "Michael",
+         "text": "Beyond the shadow of a doubt. 6, 12, 22, 24, 25, and 28. I got every number. And it was the first time I ever bought a lottery ticket."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Beginner's luck, I guess. How do you feel?"
+        },
+        {
+         "speaker": "Michael",
+         "text": "I'm in shock, to say the least. This is really all beyond my comprehension. It hasn't sunk in yet... maybe it never will."
+        },
+        {
+         "speaker": "Jennie",
+         "text": "Well, I've got to hand it to you. You sure look very calm. If I were in your shoes, I don't think I'd be able to stand still, let alone buy presents for people and have conversations with them."
+        },
+        {
+         "speaker": "Michael",
+         "text": "I'm not so calm. I really have no idea what's in store for me. You know, right now my whole life's up in the air. I'm worried about making the most of this... I don't want all that money to go down the train. I'm going to need some time to think."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Are you going to quit your job?"
+        },
+        {
+         "speaker": "Michael",
+         "text": "I can't say yet. But I won't rule it out."
+        },
+        {
+         "speaker": "Jennie",
+         "text": "Well, you're right not to make any quick decisions. And you know, you should be on the lookout for people who want to take advantage of you."
+        },
+        {
+         "speaker": "Michael",
+         "text": "I know. I plan to be very, very careful."
+        },
+        {
+         "speaker": "Pete",
+         "text": "Well, no matter what you do, with ten million dollars, you've got it made!"
+        }
+       ],
+       "speakers": [
+        "Jennie",
+        "Pete",
+        "Michael"
+       ]
+      },
+      {
+       "id": "L5.LC",
+       "cd": 1,
+       "track": 22,
+       "unit": 5,
+       "lesson": 5,
+       "page": 79,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L5_LC.ogg",
+       "durationMs": 71964,
+       "turns": [
+        {
+         "speaker": "Police Officer",
+         "text": "OK Mr. Walker. I need to ask you a few questions."
+        },
+        {
+         "speaker": "Mr. Walker",
+         "text": "Sure. I'll do anything to help."
+        },
+        {
+         "speaker": "Police Officer",
+         "text": "Do you know where your wife was at 2 o'clock yesterday afternoon?"
+        },
+        {
+         "speaker": "Mr. Walker",
+         "text": "Yes, she was with me."
+        },
+        {
+         "speaker": "Police Officer",
+         "text": "Where exactly were you?"
+        },
+        {
+         "speaker": "Mr. Walker",
+         "text": "Well, we were home, having a late lunch."
+        },
+        {
+         "speaker": "Police Officer",
+         "text": "What were you eating?"
+        },
+        {
+         "speaker": "Mr. Walker",
+         "text": "tuna. That's right. We had tuna sandwiches and a salad."
+        },
+        {
+         "speaker": "Police Officer",
+         "text": "Are you sure?"
+        },
+        {
+         "speaker": "Mr. Walker",
+         "text": "Yes, beyond the shadow of a doubt. We were eating tuna sandwiches at 2:00 in the afternoon."
+        },
+        {
+         "speaker": "Police Officer",
+         "text": "I'm sorry Mr. Walker. I don't think your wife was with you yesterday. She says she was, but you need to get your stories straight. She claims you both had soup yesterday for lunch. I'm afraid I'm going to have to arrest your wife, and you should get a lawyer!"
+        }
+       ],
+       "speakers": [
+        "Police Officer",
+        "Mr. Walker"
+       ]
+      },
+      {
+       "id": "L5.DI",
+       "cd": 1,
+       "track": 25,
+       "unit": 5,
+       "lesson": 5,
+       "page": 90,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L5_DI.ogg",
+       "durationMs": 223252,
+       "turns": [
+        {
+         "text": "Michael, who just won ten million dollars in the lottery, went to his office to give out gifts to his friends."
+        },
+        {
+         "text": "He told everyone that winning all that money was beyond his comprehension and that it really hadn't sunk in yet."
+        },
+        {
+         "text": "He also said that he had no idea what was in store for him, but he was going to make sure that the money wouldn't go down the train."
+        },
+        {
+         "text": "When someone asked if he was going to quit his job, he said he didn't know yet, but that he wouldn't rule it out."
+        },
+        {
+         "text": "His friends advised him to be on the lookout for people who wanted to take advantage of him, and he promised them that he would be very careful."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "topic": "Stuck in an Elevator—Cooped Up and Sitting Tight",
+   "lessons": [
+    {
+     "lesson": 6,
+     "title": "Lesson 6: Stuck in an Elevator—Cooped Up and Sitting Tight",
+     "tracks": [
+      {
+       "id": "L6.FL",
+       "cd": 2,
+       "track": 1,
+       "unit": 6,
+       "lesson": 6,
+       "page": 94,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L6_FL.ogg",
+       "durationMs": 305952,
+       "turns": [
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "Oh, no! This can't be happening."
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Hmm. Well, that certainly happened out of the blue. I wonder what's going on."
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "I'm going to ring the alarm. This is the last straw. I told them weeks ago to check this elevator. I would have been better off taking the stairs."
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Do you mean this has happened before?"
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "It sure has. It was a few weeks ago, but I wasn't in the elevator... Oh, if I'm cooped up in here really long, I don't know what I'm going to do. I'm already at the end of my rope."
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Well, for crying out loud, young man, don't lose your head. Just calm down, and I'm sure they'll get this thing started again as soon as they can."
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "You know, I knocked myself out to be on time for my meeting, and now look."
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Complaining isn't going to help. We'll just have to make do here, and be thankful that we have some light and some company."
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "Actually, you're right. I'm glad I'm not alone in here, or I'd be climbing the walls."
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "So, you see—it could be a lot worse. Just please do me a favor and keep a level head. Let's just sit tight and wait for help."
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "How can you be so calm? It sounds like you've been stuck in elevators before!"
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Well, the truth is, this is my first time. But why should I panic? What good would it do? I don't want to dwell on things that scare me. I'd rather pass the time in here pleasantly."
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "How would that ever be possible?"
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "Hmm, we could tell each other our life stories. Who knows, we might even come through this as friends!"
+        },
+        {
+         "speaker": "Mr. Claustrophobia",
+         "text": "Huh?"
+        },
+        {
+         "speaker": "Mrs. Calm",
+         "text": "We can help each other by doing something that'll distract us. Why don't you just sit down and tell me about yourself? *Claustrophobia is the fear of being enclosed in small spaces."
+        }
+       ],
+       "speakers": [
+        "Mr. Claustrophobia",
+        "Mrs. Calm"
+       ]
+      },
+      {
+       "id": "L6.DI",
+       "cd": 2,
+       "track": 5,
+       "unit": 6,
+       "lesson": 6,
+       "page": 107,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L6_DI.ogg",
+       "durationMs": 216464,
+       "turns": [
+        {
+         "text": "Mr."
+        },
+        {
+         "text": "Claustrophobia (Mr."
+        },
+        {
+         "text": "C.) and Mrs."
+        },
+        {
+         "text": "Calm were surprised to find themselves stuck in an elevator."
+        },
+        {
+         "text": "While Mr."
+        },
+        {
+         "text": "C. complained a lot and showed that he was afraid, Mrs."
+        },
+        {
+         "text": "Calm tried to calm him down."
+        },
+        {
+         "text": "In fact, when Mr."
+        },
+        {
+         "text": "C. told her that he was at the end of his rope and that he didn't know what he would do if he was going to be cooped up in the elevator for a long time, Mrs."
+        },
+        {
+         "text": "Calm told him not to lose his head."
+        },
+        {
+         "text": "She told him that they would have to make do until help arrived, and that they were lucky to have both light and company."
+        },
+        {
+         "text": "To avoid dwelling on the scary situation they were in, Mrs."
+        },
+        {
+         "text": "Calm encouraged Mr."
+        },
+        {
+         "text": "C. to tell her his life story."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "topic": "Violence in the Media—A Bone of Contention",
+   "lessons": [
+    {
+     "lesson": 7,
+     "title": "Lesson 7: Violence in the Media—A Bone of Contention",
+     "tracks": [
+      {
+       "id": "L7.FL",
+       "cd": 2,
+       "track": 6,
+       "unit": 7,
+       "lesson": 7,
+       "page": 115,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L7_FL.ogg",
+       "durationMs": 254264,
+       "turns": [
+        {
+         "speaker": "Jason",
+         "text": "So, what do you think? 2,6"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Well, it's nothing to write home about."
+        },
+        {
+         "speaker": "Jason",
+         "text": "You must be kidding!"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Why do you say that?"
+        },
+        {
+         "speaker": "Jason",
+         "text": "I think it's the best movie I've seen in years!"
+        },
+        {
+         "speaker": "Angela",
+         "text": "With all that violence?"
+        },
+        {
+         "speaker": "Jason",
+         "text": "It wasn't so violent."
+        },
+        {
+         "speaker": "Angela",
+         "text": "It certainly was. There was blood in practically every scene. And sometimes the violence had no bearing on the story. It was just put in for audiences who like to see blood. I don't know how they can get away with showing so much detail..."
+        },
+        {
+         "speaker": "Jason",
+         "text": "Well, from my standpoint, there was a real antiviolence message in the movie. They showed how all that violence ended in tragedy."
+        },
+        {
+         "speaker": "Angela",
+         "text": "But that's no excuse for being so graphic! Why did they have so many scenes with all that suffering?"
+        },
+        {
+         "speaker": "Jason",
+         "text": "Because it was an important part of the story."
+        },
+        {
+         "speaker": "Angela",
+         "text": "Sorry, but that argument just doesn't hold water. You could cut some of those scenes out and still have your story. And as far as sending an antiviolence message, they can do that without making the audience sick."
+        },
+        {
+         "speaker": "Jason",
+         "text": "Now you're really blowing this whole thing out of proportion."
+        },
+        {
+         "speaker": "Angela",
+         "text": "Am l? Look at the crime statistics!"
+        },
+        {
+         "speaker": "Jason",
+         "text": "Listen, you know this subject is a bone of contention between us. engrossing = very We've had heated arguments about this kind of thing before. interesting"
+        },
+        {
+         "speaker": "Angela",
+         "text": "Yes, too many. I sure hope that someday I'll get through to you."
+        },
+        {
+         "speaker": "Jason",
+         "text": "All I know is I got my money's worth tonight."
+        },
+        {
+         "speaker": "Angela",
+         "text": "Well, I'll agree that the story was engrossing, but all that blood and violence drives me up the wall."
+        },
+        {
+         "speaker": "Jason",
+         "text": "Look, now we're back where we started. Let's just agree to disagree and go get a cup of coffee."
+        }
+       ],
+       "speakers": [
+        "Jason",
+        "Angela"
+       ]
+      },
+      {
+       "id": "L7.LC",
+       "cd": 2,
+       "track": 7,
+       "unit": 7,
+       "lesson": 7,
+       "page": 118,
+       "activity": "conversation",
+       "part": "Listening Challenge",
+       "instruction": "Nghe đoạn hội thoại ngắn rồi đối chiếu với lời thoại.",
+       "audio": "audio/L7_LC.ogg",
+       "durationMs": 51952,
+       "turns": [
+        {
+         "speaker": "A",
+         "text": "There you are! I've been waiting for you for three hours. Where have you been?"
+        },
+        {
+         "speaker": "B",
+         "text": "I'm sorry. I was stuck in a meeting and then, when we left, a bunch of people wanted to go out for a drink."
+        },
+        {
+         "speaker": "A",
+         "text": "So you went?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yeah. I thought it would be quick, but we got into a really serious discussion and I lost track of time. I wanted to call you on my cell phone, but I didn't want to be rude."
+        },
+        {
+         "speaker": "A",
+         "text": "Oh please. That just doesn't hold water. Everybody uses cell phones and if you were really that worried about what they thought, you could've gone outside for a minute to call me."
+        }
+       ],
+       "speakers": [
+        "A",
+        "B"
+       ]
+      },
+      {
+       "id": "L7.DI",
+       "cd": 2,
+       "track": 10,
+       "unit": 7,
+       "lesson": 7,
+       "page": 125,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L7_DI.ogg",
+       "durationMs": 196752,
+       "turns": [
+        {
+         "text": "Angela and Jason went to a movie."
+        },
+        {
+         "text": "Angela felt that it was nothing to write home about, while Jason loved it."
+        },
+        {
+         "text": "Angela said it had too much violence and that the violence had no bearing on the story."
+        },
+        {
+         "text": "But Jason said he felt that the violent scenes were important parts of the story."
+        },
+        {
+         "text": "When Angela told Jason that his argument didn't hold water, he accused her of blowing the whole thing out of proportion."
+        },
+        {
+         "text": "Finally, they agreed to disagree and decided to get a cup of coffee."
+        },
+        {
+         "text": "After all, they really love each other, even though they sometimes drive each other crazy."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "topic": "Changing Time Zones—A Bad Case of Jet Lag",
+   "lessons": [
+    {
+     "lesson": 8,
+     "title": "Lesson 8: Changing Time Zones—A Bad Case of Jet Lag",
+     "tracks": [
+      {
+       "id": "L8.FL",
+       "cd": 2,
+       "track": 11,
+       "unit": 8,
+       "lesson": 8,
+       "page": 131,
+       "activity": "conversation",
+       "part": "Focused Listening",
+       "instruction": "Đóng sách và nghe hội thoại; nghe lại lần nữa và đọc theo lời thoại.",
+       "audio": "audio/L8_FL.ogg",
+       "durationMs": 397563,
+       "turns": [
+        {
+         "speaker": "Daughter",
+         "text": "Dad, what time is it?"
+        },
+        {
+         "speaker": "Father",
+         "text": "Four."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "Four? Who knows what time that is for me! Boy, I have terrible jet lag. I can't keep my eyes open."
+        },
+        {
+         "speaker": "Father",
+         "text": "Well, I'm not going to let you go to sleep in the middle of the afternoon. Let's take a walk, and you can tell me about your trip."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "I'm sorry Daddy, but I'm too wiped out. I think I'll stretch out and take a little nap."
+        },
+        {
+         "speaker": "Father",
+         "text": "Uh-uh—no naps. You know if you go to sleep now, you're going to wake up in the middle of the night. Come on, let's take a little walk around the block. Maybe you'll get a second wind."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "I sure hope so."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "I missed you and Mom a lot. A year is a long time."
+        },
+        {
+         "speaker": "Father",
+         "text": "We missed you too, honey. But we knew that studying in another country was good for you."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "Well, I sure had my ups and downs. Sometimes I even thought about coming home early, but I was determined to stick it out. * *See Lesson 3"
+        },
+        {
+         "speaker": "Father",
+         "text": "And I'm glad you did. But you didn't tell us you were having problems. What was so hard for you over there?"
+        },
+        {
+         "speaker": "Daughter",
+         "text": "Oh, I don't think I can scratch the s face. There were times, especially in the winter, when I got really homesick. You know, it's hard to be away during holidays. But my friends were absolutely great. Especially my roommate. Remember she took me home to her family? That really helped."
+        },
+        {
+         "speaker": "Father",
+         "text": "If we'd known how homesick you were, we would've hopped on a plane! Why didn't you let us know?"
+        },
+        {
+         "speaker": "Daughter",
+         "text": "Oh, I didn't want you to worry. And it would've been too expensive. Anyway, in the spring I got much better. It finally hit home that I was lucky to be living in another culture. I stopped thinking so much about my problems and got out of my rut. I started going to more parties and concerts and things like that. And listen to this! After a while, I didn't realize it, but my fluency improved. Can you imagine that there were times when I forgot I wasn't speaking English?"
+        },
+        {
+         "speaker": "Father",
+         "text": "Wow! That's music to my ears! I knew you'd do it if you lived over there."
+        },
+        {
+         "speaker": "Daughter",
+         "text": "And to top that off, people started to compliment my pronunciation."
+        },
+        {
+         "speaker": "Father",
+         "text": "You don't want to lose all that, honey. Are there any conversation classes you can take here?"
+        },
+        {
+         "speaker": "Daughter",
+         "text": "Uh—Dad, I wasn't going to broach the subject till later, but... there's a chance that I can get a scholarship and go back next year."
+        },
+        {
+         "speaker": "Father",
+         "text": "Go back? But you just got home!"
+        },
+        {
+         "speaker": "Daughter",
+         "text": "I know."
+        },
+        {
+         "speaker": "Father",
+         "text": "Do you really want to go back?"
+        },
+        {
+         "speaker": "Daughter",
+         "text": "The truth is, I'm not sure. I need to sleep on it. Speaking of sleep, now can I take a little nap? I'm so sleepy!"
+        }
+       ],
+       "speakers": [
+        "Daughter",
+        "Father"
+       ]
+      },
+      {
+       "id": "L8.DI",
+       "cd": 2,
+       "track": 15,
+       "unit": 8,
+       "lesson": 8,
+       "page": 144,
+       "activity": "listening",
+       "part": "Dictation",
+       "instruction": "Bài chính tả: nghe ba lần (nghe, viết, kiểm tra) rồi đối chiếu văn bản.",
+       "audio": "audio/L8_DI.ogg",
+       "durationMs": 277952,
+       "turns": [
+        {
+         "text": "A daughter who had been studying in another country for a year just returned home and had a conversation with her father."
+        },
+        {
+         "text": "The problem was, she just wanted to go to bed because she had jet lag."
+        },
+        {
+         "text": "Wanting to keep her awake because it was the middle of the afternoon, her father suggested that they take a walk."
+        },
+        {
+         "text": "He thought that she might get a second wind from taking a walk and getting some fresh air."
+        },
+        {
+         "text": "On the walk, they talked about how they had missed each other."
+        },
+        {
+         "text": "The daughter described her ups and downs while she was away, and explained that holidays were the hardest times for her."
+        },
+        {
+         "text": "She had been homesick a lot."
+        },
+        {
+         "text": "But when spring came, she said it hit home that she was very lucky to have the opportunity to study abroad, and she started to get out of her rut."
+        },
+        {
+         "text": "She ended up having a great time."
+        }
+       ],
+       "speakers": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "book": 3,
+ "offset": 16,
+ "lessons": [
+  {
+   "lesson": 1,
+   "ok": true,
+   "fl": {
+    "cd": 1,
+    "track": 1,
+    "page": null,
+    "kind": "?"
+   },
+   "lc": {
+    "cd": 1,
+    "track": 2,
+    "page": 6,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 1,
+    "track": 5,
+    "page": 16,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 2,
+   "ok": true,
+   "fl": null,
+   "lc": null,
+   "dict": {
+    "cd": 1,
+    "track": 10,
+    "page": 33,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 3,
+   "ok": true,
+   "fl": {
+    "cd": 1,
+    "track": 11,
+    "page": null,
+    "kind": "FL"
+   },
+   "lc": {
+    "cd": 1,
+    "track": 12,
+    "page": null,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 1,
+    "track": 15,
+    "page": null,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 4,
+   "ok": true,
+   "fl": {
+    "cd": 1,
+    "track": 16,
+    "page": 58,
+    "kind": "FL"
+   },
+   "lc": {
+    "cd": 1,
+    "track": 17,
+    "page": null,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 1,
+    "track": 20,
+    "page": null,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 5,
+   "ok": true,
+   "fl": {
+    "cd": 1,
+    "track": 21,
+    "page": null,
+    "kind": "?"
+   },
+   "lc": {
+    "cd": 1,
+    "track": 22,
+    "page": 79,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 1,
+    "track": 25,
+    "page": 90,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 6,
+   "ok": true,
+   "fl": {
+    "cd": 2,
+    "track": 1,
+    "page": null,
+    "kind": "?"
+   },
+   "lc": {
+    "cd": 2,
+    "track": 2,
+    "page": 97,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 2,
+    "track": 5,
+    "page": 107,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 7,
+   "ok": true,
+   "fl": {
+    "cd": 2,
+    "track": 6,
+    "page": null,
+    "kind": "FL"
+   },
+   "lc": {
+    "cd": 2,
+    "track": 7,
+    "page": 118,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 2,
+    "track": 10,
+    "page": 125,
+    "kind": "D"
+   }
+  },
+  {
+   "lesson": 8,
+   "ok": true,
+   "fl": {
+    "cd": 2,
+    "track": 11,
+    "page": null,
+    "kind": "FL"
+   },
+   "lc": {
+    "cd": 2,
+    "track": 12,
+    "page": 139,
+    "kind": "LC"
+   },
+   "dict": {
+    "cd": 2,
+    "track": 15,
+    "page": 144,
+    "kind": "D"
+   }
+  }
+ ]
+}

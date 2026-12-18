@@ -11,7 +11,10 @@ enum class SnBook(val id: String, val title: String, val assetDir: String, val c
     WORKPLACE_2("cwe2", "Workplace English 2", "workplace2", "workplace2.json"),
     FACE2FACE_ELEMENTARY("f2fe", "face2face Elementary", "f2felem", "f2felem.json"),
     FACE2FACE_INTERMEDIATE("f2fi", "face2face Intermediate", "f2fint", "f2fint.json"),
-    FACE2FACE_UPPER("f2fu", "face2face Upper-Intermediate", "f2fupper", "f2fupper.json");
+    FACE2FACE_UPPER("f2fu", "face2face Upper-Intermediate", "f2fupper", "f2fupper.json"),
+    ALL_CLEAR_1("ac1", "All Clear 1", "allclear1", "allclear1.json"),
+    ALL_CLEAR_2("ac2", "All Clear 2", "allclear2", "allclear2.json"),
+    ALL_CLEAR_3("ac3", "All Clear 3", "allclear3", "allclear3.json");
 
     companion object {
         val DEFAULT = SPEAK_NOW_2

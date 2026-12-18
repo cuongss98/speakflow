@@ -42,3 +42,7 @@
 # Collins Workplace English 1-2 (HarperCollins) source: scanned PDFs, CD mp3, DVD video, not tracked.
 # OCR output is in tools/workplace/ocr1|ocr2/, built lesson data in app/src/main/assets/workplace1|2/.
 /Collins Workplace English/
+
+# All Clear 1-3 (Listening and Speaking) source: scanned PDFs & WMA, not tracked.
+# OCR output is in tools/allclear/ocr1|2|3/, built lesson data in app/src/main/assets/allclear1|2|3/.
+/ALL CLEAR (listening and speaking)/
