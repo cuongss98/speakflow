@@ -1,0 +1,31 @@
+IO. Tic-Tac-Toe
+a. Your teacher will put tic-tac-toe lines on the board, with
+expressions in the nine spaces.
+b. The class should be divided into two teams, X and O. Flip a coin
+(choose "heads or tails") to see which team goes first.
+c. To get an X or an O in a space, a team has to make a sentence with
+the expression in that space. The sentence should be correct in
+grammar and meaning. Team members can plan what they will say
+for up to 30 seconds. Students should take turns giving the answers.
+d. The first team to get three X's or O's in a straight line wins. The
+line can be horizontal (e), vertical (t), or diagonal (R) 6).
+e. When you finish a game, if there are any expressions that are not
+covered by X's or O's, you can keep them for another game. You can
+add other expressions to the spaces already used and play again.
+go away
+for
+to 0k
+a walk
+be
+crowded
+take a
+trip to
+on vacation
+rnake a
+reservation
+went
+shopping
+plenty of
+lots of
+Let's Go Away for the Weekend!
+55

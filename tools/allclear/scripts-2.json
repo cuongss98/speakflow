@@ -1,0 +1,747 @@
+{
+ "book": 2,
+ "flPages": [
+  18,
+  36,
+  56,
+  72,
+  92,
+  113,
+  134,
+  154
+ ],
+ "appA": 195,
+ "key": 223,
+ "fl": [
+  {
+   "page": 18,
+   "turns": [
+    {
+     "speaker": "ELLEN",
+     "text": "Can you believe it Jana? Your wedding is in two weeks!"
+    },
+    {
+     "speaker": "JANA",
+     "text": "I know."
+    },
+    {
+     "speaker": "ELLEN",
+     "text": "What's wrong?"
+    },
+    {
+     "speaker": "JANA",
+     "text": "well I think I'm getting cold feet."
+    },
+    {
+     "speaker": "ELLEN",
+     "text": "Oh, don't worry. That's normal. That's how I felt before I married Tim. But everything will be fine. You and Rick are really great together."
+    },
+    {
+     "speaker": "JANA",
+     "text": "I know, but maybe we should wait. We can't even afford to buy furniture!"
+    },
+    {
+     "speaker": "ELLEN",
+     "text": "Oh, so it's money that's making you have second thoughts. But deep down you really want to get married."
+    },
+    {
+     "speaker": "JANA",
+     "text": "You're right. I really do. I'm dying to marry Rick."
+    },
+    {
+     "speaker": "TIM",
+     "text": "Hey, Rick. What's wrong."
+    },
+    {
+     "speaker": "RICK",
+     "text": "I don't know. I just hope I'm ready to get married."
+    },
+    {
+     "speaker": "TIM",
+     "text": "Uh—oh! Are you getting cold feet?"
+    },
+    {
+     "speaker": "RICK",
+     "text": "I guess you could say that. I'm about to change my life for good, so I'm kind of nervous."
+    },
+    {
+     "speaker": "TIM",
+     "text": "OK. Then call off the wedding."
+    },
+    {
+     "speaker": "RICK",
+     "text": "But I'm dying to marry Jana!"
+    },
+    {
+     "speaker": "TIM",
+     "text": "And she's dying to marry you. So why don't you just take a deep breath and calm down! V"
+    }
+   ]
+  },
+  {
+   "page": 36,
+   "turns": [
+    {
+     "speaker": "ALAN",
+     "text": "Annette, is everything OK? You look really tired."
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "It's that obvious? Well, you're right. I am tired. Last night I pulled an all—nighter writing a paper for my psych class. Did you finish it?"
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "Yeah, and just in the nick of time. I e-mailed it to my professor five minutes before the deadline."
+    },
+    {
+     "speaker": "ALAN",
+     "text": "Well, that was close. Are you going home now?"
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "No—I have to hurry to my history class. See you later."
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "Alan—I'm really in hot water. My history teacher gave us a surprise quiz and I couldn't remember anything. My mind went totally blank. I didn't even want to hand in my quiz because I knew everything was wrong. Oh, I can't believe this! I'm going to get an F on a test! That happened to me once, but it wasn't a surprise quiz. I just got the date of the test wrong, so I didn't study. I took the test cold and didn't do well."
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "What grade did you get? I think I got a C."
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "Well, at least a C is passing. I'm going to get an F! Listen Annette, you need to take it easy. For all you know, you passed the quiz. So why don't you go home and take a nap"
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "That's a good idea, but I have another class at 2:00, and we're going to have a test. I need to go to the library to hit the books. What a day you're having!"
+    },
+    {
+     "speaker": "ANNETTE",
+     "text": "You can say that again!"
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "turns": [
+    {
+     "speaker": "ANDY",
+     "text": "Hi, guys! Come on in."
+    },
+    {
+     "speaker": "SUSAN",
+     "text": "Thanks. It's so good to see you! And here—we brought some popcorn."
+    },
+    {
+     "speaker": "RUTH",
+     "text": "Oh, you're so thoughtful! What a great idea! Here, let me take your Culture Note coats. And come in and make yourselves comfortable. I'm so glad we can finally get together. In the United States. it"
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "So are we. It's been such a long time. So tell me, what movies are we is common to eat salted popcorn during a movie. going to see tonight? What kind of snack is"
+    },
+    {
+     "speaker": "ANDY",
+     "text": "Well, we have two very old and famous ones—a comedy and a murder common in your native mystery. Want to guess what they are? country?"
+    },
+    {
+     "speaker": "SUSAN",
+     "text": "Surprise us. But can we see the comedy first? I'm in the mood for something funny after a hard week at work."
+    },
+    {
+     "speaker": "RUTH",
+     "text": "Well, that makes two of us. I don't feel like watching anything serious. Hey—you know—I heard that it's healthy to laugh."
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "I heard that, too. There was something on TV about that— comedians were performing in hospitals."
+    },
+    {
+     "speaker": "ANDY",
+     "text": "Yeah, I saw that. It was really interesting."
+    },
+    {
+     "speaker": "SUSAN",
+     "text": "That reminds me. Yesterday my sister told me that Michael and I are couch potatoes because we watch so much TV. But do you think we're couch potatoes if we watch good shows?"
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "Come on Susan. It doesn't matter what we watch—it's true that we spend a lot of time sitting on the couch and watching show after show."
+    },
+    {
+     "speaker": "RUTH",
+     "text": "Listen, there's no need to worry about being a couch potato tonight. We all need to relax, so let's watch a movie! The comedy first..."
+    },
+    {
+     "speaker": "SUSAN",
+     "text": "Well, it's getting late and we should be going."
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "You two know how to pick good movies. Both were great. Thank you."
+    },
+    {
+     "speaker": "ANDY",
+     "text": "Our pleasure. And it was really great seeing you. Thanks for coming."
+    },
+    {
+     "speaker": "SUSAN",
+     "text": "Thanks for having us. Next time come over to our place and we'll surprise you with a couple of great classics."
+    },
+    {
+     "speaker": "RUTH",
+     "text": "Sounds good. See you guys. Get home safe and sound!"
+    }
+   ]
+  },
+  {
+   "page": 72,
+   "turns": [
+    {
+     "speaker": "CARLA",
+     "text": "Dave! Finally! I'm so glad you called. Where were you?"
+    },
+    {
+     "speaker": "DAVE",
+     "text": "Sorry honey, I just checked my messages. It was a hard day. You know I'm in charge of a lot of these meetings. Are the lights still out?"
+    },
+    {
+     "speaker": "CARLA",
+     "text": "They sure are! And not just the lights. Everything is out. And I don't think my cell phone will stay charged for long. Do you have any idea how big this blackout is?"
+    },
+    {
+     "speaker": "DAVE",
+     "text": "No, but I'm getting online to find out right now. Wow Carla! You should see the map—it looks like the power is out in about five states!"
+    },
+    {
+     "speaker": "CARLA",
+     "text": "Does it say when they think it'll come back on?"
+    },
+    {
+     "speaker": "DAVE",
+     "text": "Let's see... it says here that it might not come back on till tomorrow."
+    },
+    {
+     "speaker": "CARLA",
+     "text": "Oh, no."
+    },
+    {
+     "speaker": "DAVE",
+     "text": "I'm sorry I'm not there with you and Maggie."
+    },
+    {
+     "speaker": "CARLA",
+     "text": "Me, too. I'm working by candlelight and it's very romantic."
+    },
+    {
+     "speaker": "DAVE",
+     "text": "How can you work without electricity?"
+    },
+    {
+     "speaker": "CARLA",
+     "text": "Well, my laptop is still charged. I think I have about one more hour to work."
+    },
+    {
+     "speaker": "DAVE",
+     "text": "And what are you working on"
+    },
+    {
+     "speaker": "CARLA",
+     "text": "A report that's due tomorrow."
+    },
+    {
+     "speaker": "DAVE",
+     "text": "Don't worry about it. I'm sure your boss doesn't expect you to work in the dark."
+    },
+    {
+     "speaker": "CARLA",
+     "text": "I know, but it's something to do. Maggie's sound asleep"
+    },
+    {
+     "speaker": "DAVE",
+     "text": "I miss you both."
+    },
+    {
+     "speaker": "CARLA",
+     "text": "I can't wait till you get home."
+    },
+    {
+     "speaker": "DAVE",
+     "text": "Well, just two more days. And chances are the blackout will be over by then."
+    },
+    {
+     "speaker": "CARLA",
+     "text": "I sure hope so! If it isn't, I'll go out of my mind!"
+    }
+   ]
+  },
+  {
+   "page": 92,
+   "turns": [
+    {
+     "speaker": "ROSEMARY",
+     "text": "Thanks for the invitation honey, but I'll have to take a rain check."
+    },
+    {
+     "speaker": "PAT",
+     "text": "But Mom, it's your birthday!"
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "I know, I know. But I'm swamped with work. It won't make a difference if we go next week."
+    },
+    {
+     "speaker": "PAT",
+     "text": "Yes it will! It won't be your birthday next week. I want to take you to dinner on your birthday, not after."
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "Well, you know I'd love to take you up on your invitation, but..."
+    },
+    {
+     "speaker": "PAT",
+     "text": "But what?"
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "OK. I'll work late tonight and tomorrow night and get this project over with, and that way I'll be free Thursday night."
+    },
+    {
+     "speaker": "PAT",
+     "text": "Oh, thanks Mom! Wow! I didn't know it would be so hard to talk you into going out and celebrating."
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "Well, you know me. I have so much responsibility now that I have this new position."
+    },
+    {
+     "speaker": "PAT",
+     "text": "I know you're really busy, but you should make time to celebrate. After all, your birthday comes only once a year, right?"
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "Right. So tell me, where do you want to eat?"
+    },
+    {
+     "speaker": "PAT",
+     "text": "I have two special places in mind, but I keep going back and forty. I'll decide tomorrow and make a reservation. It's going to be a surprise."
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "Well! Now, I'm really looking forward to Thursday!"
+    },
+    {
+     "speaker": "PAT",
+     "text": "And there's going to be one more surprise, but I'm not going to tell you till we're through with dinner."
+    },
+    {
+     "speaker": "ROSEMARY",
+     "text": "Another surprise? Pat, tell me now! Are you really going to make me wait?"
+    }
+   ]
+  },
+  {
+   "page": 113,
+   "turns": [
+    {
+     "speaker": "PETER",
+     "text": "Guess who?"
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Oh! I can't believe it! I know it's you, Peter! I haven't seen you in ages. How are you?"
+    },
+    {
+     "speaker": "PETER",
+     "text": "Pretty good. How about you."
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Fine. Busy as always. You know me—I'm such a workaholic. Wow! It's really great to see you. I'd love to catch up on your news. Do you have time to sit down? Or were you on your way out?"
+    },
+    {
+     "speaker": "PETER",
+     "text": "I was leaving, but I can join you for a few minutes."
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Great! So tell me, how's your family?"
+    },
+    {
+     "speaker": "PETER",
+     "text": "Well, it keeps getting bigger. We have four kids now. All boys."
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Four boys? I bet they keep you busy!"
+    },
+    {
+     "speaker": "PETER",
+     "text": "They sure do. The baby's only a month old, so Jennie's not working right now. And what's new with you and Jim?"
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Believe it or not, he's home with the kids!"
+    },
+    {
+     "speaker": "PETER",
+     "text": "You're kidding!"
+    },
+    {
+     "speaker": "LAURA",
+     "text": "No, I'm not. He talked to his boss about working at home, and it turned out that his boss thought it was a good idea. I love it because Jim does all the shopping and cleaning, and we save money on childcare."
+    },
+    {
+     "speaker": "PETER",
+     "text": "It sounds too good to be true! Hmm... Maybe that's something we should think about doing down the road."
+    },
+    {
+     "speaker": "LAURA",
+     "text": "I'm sure Jennie would love that. But with four kids, I don't know if you'd have time to get any work done."
+    },
+    {
+     "speaker": "PETER",
+     "text": "Good point... Likes! It's after 1:00. I have to go and spend the rest of the day in meetings. I'm really glad I ran into you, Laura. Tell Jim I said hi and that I'll call you soon so we can all have dinner."
+    },
+    {
+     "speaker": "LAURA",
+     "text": "Great idea! And say hi to Jennie and the kids. See you!"
+    }
+   ]
+  },
+  {
+   "page": 134,
+   "turns": [
+    {
+     "speaker": "MICHAEL",
+     "text": "Hold it, Kathy! What in the world are you doing? I can't believe my eyes!"
+    },
+    {
+     "speaker": "KATHY",
+     "text": "What's the problem?"
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "Well, don't you recycle? How can you throw glass away?"
+    },
+    {
+     "speaker": "KATHY",
+     "text": "Michael! I was only trying to help"
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "I know, I know. But I'm really surprised, Kathy. I thought you cared about the environment and..."
+    },
+    {
+     "speaker": "KATHY",
+     "text": "I do care, but there's no place to recycle bottles here, and I wanted to help clean up. You make me feel so guilty."
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "I'm sorry. I did go a little crazy. It's just that recently I did some research on pollution and found out that we're running out of places to put our garbage."
+    },
+    {
+     "speaker": "LEE",
+     "text": "Listen you two, why don't we all go through these bags and take the bottles out. I'll take them home and recycle them."
+    },
+    {
+     "speaker": "MICHAEL",
+     "text": "Oh Lee, you don't have to take them all. Why don't we each take a few?"
+    },
+    {
+     "speaker": "KATHY",
+     "text": "Yeah, good idea Mike! Well, let's get started so we can all go home."
+    }
+   ]
+  },
+  {
+   "page": 154,
+   "turns": [
+    {
+     "speaker": "TEACHER",
+     "text": "OK. We have a few more people to ask. Carmen, what are you doing over the break?"
+    },
+    {
+     "speaker": "CARMEN",
+     "text": "Well, my best friend will be here for two weeks and I'm going to show her around. I can't wait to see her."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "Well, that sounds really nice. There's so much to do around here, I'm sure you'll have a great time. And Danny, how about you?"
+    },
+    {
+     "speaker": "DANNY",
+     "text": "I don't have anything planned."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "Really?"
+    },
+    {
+     "speaker": "DANNY",
+     "text": "Well, I was going to go back home, but it didn't work out."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "What happened?"
+    },
+    {
+     "speaker": "DANNY",
+     "text": "I didn't get my ticket early enough, and now the prices are really high."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "That's happened to me before. To get a good price, you really need to get your ticket far in advance."
+    },
+    {
+     "speaker": "DANNY",
+     "text": "I know. But I think I'm better off staying here anyway so I can work more on my English."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "Wow! That's music to my ears! Good for you, Danny! And now, Mei, what are you going to do over the break?"
+    },
+    {
+     "speaker": "MEI",
+     "text": "Nothing much. I have to work. I have a part-time job."
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "Well, at least you won't have any homework for awhile!"
+    },
+    {
+     "speaker": "HIROSHI",
+     "text": "Do you have any plans for the break?"
+    },
+    {
+     "speaker": "TEACHER",
+     "text": "Uh huh, and I'm really looking forward to it. I'm going to take it easy, take walks, go to the movies, visit friends, read... Oh! Wow! Look at the time! It's time to go and I hate to say good-bye. I hope you all got a lot out of our class, and that you'll keep in touch. Have a great break, and above all, don't forget to speak English!"
+    }
+   ]
+  }
+ ],
+ "lc": [],
+ "dict": [
+  {
+   "lesson": 1,
+   "page": 15,
+   "turns": [
+    {
+     "text": "Two weeks before they got married, Jana and Rick were in a swimming pool talking to their best friends."
+    },
+    {
+     "text": "At one end of the pool, Jana was telling her friend Ellen that she was getting cold feet because they couldn't even afford to buy furniture."
+    },
+    {
+     "text": "Ellen told Jana that she shouldn't have second thoughts about marrying Rick because deep down she really loved him."
+    },
+    {
+     "text": "At the other end of the pool, Rick was telling his friend Tim that he was nervous because he was about to change his life for good."
+    },
+    {
+     "text": "Then when Tim told Rick to call off the wedding, Rick said he was dying to marry Jana."
+    },
+    {
+     "text": "Clearly, both Rick and Jana were nervous about getting married and they needed to calm down."
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "page": 33,
+   "turns": [
+    {
+     "text": "Annette is having a bad day."
+    },
+    {
+     "text": "She's very tired because last night she pulled an all-nighter writing a paper."
+    },
+    {
+     "text": "Luckily she finished it in the nick of time, so it wasn't late."
+    },
+    {
+     "text": "But she didn't do well on a surprise quiz in her history class because her mind went blank."
+    },
+    {
+     "text": "Her friend Alan told her to go home and take a nap, but Annette said she had to study for another test."
+    },
+    {
+     "text": "Alan didn't say this, but he thinks Annette needs to hit the books more."
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "page": 51,
+   "turns": [
+    {
+     "text": "Two couples got together to watch some movies."
+    },
+    {
+     "text": "After they made themselves comfortable, they started talking."
+    },
+    {
+     "text": "They said they felt like watching the comedy first because they needed to laugh after a hard week at work."
+    },
+    {
+     "text": "Then Susan told everyone that her sister called her and Michael couch Potatoes."
+    },
+    {
+     "text": "It's true that they spend a lot of time watching TV."
+    },
+    {
+     "text": "After they watched two movies, the hosts thanked Susan and her husband for coming."
+    },
+    {
+     "text": "It was a rainy night, but Susan and Michael got home safe and sound."
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "page": 69,
+   "turns": [
+    {
+     "text": "Dave is away on a business trip, and Carla is at home with their daughter Maggie."
+    },
+    {
+     "text": "It's evening, and there's a big blackout."
+    },
+    {
+     "text": "Carla is working on a report almost in the dark."
+    },
+    {
+     "text": "She's working by candlelight and Maggie is sound asleep."
+    },
+    {
+     "text": "When Dave called, he got online to give Carla information about the blackout."
+    },
+    {
+     "text": "He said that it looked like the power was out in more than five states."
+    },
+    {
+     "text": "Carla told him that she couldn't wait for the blackout to be over."
+    },
+    {
+     "text": "She said she would go out of her mind if it lasted a long time."
+    }
+   ]
+  },
+  {
+   "lesson": 5,
+   "page": 90,
+   "turns": [
+    {
+     "text": "Rosemary is the new director of a very big company."
+    },
+    {
+     "text": "When her daughter Pat invited her to dinner for her birthday, she asked for a rain check because she was swamped with work."
+    },
+    {
+     "text": "But Pat talked her into meeting her for dinner on Thursday."
+    },
+    {
+     "text": "Rosemary said that she would get her work over with before then so she could go out."
+    },
+    {
+     "text": "Pat wasn't sure about where to go for dinner."
+    },
+    {
+     "text": "She had two places in mind, and she was going back and forty between them."
+    },
+    {
+     "text": "She wanted the dinner to be special for two reasons."
+    },
+    {
+     "text": "First, because it was her mother's birthday."
+    },
+    {
+     "text": "And second, because she was going to surprise her mother with some news when they were through with dinner."
+    },
+    {
+     "text": "Both Rosemary and Pat were looking forward to having dinner together."
+    }
+   ]
+  },
+  {
+   "lesson": 6,
+   "page": 111,
+   "turns": [
+    {
+     "text": "On his way out of a restaurant, Peter ran into his old friend Laura."
+    },
+    {
+     "text": "They hadn't seen each other in ages, so they caught up on each other's news."
+    },
+    {
+     "text": "Peter's four children keep him and his wife very busy, and Laura's work keeps her busy."
+    },
+    {
+     "text": "Peter couldn't believe it when Laura told him that her husband works at home."
+    },
+    {
+     "text": "Peter liked this idea and said that maybe he would do the same thing down the road."
+    },
+    {
+     "text": "After Peter left, Laura spent the rest of her lunch hour reading the newspaper."
+    }
+   ]
+  },
+  {
+   "lesson": 7,
+   "page": 133,
+   "turns": [
+    {
+     "text": "Michael, Kathy, and Lee were cleaning up after a meeting when Michael suddenly noticed that Kathy was throwing a glass bottle away."
+    },
+    {
+     "text": "He got angry because she wasn't recycling, and he asked her if she cared about the environment."
+    },
+    {
+     "text": "He said that he had done research and found out that we're running out of places to put our garbage."
+    },
+    {
+     "text": "He made Kathy feel very guilty."
+    },
+    {
+     "text": "Lee suggested that they all go through the garbage bags and take out the bottles."
+    },
+    {
+     "text": "She said that she would take them home and recycle them."
+    },
+    {
+     "text": "But they decided that all three of them would take bottles home and recycle them there."
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "page": 151,
+   "turns": [
+    {
+     "text": "During their last English class, students and their teacher talked about what they were planning to do over the break."
+    },
+    {
+     "text": "One student is going to show her best friend around, and another student is going to work because she has a part- time job."
+    },
+    {
+     "text": "Another student, Dan, isn't going back to his country because he didn't get a ticket far enough in advance."
+    },
+    {
+     "text": "Now the tickets are too expensive."
+    },
+    {
+     "text": "At least while he's here, he can practice his English."
+    },
+    {
+     "text": "Their teacher plans to relax during the break, and she told her students that she hopes that they got a lot out of the class."
+    },
+    {
+     "text": "She also hopes that everyone will stay in touch and remember to speak English while they're on vacation."
+    }
+   ]
+  }
+ ]
+}

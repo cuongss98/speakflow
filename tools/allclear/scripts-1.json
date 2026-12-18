@@ -1,0 +1,816 @@
+{
+ "book": 1,
+ "flPages": [
+  19,
+  36,
+  57,
+  75,
+  98,
+  115,
+  136,
+  153
+ ],
+ "appA": 185,
+ "key": 210,
+ "fl": [
+  {
+   "page": 19,
+   "turns": [
+    {
+     "speaker": "ANDREA",
+     "text": "What's wrong, Eric?"
+    },
+    {
+     "speaker": "ERIC",
+     "text": "I'm really nervous. I'm always this way on the first day of school."
+    },
+    {
+     "speaker": "ANDREA",
+     "text": "You're not the only one. It's hard for me, too. I'm glad we're taking this class together."
+    },
+    {
+     "speaker": "ERIC",
+     "text": "Do you know anything about the teacher?"
+    },
+    {
+     "speaker": "ANDREA",
+     "text": "Uh-huh, a little. Someone told me she gives a lot of homework, and you have to talk a lot in class."
+    },
+    {
+     "speaker": "ERIC",
+     "text": "Oh, no! I'm afraid of talking in front of a lot of people."
+    },
+    {
+     "speaker": "ANDREA",
+     "text": "Oh, don't worry. Everyone's afraid at the beginning, but after you get to know the people and make friends..."
+    },
+    {
+     "speaker": "ERIC",
+     "text": "It doesn't get better for me. I'm shy. I have trouble looking at people when I talk, and my hands shake."
+    },
+    {
+     "speaker": "ANDREA",
+     "text": "Look the teacher's here. Let's talk after class."
+    }
+   ]
+  },
+  {
+   "page": 36,
+   "turns": [
+    {
+     "speaker": "ANNA",
+     "text": "Hello."
+    },
+    {
+     "speaker": "ALEX",
+     "text": "Hi, Sara."
+    },
+    {
+     "speaker": "ANNA",
+     "text": "Who's this?"
+    },
+    {
+     "speaker": "ALEX",
+     "text": "It's Alex."
+    },
+    {
+     "speaker": "ANNA",
+     "text": "Oh, hi, Alex. This is Anna. Hold on a minute and I'll get Sara Sara, it's for you"
+    },
+    {
+     "speaker": "SARA",
+     "text": "I'll be right there Alex? Hi!"
+    },
+    {
+     "speaker": "ALEX",
+     "text": "Hi, Sara. Want to go to the movies Friday night?"
+    },
+    {
+     "speaker": "SARA",
+     "text": "I'm really sorry, but I can't make it Friday night How about Saturday?"
+    },
+    {
+     "speaker": "ALEX",
+     "text": "Sure. Why don't I pick you up at 7:00?"
+    },
+    {
+     "speaker": "SARA",
+     "text": "That sounds great. Oh, Alex, I'm sorry. My parents are calling me for dinner and I have to get off. See you Saturday."
+    },
+    {
+     "speaker": "ALEX",
+     "text": "Great. See you. Bye."
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "turns": [
+    {
+     "speaker": "PETER",
+     "text": "You know, we have a three-day weekend next month. Do you want Culture Note to go away."
+    },
+    {
+     "speaker": "ALICE",
+     "text": "That's a great idea! Where do you want to go? Many holidays in the U.S.A. are on Fridays or Mondays"
+    },
+    {
+     "speaker": "PETER",
+     "text": "To the beach. so we can have \"three—day"
+    },
+    {
+     "speaker": "ALICE",
+     "text": "The beach in the winter? weekends. \" Is it the same in"
+    },
+    {
+     "speaker": "PETER",
+     "text": "We don't have to go swimming. We can take walks on the beach. your native country?"
+    },
+    {
+     "speaker": "ALICE",
+     "text": "But what else can we do?"
+    },
+    {
+     "speaker": "PETER",
+     "text": "Oh, there are plenty of things to do. We can read, go to the movies. I need to relax, don't you."
+    },
+    {
+     "speaker": "ALICE",
+     "text": "I sure do. You're right. The beach is a good idea. And it won't be crowded. Do you think we need to make a reservation anywhere?"
+    },
+    {
+     "speaker": "PETER",
+     "text": "No, I don't think so. There are lots of places to stay. And they'll be cheaper now than they are in the summer."
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "turns": [
+    {
+     "speaker": "MIKE",
+     "text": "Wake up, Tom! Don't you have to go to the airport?"
+    },
+    {
+     "speaker": "TOM",
+     "text": "Yeah, I'll get up in five minutes. I don't want to get out of bed it's so early."
+    },
+    {
+     "speaker": "MIKE",
+     "text": "Well, l'rn going back to sleep. I hope you won't miss your plane. Have a good trip."
+    },
+    {
+     "speaker": "TOM",
+     "text": "Thanks. (Tom's thoughts—Oh, why did I go to bed so late last night? It's so hard to get up, and it's so cold and dark. But I need to get up now and take a shower. What time is it 'P 6 o'clock? Oh, no! I'm late. I don't have time for a shower. I have to get dressed and get to the airport right away.)"
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "turns": [
+    {
+     "speaker": "SISTER",
+     "text": "Oh, it's so nice to eat out and have time together. What a great birthday present!"
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "I'm glad you like it. I'm always happy to treat you to lunch. And I was thinking, you know, we never really have time to just sit and talk."
+    },
+    {
+     "speaker": "SISTER",
+     "text": "I know. And now we have two hours! And this is a really nice place."
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "Yeah, I come here once in a while."
+    },
+    {
+     "speaker": "SISTER",
+     "text": "So, what are you going to have?"
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "Um... I'm not sure yet. But you order whatever you want. It's your birthday."
+    },
+    {
+     "speaker": "SISTER",
+     "text": "Whatever I want? OK. But please don't sing Happy Birthday when we have dessert. If you do, I'll go under the table."
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "You'll never change. Always so shy."
+    },
+    {
+     "speaker": "SISTER",
+     "text": "Well, that's me. Anyway, I think I'll have the chicken Caesar salad. What are you going to have?"
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "The salad sounds good. But I'm going to have soup too because I'm really hungry."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Hi, are you ready to order?"
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "Yes, we are."
+    },
+    {
+     "speaker": "SISTER",
+     "text": "I would like the chicken Caesar salad."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Anything to drink?"
+    },
+    {
+     "speaker": "SISTER",
+     "text": "Just water for now."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "And how about you."
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "I'll have the same, but I'd also like the vegetable soup."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Will that be all?"
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "Uh—huh. That's all for now."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "OK. I'll be right back with your soup."
+    },
+    {
+     "speaker": "BROTHER",
+     "text": "Thanks."
+    }
+   ]
+  },
+  {
+   "page": 115,
+   "turns": [
+    {
+     "speaker": "MIKE",
+     "text": "Ow. My leg is killing me. Culture Note"
+    },
+    {
+     "speaker": "JUDY",
+     "text": "What happened? In the United States, the"
+    },
+    {
+     "speaker": "MIKE",
+     "text": "I was coming down the stairs too fast and I fell down. phone number to call in an"
+    },
+    {
+     "speaker": "JUDY",
+     "text": "Do you think your leg is broken? emergency is 911. What is"
+    },
+    {
+     "speaker": "MIKE",
+     "text": "I don't know, but it hurts a lot. the emergency number in your native country?"
+    },
+    {
+     "speaker": "JUDY",
+     "text": "Maybe you need to go to the emergency room."
+    },
+    {
+     "speaker": "MIKE",
+     "text": "No, let's wait a few minutes and see if it gets better."
+    },
+    {
+     "speaker": "JUDY",
+     "text": "OK. But can I get you anything?"
+    },
+    {
+     "speaker": "MIKE",
+     "text": "Hmm... Maybe some ice."
+    },
+    {
+     "speaker": "JUDY",
+     "text": "OK. I'll be right back... OK, here. Can you move your leg?"
+    },
+    {
+     "speaker": "MIKE",
+     "text": "I think so. But look — it's getting swollen."
+    },
+    {
+     "speaker": "JUDY",
+     "text": "Listen Mike. I'm calling an ambulance right away. Stay put and don't move."
+    }
+   ]
+  },
+  {
+   "page": 136,
+   "turns": [
+    {
+     "speaker": "SALESPERSON",
+     "text": "Can I help you?"
+    },
+    {
+     "speaker": "LYNN",
+     "text": "Thanks, we're just looking."
+    },
+    {
+     "speaker": "SALESPERSON",
+     "text": "Well, let me know if there's anything I can do for you."
+    },
+    {
+     "speaker": "JIM",
+     "text": "What do you think of these jeans?"
+    },
+    {
+     "speaker": "LYNN",
+     "text": "They're really nice. How much are they?"
+    },
+    {
+     "speaker": "JIM",
+     "text": "Hmm. there's no price tag. Where's the salesperson? I'm going to ask her... Oh, there she is. Excuse me, how much are these jeans?"
+    },
+    {
+     "speaker": "SALESPERSON",
+     "text": "I'll be with you in a minute OK. Let's see. They were $29, but I think today they're 30 percent off. Yes, that's right. They're about $20. That's a good price for these jeans."
+    },
+    {
+     "speaker": "JIM",
+     "text": "Can I try them on?"
+    },
+    {
+     "speaker": "SALESPERSON",
+     "text": "Sure. The hitting rooms are right over there. Just go on in."
+    },
+    {
+     "speaker": "JIM",
+     "text": "Thanks a lot."
+    },
+    {
+     "speaker": "JIM",
+     "text": "Passt. Lynn, how do they look?"
+    },
+    {
+     "speaker": "LYNN",
+     "text": "Oh, Jim! They're too big. I'll get you a smaller size... Wait a minute... Here, try these."
+    },
+    {
+     "speaker": "JIM",
+     "text": "I think these are better. How do they look?"
+    },
+    {
+     "speaker": "LYNN",
+     "text": "They're perfect."
+    },
+    {
+     "speaker": "SALESPERSON",
+     "text": "Oh, they look very nice on you."
+    },
+    {
+     "speaker": "JIM",
+     "text": "Great. I'll take them."
+    }
+   ]
+  },
+  {
+   "page": 153,
+   "turns": [
+    {
+     "speaker": "HUSBAND",
+     "text": "HellO."
+    },
+    {
+     "speaker": "WIFE",
+     "text": "Honey? It's me..."
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "Where are you?"
+    },
+    {
+     "speaker": "WIFE",
+     "text": "At the station. I missed my train so I'm going to be late."
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "Oh, that's too bad. Will you get back in time to pick up the kids?"
+    },
+    {
+     "speaker": "WIFE",
+     "text": "I don't think so. Can you get them?"
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "No problem."
+    },
+    {
+     "speaker": "WIFE",
+     "text": "Make sure they start their homework."
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "Don't worry. What time do you think you'll be home?"
+    },
+    {
+     "speaker": "WIFE",
+     "text": "Probably in about an hour. How was your day?"
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "Well, I worked for a few hours at the computer, and then I got sleepy, so I took a nap."
+    },
+    {
+     "speaker": "WIFE",
+     "text": "You took a nap! You're so lucky you work at home. I can't take a nap in the office, you know."
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "But I also did the laundry and the dishes. You can't do those things at the office."
+    },
+    {
+     "speaker": "WIFE",
+     "text": "Well, that's true. Hey, what's for dinner?"
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "Chicken. It'll be ready when you get home."
+    },
+    {
+     "speaker": "WIFE",
+     "text": "I can't wait. I love your chicken."
+    },
+    {
+     "speaker": "HUSBAND",
+     "text": "And I loveyou. See you around 6:30?"
+    },
+    {
+     "speaker": "WIFE",
+     "text": "I hope so. See ya."
+    }
+   ]
+  }
+ ],
+ "lc": [
+  {
+   "lesson": 1,
+   "turns": [
+    {
+     "speaker": "A",
+     "text": "Hi. Where are you from?"
+    },
+    {
+     "speaker": "B",
+     "text": "Japan. How about you?"
+    },
+    {
+     "speaker": "A",
+     "text": "I'm from Mexico."
+    },
+    {
+     "speaker": "B",
+     "text": "When did you come to the United States?"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh, about a month ago. And you?"
+    },
+    {
+     "speaker": "B",
+     "text": "About six months ago."
+    },
+    {
+     "speaker": "A",
+     "text": "Do you like it here?"
+    },
+    {
+     "speaker": "B",
+     "text": "Now I do. But I didn't like it at the beginning."
+    },
+    {
+     "speaker": "A",
+     "text": "Why not?"
+    },
+    {
+     "speaker": "B",
+     "text": "Hmm well, I didn't understand anything. Everyone was speaking very fast."
+    },
+    {
+     "speaker": "A",
+     "text": "I know what you mean. Uh... You know, I don't know your name..."
+    },
+    {
+     "speaker": "B",
+     "text": "It's Rika. What's your name?"
+    },
+    {
+     "speaker": "A",
+     "text": "Jose. It's nice to meet you."
+    },
+    {
+     "speaker": "B",
+     "text": "Nice to meet you, too."
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "turns": [
+    {
+     "speaker": "A",
+     "text": "Ruby's Place. May I help you?"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. I'd like to make a reservation for two for Saturday night."
+    },
+    {
+     "speaker": "A",
+     "text": "What time?"
+    },
+    {
+     "speaker": "B",
+     "text": "Eight o'clock?"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. And your name please?"
+    },
+    {
+     "speaker": "B",
+     "text": "Healy. H-E-A-L-Y."
+    },
+    {
+     "speaker": "A",
+     "text": "OK. That will be Saturday night at 8:00 for two."
+    },
+    {
+     "speaker": "B",
+     "text": "Right. And can I reserve a table by the window? It's our wedding anniversary and"
+    },
+    {
+     "speaker": "A",
+     "text": "No problem."
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks a lot. See you on Saturday."
+    },
+    {
+     "speaker": "A",
+     "text": "Bye."
+    }
+   ]
+  }
+ ],
+ "dict": [
+  {
+   "lesson": 1,
+   "page": 14,
+   "turns": [
+    {
+     "text": "Eric is a student."
+    },
+    {
+     "text": "He is very nervous on the first day of class."
+    },
+    {
+     "text": "He is afraid of talking in front of people."
+    },
+    {
+     "text": "His friend Andy tells him, \"Don't worry.\""
+    },
+    {
+     "text": "She says he will get to know people in the class and make friends."
+    },
+    {
+     "text": "After class Eric feels better, but Andy is nervous."
+    },
+    {
+     "text": "She is afraid of having a lot of homework."
+    },
+    {
+     "text": "Eric tells Andy that he will help her."
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "page": 31,
+   "turns": [
+    {
+     "text": "When Alex calls his friend Sara, her sister Anna answers the phone."
+    },
+    {
+     "text": "Anna asks, \"Who's this?\" and Alex says, \"It's Alex.\""
+    },
+    {
+     "text": "Anna tells her sister, \"It's for you!\" and Sara comes to the phone."
+    },
+    {
+     "text": "Alex invites Sara to go to the movies on Friday night."
+    },
+    {
+     "text": "Sara can't make it on Friday, but Saturday is good."
+    },
+    {
+     "text": "But they don't go to the movies."
+    },
+    {
+     "text": "They go to dinner and it's great."
+    },
+    {
+     "text": "They want to go to the same restaurant again, but Sara wants to drive there."
+    },
+    {
+     "text": "She also wants to pay."
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "page": 52,
+   "turns": [
+    {
+     "text": "Alice and Peter go away for the weekend."
+    },
+    {
+     "text": "They go to the beach."
+    },
+    {
+     "text": "It is winter, so they can't go swimming."
+    },
+    {
+     "text": "But they take walks on the beach and they get plenty of fresh air."
+    },
+    {
+     "text": "On Friday night they go dancing, and on Sunday they go ice skating."
+    },
+    {
+     "text": "They have a good time and are very happy."
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "page": 71,
+   "turns": [
+    {
+     "text": "Tom has to wake up early to go to the airport."
+    },
+    {
+     "text": "But when his roommate wakes him up, he doesn't want to get up."
+    },
+    {
+     "text": "The room is very cold and dark, and he wants to go back to sleep."
+    },
+    {
+     "text": "Tom gets up, but he doesn't have time to take a shower."
+    },
+    {
+     "text": "He gets dressed quickly and goes to the airport."
+    },
+    {
+     "text": "He's lucky because he doesn't miss his plane."
+    }
+   ]
+  },
+  {
+   "lesson": 5,
+   "page": 92,
+   "turns": [
+    {
+     "speaker": "WAITRESS",
+     "text": "Are you ready to order?"
+    },
+    {
+     "speaker": "CUSTOMER",
+     "text": "Yes. What kind of soup do you have?"
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Today we have really good chicken soup."
+    },
+    {
+     "speaker": "CUSTOMER",
+     "text": "That sounds good. I'd like a cup of soup and a turkey sandwich."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Would you like anything to drink?"
+    },
+    {
+     "speaker": "CUSTOMER",
+     "text": "Yes, I think I'll have some hot tea."
+    },
+    {
+     "speaker": "WAITRESS",
+     "text": "Will that be all?"
+    },
+    {
+     "speaker": "CUSTOMER",
+     "text": "Yes, for now. Thanks."
+    }
+   ]
+  },
+  {
+   "lesson": 6,
+   "page": 111,
+   "turns": [
+    {
+     "text": "Mike is standing at the top of the stairs."
+    },
+    {
+     "text": "He is reading something."
+    },
+    {
+     "text": "Then he falls down the stairs."
+    },
+    {
+     "text": "His leg hurts a lot."
+    },
+    {
+     "text": "He tells his wife Judy that his leg is killing him."
+    },
+    {
+     "text": "Judy gets ice for him and then she takes him to the hospital."
+    },
+    {
+     "text": "The doctor says that Mike's leg is broken."
+    },
+    {
+     "text": "Mike isn't happy because he has to stay put."
+    },
+    {
+     "text": "He can't go to work for a few days."
+    }
+   ]
+  },
+  {
+   "lesson": 7,
+   "page": 129,
+   "turns": [
+    {
+     "text": "Lynn and Jim go shopping together for jeans."
+    },
+    {
+     "text": "Jim asks Lynn, \"What do you think of these jeans?\""
+    },
+    {
+     "text": "She likes them, but she asks, \"How much are they?\""
+    },
+    {
+     "text": "They are about $20."
+    },
+    {
+     "text": "Jim tries them on."
+    },
+    {
+     "text": "When Lynn sees Jim, she laughs because the jeans are very, very big."
+    },
+    {
+     "text": "She gets a different size for Jim and these jeans look very nice on him."
+    },
+    {
+     "text": "Jim tells the salesperson, \"I'll take them."
+    },
+    {
+     "text": "\""
+    },
+    {
+     "text": "Then they go shopping for a wedding gown for Lynn."
+    },
+    {
+     "text": "They are going to get married very soon."
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "page": 146,
+   "turns": [
+    {
+     "text": "A woman is coming home late from work because she missed her train."
+    },
+    {
+     "text": "She has a cell phone, so she calls her husband and tells him she is late."
+    },
+    {
+     "text": "He will pick up the kids and have a chicken dinner ready when she gets home."
+    },
+    {
+     "text": "The wife thinks her husband is lucky because he works at home and he can take naps when he gets sleepy."
+    },
+    {
+     "text": "He says that he does the laundry and the dishes because he is home."
+    },
+    {
+     "text": "They have an interesting life."
+    }
+   ]
+  }
+ ]
+}

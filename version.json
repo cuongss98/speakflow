@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "3.5.0",
+  "versionCode": 8,
+  "versionName": "3.6.0",
   "apkUrl": "https://media.githubusercontent.com/media/cuongss98/speakflow/master/app/build/outputs/apk/debug/app-debug.apk",
-  "releaseNotesVi": "Mở rộng +150 bài Học (175 bài / 31 chủ đề), +150 tình huống Nói nhanh (50 mỗi nhóm Cơ bản · Trung cấp · Nâng cao) kèm 5 chủ đề mới (Kinh doanh, Du lịch, Xã hội, Tình yêu, Gia đình), bộ lọc trình độ & tối ưu dung lượng APK."
+  "releaseNotesVi": "Bổ sung 3 giáo trình nghe nói tiếng Anh All Clear 1–3 (24 bài học, 54 track audio Opus + kịch bản chạy 100% offline)."
 }

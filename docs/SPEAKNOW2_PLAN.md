@@ -312,3 +312,15 @@ APK tăng thêm khoảng **30 MB**.
 **App**: `SnBook.FACE2FACE_ELEMENTARY` ("f2fe"), `FACE2FACE_INTERMEDIATE` ("f2fi"), `FACE2FACE_UPPER` ("f2fu"); test `face2faceHasOneLessonPerUnitOfConversationsAndDrills` và số track 54/29/27. Chưa chạy được Gradle test vì môi trường Android SDK đã gỡ; các điều kiện của test đã được kiểm tra lại bằng Node.
 
 **Còn lại / rủi ro**: chưa nghe thử. Lỗi OCR lẻ vẫn còn (ví dụ "gat", "yo party"). Một số hội thoại có người nói nói hai lượt liền nhau, do OCR mất chữ cái tên; danh sách nằm trong `review-<cấp>.md`. Bài phát âm của Intermediate/Upper phần lớn bị bỏ vì ký hiệu nối âm làm hỏng chữ.
+
+## 13. All Clear 1–3 (Listening and Speaking) (2026-12-17, đã tích hợp vào project)
+
+**Nguồn**: `C:\Dev\ALL CLEAR (listening and speaking)` (3 sách PDF ảnh quét, 167 file WMA). Nguồn có bản quyền, chỉ dùng cá nhân; không đưa vào project. Công cụ ở `tools/allclear` (OCR Windows, `extract.mjs`, `map-tracks.mjs`, `build-content.mjs`).
+
+**Cách tách**: mỗi bài có 5 track liên tiếp (Focused Listening, Listening Challenge, Exercise 1, Exercise 4, Dictation). Người đọc báo "page N" ở đầu mỗi track; nhận dạng 45 giây đầu (`asr-N.tsv`) cho ra trang và tên bài tập, từ đó ghép track với bài (sách 1 khớp 100% với ảnh tracklist). Lời thoại Focused Listening in ngay trong bài, Listening Challenge ở Answer Key, Dictation ở Appendix A.
+
+**Kết quả**: 3 sách × 8 bài (1 bài/unit), 54 track: 18 / 16 / 20 (Focused Listening 23, Listening Challenge 7, Dictation 24). Sách 3 thiếu track 6-9 của CD1 nên bài 2 chỉ có Dictation; Listening Challenge của sách 2 không dùng được. Audio Opus 24 kbps mono, loudnorm -18 LUFS, 48 kHz; tổng khoảng 33 MB (10 / 11 / 12 MB) vào `assets/allclear1|2|3`. APK tăng thêm khoảng 33 MB.
+
+**App**: `SnBook.ALL_CLEAR_1` ("ac1"), `ALL_CLEAR_2` ("ac2"), `ALL_CLEAR_3` ("ac3"); test `allClearHasEightUnitsOfOneLessonWithListeningTracks` và số track 18/16/20.
+
+**Còn lại / rủi ro**: chưa nghe thử, chưa người kiểm lời thoại. Có chỗ mất nhãn người nói (ví dụ sách 2 bài 2 hai người gộp làm một) và lỗi OCR lẻ. Chưa làm bài Listen and repeat, Listen and Write, mini-dialogue. Mỗi track là nguyên track gốc, có cả lời người dẫn. Bản sao công cụ và kết quả cũ ở `C:\Dev\study-core\allclear-backup`.
